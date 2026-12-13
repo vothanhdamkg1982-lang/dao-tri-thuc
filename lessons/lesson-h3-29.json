@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-h3-29",
+  "bank": "H3",
+  "term": 2,
+  "title": "Tuần 29: Tuyên truyền bảo vệ thiên nhiên – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Muốn làm áp phích bảo vệ biển, thông điệp nào rõ ràng?",
+      "opts": [
+        "Không xả rác xuống biển",
+        "Hãy lấy mọi sinh vật về nhà",
+        "Biển rất lớn nên rác không sao"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Không xả rác xuống biển."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm định tuyên truyền ở sân trường. Nên chọn cách nào?",
+      "opts": [
+        "Chỉ hô thật to",
+        "Nói dài không có ý chính",
+        "Lời ngắn gọn kèm hành động cụ thể"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Lời ngắn gọn kèm hành động cụ thể."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu dùng hình minh họa, em nên chọn gì?",
+      "opts": [
+        "Hình đúng chủ đề và được phép sử dụng",
+        "Ảnh riêng của bạn chưa xin phép",
+        "Hình không liên quan"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Hình đúng chủ đề và được phép sử dụng."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn thấy người khác xả rác, cách nhắc nào phù hợp?",
+      "opts": [
+        "Nhắc lịch sự và báo người lớn nếu cần",
+        "Mắng chửi họ",
+        "Đuổi theo đến nơi nguy hiểm"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Nhắc lịch sự và báo người lớn nếu cần."
+    },
+    {
+      "type": "mc",
+      "q": "Sau buổi tuyên truyền, nhóm nên kiểm tra gì?",
+      "opts": [
+        "Ai dùng giấy đắt nhất",
+        "Ai nói to nhất",
+        "Người nghe hiểu và có thể thực hiện việc gì"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Người nghe hiểu và có thể thực hiện việc gì."
+    },
+    {
+      "type": "mc",
+      "q": "Thông điệp tiết kiệm nước nên đề xuất gì?",
+      "opts": [
+        "Mở vòi để tạo tiếng nước",
+        "Khóa vòi khi không dùng",
+        "Chỉ tiết kiệm khi có người xem"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Khóa vòi khi không dùng."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn tuyên truyền hiệu quả, người nói nên làm gì?",
+      "opts": [
+        "Làm gương bằng hành động của mình",
+        "Chỉ yêu cầu người khác làm",
+        "Nói một đằng làm một nẻo"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Làm gương bằng hành động của mình."
+    },
+    {
+      "type": "mc",
+      "q": "Khi thông tin về thiên nhiên chưa chắc chắn, em nên làm gì?",
+      "opts": [
+        "Thêm số liệu tự nghĩ",
+        "Hỏi thầy cô hoặc kiểm tra nguồn",
+        "Đăng ngay để nhiều người xem"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Hỏi thầy cô hoặc kiểm tra nguồn."
+    },
+    {
+      "type": "tl",
+      "q": "Tấm hình có thông điệp ngắn để truyền thông gọi là gì?",
+      "answer": "Áp phích",
+      "accepted": [
+        "Áp phích",
+        "poster",
+        "tranh cổ động"
+      ],
+      "explain": "Đáp án gợi ý: Áp phích."
+    },
+    {
+      "type": "tl",
+      "q": "Người truyền đi thông điệp có ích cho cộng đồng gọi là gì?",
+      "answer": "Tuyên truyền viên",
+      "accepted": [
+        "Tuyên truyền viên",
+        "người tuyên truyền",
+        "tuyên truyền viên nhí"
+      ],
+      "explain": "Đáp án gợi ý: Tuyên truyền viên."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-d3-07",
+  "bank": "D3",
+  "term": 2,
+  "title": "Bài 7: Khám phá bản thân",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Em vẽ tốt nhưng đọc còn chậm. Nhận xét nào phù hợp?",
+      "opts": [
+        "Em có điểm mạnh và điểm cần rèn luyện",
+        "Em chỉ nên vẽ, không cần đọc",
+        "Em không có điểm mạnh vì đọc chậm"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Em có điểm mạnh và điểm cần rèn luyện."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn góp ý em nói hơi nhỏ khi thuyết trình. Em nên?",
+      "opts": [
+        "Giận bạn vì góp ý",
+        "Không bao giờ thuyết trình nữa",
+        "Lắng nghe và luyện nói rõ hơn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Lắng nghe và luyện nói rõ hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Cách nào giúp hiểu điểm mạnh của mình?",
+      "opts": [
+        "Thử các hoạt động và lắng nghe góp ý",
+        "Chỉ làm việc mình chắc chắn thắng",
+        "So điểm với một bạn duy nhất"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Thử các hoạt động và lắng nghe góp ý."
+    },
+    {
+      "type": "mc",
+      "q": "Khi chưa thành công lần đầu, em nên?",
+      "opts": [
+        "Tìm nguyên nhân và luyện tập dần",
+        "Đổ lỗi cho người khác",
+        "Kết luận mình không thể làm"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Tìm nguyên nhân và luyện tập dần."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn có sở thích khác em. Em nên?",
+      "opts": [
+        "Tôn trọng sự khác biệt",
+        "Bắt bạn thích giống mình",
+        "Coi bạn kém vì khác sở thích"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Tôn trọng sự khác biệt."
+    },
+    {
+      "type": "mc",
+      "q": "Mục tiêu rèn luyện nào phù hợp?",
+      "opts": [
+        "Đọc một đoạn ngắn mỗi ngày",
+        "Phải đọc giỏi nhất lớp ngay hôm nay",
+        "Không đặt mục tiêu nào"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Đọc một đoạn ngắn mỗi ngày."
+    },
+    {
+      "type": "mc",
+      "q": "Em nhận lời khen vì giúp bạn. Điều đó có thể cho thấy gì?",
+      "opts": [
+        "Em có khả năng quan tâm và hỗ trợ người khác",
+        "Em không cần cố gắng nữa",
+        "Em luôn đúng trong mọi việc"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Em có khả năng quan tâm và hỗ trợ người khác."
+    },
+    {
+      "type": "mc",
+      "q": "Khi tự giới thiệu, em nên nói thế nào?",
+      "opts": [
+        "Nêu điều mình thích và khả năng thật của mình",
+        "Chỉ kể những điều mình chưa làm được",
+        "Bịa thêm tài năng để được khen"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Nêu điều mình thích và khả năng thật của mình."
+    },
+    {
+      "type": "tl",
+      "q": "Điều em làm tốt được gọi là điểm gì?",
+      "answer": "Điểm mạnh",
+      "accepted": [
+        "Điểm mạnh",
+        "mạnh"
+      ],
+      "explain": "Đáp án gợi ý: Điểm mạnh."
+    },
+    {
+      "type": "tl",
+      "q": "Muốn cải thiện một kĩ năng, em cần làm gì thường xuyên?",
+      "answer": "Luyện tập",
+      "accepted": [
+        "Luyện tập",
+        "rèn luyện",
+        "thực hành",
+        "tập luyện"
+      ],
+      "explain": "Đáp án gợi ý: Luyện tập."
+    }
+  ]
+}

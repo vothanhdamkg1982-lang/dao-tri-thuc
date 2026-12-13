@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "id": "lesson-h2-12",
+  "bank": "H2",
+  "term": 1,
+  "title": "Bài 12: Biết ơn thầy cô – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Thầy cô giúp em hiểu bài, em nên?",
+      "opts": [
+        "Chỉ cảm ơn khi được quà",
+        "Không cần cố gắng nữa",
+        "Cảm ơn và cố gắng học tập"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Cảm ơn và cố gắng học tập."
+    },
+    {
+      "type": "mc",
+      "q": "Em muốn thể hiện lòng biết ơn, việc nào phù hợp?",
+      "opts": [
+        "Mua quà đắt tiền bằng tiền lấy lén",
+        "Làm tấm thiệp và viết lời chân thành",
+        "Chép lời chúc mà không hiểu"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Làm tấm thiệp và viết lời chân thành."
+    },
+    {
+      "type": "mc",
+      "q": "Khi gặp cô giáo ở sân trường, em nên?",
+      "opts": [
+        "Giả vờ không thấy",
+        "Gọi trống không",
+        "Chào lễ phép"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Chào lễ phép."
+    },
+    {
+      "type": "mc",
+      "q": "Thầy nhắc em sửa lỗi. Em nên?",
+      "opts": [
+        "Lắng nghe và sửa lỗi",
+        "Giận thầy",
+        "Chỉ sửa khi được điểm thưởng"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Lắng nghe và sửa lỗi."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn không có tiền mua quà cho cô. Em khuyên?",
+      "opts": [
+        "Có thể viết lời chúc hoặc làm việc tốt",
+        "Phải mua quà mới biết ơn",
+        "Không nên đến lớp ngày đó"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Có thể viết lời chúc hoặc làm việc tốt."
+    },
+    {
+      "type": "mc",
+      "q": "Khi thầy cô đang giảng, cách thể hiện tôn trọng là?",
+      "opts": [
+        "Làm việc không liên quan",
+        "Chú ý nghe, hỏi khi được phép",
+        "Nói chuyện riêng"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Chú ý nghe, hỏi khi được phép."
+    },
+    {
+      "type": "mc",
+      "q": "Gặp thầy cô cũ, em nên?",
+      "opts": [
+        "Chỉ chào khi thầy cô nhớ tên",
+        "Không chào vì không còn dạy",
+        "Chào hỏi và hỏi thăm phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Chào hỏi và hỏi thăm phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Lòng biết ơn nên thể hiện lúc nào?",
+      "opts": [
+        "Trong những việc tốt mỗi ngày",
+        "Chỉ ngày lễ",
+        "Chỉ khi có người chấm điểm"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Trong những việc tốt mỗi ngày."
+    },
+    {
+      "type": "tl",
+      "q": "Ngày Nhà giáo Việt Nam là ngày nào?",
+      "answer": "20/11",
+      "accepted": [
+        "20/11",
+        "20-11",
+        "20 tháng 11",
+        "ngày 20 tháng 11"
+      ],
+      "explain": "Đáp án gợi ý: 20/11."
+    },
+    {
+      "type": "tl",
+      "q": "Khi được thầy cô giúp đỡ, em nói lời gì?",
+      "answer": "Cảm ơn",
+      "accepted": [
+        "Cảm ơn",
+        "em cảm ơn",
+        "lời cảm ơn"
+      ],
+      "explain": "Đáp án gợi ý: Cảm ơn."
+    }
+  ]
+}

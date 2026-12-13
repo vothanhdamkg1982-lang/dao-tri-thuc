@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "id": "lesson-h2-11",
+  "bank": "H2",
+  "term": 1,
+  "title": "Bài 11: Trường học hạnh phúc – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Bạn bị ngã ở sân trường, em nên?",
+      "opts": [
+        "Kéo bạn dậy thật mạnh",
+        "Cười rồi chạy đi",
+        "Hỏi thăm và báo thầy cô nếu cần"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Hỏi thăm và báo thầy cô nếu cần."
+    },
+    {
+      "type": "mc",
+      "q": "Điều nào giúp lớp học vui vẻ?",
+      "opts": [
+        "Ai cũng phải thắng trò chơi",
+        "Mọi người biết lắng nghe và tôn trọng nhau",
+        "Chỉ người học giỏi được nói"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Mọi người biết lắng nghe và tôn trọng nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn trả lời sai câu hỏi, em nên?",
+      "opts": [
+        "Động viên bạn thử lại",
+        "Nói bạn không được phát biểu nữa",
+        "Cười chê bạn"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Động viên bạn thử lại."
+    },
+    {
+      "type": "mc",
+      "q": "Khi dùng đồ chơi chung ở trường, em nên?",
+      "opts": [
+        "Làm hỏng khi thua",
+        "Giữ riêng hết đồ",
+        "Chơi đúng quy định và chia sẻ"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Chơi đúng quy định và chia sẻ."
+    },
+    {
+      "type": "mc",
+      "q": "Em thấy bạn bị bỏ ra ngoài nhóm, em nên?",
+      "opts": [
+        "Mời bạn cùng tham gia phù hợp",
+        "Bảo bạn tự chơi mãi",
+        "Coi như không thấy"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Mời bạn cùng tham gia phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Việc nào giúp trường an toàn?",
+      "opts": [
+        "Đi lại trật tự, báo nguy hiểm cho người lớn",
+        "Chạy trên cầu thang",
+        "Đẩy bạn khi xếp hàng"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Đi lại trật tự, báo nguy hiểm cho người lớn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi gặp chuyện buồn ở trường, em có thể?",
+      "opts": [
+        "Giấu mãi vì sợ bị chê",
+        "Trút giận lên bạn",
+        "Chia sẻ với người lớn đáng tin"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Chia sẻ với người lớn đáng tin."
+    },
+    {
+      "type": "mc",
+      "q": "Trường học hạnh phúc là nơi nào?",
+      "opts": [
+        "Chỉ có phần thưởng",
+        "Không có quy định nào",
+        "Mọi người được yêu thương, an toàn và học tập"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Mọi người được yêu thương, an toàn và học tập."
+    },
+    {
+      "type": "tl",
+      "q": "Khi thấy bạn buồn, em nên làm gì bằng lời nói?",
+      "answer": "Hỏi thăm",
+      "accepted": [
+        "Hỏi thăm",
+        "động viên",
+        "an ủi",
+        "chia sẻ"
+      ],
+      "explain": "Đáp án gợi ý: Hỏi thăm."
+    },
+    {
+      "type": "tl",
+      "q": "Khi nghe bạn phát biểu, em cần làm gì?",
+      "answer": "Lắng nghe",
+      "accepted": [
+        "Lắng nghe",
+        "chú ý nghe",
+        "nghe bạn nói"
+      ],
+      "explain": "Đáp án gợi ý: Lắng nghe."
+    }
+  ]
+}

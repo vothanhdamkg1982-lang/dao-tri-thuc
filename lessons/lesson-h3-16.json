@@ -1,0 +1,121 @@
+{
+  "v": 1,
+  "id": "lesson-h3-16",
+  "bank": "H3",
+  "term": 1,
+  "title": "Tuần 16: Nhà sạch thì mát – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Khi quét phòng, em nên xử lý bụi thế nào?",
+      "opts": [
+        "Quét bụi sang phòng khác",
+        "Đẩy bụi dưới giường",
+        "Gom vào hót rác rồi bỏ đúng nơi"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Gom vào hót rác rồi bỏ đúng nơi."
+    },
+    {
+      "type": "mc",
+      "q": "Sàn ướt sau khi lau có nguy cơ gì?",
+      "opts": [
+        "Làm sách đẹp hơn",
+        "Trượt ngã",
+        "Tăng ánh sáng"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Trượt ngã."
+    },
+    {
+      "type": "mc",
+      "q": "Để lau bàn học, dụng cụ phù hợp là gì?",
+      "opts": [
+        "Bút chì",
+        "Khăn sạch phù hợp bề mặt",
+        "Dao sắc"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Khăn sạch phù hợp bề mặt."
+    },
+    {
+      "type": "mc",
+      "q": "Khi thấy vỏ chai hóa chất không rõ loại, em nên làm gì?",
+      "opts": [
+        "Không tự dùng và báo người lớn",
+        "Trộn với nước lau sàn",
+        "Ngửi thật gần để nhận biết"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Không tự dùng và báo người lớn."
+    },
+    {
+      "type": "mc",
+      "q": "Rác thức ăn không nên để lâu trong phòng vì sao?",
+      "opts": [
+        "Có thể gây mùi và thu hút côn trùng",
+        "Làm phòng sáng hơn",
+        "Giúp giữ đồ dùng sạch"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Có thể gây mùi và thu hút côn trùng."
+    },
+    {
+      "type": "mc",
+      "q": "Dọn nhà nên thực hiện theo cách nào?",
+      "opts": [
+        "Làm từng khu vực, thu gom rác và cất đồ",
+        "Chỉ dọn phần dễ nhìn",
+        "Làm mọi chỗ cùng lúc không kế hoạch"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Làm từng khu vực, thu gom rác và cất đồ."
+    },
+    {
+      "type": "mc",
+      "q": "Khi xong việc, em cần làm gì với dụng cụ?",
+      "opts": [
+        "Làm sạch và cất đúng chỗ",
+        "Để giữa lối đi",
+        "Vứt đi sau mỗi lần"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Làm sạch và cất đúng chỗ."
+    },
+    {
+      "type": "mc",
+      "q": "Việc gì giúp nhà sạch lâu dài?",
+      "opts": [
+        "Chờ nhà thật bẩn mới dọn",
+        "Dọn dẹp thường xuyên và giữ vệ sinh chung",
+        "Chỉ dọn trước lễ"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Dọn dẹp thường xuyên và giữ vệ sinh chung."
+    },
+    {
+      "type": "tl",
+      "q": "Dụng cụ dùng hót bụi và rác sau khi quét gọi là gì?",
+      "answer": "Hót rác",
+      "accepted": [
+        "Hót rác",
+        "ki hốt rác",
+        "ki hót rác",
+        "cái hót rác",
+        "đồ hốt rác"
+      ],
+      "explain": "Đáp án gợi ý: Hót rác."
+    },
+    {
+      "type": "tl",
+      "q": "Để tránh trượt ngã, sàn nhà sau khi lau cần được để thế nào?",
+      "answer": "Khô",
+      "accepted": [
+        "Khô",
+        "khô ráo",
+        "lau khô"
+      ],
+      "explain": "Đáp án gợi ý: Khô."
+    }
+  ]
+}

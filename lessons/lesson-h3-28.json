@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-h3-28",
+  "bank": "H3",
+  "term": 2,
+  "title": "Tuần 28: Quê hương em tươi đẹp – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Muốn giới thiệu cảnh biển quê em, thông tin nào phù hợp?",
+      "opts": [
+        "Tên bịa ra cho hấp dẫn",
+        "Tên địa điểm và nét đẹp có thật",
+        "Địa chỉ riêng của người dân"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Tên địa điểm và nét đẹp có thật."
+    },
+    {
+      "type": "mc",
+      "q": "Khi đi tham quan cảnh đẹp, em nên làm gì?",
+      "opts": [
+        "Bẻ cây mang về",
+        "Giữ vệ sinh và tuân thủ hướng dẫn",
+        "Khắc tên lên đá"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Giữ vệ sinh và tuân thủ hướng dẫn."
+    },
+    {
+      "type": "mc",
+      "q": "Bức ảnh cảnh quê hương nên chụp thế nào?",
+      "opts": [
+        "Từ vị trí được phép và an toàn",
+        "Đi vào vùng cấm",
+        "Đứng sát mép vách đá"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Từ vị trí được phép và an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn giới thiệu một cảnh đẹp chưa từng đến, em nên góp ý gì?",
+      "opts": [
+        "Chỉ đánh giá qua tên",
+        "Tìm thêm thông tin từ nguồn đáng tin",
+        "Bịa chuyện đã đến"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Tìm thêm thông tin từ nguồn đáng tin."
+    },
+    {
+      "type": "mc",
+      "q": "Một bãi biển có rác sau buổi tham quan. Em có thể làm gì?",
+      "opts": [
+        "Tự nhặt vật sắc nhọn",
+        "Báo người lớn và tham gia dọn rác an toàn",
+        "Vứt thêm rác"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Báo người lớn và tham gia dọn rác an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi làm tranh giới thiệu địa phương, nhóm cần làm gì?",
+      "opts": [
+        "Chỉ chép nguyên bài nhóm khác",
+        "Chọn hình phù hợp, ghi chú và phân công",
+        "Không kiểm tra thông tin"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Chọn hình phù hợp, ghi chú và phân công."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu khách hỏi đường đến cảnh đẹp mà em không biết, nên làm gì?",
+      "opts": [
+        "Dẫn khách đến nơi xa một mình",
+        "Nhờ người lớn hướng dẫn",
+        "Chỉ đại một hướng"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Nhờ người lớn hướng dẫn."
+    },
+    {
+      "type": "mc",
+      "q": "Việc nào giúp giữ cảnh quê đẹp lâu dài?",
+      "opts": [
+        "Lấy san hô sống làm quà",
+        "Đổ rác sau bụi cây",
+        "Bảo vệ cây, nước và không xả rác"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Bảo vệ cây, nước và không xả rác."
+    },
+    {
+      "type": "tl",
+      "q": "Cảnh đẹp do tự nhiên tạo nên như núi, biển thường gọi là cảnh gì?",
+      "answer": "Thiên nhiên",
+      "accepted": [
+        "Thiên nhiên",
+        "cảnh thiên nhiên",
+        "cảnh quan thiên nhiên"
+      ],
+      "explain": "Đáp án gợi ý: Thiên nhiên."
+    },
+    {
+      "type": "tl",
+      "q": "Khi tham quan, rác phải bỏ vào đâu?",
+      "answer": "Thùng rác",
+      "accepted": [
+        "Thùng rác",
+        "nơi quy định",
+        "nơi thu gom rác"
+      ],
+      "explain": "Đáp án gợi ý: Thùng rác."
+    }
+  ]
+}

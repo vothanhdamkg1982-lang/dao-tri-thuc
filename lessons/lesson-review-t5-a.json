@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "bank": "T5",
+  "term": 2,
+  "title": "Ôn tập cuối học kỳ II – Nhánh A",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Khi tô một vùng kín mà màu tràn ra ngoài, nguyên nhân thường là gì?",
+      "opts": [
+        "Đường viền chưa khép kín",
+        "Tên tệp quá ngắn",
+        "Màn hình quá lớn"
+      ],
+      "correct": 0,
+      "explain": "Ghi nhớ: Đường viền chưa khép kín."
+    },
+    {
+      "type": "mc",
+      "q": "Khi tạo poster, tiêu chí nào phù hợp?",
+      "opts": [
+        "Càng nhiều chi tiết không liên quan càng tốt",
+        "Hình và chữ truyền đạt đúng thông điệp, dễ nhìn",
+        "Mọi chữ phải thật nhỏ"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: Hình và chữ truyền đạt đúng thông điệp, dễ nhìn."
+    },
+    {
+      "type": "mc",
+      "q": "Nhân vật di chuyển 20 bước rồi lùi 5 bước trên một đường. Vị trí cuối cách điểm đầu bao nhiêu bước?",
+      "opts": [
+        "5 bước theo hướng ngược",
+        "15 bước theo hướng ban đầu",
+        "25 bước"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: 15 bước theo hướng ban đầu."
+    },
+    {
+      "type": "mc",
+      "q": "Lặp 5 lần lệnh tăng 2 đơn vị, ban đầu là 0. Kết quả?",
+      "opts": [
+        "7",
+        "10",
+        "2"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: 10."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn hình vuông lớn gấp đôi cạnh 30 bước, sửa gì?",
+      "opts": [
+        "Số bước thành 60, giữ 4 lần và góc 90",
+        "Số lần thành 8",
+        "Góc quay thành 180"
+      ],
+      "correct": 0,
+      "explain": "Ghi nhớ: Số bước thành 60, giữ 4 lần và góc 90."
+    },
+    {
+      "type": "mc",
+      "q": "Điều kiện kiểm tra điểm sai khiến trò chơi báo thắng sớm. Nên sửa gì?",
+      "opts": [
+        "Tăng âm lượng",
+        "Biểu thức điều kiện và kiểm thử lại",
+        "Chỉ đổi ảnh nhân vật"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: Biểu thức điều kiện và kiểm thử lại."
+    },
+    {
+      "type": "mc",
+      "q": "Điểm ban đầu 5, thay đổi thêm -1 hai lần. Kết quả?",
+      "opts": [
+        "3",
+        "4",
+        "7"
+      ],
+      "correct": 0,
+      "explain": "Ghi nhớ: 3."
+    },
+    {
+      "type": "mc",
+      "q": "Trò chơi có điểm tăng khi trả lời đúng. Cần kết hợp gì?",
+      "opts": [
+        "Chỉ lệnh đổi màu",
+        "Biến điểm và điều kiện trả lời đúng",
+        "Chỉ phông nền"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: Biến điểm và điều kiện trả lời đúng."
+    },
+    {
+      "type": "tl",
+      "q": "Biến n=7. Giá trị biểu thức n nhân 2 là bao nhiêu?",
+      "answer": "14",
+      "accepted": [
+        "14",
+        "mười bốn"
+      ],
+      "explain": "Đáp án tham khảo: 14."
+    },
+    {
+      "type": "tl",
+      "q": "Bản mô tả nhân vật, hành động và diễn biến trước khi viết chương trình gọi là gì?",
+      "answer": "kịch bản",
+      "accepted": [
+        "kịch bản",
+        "kịch bản chương trình"
+      ],
+      "explain": "Đáp án tham khảo: kịch bản."
+    }
+  ]
+}

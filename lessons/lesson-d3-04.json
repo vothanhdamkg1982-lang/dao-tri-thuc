@@ -1,0 +1,121 @@
+{
+  "v": 1,
+  "id": "lesson-d3-04",
+  "bank": "D3",
+  "term": 1,
+  "title": "Bài 4: Ham học hỏi",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Em chưa hiểu một bài dù đã đọc. Em nên?",
+      "opts": [
+        "Chép đáp án mà không tìm hiểu",
+        "Hỏi thầy cô hoặc bạn và thử làm lại",
+        "Bỏ luôn bài đó"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Hỏi thầy cô hoặc bạn và thử làm lại."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn giải bài theo cách khác em. Em nên?",
+      "opts": [
+        "Lắng nghe và tìm hiểu cách làm của bạn",
+        "Khẳng định cách mình luôn đúng",
+        "Bắt bạn làm giống em"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Lắng nghe và tìm hiểu cách làm của bạn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi gặp thông tin lạ trên mạng, ham học hỏi thể hiện thế nào?",
+      "opts": [
+        "Tin ngay vì có nhiều người xem",
+        "Hỏi người lớn và kiểm tra nguồn tin",
+        "Chia sẻ trước rồi kiểm tra sau"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Hỏi người lớn và kiểm tra nguồn tin."
+    },
+    {
+      "type": "mc",
+      "q": "Một câu hỏi của em được trả lời chưa rõ. Em nên?",
+      "opts": [
+        "Hỏi lại lịch sự và cụ thể",
+        "Không bao giờ hỏi nữa",
+        "Giận người trả lời"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Hỏi lại lịch sự và cụ thể."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao nên đọc thêm sách phù hợp?",
+      "opts": [
+        "Để khoe số sách đã đọc",
+        "Mở rộng hiểu biết và biết đặt câu hỏi",
+        "Để không cần học trên lớp"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Mở rộng hiểu biết và biết đặt câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Khi quan sát người lớn làm đồ thủ công, em nên?",
+      "opts": [
+        "Tự lấy dụng cụ sắc nhọn",
+        "Hỏi cách làm và xin phép thực hành an toàn",
+        "Chỉ đứng xem rồi nói mình biết hết"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Hỏi cách làm và xin phép thực hành an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn mắc lỗi khi thử cách mới. Em nên?",
+      "opts": [
+        "Động viên bạn rút kinh nghiệm",
+        "Chê bạn không biết gì",
+        "Cấm bạn thử lần nữa"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Động viên bạn rút kinh nghiệm."
+    },
+    {
+      "type": "mc",
+      "q": "Thói quen nào giúp em học hỏi lâu dài?",
+      "opts": [
+        "Chỉ hỏi những câu đã biết đáp án",
+        "Chỉ học khi có điểm thưởng",
+        "Ghi lại điều chưa hiểu và tìm cách giải đáp"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Ghi lại điều chưa hiểu và tìm cách giải đáp."
+    },
+    {
+      "type": "tl",
+      "q": "Tính ham tìm hiểu điều mới, thích học được gọi là gì?",
+      "answer": "Ham học hỏi",
+      "accepted": [
+        "Ham học hỏi",
+        "ham học",
+        "ham tìm hiểu"
+      ],
+      "explain": "Đáp án gợi ý: Ham học hỏi."
+    },
+    {
+      "type": "tl",
+      "q": "Khi chưa hiểu bài, em có thể hỏi ai đang dạy mình?",
+      "answer": "Thầy cô",
+      "accepted": [
+        "Thầy cô",
+        "giáo viên",
+        "thầy giáo",
+        "cô giáo",
+        "thầy cô giáo"
+      ],
+      "explain": "Đáp án gợi ý: Thầy cô."
+    }
+  ]
+}

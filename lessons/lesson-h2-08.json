@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "id": "lesson-h2-08",
+  "bank": "H2",
+  "term": 1,
+  "title": "Bài 8: Quý trọng đồng tiền – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Em có 10 nghìn đồng và cần mua bút 7 nghìn. Em nên?",
+      "opts": [
+        "Vứt phần tiền thừa",
+        "Mua bút cần thiết, giữ phần còn lại",
+        "Mua đồ chơi hết tiền"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Mua bút cần thiết, giữ phần còn lại."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao cần quý trọng tiền?",
+      "opts": [
+        "Có tiền thì mua bất cứ thứ gì",
+        "Tiền là kết quả lao động và có ích cho cuộc sống",
+        "Tiền tự có mà không cần làm việc"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Tiền là kết quả lao động và có ích cho cuộc sống."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn muốn mua đồ giống bạn khác dù không cần. Em khuyên?",
+      "opts": [
+        "Mua ngay để không thua bạn",
+        "Suy nghĩ xem có thật sự cần không",
+        "Vay tiền bằng mọi cách"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Suy nghĩ xem có thật sự cần không."
+    },
+    {
+      "type": "mc",
+      "q": "Khi nhận tiền thừa, em nên?",
+      "opts": [
+        "Vứt tiền lẻ",
+        "Để quên trên quầy",
+        "Kiểm tra và cất cẩn thận"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Kiểm tra và cất cẩn thận."
+    },
+    {
+      "type": "mc",
+      "q": "Em thấy tiền rơi trong lớp. Em nên?",
+      "opts": [
+        "Tự lấy làm của mình",
+        "Báo cô giáo để tìm người mất",
+        "Chia cho các bạn"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Báo cô giáo để tìm người mất."
+    },
+    {
+      "type": "mc",
+      "q": "Cách nào tiết kiệm khi đồ dùng còn tốt?",
+      "opts": [
+        "Thay mới theo bạn bè",
+        "Tiếp tục sử dụng và bảo quản",
+        "Làm hỏng để được mua mới"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Tiếp tục sử dụng và bảo quản."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn mua món đồ lớn, em nên?",
+      "opts": [
+        "Cùng người lớn lập kế hoạch tiết kiệm",
+        "Lấy tiền mà không hỏi",
+        "Mua ngay dù chưa đủ tiền"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Cùng người lớn lập kế hoạch tiết kiệm."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu người bán trả thừa tiền, em nên?",
+      "opts": [
+        "Giữ vì người bán không biết",
+        "Trả lại phần thừa",
+        "Chạy đi thật nhanh"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Trả lại phần thừa."
+    },
+    {
+      "type": "tl",
+      "q": "Để dành một phần tiền cho mục tiêu sau này gọi là gì?",
+      "answer": "Tiết kiệm",
+      "accepted": [
+        "Tiết kiệm",
+        "tiết kiệm tiền",
+        "để dành"
+      ],
+      "explain": "Đáp án gợi ý: Tiết kiệm."
+    },
+    {
+      "type": "tl",
+      "q": "10 nghìn trừ 7 nghìn còn bao nhiêu nghìn? (Ghi số)",
+      "answer": "3",
+      "accepted": [
+        "3",
+        "3 nghìn",
+        "ba",
+        "ba nghìn"
+      ],
+      "explain": "Đáp án gợi ý: 3."
+    }
+  ]
+}

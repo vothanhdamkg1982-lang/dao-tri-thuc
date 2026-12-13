@@ -1,0 +1,121 @@
+{
+  "v": 1,
+  "id": "lesson-review-h2-hk2",
+  "bank": "H2",
+  "term": 2,
+  "title": "Ôn tập cuối học kỳ II – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Em có thể giúp gia đình chuẩn bị Tết bằng việc nào?",
+      "opts": [
+        "Dọn đồ và trang trí vừa sức",
+        "Tự bê nồi nước sôi",
+        "Tự đốt pháo"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Dọn đồ và trang trí vừa sức."
+    },
+    {
+      "type": "mc",
+      "q": "Trước khi ăn, em cần làm gì?",
+      "opts": [
+        "Rửa tay bằng xà phòng",
+        "Không cần rửa nếu tay nhìn sạch",
+        "Chỉ lau tay vào áo"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Rửa tay bằng xà phòng."
+    },
+    {
+      "type": "mc",
+      "q": "Người lạ cho quà và rủ em đi theo. Em nên?",
+      "opts": [
+        "Đi theo nếu quà đẹp",
+        "Nhận quà rồi đi theo",
+        "Từ chối, đến chỗ an toàn và báo người lớn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Từ chối, đến chỗ an toàn và báo người lớn."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn nghỉ học vì ốm, em có thể?",
+      "opts": [
+        "Trách bạn nghỉ học",
+        "Đăng ảnh bệnh của bạn lên mạng",
+        "Hỏi thăm và giúp bạn biết bài học khi phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Hỏi thăm và giúp bạn biết bài học khi phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Khi giới thiệu cảnh đẹp quê mình, em nên?",
+      "opts": [
+        "Nói tên nơi đó và điều em quan sát được",
+        "Bịa thêm cảnh chưa từng thấy",
+        "Chỉ nói quê mình đẹp nhất"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Nói tên nơi đó và điều em quan sát được."
+    },
+    {
+      "type": "mc",
+      "q": "Sau giờ ăn, em nên bỏ vỏ bánh ở đâu?",
+      "opts": [
+        "Thùng rác phù hợp",
+        "Ngăn bàn",
+        "Gốc cây ngoài sân"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Thùng rác phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Người làm kế toán cần đức tính nào khi ghi số liệu?",
+      "opts": [
+        "Làm qua loa cho nhanh",
+        "Cẩn thận, chính xác",
+        "Thường xuyên đoán số"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Cẩn thận, chính xác."
+    },
+    {
+      "type": "mc",
+      "q": "Trong trò chinh phục quần đảo trải nghiệm, gặp thử thách nhớ lại kĩ năng đã học, em nên?",
+      "opts": [
+        "Nhớ lại việc mình từng làm và trả lời trung thực",
+        "Chờ bạn trả lời thay",
+        "Đoán bừa cho nhanh"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Nhớ lại việc mình từng làm và trả lời trung thực."
+    },
+    {
+      "type": "tl",
+      "q": "Khi bị người lạ cố kéo đi, em cần hô to lời gì?",
+      "answer": "Cứu cháu với",
+      "accepted": [
+        "Cứu cháu với",
+        "cứu em với",
+        "cứu tôi với",
+        "cứu",
+        "cứu với",
+        "cứu cháu"
+      ],
+      "explain": "Đáp án gợi ý: Cứu cháu với."
+    },
+    {
+      "type": "tl",
+      "q": "Nơi chứa rác đúng quy định trong lớp gọi là gì?",
+      "answer": "Thùng rác",
+      "accepted": [
+        "Thùng rác",
+        "sọt rác"
+      ],
+      "explain": "Đáp án gợi ý: Thùng rác."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "bank": "C3",
+  "term": 2,
+  "title": "Ôn tập cuối học kỳ II",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hồ nước dùng xong, cần làm gì?",
+      "opts": [
+        "Đổ phần còn lại ra bàn",
+        "Để mở cho khô",
+        "Đậy nắp và cất đúng chỗ"
+      ],
+      "correct": 2,
+      "explain": "Ghi nhớ: Đậy nắp và cất đúng chỗ."
+    },
+    {
+      "type": "mc",
+      "q": "Khi có dụng cụ sắc khó sử dụng, em cần làm gì?",
+      "opts": [
+        "Nhờ người lớn hoặc giáo viên hỗ trợ",
+        "Đưa cho bạn nhỏ chơi",
+        "Tự thử mọi cách"
+      ],
+      "correct": 0,
+      "explain": "Ghi nhớ: Nhờ người lớn hoặc giáo viên hỗ trợ."
+    },
+    {
+      "type": "mc",
+      "q": "Khi dán giấy lên bìa, vì sao nên căn thẳng mép?",
+      "opts": [
+        "Để kéo tự sắc",
+        "Để chữ tự xuất hiện",
+        "Sản phẩm gọn và đúng hình"
+      ],
+      "correct": 2,
+      "explain": "Ghi nhớ: Sản phẩm gọn và đúng hình."
+    },
+    {
+      "type": "mc",
+      "q": "Thước tự làm có vạch số không đều, nên làm gì?",
+      "opts": [
+        "Dùng để đo chính xác ngay",
+        "Đối chiếu thước chuẩn và sửa vạch",
+        "Tô màu che vạch"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: Đối chiếu thước chuẩn và sửa vạch."
+    },
+    {
+      "type": "mc",
+      "q": "Khi mô hình biển cấm đi ngược chiều thiếu vạch trắng, nên làm gì?",
+      "opts": [
+        "Thay thành mũi tên xanh",
+        "Bổ sung vạch trắng đúng vị trí",
+        "Để nguyên vì màu đỏ đủ nghĩa"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: Bổ sung vạch trắng đúng vị trí."
+    },
+    {
+      "type": "mc",
+      "q": "Mô hình biển bị nghiêng và dễ đổ. Cần sửa phần nào trước?",
+      "opts": [
+        "Tên người làm",
+        "Đế và chỗ nối cột",
+        "Màu chữ trên mặt biển"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: Đế và chỗ nối cột."
+    },
+    {
+      "type": "mc",
+      "q": "Đồ chơi có chi tiết nhọn bị lộ, em nên làm gì?",
+      "opts": [
+        "Đưa cho bạn nhỏ",
+        "Tiếp tục chơi",
+        "Ngừng chơi và nhờ sửa cho an toàn"
+      ],
+      "correct": 2,
+      "explain": "Ghi nhớ: Ngừng chơi và nhờ sửa cho an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Đồ chơi bị lệch khi ghép hai phần, cách sửa?",
+      "opts": [
+        "Che chỗ lệch bằng màu mà không sửa",
+        "Ép mạnh đến gãy",
+        "Tháo hoặc điều chỉnh mối ghép phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Ghi nhớ: Tháo hoặc điều chỉnh mối ghép phù hợp."
+    },
+    {
+      "type": "tl",
+      "q": "Dụng cụ giúp đánh dấu vị trí cần đo trước khi cắt thường là gì?",
+      "answer": "bút chì",
+      "accepted": [
+        "bút chì",
+        "bút"
+      ],
+      "explain": "Đáp án tham khảo: bút chì."
+    },
+    {
+      "type": "tl",
+      "q": "Bộ phận ở dưới cùng giúp mô hình biển đứng vững gọi là gì?",
+      "answer": "đế",
+      "accepted": [
+        "đế",
+        "đế biển",
+        "chân đế"
+      ],
+      "explain": "Đáp án tham khảo: đế."
+    }
+  ]
+}

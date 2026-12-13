@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-d3-08",
+  "bank": "D3",
+  "term": 2,
+  "title": "Bài 8: Xử lí bất hòa với bạn bè",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hai bạn cùng muốn một quyển truyện. Cách nào công bằng?",
+      "opts": [
+        "Cất sách để không ai đọc",
+        "Thỏa thuận đọc luân phiên",
+        "Ai giật được trước thì đọc"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Thỏa thuận đọc luân phiên."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn vô tình làm rơi bút của em. Em nên?",
+      "opts": [
+        "Bình tĩnh hỏi bạn và cùng nhặt bút",
+        "Ném bút của bạn xuống",
+        "Kết luận bạn cố tình"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Bình tĩnh hỏi bạn và cùng nhặt bút."
+    },
+    {
+      "type": "mc",
+      "q": "Em đang rất tức giận khi cãi nhau. Em nên làm gì trước?",
+      "opts": [
+        "Dừng lại và bình tĩnh",
+        "Rủ bạn khác đứng về phía mình",
+        "Nói hết lời khó nghe"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Dừng lại và bình tĩnh."
+    },
+    {
+      "type": "mc",
+      "q": "Khi giải quyết bất hòa, vì sao cần nghe bạn nói?",
+      "opts": [
+        "Để tìm câu nói sai của bạn",
+        "Để chờ cơ hội cãi lại",
+        "Để hiểu nguyên nhân từ cả hai phía"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Để hiểu nguyên nhân từ cả hai phía."
+    },
+    {
+      "type": "mc",
+      "q": "Em biết mình đã nói lời làm bạn buồn. Em nên?",
+      "opts": [
+        "Chờ bạn xin lỗi trước",
+        "Nói đó chỉ là trò đùa nên không sao",
+        "Xin lỗi và sửa cách cư xử"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Xin lỗi và sửa cách cư xử."
+    },
+    {
+      "type": "mc",
+      "q": "Hai bạn không thể tự giải quyết mâu thuẫn. Em nên?",
+      "opts": [
+        "Rủ thêm bạn để gây áp lực",
+        "Nhờ thầy cô hoặc người lớn đáng tin hỗ trợ",
+        "Đăng chuyện lên mạng"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Nhờ thầy cô hoặc người lớn đáng tin hỗ trợ."
+    },
+    {
+      "type": "mc",
+      "q": "Sau khi làm hòa, việc nào giúp giữ tình bạn?",
+      "opts": [
+        "Nhắc lại lỗi cũ để trêu",
+        "Thực hiện điều đã thống nhất",
+        "Bắt bạn nhường mọi lần sau"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Thực hiện điều đã thống nhất."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn không đồng ý ý kiến của em. Điều nào đúng?",
+      "opts": [
+        "Khác ý kiến là không thể làm bạn",
+        "Có thể khác ý kiến mà vẫn tôn trọng nhau",
+        "Em phải thắng bằng mọi cách"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Có thể khác ý kiến mà vẫn tôn trọng nhau."
+    },
+    {
+      "type": "tl",
+      "q": "Khi nóng giận, trước khi nói em cần giữ trạng thái gì?",
+      "answer": "Bình tĩnh",
+      "accepted": [
+        "Bình tĩnh",
+        "giữ bình tĩnh",
+        "bình tĩnh lại"
+      ],
+      "explain": "Đáp án gợi ý: Bình tĩnh."
+    },
+    {
+      "type": "tl",
+      "q": "Khi làm bạn tổn thương, lời nào giúp bắt đầu làm hòa?",
+      "answer": "Xin lỗi",
+      "accepted": [
+        "Xin lỗi",
+        "lời xin lỗi",
+        "mình xin lỗi"
+      ],
+      "explain": "Đáp án gợi ý: Xin lỗi."
+    }
+  ]
+}

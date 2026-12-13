@@ -1,0 +1,121 @@
+{
+  "v": 1,
+  "id": "lesson-h2-17",
+  "bank": "H2",
+  "term": 1,
+  "title": "Bài 17: Hành trang lên đường – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trước chuyến đi, em nên biết điều gì?",
+      "opts": [
+        "Nơi đến, thời gian và hoạt động dự kiến",
+        "Bạn nào mang nhiều đồ nhất",
+        "Chỉ màu chiếc túi"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Nơi đến, thời gian và hoạt động dự kiến."
+    },
+    {
+      "type": "mc",
+      "q": "Đi tham quan buổi nắng, em cần mang gì?",
+      "opts": [
+        "Đồ sắc nhọn",
+        "Chăn dày và nhiều đồ chơi",
+        "Nước uống và mũ phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Nước uống và mũ phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn không quên đồ, em nên?",
+      "opts": [
+        "Lập danh sách và kiểm tra trước khi đi",
+        "Nhét mọi đồ vào túi",
+        "Chờ đến nơi mới kiểm tra"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Lập danh sách và kiểm tra trước khi đi."
+    },
+    {
+      "type": "mc",
+      "q": "Khi chọn đồ, điều nào quan trọng?",
+      "opts": [
+        "Chỉ đồ mới mua",
+        "Cần thiết, vừa sức mang",
+        "Càng nhiều càng tốt"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Cần thiết, vừa sức mang."
+    },
+    {
+      "type": "mc",
+      "q": "Em muốn mang thuốc của người lớn để phòng bệnh. Em nên?",
+      "opts": [
+        "Tự chia thuốc cho bạn",
+        "Hỏi người lớn, không tự dùng thuốc",
+        "Mang tất cả loại thuốc"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Hỏi người lớn, không tự dùng thuốc."
+    },
+    {
+      "type": "mc",
+      "q": "Khi đi theo đoàn, em cần?",
+      "opts": [
+        "Tự tách nhóm để khám phá",
+        "Đổi đường mà không báo ai",
+        "Đi đúng nhóm và nghe hướng dẫn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Đi đúng nhóm và nghe hướng dẫn."
+    },
+    {
+      "type": "mc",
+      "q": "Túi hành trang quá nặng, em nên?",
+      "opts": [
+        "Cố mang dù đau vai",
+        "Bỏ bớt đồ không cần và nhờ hỗ trợ",
+        "Đổ đồ của bạn ra để đổi túi"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Bỏ bớt đồ không cần và nhờ hỗ trợ."
+    },
+    {
+      "type": "mc",
+      "q": "Sau khi trở về, em cần?",
+      "opts": [
+        "Kiểm tra, cất và làm sạch đồ đã dùng",
+        "Để túi ướt nguyên nhiều ngày",
+        "Vứt đồ còn tốt"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Kiểm tra, cất và làm sạch đồ đã dùng."
+    },
+    {
+      "type": "tl",
+      "q": "Vật thường dùng để đựng đồ khi đi tham quan gọi là gì?",
+      "answer": "Ba lô",
+      "accepted": [
+        "Ba lô",
+        "balo",
+        "túi",
+        "túi xách"
+      ],
+      "explain": "Đáp án gợi ý: Ba lô."
+    },
+    {
+      "type": "tl",
+      "q": "Khi đi nắng, vật đội trên đầu giúp che nắng là gì?",
+      "answer": "Mũ",
+      "accepted": [
+        "Mũ",
+        "nón",
+        "mũ rộng vành",
+        "nón rộng vành"
+      ],
+      "explain": "Đáp án gợi ý: Mũ."
+    }
+  ]
+}

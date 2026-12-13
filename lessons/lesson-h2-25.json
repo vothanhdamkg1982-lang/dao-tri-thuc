@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-h2-25",
+  "bank": "H2",
+  "term": 2,
+  "title": "Bài 25: Những người bạn hàng xóm – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Gặp bạn hàng xóm mới, em có thể?",
+      "opts": [
+        "Không cho bạn chơi gần nhà",
+        "Chào và giới thiệu tên mình phù hợp",
+        "Hỏi dồn chuyện riêng"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Chào và giới thiệu tên mình phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Khi cùng chơi trước nhà, cách nào phù hợp?",
+      "opts": [
+        "Chọn nơi an toàn và không làm phiền người khác",
+        "Ném đồ qua cửa nhà bên",
+        "Chơi giữa đường có xe"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Chọn nơi an toàn và không làm phiền người khác."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn hàng xóm cần mượn đồ, em nên?",
+      "opts": [
+        "Hứa cho mọi thứ",
+        "Tự lấy đồ quý của gia đình",
+        "Hỏi người lớn nếu đồ không thuộc riêng mình"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Hỏi người lớn nếu đồ không thuộc riêng mình."
+    },
+    {
+      "type": "mc",
+      "q": "Nhà bên có người đang nghỉ. Em nên?",
+      "opts": [
+        "Hò hét ngay cạnh cửa",
+        "Chơi nhẹ nhàng hoặc chọn chỗ khác",
+        "Gõ cửa liên tục"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Chơi nhẹ nhàng hoặc chọn chỗ khác."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn hàng xóm bị ngã, em nên?",
+      "opts": [
+        "Cười rồi bỏ đi",
+        "Hỏi thăm và báo người lớn nếu cần",
+        "Bắt bạn tự đứng dù rất đau"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Hỏi thăm và báo người lớn nếu cần."
+    },
+    {
+      "type": "mc",
+      "q": "Khi có xích mích với bạn hàng xóm, em nên?",
+      "opts": [
+        "Trao đổi bình tĩnh và nhờ người lớn khi cần",
+        "Ném đồ vào nhà bạn",
+        "Kêu người khác đến trêu bạn"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Trao đổi bình tĩnh và nhờ người lớn khi cần."
+    },
+    {
+      "type": "mc",
+      "q": "Việc nào giúp tình hàng xóm tốt đẹp?",
+      "opts": [
+        "Chỉ chơi với bạn có đồ mới",
+        "Chào hỏi, chia sẻ và tôn trọng nhau",
+        "Tự vào nhà người khác"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Chào hỏi, chia sẻ và tôn trọng nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Em được hàng xóm giúp tìm đồ bị mất, em nên?",
+      "opts": [
+        "Đòi họ tìm đồ khác nữa",
+        "Cảm ơn và giữ gìn đồ cẩn thận",
+        "Không nói gì"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Cảm ơn và giữ gìn đồ cẩn thận."
+    },
+    {
+      "type": "tl",
+      "q": "Người sống ở nhà gần nhà em gọi là gì?",
+      "answer": "Hàng xóm",
+      "accepted": [
+        "Hàng xóm",
+        "láng giềng",
+        "hàng xóm láng giềng"
+      ],
+      "explain": "Đáp án gợi ý: Hàng xóm."
+    },
+    {
+      "type": "tl",
+      "q": "Trước khi vào nhà người khác, em cần làm gì?",
+      "answer": "Xin phép",
+      "accepted": [
+        "Xin phép",
+        "gõ cửa xin phép",
+        "hỏi xin phép"
+      ],
+      "explain": "Đáp án gợi ý: Xin phép."
+    }
+  ]
+}

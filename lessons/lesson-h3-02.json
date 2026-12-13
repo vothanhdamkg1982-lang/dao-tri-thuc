@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-h3-02",
+  "bank": "H3",
+  "term": 1,
+  "title": "Tuần 2: Sở thích của em – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Em thích trồng cây còn bạn thích hát. Nên nhận xét thế nào?",
+      "opts": [
+        "Hai sở thích đều đáng tôn trọng",
+        "Bạn phải thích trồng cây",
+        "Chỉ hát mới có ích"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Hai sở thích đều đáng tôn trọng."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn biết sở thích thật sự của mình, em nên dựa vào đâu?",
+      "opts": [
+        "Điều bạn đông người chọn",
+        "Món đồ đắt nhất",
+        "Những việc mình thích và tự nguyện làm"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Những việc mình thích và tự nguyện làm."
+    },
+    {
+      "type": "mc",
+      "q": "Em thích đọc truyện nhưng chưa biết chọn sách. Em làm gì?",
+      "opts": [
+        "Đọc mọi sách người lớn",
+        "Bỏ hẳn việc đọc",
+        "Nhờ thầy cô gợi ý sách phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Nhờ thầy cô gợi ý sách phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Khi tìm nhóm cùng sở thích, em nên hỏi gì?",
+      "opts": [
+        "Nhà bạn có bao nhiêu tiền?",
+        "Bạn đứng thứ mấy trong lớp?",
+        "Bạn thích làm hoạt động nào?"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Bạn thích làm hoạt động nào?."
+    },
+    {
+      "type": "mc",
+      "q": "Sở thích chơi bóng cần được thực hiện ở đâu?",
+      "opts": [
+        "Giữa đường xe chạy",
+        "Nơi an toàn và được phép",
+        "Cạnh cửa kính dễ vỡ"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Nơi an toàn và được phép."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn chưa biết mình thích gì, em giúp thế nào?",
+      "opts": [
+        "Bắt bạn chọn ngay",
+        "Cười vì bạn chưa biết",
+        "Mời bạn thử vài hoạt động phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Mời bạn thử vài hoạt động phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu sở thích làm ảnh hưởng giờ học, em nên làm gì?",
+      "opts": [
+        "Bỏ giờ học để chơi",
+        "Sắp xếp thời gian hợp lý",
+        "Giấu việc làm bài"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Sắp xếp thời gian hợp lý."
+    },
+    {
+      "type": "mc",
+      "q": "Cùng sở thích vẽ nhưng có cách vẽ khác nhau, hai bạn nên làm gì?",
+      "opts": [
+        "Trao đổi và học hỏi lẫn nhau",
+        "Không chơi với nhau",
+        "Chỉ công nhận một cách"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Trao đổi và học hỏi lẫn nhau."
+    },
+    {
+      "type": "tl",
+      "q": "Điền từ: Hoạt động em yêu thích thường xuyên được gọi là gì?",
+      "answer": "Sở thích",
+      "accepted": [
+        "Sở thích",
+        "niềm yêu thích"
+      ],
+      "explain": "Đáp án gợi ý: Sở thích."
+    },
+    {
+      "type": "tl",
+      "q": "Khi có cùng sở thích, các bạn có thể lập một ... để cùng sinh hoạt.",
+      "answer": "Nhóm",
+      "accepted": [
+        "Nhóm",
+        "câu lạc bộ",
+        "nhóm sở thích"
+      ],
+      "explain": "Đáp án gợi ý: Nhóm."
+    }
+  ]
+}

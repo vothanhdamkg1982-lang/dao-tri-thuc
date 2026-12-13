@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "id": "lesson-h2-18",
+  "bank": "H2",
+  "term": 1,
+  "title": "Bài 18: Người trong một nhà – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Mẹ đi làm về mệt, em có thể?",
+      "opts": [
+        "Đòi mẹ chơi ngay",
+        "Hỏi thăm và giúp việc vừa sức",
+        "Bật nhạc thật lớn"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Hỏi thăm và giúp việc vừa sức."
+    },
+    {
+      "type": "mc",
+      "q": "Ông bà đang nghỉ, em nên?",
+      "opts": [
+        "Chạy đùa cạnh chỗ nghỉ",
+        "Giữ yên lặng phù hợp",
+        "Gọi lớn liên tục"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Giữ yên lặng phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Em thấy người thân buồn. Em nên?",
+      "opts": [
+        "Lắng nghe và hỏi thăm nhẹ nhàng",
+        "Ép người thân kể ngay",
+        "Cười vì không phải chuyện mình"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Lắng nghe và hỏi thăm nhẹ nhàng."
+    },
+    {
+      "type": "mc",
+      "q": "Khi cả nhà ăn cơm, em có thể giúp gì?",
+      "opts": [
+        "Chờ mọi người phục vụ hết",
+        "Bày đồ dùng phù hợp sức mình",
+        "Tự bê nồi nước sôi"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Bày đồ dùng phù hợp sức mình."
+    },
+    {
+      "type": "mc",
+      "q": "Người thân giúp em việc khó, em nên?",
+      "opts": [
+        "Coi đó là điều hiển nhiên",
+        "Cảm ơn và cố gắng tự làm phần có thể",
+        "Đòi giúp mọi việc khác"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Cảm ơn và cố gắng tự làm phần có thể."
+    },
+    {
+      "type": "mc",
+      "q": "Hai anh em muốn cùng một đồ chơi, em nên?",
+      "opts": [
+        "Giật đồ của nhau",
+        "Thỏa thuận thay phiên",
+        "Giấu đồ để không ai chơi"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Thỏa thuận thay phiên."
+    },
+    {
+      "type": "mc",
+      "q": "Gia đình có việc cần làm, em nên?",
+      "opts": [
+        "Chỉ giúp khi được tiền",
+        "Chủ động góp phần vừa sức",
+        "Trốn để khỏi được giao"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Chủ động góp phần vừa sức."
+    },
+    {
+      "type": "mc",
+      "q": "Điều gì giúp gia đình thêm gắn bó?",
+      "opts": [
+        "Mọi người phải cùng sở thích",
+        "Chỉ mua nhiều quà",
+        "Quan tâm, chia sẻ và tôn trọng nhau"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Quan tâm, chia sẻ và tôn trọng nhau."
+    },
+    {
+      "type": "tl",
+      "q": "Khi được người thân giúp đỡ, em nói lời gì?",
+      "answer": "Cảm ơn",
+      "accepted": [
+        "Cảm ơn",
+        "con cảm ơn",
+        "cháu cảm ơn",
+        "em cảm ơn"
+      ],
+      "explain": "Đáp án gợi ý: Cảm ơn."
+    },
+    {
+      "type": "tl",
+      "q": "Khi thấy người thân mệt, em nên nói lời gì để thể hiện quan tâm?",
+      "answer": "Hỏi thăm",
+      "accepted": [
+        "Hỏi thăm",
+        "lời hỏi thăm",
+        "hỏi han"
+      ],
+      "explain": "Đáp án gợi ý: Hỏi thăm."
+    }
+  ]
+}

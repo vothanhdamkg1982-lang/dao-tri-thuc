@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "id": "lesson-h3-06",
+  "bank": "H3",
+  "term": 1,
+  "title": "Tuần 6: Cuốn sổ nhắc việc – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Em hay quên mang vở vào thứ hai. Nên ghi gì vào sổ?",
+      "opts": [
+        "Chuẩn bị vở tối chủ nhật",
+        "Chỉ vẽ hình vui",
+        "Ghi tên môn không kèm việc"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Chuẩn bị vở tối chủ nhật."
+    },
+    {
+      "type": "mc",
+      "q": "Một việc cần nộp ngày mai nên được ghi thế nào?",
+      "opts": [
+        "Nêu rõ việc và hạn hoàn thành",
+        "Chỉ ghi từ bài tập",
+        "Ghi khi nào rảnh"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Nêu rõ việc và hạn hoàn thành."
+    },
+    {
+      "type": "mc",
+      "q": "Sau khi hoàn thành một việc trong sổ, em nên làm gì?",
+      "opts": [
+        "Đánh dấu đã xong",
+        "Ghi lại thành việc mới",
+        "Xóa toàn bộ kế hoạch"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Đánh dấu đã xong."
+    },
+    {
+      "type": "mc",
+      "q": "Có ba việc, một việc gấp nhất. Em nên làm gì?",
+      "opts": [
+        "Chọn việc dễ nhất bất kể hạn",
+        "Ưu tiên việc gấp và quan trọng",
+        "Chờ người khác nhắc"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Ưu tiên việc gấp và quan trọng."
+    },
+    {
+      "type": "mc",
+      "q": "Sổ nhắc việc hữu ích nhất khi nào?",
+      "opts": [
+        "Để trong ngăn kéo cả tuần",
+        "Thường xuyên xem và cập nhật",
+        "Chỉ dùng ngày đầu"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Thường xuyên xem và cập nhật."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu chưa làm xong đúng dự kiến, em nên làm gì?",
+      "opts": [
+        "Xem lý do và đặt lại thời gian phù hợp",
+        "Giấu sổ đi",
+        "Đánh dấu xong dù chưa làm"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Xem lý do và đặt lại thời gian phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Nên đặt cuốn sổ ở đâu để dễ sử dụng?",
+      "opts": [
+        "Dưới đáy tủ khóa",
+        "Chỗ không nhớ được",
+        "Nơi dễ thấy và dễ lấy"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Nơi dễ thấy và dễ lấy."
+    },
+    {
+      "type": "mc",
+      "q": "Ghi công việc quá chung chung gây khó khăn gì?",
+      "opts": [
+        "Khó biết cần làm gì cụ thể",
+        "Không cần theo dõi nữa",
+        "Làm việc nhanh hơn"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Khó biết cần làm gì cụ thể."
+    },
+    {
+      "type": "tl",
+      "q": "Vật dùng để ghi nhớ các nhiệm vụ hằng ngày gọi là gì?",
+      "answer": "Sổ nhắc việc",
+      "accepted": [
+        "Sổ nhắc việc",
+        "cuốn sổ nhắc việc",
+        "sổ tay nhắc việc"
+      ],
+      "explain": "Đáp án gợi ý: Sổ nhắc việc."
+    },
+    {
+      "type": "tl",
+      "q": "Dấu nào thường dùng để ghi nhận việc đã hoàn thành?",
+      "answer": "Dấu tích",
+      "accepted": [
+        "Dấu tích",
+        "dấu kiểm",
+        "tích",
+        "check"
+      ],
+      "explain": "Đáp án gợi ý: Dấu tích."
+    }
+  ]
+}

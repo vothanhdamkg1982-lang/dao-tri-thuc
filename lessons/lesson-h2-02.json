@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-h2-02",
+  "bank": "H2",
+  "term": 1,
+  "title": "Bài 2: Nụ cười thân thiện – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Bạn mới đến lớp chưa quen ai. Em nên?",
+      "opts": [
+        "Đợi bạn tự tìm chỗ",
+        "Hỏi bạn vì sao chưa có bạn bè",
+        "Mỉm cười, chào và mời bạn cùng chơi"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Mỉm cười, chào và mời bạn cùng chơi."
+    },
+    {
+      "type": "mc",
+      "q": "Khi bạn đang buồn, nụ cười thân thiện nên đi kèm điều gì?",
+      "opts": [
+        "Tiếng cười chế giễu",
+        "Lời hỏi thăm nhẹ nhàng",
+        "Lời bắt bạn phải vui"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Lời hỏi thăm nhẹ nhàng."
+    },
+    {
+      "type": "mc",
+      "q": "Em làm rơi bút, bạn nhặt giúp. Em nên?",
+      "opts": [
+        "Cầm bút rồi bỏ đi",
+        "Bảo bạn nhặt lần sau nữa",
+        "Mỉm cười và cảm ơn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Mỉm cười và cảm ơn."
+    },
+    {
+      "type": "mc",
+      "q": "Một nụ cười thân thiện giúp điều gì?",
+      "opts": [
+        "Mọi người dễ gần gũi hơn",
+        "Không cần nói lời lịch sự",
+        "Mọi việc tự giải quyết"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Mọi người dễ gần gũi hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi bạn kể chuyện vui, em nên?",
+      "opts": [
+        "Cười chê bạn",
+        "Ngắt lời để kể chuyện mình",
+        "Lắng nghe và chia sẻ niềm vui"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Lắng nghe và chia sẻ niềm vui."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn không đáp lại nụ cười vì đang mệt. Em nên?",
+      "opts": [
+        "Kết luận bạn không thích mình",
+        "Thông cảm và hỏi thăm nếu phù hợp",
+        "Ép bạn cười"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Thông cảm và hỏi thăm nếu phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Lúc xin tham gia trò chơi, câu nào phù hợp?",
+      "opts": [
+        "Không cho mình thì mình phá",
+        "Mình chơi cùng các bạn được không?",
+        "Cho mình chơi ngay!"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Mình chơi cùng các bạn được không?."
+    },
+    {
+      "type": "mc",
+      "q": "Hành vi nào không phải nụ cười thân thiện?",
+      "opts": [
+        "Cười chào người quen",
+        "Cười vui cùng bạn khi chơi",
+        "Cười khi bạn mắc lỗi để trêu bạn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Cười khi bạn mắc lỗi để trêu bạn."
+    },
+    {
+      "type": "tl",
+      "q": "Khi được bạn giúp, em nói gì?",
+      "answer": "Cảm ơn",
+      "accepted": [
+        "Cảm ơn",
+        "mình cảm ơn",
+        "cảm ơn bạn"
+      ],
+      "explain": "Đáp án gợi ý: Cảm ơn."
+    },
+    {
+      "type": "tl",
+      "q": "Nụ cười giúp mọi người dễ gần nhau được gọi là nụ cười gì?",
+      "answer": "Thân thiện",
+      "accepted": [
+        "Thân thiện",
+        "nụ cười thân thiện"
+      ],
+      "explain": "Đáp án gợi ý: Thân thiện."
+    }
+  ]
+}

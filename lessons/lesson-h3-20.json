@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "id": "lesson-h3-20",
+  "bank": "H3",
+  "term": 2,
+  "title": "Tuần 20: Tiết kiệm điện, nước trong gia đình – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Ra khỏi phòng không còn ai, em nên làm gì với đèn?",
+      "opts": [
+        "Bật thêm đèn",
+        "Để sáng đến tối",
+        "Tắt đèn nếu an toàn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Tắt đèn nếu an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi đánh răng, cách nào tiết kiệm nước?",
+      "opts": [
+        "Mở hai vòi cùng lúc",
+        "Để vòi chảy liên tục",
+        "Khóa vòi trong lúc chải răng"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Khóa vòi trong lúc chải răng."
+    },
+    {
+      "type": "mc",
+      "q": "Thấy vòi nước rò rỉ, em nên làm gì?",
+      "opts": [
+        "Tự tháo đường ống phức tạp",
+        "Báo người lớn để sửa",
+        "Để mặc vì nước ít"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Báo người lớn để sửa."
+    },
+    {
+      "type": "mc",
+      "q": "Trời sáng, phòng đủ ánh sáng tự nhiên. Em nên làm gì?",
+      "opts": [
+        "Bật tất cả đèn",
+        "Che cửa rồi bật đèn",
+        "Tận dụng ánh sáng và tắt đèn không cần thiết"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Tận dụng ánh sáng và tắt đèn không cần thiết."
+    },
+    {
+      "type": "mc",
+      "q": "Khi tay ướt, em không nên làm gì?",
+      "opts": [
+        "Nhờ người lớn hỗ trợ",
+        "Chạm công tắc điện",
+        "Lau khô tay"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Chạm công tắc điện."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn theo dõi việc tiết kiệm điện nước, gia đình có thể làm gì?",
+      "opts": [
+        "So sánh lượng sử dụng qua các kỳ",
+        "Đổi màu vòi nước",
+        "Đếm số ổ điện"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: So sánh lượng sử dụng qua các kỳ."
+    },
+    {
+      "type": "mc",
+      "q": "Dùng nước rửa rau sạch để tưới cây khi phù hợp là gì?",
+      "opts": [
+        "Lãng phí nước",
+        "Làm tăng lượng nước dùng",
+        "Tận dụng nước hợp lý"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Tận dụng nước hợp lý."
+    },
+    {
+      "type": "mc",
+      "q": "Tại sao không nên mở cửa tủ lạnh quá lâu?",
+      "opts": [
+        "Tăng độ bền thức ăn",
+        "Làm thất thoát hơi lạnh và tốn điện",
+        "Giúp máy lạnh nhanh hơn"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Làm thất thoát hơi lạnh và tốn điện."
+    },
+    {
+      "type": "tl",
+      "q": "Trước khi chạm công tắc điện, tay cần ở trạng thái nào?",
+      "answer": "Khô",
+      "accepted": [
+        "Khô",
+        "khô ráo",
+        "tay khô"
+      ],
+      "explain": "Đáp án gợi ý: Khô."
+    },
+    {
+      "type": "tl",
+      "q": "Khi không cần dùng nước, cần làm gì với vòi?",
+      "answer": "Khóa vòi",
+      "accepted": [
+        "Khóa vòi",
+        "tắt vòi",
+        "đóng vòi",
+        "khóa vòi nước"
+      ],
+      "explain": "Đáp án gợi ý: Khóa vòi."
+    }
+  ]
+}

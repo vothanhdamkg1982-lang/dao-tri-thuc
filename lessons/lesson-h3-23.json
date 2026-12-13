@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "id": "lesson-h3-23",
+  "bank": "H3",
+  "term": 2,
+  "title": "Tuần 23: Bên mâm cơm – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trước khi ăn cơm cùng gia đình, em nên làm gì?",
+      "opts": [
+        "Giành món ăn trước",
+        "Rửa tay và mời mọi người",
+        "Chạy quanh bàn ăn"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Rửa tay và mời mọi người."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn lấy món ở xa, em nên làm gì?",
+      "opts": [
+        "Nhờ người bên cạnh chuyền giúp",
+        "Vươn tay qua bát người khác",
+        "Đứng lên kéo cả mâm"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Nhờ người bên cạnh chuyền giúp."
+    },
+    {
+      "type": "mc",
+      "q": "Khi đang nhai thức ăn, em nên làm gì?",
+      "opts": [
+        "Cười đùa để thức ăn rơi",
+        "Nhai xong rồi mới nói",
+        "Nói to ngay"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Nhai xong rồi mới nói."
+    },
+    {
+      "type": "mc",
+      "q": "Em không thích một món ăn, nên ứng xử thế nào?",
+      "opts": [
+        "Vứt thức ăn vào bát bạn",
+        "Chê món ăn thậm tệ",
+        "Nói lịch sự và lấy lượng vừa sức"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Nói lịch sự và lấy lượng vừa sức."
+    },
+    {
+      "type": "mc",
+      "q": "Lấy lượng thức ăn vừa đủ có lợi gì?",
+      "opts": [
+        "Tránh lãng phí",
+        "Để ăn nhanh nhất nhóm",
+        "Để bỏ đi nhiều hơn"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Tránh lãng phí."
+    },
+    {
+      "type": "mc",
+      "q": "Khi làm rơi thức ăn trên bàn, nên làm gì?",
+      "opts": [
+        "Đẩy sang chỗ người khác",
+        "Dọn sạch phù hợp và giữ vệ sinh",
+        "Giấu dưới bát"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Dọn sạch phù hợp và giữ vệ sinh."
+    },
+    {
+      "type": "mc",
+      "q": "Trong bữa ăn, em muốn chia sẻ chuyện vui. Nên làm gì?",
+      "opts": [
+        "Chờ lúc phù hợp và nói nhẹ nhàng",
+        "Mở âm thanh rất lớn",
+        "Ngắt lời tất cả"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Chờ lúc phù hợp và nói nhẹ nhàng."
+    },
+    {
+      "type": "mc",
+      "q": "Ăn xong, em có thể giúp gì?",
+      "opts": [
+        "Tự rửa dao sắc khi chưa được hướng dẫn",
+        "Thu dọn bát đũa vừa sức",
+        "Bỏ mặc chỗ ngồi bẩn"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Thu dọn bát đũa vừa sức."
+    },
+    {
+      "type": "tl",
+      "q": "Trước khi ăn cùng người lớn, em thường nói lời gì?",
+      "answer": "Mời cơm",
+      "accepted": [
+        "Mời cơm",
+        "con mời cả nhà ăn cơm",
+        "em mời mọi người ăn cơm",
+        "mời cả nhà ăn cơm"
+      ],
+      "explain": "Đáp án gợi ý: Mời cơm."
+    },
+    {
+      "type": "tl",
+      "q": "Lấy lượng thức ăn vừa đủ giúp tránh điều gì?",
+      "answer": "Lãng phí",
+      "accepted": [
+        "Lãng phí",
+        "lãng phí thức ăn",
+        "thừa thức ăn"
+      ],
+      "explain": "Đáp án gợi ý: Lãng phí."
+    }
+  ]
+}

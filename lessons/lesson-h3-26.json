@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-h3-26",
+  "bank": "H3",
+  "term": 2,
+  "title": "Tuần 26: Mùa đông ấm, mùa hè vui – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Muốn tặng áo cho bạn cần giúp đỡ, em nên chọn áo thế nào?",
+      "opts": [
+        "Chỉ chọn áo đắt tiền",
+        "Rách nhiều và bẩn",
+        "Sạch, còn tốt và phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Sạch, còn tốt và phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm quyên góp đồ dùng học tập cần làm gì trước?",
+      "opts": [
+        "Mang bất kỳ đồ nào hỏng",
+        "Bắt mọi bạn góp bằng nhau",
+        "Tìm hiểu nhu cầu và thống nhất cách góp"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Tìm hiểu nhu cầu và thống nhất cách góp."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn không có điều kiện đóng góp, nhóm nên làm gì?",
+      "opts": [
+        "Tôn trọng và cho bạn tham gia việc khác",
+        "Gạch tên bạn khỏi nhóm",
+        "Chê bạn không tốt"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Tôn trọng và cho bạn tham gia việc khác."
+    },
+    {
+      "type": "mc",
+      "q": "Khi tặng quà cho bạn, cách nào giữ sự tôn trọng?",
+      "opts": [
+        "Chụp ảnh rồi đăng không xin phép",
+        "Kể hoàn cảnh bạn trước đám đông",
+        "Trao thân thiện, không khoe hoàn cảnh của bạn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Trao thân thiện, không khoe hoàn cảnh của bạn."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu có nhiều sách cũ còn tốt, em có thể làm gì?",
+      "opts": [
+        "Giấu vì sợ bạn đọc",
+        "Vứt hết để mua mới",
+        "Chia sẻ cho bạn có nhu cầu"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Chia sẻ cho bạn có nhu cầu."
+    },
+    {
+      "type": "mc",
+      "q": "Một hoạt động hỗ trợ mùa hè nên chú ý điều gì?",
+      "opts": [
+        "Chỉ chọn việc để chụp ảnh",
+        "Tổ chức ở nơi nguy hiểm",
+        "Nhu cầu thực tế và an toàn của người tham gia"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Nhu cầu thực tế và an toàn của người tham gia."
+    },
+    {
+      "type": "mc",
+      "q": "Khi đóng góp bằng tiền, học sinh nên làm gì?",
+      "opts": [
+        "Tự lấy tiền trong nhà",
+        "Đưa tiền cho người không rõ danh tính",
+        "Trao đổi với người thân và theo hướng dẫn của trường"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Trao đổi với người thân và theo hướng dẫn của trường."
+    },
+    {
+      "type": "mc",
+      "q": "Sau đợt góp quà, nhóm nên làm gì?",
+      "opts": [
+        "Không cần biết quà đi đâu",
+        "Kiểm lại số lượng và bàn giao đúng nơi",
+        "Giữ lại đồ tốt cho nhóm"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Kiểm lại số lượng và bàn giao đúng nơi."
+    },
+    {
+      "type": "tl",
+      "q": "Việc tự nguyện góp đồ hoặc tiền để giúp người khác gọi là gì?",
+      "answer": "Quyên góp",
+      "accepted": [
+        "Quyên góp",
+        "ủng hộ",
+        "đóng góp"
+      ],
+      "explain": "Đáp án gợi ý: Quyên góp."
+    },
+    {
+      "type": "tl",
+      "q": "Trước khi tặng quần áo cũ, cần làm sạch bằng cách nào?",
+      "answer": "Giặt sạch",
+      "accepted": [
+        "Giặt sạch",
+        "giặt",
+        "giặt quần áo"
+      ],
+      "explain": "Đáp án gợi ý: Giặt sạch."
+    }
+  ]
+}

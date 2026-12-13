@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "bank": "C4",
+  "term": 2,
+  "title": "Ôn tập cuối học kỳ II",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hai thanh không khớp lỗ như mẫu, nên làm gì?",
+      "opts": [
+        "Kiểm tra loại thanh và vị trí lỗ",
+        "Ép cong thanh",
+        "Bỏ vít"
+      ],
+      "correct": 0,
+      "explain": "Ghi nhớ: Kiểm tra loại thanh và vị trí lỗ."
+    },
+    {
+      "type": "mc",
+      "q": "Sau khi tháo mô hình, cách bảo quản tốt?",
+      "opts": [
+        "Để vít rơi trên sàn",
+        "Trộn với rác",
+        "Phân loại chi tiết và cất đủ vào hộp"
+      ],
+      "correct": 2,
+      "explain": "Ghi nhớ: Phân loại chi tiết và cất đủ vào hộp."
+    },
+    {
+      "type": "mc",
+      "q": "Sau khi lắp, thanh không quay được. Cần kiểm tra gì?",
+      "opts": [
+        "Tên người lắp",
+        "Mối ghép trục có quá chặt hoặc bị vướng không",
+        "Màu ghế"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: Mối ghép trục có quá chặt hoặc bị vướng không."
+    },
+    {
+      "type": "mc",
+      "q": "Tay rô-bốt bị lỏng, cách sửa phù hợp?",
+      "opts": [
+        "Bỏ tất cả vít",
+        "Kiểm tra và siết mối ghép vừa đủ",
+        "Bẻ thanh tay"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: Kiểm tra và siết mối ghép vừa đủ."
+    },
+    {
+      "type": "mc",
+      "q": "Khi chơi diều, địa điểm nào phù hợp?",
+      "opts": [
+        "Giữa đường xe chạy",
+        "Gần dây điện",
+        "Nơi rộng, tránh đường điện và giao thông"
+      ],
+      "correct": 2,
+      "explain": "Ghi nhớ: Nơi rộng, tránh đường điện và giao thông."
+    },
+    {
+      "type": "mc",
+      "q": "Để chiếu sáng lồng đèn giấy an toàn, nên ưu tiên gì?",
+      "opts": [
+        "Đèn LED phù hợp có người lớn hướng dẫn",
+        "Nguồn lửa hở bất kì",
+        "Nến cháy sát giấy"
+      ],
+      "correct": 0,
+      "explain": "Ghi nhớ: Đèn LED phù hợp có người lớn hướng dẫn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi mô hình nghiêng sang trái, em nên làm gì?",
+      "opts": [
+        "Bẻ gãy cánh",
+        "Kiểm tra phân bố khối lượng và chỉnh dần",
+        "Tăng thêm vật nặng bên trái ngay"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: Kiểm tra phân bố khối lượng và chỉnh dần."
+    },
+    {
+      "type": "mc",
+      "q": "Mô hình trang trí thêm vật nặng khiến mất cân bằng. Cách xử lí?",
+      "opts": [
+        "Bỏ qua vì hình đẹp",
+        "Thêm vật nặng tùy ý",
+        "Bớt hoặc điều chỉnh vị trí vật trang trí"
+      ],
+      "correct": 2,
+      "explain": "Ghi nhớ: Bớt hoặc điều chỉnh vị trí vật trang trí."
+    },
+    {
+      "type": "tl",
+      "q": "Chi tiết có ren dùng cùng vít để tạo mối ghép gọi là gì?",
+      "answer": "đai ốc",
+      "accepted": [
+        "đai ốc",
+        "ốc",
+        "ê cu",
+        "ecu"
+      ],
+      "explain": "Đáp án tham khảo: đai ốc."
+    },
+    {
+      "type": "tl",
+      "q": "Bộ phận giúp cầm hoặc treo lồng đèn gọi là gì?",
+      "answer": "quai",
+      "accepted": [
+        "quai",
+        "quai cầm",
+        "quai đèn",
+        "dây treo"
+      ],
+      "explain": "Đáp án tham khảo: quai."
+    }
+  ]
+}

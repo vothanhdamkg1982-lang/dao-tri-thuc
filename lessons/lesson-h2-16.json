@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-h2-16",
+  "bank": "H2",
+  "term": 1,
+  "title": "Bài 16: Lựa chọn trang phục – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trời nóng, em nên chọn áo nào?",
+      "opts": [
+        "Áo mưa kín cả ngày",
+        "Áo khoác dày",
+        "Áo thoáng, thấm mồ hôi"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Áo thoáng, thấm mồ hôi."
+    },
+    {
+      "type": "mc",
+      "q": "Trời lạnh, em cần mặc gì?",
+      "opts": [
+        "Áo ướt",
+        "Áo mỏng không đủ ấm",
+        "Áo ấm phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Áo ấm phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Khi tập thể dục, giày nào phù hợp?",
+      "opts": [
+        "Giày vừa chân, dễ vận động",
+        "Giày cao gót",
+        "Dép rộng dễ tuột"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Giày vừa chân, dễ vận động."
+    },
+    {
+      "type": "mc",
+      "q": "Đến trường, em nên chọn trang phục thế nào?",
+      "opts": [
+        "Quần áo quá rộng gây vướng",
+        "Áo bẩn nhưng màu đẹp",
+        "Sạch, gọn và đúng quy định"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Sạch, gọn và đúng quy định."
+    },
+    {
+      "type": "mc",
+      "q": "Em chuẩn bị đi dưới mưa, cần vật gì?",
+      "opts": [
+        "Khăn trải bàn",
+        "Kính bơi",
+        "Áo mưa phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Áo mưa phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn mặc quần áo khác màu em, em nên?",
+      "opts": [
+        "Chê bạn vì không giống em",
+        "Bắt bạn đổi đồ",
+        "Tôn trọng lựa chọn phù hợp của bạn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Tôn trọng lựa chọn phù hợp của bạn."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao phải chọn trang phục theo hoạt động?",
+      "opts": [
+        "Để luôn mặc đồ đắt nhất",
+        "Để khỏi cần giữ vệ sinh",
+        "Để thoải mái và an toàn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Để thoải mái và an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi áo bị ướt sau khi chơi, em nên?",
+      "opts": [
+        "Cất áo ướt chung đồ sạch",
+        "Thay áo khô và để áo ướt đúng chỗ",
+        "Mặc đến hôm sau"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Thay áo khô và để áo ướt đúng chỗ."
+    },
+    {
+      "type": "tl",
+      "q": "Vật mặc giúp che mưa gọi là gì?",
+      "answer": "Áo mưa",
+      "accepted": [
+        "Áo mưa",
+        "áo đi mưa"
+      ],
+      "explain": "Đáp án gợi ý: Áo mưa."
+    },
+    {
+      "type": "tl",
+      "q": "Khi trời lạnh, em cần chọn áo như thế nào?",
+      "answer": "Áo ấm",
+      "accepted": [
+        "Áo ấm",
+        "áo khoác ấm",
+        "mặc ấm"
+      ],
+      "explain": "Đáp án gợi ý: Áo ấm."
+    }
+  ]
+}

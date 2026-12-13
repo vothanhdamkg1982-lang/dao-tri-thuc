@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "id": "lesson-h2-20",
+  "bank": "H2",
+  "term": 2,
+  "title": "Bài 20: Ngày đáng nhớ của gia đình – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Muốn nhớ ngày sinh nhật người thân, em nên?",
+      "opts": [
+        "Chỉ nhớ ngày của mình",
+        "Ghi vào lịch gia đình",
+        "Chờ đến khi mọi người nhắc"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Ghi vào lịch gia đình."
+    },
+    {
+      "type": "mc",
+      "q": "Em muốn chúc mừng ngày đặc biệt của bố, em có thể?",
+      "opts": [
+        "Lấy tiền của bố để mua quà mà không hỏi",
+        "Tự làm thiệp và viết lời chúc",
+        "Đòi bố nghỉ việc"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Tự làm thiệp và viết lời chúc."
+    },
+    {
+      "type": "mc",
+      "q": "Ngày sinh nhật bạn không được tổ chức lớn. Em nên?",
+      "opts": [
+        "Tôn trọng và gửi lời chúc",
+        "Chê bạn không có tiệc",
+        "Không chúc vì không có bánh"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Tôn trọng và gửi lời chúc."
+    },
+    {
+      "type": "mc",
+      "q": "Khi cùng chuẩn bị ngày kỉ niệm, việc nào vừa sức?",
+      "opts": [
+        "Tự dùng dao lớn",
+        "Tự cắm nhiều thiết bị điện",
+        "Sắp xếp bàn và đồ trang trí an toàn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Sắp xếp bàn và đồ trang trí an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao gia đình nhớ các ngày quan trọng?",
+      "opts": [
+        "Để so sánh gia đình khác",
+        "Để phải mua quà thật đắt",
+        "Để chia sẻ niềm vui và thể hiện tình cảm"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Để chia sẻ niềm vui và thể hiện tình cảm."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu không thể gặp người thân trong ngày đặc biệt, em có thể?",
+      "opts": [
+        "Giận vì người đó ở xa",
+        "Không quan tâm nữa",
+        "Gửi lời chúc bằng cách phù hợp với gia đình"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Gửi lời chúc bằng cách phù hợp với gia đình."
+    },
+    {
+      "type": "mc",
+      "q": "Khi làm lịch ngày đáng nhớ, em cần ghi gì?",
+      "opts": [
+        "Chỉ vẽ hình không biết ngày",
+        "Chỉ ghi tên đồ ăn",
+        "Tên sự kiện và ngày tháng"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Tên sự kiện và ngày tháng."
+    },
+    {
+      "type": "mc",
+      "q": "Một ngày kỉ niệm khiến người thân xúc động. Em nên?",
+      "opts": [
+        "Bắt mọi người kể chuyện vui",
+        "Cười đùa vì không hiểu",
+        "Lắng nghe câu chuyện và chia sẻ tình cảm"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Lắng nghe câu chuyện và chia sẻ tình cảm."
+    },
+    {
+      "type": "tl",
+      "q": "Ngày kỉ niệm một người được sinh ra gọi là gì?",
+      "answer": "Sinh nhật",
+      "accepted": [
+        "Sinh nhật",
+        "ngày sinh nhật",
+        "ngày sinh"
+      ],
+      "explain": "Đáp án gợi ý: Sinh nhật."
+    },
+    {
+      "type": "tl",
+      "q": "Vật giúp ghi nhớ ngày tháng trong năm gọi là gì?",
+      "answer": "Lịch",
+      "accepted": [
+        "Lịch",
+        "cuốn lịch",
+        "tờ lịch",
+        "lịch gia đình"
+      ],
+      "explain": "Đáp án gợi ý: Lịch."
+    }
+  ]
+}

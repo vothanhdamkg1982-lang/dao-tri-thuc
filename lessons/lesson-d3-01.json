@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-d3-01",
+  "bank": "D3",
+  "term": 1,
+  "title": "Bài 1: Chào cờ và hát Quốc ca",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Khi hiệu lệnh chào cờ vang lên, em đang nói chuyện với bạn. Em làm gì?",
+      "opts": [
+        "Đứng nghiêm nhưng quay sang bạn",
+        "Nói nốt chuyện rồi mới đứng nghiêm",
+        "Dừng nói, đứng nghiêm và hướng về Quốc kì"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Dừng nói, đứng nghiêm và hướng về Quốc kì."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn đứng nghiêm nhưng hát Quốc ca đùa giỡn. Em nhận xét thế nào?",
+      "opts": [
+        "Chỉ cần hát to là đúng",
+        "Bạn chưa thể hiện sự trang nghiêm",
+        "Bạn đã thực hiện đúng vì vẫn đứng"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Bạn chưa thể hiện sự trang nghiêm."
+    },
+    {
+      "type": "mc",
+      "q": "Hình ảnh nào là Quốc kì Việt Nam?",
+      "opts": [
+        "Nền vàng, sao đỏ năm cánh",
+        "Nền đỏ, sao trắng năm cánh",
+        "Nền đỏ, sao vàng năm cánh"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Nền đỏ, sao vàng năm cánh."
+    },
+    {
+      "type": "mc",
+      "q": "Khi tập hát Quốc ca còn sai lời, em nên làm gì?",
+      "opts": [
+        "Tự đổi lời cho dễ nhớ",
+        "Chỉ hát những đoạn mình thích",
+        "Tập lại lời và giai điệu đúng"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Tập lại lời và giai điệu đúng."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao không nên chen lấn trong lễ chào cờ?",
+      "opts": [
+        "Để không phải hát",
+        "Để giữ trật tự và sự trang nghiêm",
+        "Để được đứng đầu hàng"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Để giữ trật tự và sự trang nghiêm."
+    },
+    {
+      "type": "mc",
+      "q": "Một bạn quên tư thế chào cờ. Em nên nhắc khi nào?",
+      "opts": [
+        "La lớn khi mọi người đang hát",
+        "Nhắc nhẹ trước hoặc sau buổi lễ",
+        "Kéo bạn ra khỏi hàng"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Nhắc nhẹ trước hoặc sau buổi lễ."
+    },
+    {
+      "type": "mc",
+      "q": "Quốc ca Việt Nam có tên là gì?",
+      "opts": [
+        "Như có Bác trong ngày đại thắng",
+        "Đội ca",
+        "Tiến quân ca"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Tiến quân ca."
+    },
+    {
+      "type": "mc",
+      "q": "Việc thực hiện nghi lễ đúng thể hiện điều gì?",
+      "opts": [
+        "Mong được nhận quà",
+        "Sự tôn trọng Tổ quốc",
+        "Chỉ sự vâng lời bạn bè"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Sự tôn trọng Tổ quốc."
+    },
+    {
+      "type": "tl",
+      "q": "Bài hát Quốc ca Việt Nam có tên là gì?",
+      "answer": "Tiến quân ca",
+      "accepted": [
+        "Tiến quân ca"
+      ],
+      "explain": "Đáp án gợi ý: Tiến quân ca."
+    },
+    {
+      "type": "tl",
+      "q": "Khi chào cờ, tư thế đứng cần như thế nào? (Hai tiếng)",
+      "answer": "Đứng nghiêm",
+      "accepted": [
+        "Đứng nghiêm",
+        "nghiêm trang"
+      ],
+      "explain": "Đáp án gợi ý: Đứng nghiêm."
+    }
+  ]
+}

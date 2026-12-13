@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-h3-33",
+  "bank": "H3",
+  "term": 2,
+  "title": "Tuần 33: Người lao động tương lai – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Em muốn trở thành người làm nghề tốt, nên bắt đầu từ đâu?",
+      "opts": [
+        "Chờ đến khi lớn mới học",
+        "Rèn thói quen chăm chỉ và trách nhiệm mỗi ngày",
+        "Chỉ mua dụng cụ nghề"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Rèn thói quen chăm chỉ và trách nhiệm mỗi ngày."
+    },
+    {
+      "type": "mc",
+      "q": "Một người lao động làm sai, thái độ nào đáng học?",
+      "opts": [
+        "Che giấu lỗi",
+        "Đổ lỗi cho người khác",
+        "Nhận lỗi và sửa sai"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Nhận lỗi và sửa sai."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn học hỏi người làm nghề, em nên làm gì?",
+      "opts": [
+        "Hỏi về công việc và cách rèn kỹ năng",
+        "Chỉ hỏi họ có nổi tiếng không",
+        "Đòi thử máy nguy hiểm"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Hỏi về công việc và cách rèn kỹ năng."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm mô phỏng nghề trong lớp, cần làm gì?",
+      "opts": [
+        "Phân vai, thực hiện an toàn và hợp tác",
+        "Làm việc không nghe hướng dẫn",
+        "Tranh giành vai"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Phân vai, thực hiện an toàn và hợp tác."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu em chưa giỏi một kỹ năng nghề, nên làm gì?",
+      "opts": [
+        "Giả vờ làm được",
+        "Từ bỏ mọi mục tiêu",
+        "Luyện tập vừa sức và xin góp ý"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Luyện tập vừa sức và xin góp ý."
+    },
+    {
+      "type": "mc",
+      "q": "Khi hoàn thành sản phẩm, người có trách nhiệm sẽ làm gì?",
+      "opts": [
+        "Đổ lỗi vật liệu",
+        "Giao ngay dù biết hỏng",
+        "Kiểm tra chất lượng trước khi bàn giao"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Kiểm tra chất lượng trước khi bàn giao."
+    },
+    {
+      "type": "mc",
+      "q": "Một mục tiêu rèn luyện trong tuần nên thế nào?",
+      "opts": [
+        "Không có thời hạn",
+        "Cụ thể, vừa sức và có cách theo dõi",
+        "Chỉ ghi điều không thể làm"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Cụ thể, vừa sức và có cách theo dõi."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao cần biết hợp tác trong lao động?",
+      "opts": [
+        "Để một người làm hết",
+        "Để không ai chịu trách nhiệm",
+        "Nhiều công việc cần phối hợp để đạt kết quả tốt"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Nhiều công việc cần phối hợp để đạt kết quả tốt."
+    },
+    {
+      "type": "tl",
+      "q": "Phẩm chất thể hiện việc không bỏ cuộc khi gặp khó gọi là gì?",
+      "answer": "Kiên trì",
+      "accepted": [
+        "Kiên trì",
+        "bền bỉ",
+        "nhẫn nại"
+      ],
+      "explain": "Đáp án gợi ý: Kiên trì."
+    },
+    {
+      "type": "tl",
+      "q": "Người thực hiện công việc có ích bằng sức lực hoặc trí tuệ gọi là gì?",
+      "answer": "Người lao động",
+      "accepted": [
+        "Người lao động",
+        "lao động"
+      ],
+      "explain": "Đáp án gợi ý: Người lao động."
+    }
+  ]
+}

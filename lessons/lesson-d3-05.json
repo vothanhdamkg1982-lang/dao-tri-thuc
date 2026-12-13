@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-d3-05",
+  "bank": "D3",
+  "term": 1,
+  "title": "Bài 5: Giữ lời hứa",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Em hứa trả sách hôm nay nhưng quên mang. Em nên?",
+      "opts": [
+        "Im lặng đến khi bạn quên",
+        "Xin lỗi, báo bạn và hẹn trả sớm",
+        "Nói rằng chưa từng hứa"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Xin lỗi, báo bạn và hẹn trả sớm."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn rủ em hứa làm việc vượt khả năng. Em nên?",
+      "opts": [
+        "Hứa ngay cho bạn vui",
+        "Nhận lời rồi nhờ người khác làm hết",
+        "Nói rõ khả năng trước khi nhận lời"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Nói rõ khả năng trước khi nhận lời."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao cần giữ lời hứa?",
+      "opts": [
+        "Để xây dựng sự tin cậy",
+        "Để không bao giờ phải xin lỗi",
+        "Để được thưởng mỗi lần"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Để xây dựng sự tin cậy."
+    },
+    {
+      "type": "mc",
+      "q": "Em hứa đến đúng giờ nhưng trời giông nguy hiểm. Em nên?",
+      "opts": [
+        "Ở nơi an toàn, báo người lớn và báo bạn",
+        "Không nói gì với bạn",
+        "Cố đi bất chấp nguy hiểm"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Ở nơi an toàn, báo người lớn và báo bạn."
+    },
+    {
+      "type": "mc",
+      "q": "Cách nào giúp nhớ lời hứa?",
+      "opts": [
+        "Ghi việc cần làm và thời gian thực hiện",
+        "Chỉ nhớ nếu người khác nhắc",
+        "Hứa thêm nhiều việc cùng lúc"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Ghi việc cần làm và thời gian thực hiện."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn không giữ lời vì bị ốm và đã xin lỗi. Em nên?",
+      "opts": [
+        "Bắt bạn thực hiện ngay dù đang ốm",
+        "Lắng nghe và cùng thống nhất hẹn mới",
+        "Không bao giờ chơi với bạn nữa"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Lắng nghe và cùng thống nhất hẹn mới."
+    },
+    {
+      "type": "mc",
+      "q": "Lời hứa nào phù hợp nhất?",
+      "opts": [
+        "Em sẽ làm hộ bài kiểm tra cho bạn",
+        "Em sẽ trả vở cho bạn ngày mai",
+        "Em sẽ giúp mọi người mọi lúc"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Em sẽ trả vở cho bạn ngày mai."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu nhiều lần không giữ lời mà không giải thích, hậu quả là gì?",
+      "opts": [
+        "Mọi người sẽ tự hiểu hết",
+        "Người khác khó tin lời mình hơn",
+        "Lời hứa sau tự nhiên có giá trị hơn"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Người khác khó tin lời mình hơn."
+    },
+    {
+      "type": "tl",
+      "q": "Khi lỡ không thực hiện được lời hứa, em nên nói lời gì?",
+      "answer": "Xin lỗi",
+      "accepted": [
+        "Xin lỗi",
+        "lời xin lỗi",
+        "em xin lỗi"
+      ],
+      "explain": "Đáp án gợi ý: Xin lỗi."
+    },
+    {
+      "type": "tl",
+      "q": "Thực hiện đúng điều đã nhận lời gọi là gì?",
+      "answer": "Giữ lời hứa",
+      "accepted": [
+        "Giữ lời hứa",
+        "giữ lời"
+      ],
+      "explain": "Đáp án gợi ý: Giữ lời hứa."
+    }
+  ]
+}

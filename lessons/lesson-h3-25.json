@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-h3-25",
+  "bank": "H3",
+  "term": 2,
+  "title": "Tuần 25: Truyền thống quê hương em – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Muốn tìm hiểu lễ hội quê hương, em nên hỏi ai?",
+      "opts": [
+        "Chỉ một bạn chưa từng tham gia",
+        "Người lạ nói tin đồn",
+        "Người hiểu biết tại địa phương và thầy cô"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Người hiểu biết tại địa phương và thầy cô."
+    },
+    {
+      "type": "mc",
+      "q": "Khi giới thiệu truyền thống quê mình, em cần chú ý gì?",
+      "opts": [
+        "Thông tin đúng và thái độ trân trọng",
+        "Bịa thêm để hấp dẫn",
+        "Chê phong tục nơi khác"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Thông tin đúng và thái độ trân trọng."
+    },
+    {
+      "type": "mc",
+      "q": "Tham gia lễ hội nơi đông người, em nên làm gì?",
+      "opts": [
+        "Chen lấn để lên trước",
+        "Đi cùng người lớn và tuân thủ hướng dẫn",
+        "Tách đoàn đi một mình"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Đi cùng người lớn và tuân thủ hướng dẫn."
+    },
+    {
+      "type": "mc",
+      "q": "Việc làm nào góp phần giữ gìn truyền thống?",
+      "opts": [
+        "Lấy đồ trưng bày làm kỷ niệm",
+        "Vẽ bậy lên di tích",
+        "Tìm hiểu ý nghĩa và ứng xử văn minh"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Tìm hiểu ý nghĩa và ứng xử văn minh."
+    },
+    {
+      "type": "mc",
+      "q": "Khi nghe người cao tuổi kể chuyện làng, em nên làm gì?",
+      "opts": [
+        "Chỉ nghe phần mình thích",
+        "Lắng nghe và hỏi thêm lễ phép",
+        "Cắt ngang liên tục"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Lắng nghe và hỏi thêm lễ phép."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu chưa rõ một thông tin về phong tục, em nên làm gì?",
+      "opts": [
+        "Kiểm chứng trước khi kể lại",
+        "Thêm chi tiết tự nghĩ",
+        "Khẳng định ngay là đúng"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Kiểm chứng trước khi kể lại."
+    },
+    {
+      "type": "mc",
+      "q": "Ở đảo, hoạt động tìm hiểu nghề truyền thống nên làm thế nào?",
+      "opts": [
+        "Quan sát theo hướng dẫn và hỏi người làm nghề",
+        "Lấy dụng cụ nghề để chơi",
+        "Tự ra khu vực nguy hiểm"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Quan sát theo hướng dẫn và hỏi người làm nghề."
+    },
+    {
+      "type": "mc",
+      "q": "Tự hào quê hương thể hiện qua việc nào?",
+      "opts": [
+        "Cho rằng nơi mình luôn hơn mọi nơi",
+        "Chỉ khoe cảnh đẹp mà xả rác",
+        "Giữ gìn nét đẹp và tôn trọng nơi khác"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Giữ gìn nét đẹp và tôn trọng nơi khác."
+    },
+    {
+      "type": "tl",
+      "q": "Những giá trị tốt đẹp được lưu truyền qua nhiều thế hệ gọi là gì?",
+      "answer": "Truyền thống",
+      "accepted": [
+        "Truyền thống",
+        "truyền thống quê hương"
+      ],
+      "explain": "Đáp án gợi ý: Truyền thống."
+    },
+    {
+      "type": "tl",
+      "q": "Nơi lưu giữ dấu tích có giá trị lịch sử thường gọi là gì?",
+      "answer": "Di tích",
+      "accepted": [
+        "Di tích",
+        "di tích lịch sử"
+      ],
+      "explain": "Đáp án gợi ý: Di tích."
+    }
+  ]
+}

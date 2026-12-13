@@ -1,0 +1,121 @@
+{
+  "v": 1,
+  "id": "lesson-review-h3-hk1",
+  "bank": "H3",
+  "term": 1,
+  "title": "Ôn tập cuối học kỳ I – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Khi vẽ chân dung tự họa, em nên quan sát điều gì?",
+      "opts": [
+        "Mẫu tranh của bạn rồi chép y nguyên",
+        "Chỉ màu áo của bạn",
+        "Nét riêng của khuôn mặt mình"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Nét riêng của khuôn mặt mình."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu chưa giỏi một việc, cách nào giúp em tiến bộ?",
+      "opts": [
+        "Chỉ nhìn bạn làm",
+        "Luyện tập từng bước và nhờ góp ý",
+        "Không bao giờ thử lại"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Luyện tập từng bước và nhờ góp ý."
+    },
+    {
+      "type": "mc",
+      "q": "Để biết kế hoạch trong ngày có hiệu quả, em cần làm gì?",
+      "opts": [
+        "Xem ai viết đẹp hơn",
+        "Đối chiếu việc đã làm với thời gian dự kiến",
+        "Chỉ đếm số dòng ghi"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Đối chiếu việc đã làm với thời gian dự kiến."
+    },
+    {
+      "type": "mc",
+      "q": "Đồ chơi gãy có cạnh sắc cần xử lý ra sao?",
+      "opts": [
+        "Đưa cho em bé chơi",
+        "Cất chung với đồ dùng tốt",
+        "Nhờ người lớn xử lý an toàn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Nhờ người lớn xử lý an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi lớp học sạch, việc nào duy trì kết quả?",
+      "opts": [
+        "Mỗi bạn giữ gìn chỗ của mình và làm trực nhật",
+        "Để rác cho bạn trực nhật",
+        "Chỉ dọn khi có khách"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Mỗi bạn giữ gìn chỗ của mình và làm trực nhật."
+    },
+    {
+      "type": "mc",
+      "q": "Lời nói nào giúp làm lành?",
+      "opts": [
+        "Mình cùng nói chuyện để hiểu nhau nhé",
+        "Cậu luôn sai",
+        "Từ nay không ai được chơi với cậu"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Mình cùng nói chuyện để hiểu nhau nhé."
+    },
+    {
+      "type": "mc",
+      "q": "Món quà nào thể hiện lòng biết ơn phù hợp?",
+      "opts": [
+        "Quà đắt tiền vì muốn được ưu tiên",
+        "Đồ lấy của bạn",
+        "Thiệp tự làm kèm lời chúc chân thành"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Thiệp tự làm kèm lời chúc chân thành."
+    },
+    {
+      "type": "mc",
+      "q": "Thời khóa biểu nên đặt ở đâu?",
+      "opts": [
+        "Sau tủ không nhìn thấy",
+        "Trong ngăn kéo kín",
+        "Vị trí dễ nhìn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Vị trí dễ nhìn."
+    },
+    {
+      "type": "tl",
+      "q": "Dụng cụ dùng hót bụi và rác sau khi quét gọi là gì?",
+      "answer": "Hót rác",
+      "accepted": [
+        "Hót rác",
+        "ki hốt rác",
+        "ki hót rác",
+        "cái hót rác",
+        "đồ hốt rác"
+      ],
+      "explain": "Đáp án gợi ý: Hót rác."
+    },
+    {
+      "type": "tl",
+      "q": "Bức thư bày tỏ lòng biết ơn gọi là thư gì?",
+      "answer": "Thư tri ân",
+      "accepted": [
+        "Thư tri ân",
+        "lá thư tri ân",
+        "thư cảm ơn"
+      ],
+      "explain": "Đáp án gợi ý: Thư tri ân."
+    }
+  ]
+}

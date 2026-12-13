@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "id": "lesson-h2-01",
+  "bank": "H2",
+  "term": 1,
+  "title": "Bài 1: Hình ảnh của em – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Khi chơi làm máy ảnh, bạn đang tạo dáng, em nên?",
+      "opts": [
+        "Mỉm cười và động viên bạn",
+        "Chê dáng của bạn",
+        "Ép bạn tạo dáng giống mình"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Mỉm cười và động viên bạn."
+    },
+    {
+      "type": "mc",
+      "q": "Gương mặt nào thể hiện sự thân thiện?",
+      "opts": [
+        "Nhăn mặt khi bạn đến",
+        "Quay đi khi bạn chào",
+        "Mỉm cười tự nhiên khi chào bạn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Mỉm cười tự nhiên khi chào bạn."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn ngại được chụp ảnh. Em nên?",
+      "opts": [
+        "Tôn trọng và mời bạn tham gia khi sẵn sàng",
+        "Cố chụp dù bạn không muốn",
+        "Trêu bạn trước lớp"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Tôn trọng và mời bạn tham gia khi sẵn sàng."
+    },
+    {
+      "type": "mc",
+      "q": "Việc làm nào giúp em có hình ảnh vui vẻ?",
+      "opts": [
+        "Chào hỏi lễ phép và chơi hòa đồng",
+        "Chỉ cười khi được thưởng",
+        "Giành đồ chơi của bạn"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Chào hỏi lễ phép và chơi hòa đồng."
+    },
+    {
+      "type": "mc",
+      "q": "Khi nhìn ảnh vui của mình, em có thể nhận ra gì?",
+      "opts": [
+        "Những nét thân thiện của bản thân",
+        "Mình phải đẹp hơn tất cả bạn",
+        "Chỉ quần áo mới quan trọng"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Những nét thân thiện của bản thân."
+    },
+    {
+      "type": "mc",
+      "q": "Một bạn ít cười nhưng hay giúp đỡ bạn bè. Bạn ấy thế nào?",
+      "opts": [
+        "Phải cười liên tục mới tốt",
+        "Vẫn thể hiện sự thân thiện",
+        "Không thể là người thân thiện"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Vẫn thể hiện sự thân thiện."
+    },
+    {
+      "type": "mc",
+      "q": "Khi giới thiệu tranh vẽ mình, em nên nói gì?",
+      "opts": [
+        "Tên bạn không có trong tranh",
+        "Điều xấu của bạn khác",
+        "Điều em thích ở hình ảnh của mình"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Điều em thích ở hình ảnh của mình."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn chào em bằng nụ cười, em đáp lại thế nào?",
+      "opts": [
+        "Chào lại vui vẻ",
+        "Giả vờ không nghe",
+        "Nhìn bạn rồi bỏ đi"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Chào lại vui vẻ."
+    },
+    {
+      "type": "tl",
+      "q": "Biểu hiện vui tươi trên gương mặt thường gọi là gì?",
+      "answer": "Nụ cười",
+      "accepted": [
+        "Nụ cười",
+        "mỉm cười",
+        "cười"
+      ],
+      "explain": "Đáp án gợi ý: Nụ cười."
+    },
+    {
+      "type": "tl",
+      "q": "Khi gặp bạn, em nói lời gì để thể hiện thân thiện?",
+      "answer": "Chào bạn",
+      "accepted": [
+        "Chào bạn",
+        "xin chào",
+        "chào",
+        "chào cậu"
+      ],
+      "explain": "Đáp án gợi ý: Chào bạn."
+    }
+  ]
+}

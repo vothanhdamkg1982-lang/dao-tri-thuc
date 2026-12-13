@@ -1,0 +1,31 @@
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db
+.env*
+backups/
+*.backup.json
+*backup*.json
+*saoluu*.json
+
+# Không commit dữ liệu giáo viên/học sinh
+*BACKUP*.json
+*backup*.json
+*.env
+.env*
+# Private student data
+*DANH_SACH*.json
+*IMPORT_LOP*.zip
+*roster*.json
+*student*.json
+private/
+backups/
+*.xls
+*.xlsx
+*.docx
+*.pdf
+*.zip
+*.bak
+.env
+.env.*
+node_modules/

@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "id": "lesson-d3-09",
+  "bank": "D3",
+  "term": 2,
+  "title": "Bài 9: Đi bộ an toàn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đường có vỉa hè rộng, em nên đi ở đâu?",
+      "opts": [
+        "Giữa lòng đường",
+        "Sát xe đang chạy",
+        "Trên vỉa hè"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Trên vỉa hè."
+    },
+    {
+      "type": "mc",
+      "q": "Đèn dành cho người đi bộ đang đỏ, đường vắng. Em nên?",
+      "opts": [
+        "Đi theo người đang vượt đèn",
+        "Dừng chờ tín hiệu cho phép",
+        "Chạy qua vì không có xe gần"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Dừng chờ tín hiệu cho phép."
+    },
+    {
+      "type": "mc",
+      "q": "Tại vạch sang đường, đèn đã cho phép đi. Em cần làm gì?",
+      "opts": [
+        "Nhắm mắt đi vì có vạch",
+        "Vừa chạy vừa nhìn điện thoại",
+        "Quan sát xe đã dừng an toàn rồi mới qua"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Quan sát xe đã dừng an toàn rồi mới qua."
+    },
+    {
+      "type": "mc",
+      "q": "Bóng lăn xuống đường, em nên?",
+      "opts": [
+        "Ra giữa đường đứng chờ bóng",
+        "Chạy theo bóng ngay",
+        "Dừng lại và nhờ người lớn hỗ trợ"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Dừng lại và nhờ người lớn hỗ trợ."
+    },
+    {
+      "type": "mc",
+      "q": "Đường không có vỉa hè, em cần đi thế nào?",
+      "opts": [
+        "Đi sát mép đường bên phải theo chiều đi và chú ý xe",
+        "Đi sát xe tải để được che chắn",
+        "Đi hàng ngang giữa đường"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Đi sát mép đường bên phải theo chiều đi và chú ý xe."
+    },
+    {
+      "type": "mc",
+      "q": "Khi đi qua nơi có xe đỗ che khuất tầm nhìn, em nên?",
+      "opts": [
+        "Tìm vị trí sang đường an toàn, nhờ người lớn nếu cần",
+        "Chạy ra để xe khác nhìn thấy",
+        "Lách nhanh giữa xe"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Tìm vị trí sang đường an toàn, nhờ người lớn nếu cần."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm bạn đi bộ đến trường, cách nào an toàn?",
+      "opts": [
+        "Thi chạy đuổi nhau cạnh đường",
+        "Dàn hàng ngang chiếm lối",
+        "Đi gọn hàng, không đùa đẩy nhau"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Đi gọn hàng, không đùa đẩy nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Khi trời mưa, vì sao càng cần thận trọng?",
+      "opts": [
+        "Xe luôn tự dừng khi mưa",
+        "Đường trơn và người lái xe khó quan sát hơn",
+        "Vạch sang đường không còn tác dụng"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Đường trơn và người lái xe khó quan sát hơn."
+    },
+    {
+      "type": "tl",
+      "q": "Phần đường dành cho người đi bộ ở hai bên đường thường gọi là gì?",
+      "answer": "Vỉa hè",
+      "accepted": [
+        "Vỉa hè",
+        "hè phố",
+        "hè đường"
+      ],
+      "explain": "Đáp án gợi ý: Vỉa hè."
+    },
+    {
+      "type": "tl",
+      "q": "Tín hiệu đèn đỏ dành cho người đi bộ yêu cầu làm gì?",
+      "answer": "Dừng lại",
+      "accepted": [
+        "Dừng lại",
+        "dừng",
+        "chờ",
+        "đứng chờ"
+      ],
+      "explain": "Đáp án gợi ý: Dừng lại."
+    }
+  ]
+}

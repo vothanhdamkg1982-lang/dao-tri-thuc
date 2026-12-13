@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "id": "lesson-review-d3-hk1",
+  "bank": "D3",
+  "term": 1,
+  "title": "Ôn tập cuối học kỳ I",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Khi hiệu lệnh chào cờ vang lên, em đang nói chuyện với bạn. Em làm gì?",
+      "opts": [
+        "Đứng nghiêm nhưng quay sang bạn",
+        "Nói nốt chuyện rồi mới đứng nghiêm",
+        "Dừng nói, đứng nghiêm và hướng về Quốc kì"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Dừng nói, đứng nghiêm và hướng về Quốc kì."
+    },
+    {
+      "type": "mc",
+      "q": "Khách đến thăm đảo hỏi về quê hương, em nên làm gì?",
+      "opts": [
+        "Giới thiệu cảnh đẹp và nét văn hóa em biết",
+        "Kể thêm những điều chưa từng kiểm chứng",
+        "Chỉ nói về nơi khác"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Giới thiệu cảnh đẹp và nét văn hóa em biết."
+    },
+    {
+      "type": "mc",
+      "q": "Một bạn vứt rác ở di tích. Em nên làm gì?",
+      "opts": [
+        "Chụp ảnh chế giễu bạn",
+        "Lờ đi vì không phải nhà mình",
+        "Nhắc bạn giữ gìn và bỏ rác đúng chỗ"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Nhắc bạn giữ gìn và bỏ rác đúng chỗ."
+    },
+    {
+      "type": "mc",
+      "q": "Nhà bên có người ốm, em đang muốn mở nhạc. Em nên?",
+      "opts": [
+        "Mở lớn vì ở nhà mình",
+        "Giảm âm lượng để họ nghỉ ngơi",
+        "Chuyển sang hát thật to"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Giảm âm lượng để họ nghỉ ngơi."
+    },
+    {
+      "type": "mc",
+      "q": "Thấy bác hàng xóm xách đồ nặng, em nên?",
+      "opts": [
+        "Giả vờ không nhìn thấy",
+        "Tự giật lấy túi đồ",
+        "Hỏi bác có cần giúp việc vừa sức không"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Hỏi bác có cần giúp việc vừa sức không."
+    },
+    {
+      "type": "mc",
+      "q": "Em chưa hiểu một bài dù đã đọc. Em nên?",
+      "opts": [
+        "Chép đáp án mà không tìm hiểu",
+        "Hỏi thầy cô hoặc bạn và thử làm lại",
+        "Bỏ luôn bài đó"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Hỏi thầy cô hoặc bạn và thử làm lại."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn giải bài theo cách khác em. Em nên?",
+      "opts": [
+        "Lắng nghe và tìm hiểu cách làm của bạn",
+        "Khẳng định cách mình luôn đúng",
+        "Bắt bạn làm giống em"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Lắng nghe và tìm hiểu cách làm của bạn."
+    },
+    {
+      "type": "mc",
+      "q": "Em hứa trả sách hôm nay nhưng quên mang. Em nên?",
+      "opts": [
+        "Im lặng đến khi bạn quên",
+        "Xin lỗi, báo bạn và hẹn trả sớm",
+        "Nói rằng chưa từng hứa"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Xin lỗi, báo bạn và hẹn trả sớm."
+    },
+    {
+      "type": "tl",
+      "q": "Tên đất nước của chúng ta là gì?",
+      "answer": "Việt Nam",
+      "accepted": [
+        "Việt Nam",
+        "nước Việt Nam"
+      ],
+      "explain": "Đáp án gợi ý: Việt Nam."
+    },
+    {
+      "type": "tl",
+      "q": "Khi chưa hiểu bài, em có thể hỏi ai đang dạy mình?",
+      "answer": "Thầy cô",
+      "accepted": [
+        "Thầy cô",
+        "giáo viên",
+        "thầy giáo",
+        "cô giáo",
+        "thầy cô giáo"
+      ],
+      "explain": "Đáp án gợi ý: Thầy cô."
+    }
+  ]
+}

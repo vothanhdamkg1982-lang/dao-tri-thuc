@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-h2-22",
+  "bank": "H2",
+  "term": 2,
+  "title": "Bài 22: Những vật dụng bảo vệ em – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Khi ngồi sau xe máy, em cần vật nào?",
+      "opts": [
+        "Mũ vải mỏng",
+        "Mũ bảo hiểm vừa đầu và cài quai",
+        "Kính bơi"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Mũ bảo hiểm vừa đầu và cài quai."
+    },
+    {
+      "type": "mc",
+      "q": "Khi đi dưới trời nắng, vật nào phù hợp?",
+      "opts": [
+        "Áo mưa dày kín",
+        "Khăn trải bàn",
+        "Mũ che nắng"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Mũ che nắng."
+    },
+    {
+      "type": "mc",
+      "q": "Khi đi tàu, em cần dùng gì theo hướng dẫn?",
+      "opts": [
+        "Phao đồ chơi không rõ an toàn",
+        "Áo khoác len",
+        "Áo phao đúng kích cỡ"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Áo phao đúng kích cỡ."
+    },
+    {
+      "type": "mc",
+      "q": "Khi trời mưa, em nên chọn vật nào?",
+      "opts": [
+        "Áo thể dục ướt",
+        "Áo mưa vừa người",
+        "Tấm giấy mỏng"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Áo mưa vừa người."
+    },
+    {
+      "type": "mc",
+      "q": "Tại nơi cần đeo khẩu trang, em dùng thế nào?",
+      "opts": [
+        "Che mũi và miệng đúng cách",
+        "Chỉ che cằm",
+        "Dùng chung với bạn"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Che mũi và miệng đúng cách."
+    },
+    {
+      "type": "mc",
+      "q": "Mũ bảo hiểm bị nứt sau va đập, em nên?",
+      "opts": [
+        "Dán giấy rồi dùng mãi",
+        "Đưa bạn dùng",
+        "Báo người lớn để thay mũ an toàn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Báo người lớn để thay mũ an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao phải chọn vật bảo vệ phù hợp kích cỡ?",
+      "opts": [
+        "Để khỏi kiểm tra cách dùng",
+        "Để bảo vệ tốt và không vướng khi dùng",
+        "Để nhìn lớn hơn"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Để bảo vệ tốt và không vướng khi dùng."
+    },
+    {
+      "type": "mc",
+      "q": "Khi dùng xong vật bảo vệ, em cần?",
+      "opts": [
+        "Vệ sinh, cất đúng chỗ và kiểm tra khi cần",
+        "Vứt xuống sàn",
+        "Để ướt trong túi nhiều ngày"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Vệ sinh, cất đúng chỗ và kiểm tra khi cần."
+    },
+    {
+      "type": "tl",
+      "q": "Vật giúp bảo vệ đầu khi đi xe máy gọi là gì?",
+      "answer": "Mũ bảo hiểm",
+      "accepted": [
+        "Mũ bảo hiểm",
+        "nón bảo hiểm"
+      ],
+      "explain": "Đáp án gợi ý: Mũ bảo hiểm."
+    },
+    {
+      "type": "tl",
+      "q": "Vật mặc trên người giúp nổi trên nước gọi là gì?",
+      "answer": "Áo phao",
+      "accepted": [
+        "Áo phao",
+        "áo phao cứu sinh",
+        "áo cứu sinh"
+      ],
+      "explain": "Đáp án gợi ý: Áo phao."
+    }
+  ]
+}

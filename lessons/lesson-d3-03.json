@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-d3-03",
+  "bank": "D3",
+  "term": 1,
+  "title": "Bài 3: Quan tâm hàng xóm láng giềng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Nhà bên có người ốm, em đang muốn mở nhạc. Em nên?",
+      "opts": [
+        "Mở lớn vì ở nhà mình",
+        "Giảm âm lượng để họ nghỉ ngơi",
+        "Chuyển sang hát thật to"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Giảm âm lượng để họ nghỉ ngơi."
+    },
+    {
+      "type": "mc",
+      "q": "Thấy bác hàng xóm xách đồ nặng, em nên?",
+      "opts": [
+        "Giả vờ không nhìn thấy",
+        "Tự giật lấy túi đồ",
+        "Hỏi bác có cần giúp việc vừa sức không"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Hỏi bác có cần giúp việc vừa sức không."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn hàng xóm mới chuyển đến còn rụt rè. Em nên?",
+      "opts": [
+        "Chờ bạn phải làm quen trước",
+        "Hỏi dồn chuyện riêng",
+        "Chào hỏi và mời bạn chơi phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Chào hỏi và mời bạn chơi phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Bóng bay sang sân hàng xóm, em làm gì?",
+      "opts": [
+        "Gọi bạn ném đồ vào sân",
+        "Xin phép trước khi vào lấy",
+        "Tự trèo qua rào"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Xin phép trước khi vào lấy."
+    },
+    {
+      "type": "mc",
+      "q": "Nhà hàng xóm đi vắng, em thấy cửa có dấu hiệu bất thường. Em nên?",
+      "opts": [
+        "Báo ngay người lớn đáng tin cậy",
+        "Tự vào kiểm tra",
+        "Rủ bạn đến xem"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Báo ngay người lớn đáng tin cậy."
+    },
+    {
+      "type": "mc",
+      "q": "Khi hàng xóm giúp em, em nên?",
+      "opts": [
+        "Coi đó là việc họ phải làm",
+        "Cảm ơn chân thành",
+        "Chỉ cảm ơn khi có quà"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Cảm ơn chân thành."
+    },
+    {
+      "type": "mc",
+      "q": "Quan tâm hàng xóm có nghĩa là gì?",
+      "opts": [
+        "Phải biết mọi chuyện riêng của họ",
+        "Làm thay mọi việc dù họ không cần",
+        "Chia sẻ và giúp đỡ phù hợp, tôn trọng riêng tư"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Chia sẻ và giúp đỡ phù hợp, tôn trọng riêng tư."
+    },
+    {
+      "type": "mc",
+      "q": "Khi có bất đồng về tiếng ồn, cách nào phù hợp?",
+      "opts": [
+        "Trao đổi lịch sự cùng người lớn",
+        "Gõ cửa la mắng",
+        "Mở nhạc lớn hơn để trả đũa"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Trao đổi lịch sự cùng người lớn."
+    },
+    {
+      "type": "tl",
+      "q": "Khi nhận được sự giúp đỡ của hàng xóm, em nói lời gì?",
+      "answer": "Cảm ơn",
+      "accepted": [
+        "Cảm ơn",
+        "lời cảm ơn",
+        "em cảm ơn"
+      ],
+      "explain": "Đáp án gợi ý: Cảm ơn."
+    },
+    {
+      "type": "tl",
+      "q": "Muốn vào sân nhà hàng xóm lấy bóng, trước hết em cần làm gì?",
+      "answer": "Xin phép",
+      "accepted": [
+        "Xin phép",
+        "hỏi xin phép",
+        "xin phép chủ nhà"
+      ],
+      "explain": "Đáp án gợi ý: Xin phép."
+    }
+  ]
+}

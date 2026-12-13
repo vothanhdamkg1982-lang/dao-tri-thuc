@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "bank": "T4",
+  "term": 2,
+  "title": "Ôn tập cuối học kỳ II – Nhánh B",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Khi gõ dấu chấm kết thúc câu, cách đặt dấu hợp lí?",
+      "opts": [
+        "Không cần dấu câu",
+        "Sát từ đứng trước, sau dấu có khoảng cách nếu còn câu",
+        "Cách từ trước bằng nhiều dấu cách"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: Sát từ đứng trước, sau dấu có khoảng cách nếu còn câu."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn di chuyển một đoạn văn, thao tác phù hợp?",
+      "opts": [
+        "Copy rồi xóa cả tài liệu",
+        "Chọn đoạn, Cut, đặt con trỏ đích, Paste",
+        "Paste trước khi chọn"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: Chọn đoạn, Cut, đặt con trỏ đích, Paste."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu tốc độ tăng nhưng độ chính xác giảm, em nên ưu tiên gì?",
+      "opts": [
+        "Điều chỉnh tốc độ để gõ đúng hơn",
+        "Tiếp tục tăng tốc",
+        "Không cần quan tâm lỗi"
+      ],
+      "correct": 0,
+      "explain": "Ghi nhớ: Điều chỉnh tốc độ để gõ đúng hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Tại sao chỉ dẫn 'đi một chút' khó thực hiện chính xác?",
+      "opts": [
+        "Luôn là lệnh hợp lệ",
+        "Có quá nhiều số",
+        "Không nêu rõ số bước hoặc khoảng cách"
+      ],
+      "correct": 2,
+      "explain": "Ghi nhớ: Không nêu rõ số bước hoặc khoảng cách."
+    },
+    {
+      "type": "mc",
+      "q": "Khi có hai nhân vật, muốn sửa lệnh riêng của mèo, trước tiên cần gì?",
+      "opts": [
+        "Chọn phông nền bất kì",
+        "Tắt sân khấu",
+        "Chọn đúng nhân vật mèo"
+      ],
+      "correct": 2,
+      "explain": "Ghi nhớ: Chọn đúng nhân vật mèo."
+    },
+    {
+      "type": "mc",
+      "q": "Khi kết quả chạy thử khác ý tưởng, bước phù hợp là gì?",
+      "opts": [
+        "Chấp nhận mọi lỗi",
+        "Tìm nguyên nhân và chỉnh lệnh",
+        "Xóa tất cả tệp của bạn"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: Tìm nguyên nhân và chỉnh lệnh."
+    },
+    {
+      "type": "mc",
+      "q": "Chương trình đúng khi bấm cờ xanh nhưng lần sau có trạng thái sai. Nên làm gì?",
+      "opts": [
+        "Xóa phông nền ngay",
+        "Thay chuột",
+        "Kiểm tra trạng thái ban đầu của nhân vật"
+      ],
+      "correct": 2,
+      "explain": "Ghi nhớ: Kiểm tra trạng thái ban đầu của nhân vật."
+    },
+    {
+      "type": "mc",
+      "q": "Khi hai bạn cùng làm chương trình, cách phối hợp hợp lí?",
+      "opts": [
+        "Không lưu bản chung",
+        "Phân công nhân vật hoặc nhiệm vụ và cùng kiểm thử",
+        "Cùng sửa tùy ý mà không trao đổi"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: Phân công nhân vật hoặc nhiệm vụ và cùng kiểm thử."
+    },
+    {
+      "type": "tl",
+      "q": "Tổ hợp phím thường dùng để hoàn tác thao tác vừa làm là gì?",
+      "answer": "ctrl+z",
+      "accepted": [
+        "ctrl+z",
+        "ctrl + z",
+        "control z",
+        "undo"
+      ],
+      "explain": "Đáp án tham khảo: ctrl+z."
+    },
+    {
+      "type": "tl",
+      "q": "Nhóm lệnh dùng để nhân vật đi hoặc quay gọi là gì?",
+      "answer": "chuyển động",
+      "accepted": [
+        "chuyển động",
+        "motion"
+      ],
+      "explain": "Đáp án tham khảo: chuyển động."
+    }
+  ]
+}

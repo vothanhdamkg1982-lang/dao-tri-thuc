@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-h2-15",
+  "bank": "H2",
+  "term": 1,
+  "title": "Bài 15: Việc của mình không cần ai nhắc – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Em hay quên đánh răng buổi tối. Cách nào giúp nhớ?",
+      "opts": [
+        "Chỉ đánh răng khi đi học",
+        "Chờ bố mẹ nhắc mãi",
+        "Lập lịch và tự thực hiện mỗi tối"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Lập lịch và tự thực hiện mỗi tối."
+    },
+    {
+      "type": "mc",
+      "q": "Khi đã đến giờ chuẩn bị cặp, em đang chơi. Em nên?",
+      "opts": [
+        "Dừng đúng giờ rồi chuẩn bị cặp",
+        "Chơi tiếp đến khi được nhắc",
+        "Bỏ qua việc chuẩn bị"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Dừng đúng giờ rồi chuẩn bị cặp."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng theo dõi việc làm có ích gì?",
+      "opts": [
+        "Để ghi việc của bạn khác",
+        "Giúp nhớ và tự kiểm tra việc đã làm",
+        "Để không cần thực hiện"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Giúp nhớ và tự kiểm tra việc đã làm."
+    },
+    {
+      "type": "mc",
+      "q": "Em quên một việc đã lên lịch. Em nên?",
+      "opts": [
+        "Nói đã làm dù chưa làm",
+        "Xóa hết bảng theo dõi",
+        "Bổ sung việc và tìm cách nhắc mình lần sau"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Bổ sung việc và tìm cách nhắc mình lần sau."
+    },
+    {
+      "type": "mc",
+      "q": "Việc nào thể hiện tự giác?",
+      "opts": [
+        "Đợi người khác dọn hộ",
+        "Tự dọn bàn học khi đến giờ",
+        "Chỉ dọn khi cô nhắc"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Tự dọn bàn học khi đến giờ."
+    },
+    {
+      "type": "mc",
+      "q": "Khi có nhiều việc trước giờ ngủ, em nên?",
+      "opts": [
+        "Sắp xếp việc cần làm theo thứ tự",
+        "Bỏ các việc không thích",
+        "Làm hết cùng lúc"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Sắp xếp việc cần làm theo thứ tự."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn rèn tự giác lâu dài, em nên?",
+      "opts": [
+        "Duy trì mỗi ngày, tự đánh dấu việc xong",
+        "Đánh dấu dù chưa làm",
+        "Chỉ thực hiện một hôm"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Duy trì mỗi ngày, tự đánh dấu việc xong."
+    },
+    {
+      "type": "mc",
+      "q": "Tự giác có nghĩa là gì?",
+      "opts": [
+        "Không bao giờ hỏi ai",
+        "Chỉ làm điều mình thích",
+        "Chủ động làm việc cần làm"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Chủ động làm việc cần làm."
+    },
+    {
+      "type": "tl",
+      "q": "Chủ động làm việc không cần ai nhắc gọi là gì?",
+      "answer": "Tự giác",
+      "accepted": [
+        "Tự giác",
+        "tính tự giác"
+      ],
+      "explain": "Đáp án gợi ý: Tự giác."
+    },
+    {
+      "type": "tl",
+      "q": "Dụng cụ giúp theo dõi giờ thực hiện việc có tên gì?",
+      "answer": "Đồng hồ",
+      "accepted": [
+        "Đồng hồ",
+        "đồng hồ báo thức"
+      ],
+      "explain": "Đáp án gợi ý: Đồng hồ."
+    }
+  ]
+}

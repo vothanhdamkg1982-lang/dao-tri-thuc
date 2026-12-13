@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-h3-14",
+  "bank": "H3",
+  "term": 1,
+  "title": "Tuần 14: Góc học tập đáng yêu – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Góc học tập nên được bố trí ở nơi nào?",
+      "opts": [
+        "Yên tĩnh, đủ sáng và thông thoáng",
+        "Nơi tối cạnh bếp",
+        "Nơi nhiều tiếng ồn"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Yên tĩnh, đủ sáng và thông thoáng."
+    },
+    {
+      "type": "mc",
+      "q": "Đèn học chiếu vào mắt gây chói, em nên làm gì?",
+      "opts": [
+        "Điều chỉnh đèn để ánh sáng phù hợp",
+        "Tắt hết ánh sáng rồi học",
+        "Nhìn thẳng vào đèn"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Điều chỉnh đèn để ánh sáng phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Bàn học có nhiều đồ chơi gây mất tập trung. Nên làm gì?",
+      "opts": [
+        "Bày thêm đồ chơi",
+        "Cất đồ chơi và giữ đồ học cần thiết",
+        "Đổi bàn mỗi ngày"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Cất đồ chơi và giữ đồ học cần thiết."
+    },
+    {
+      "type": "mc",
+      "q": "Khi đặt chậu cây trang trí, cần chú ý gì?",
+      "opts": [
+        "Đặt lên sách vở",
+        "Đặt sát ổ điện khi tưới",
+        "Đặt chắc chắn và không vướng chỗ học"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Đặt chắc chắn và không vướng chỗ học."
+    },
+    {
+      "type": "mc",
+      "q": "Tư thế học phù hợp là gì?",
+      "opts": [
+        "Cúi đầu quá thấp",
+        "Nằm sát mặt sách",
+        "Ngồi ngay ngắn, giữ khoảng cách phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Ngồi ngay ngắn, giữ khoảng cách phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Thời khóa biểu nên đặt ở đâu?",
+      "opts": [
+        "Sau tủ không nhìn thấy",
+        "Trong ngăn kéo kín",
+        "Vị trí dễ nhìn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Vị trí dễ nhìn."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn góc học tập luôn sạch, em nên làm gì?",
+      "opts": [
+        "Dọn gọn sau mỗi buổi học",
+        "Chỉ dọn khi thi",
+        "Để giấy vụn trên bàn"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Dọn gọn sau mỗi buổi học."
+    },
+    {
+      "type": "mc",
+      "q": "Trang trí góc học tập nhằm mục đích gì?",
+      "opts": [
+        "Thi xem ai có đồ đắt nhất",
+        "Che hết ánh sáng",
+        "Tạo hứng thú học tập nhưng vẫn tiện dụng"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Tạo hứng thú học tập nhưng vẫn tiện dụng."
+    },
+    {
+      "type": "tl",
+      "q": "Vật dùng chiếu sáng riêng cho bàn học gọi là gì?",
+      "answer": "Đèn học",
+      "accepted": [
+        "Đèn học",
+        "đèn bàn"
+      ],
+      "explain": "Đáp án gợi ý: Đèn học."
+    },
+    {
+      "type": "tl",
+      "q": "Bảng cho biết các môn học theo ngày gọi là gì?",
+      "answer": "Thời khóa biểu",
+      "accepted": [
+        "Thời khóa biểu",
+        "TKB",
+        "lịch học"
+      ],
+      "explain": "Đáp án gợi ý: Thời khóa biểu."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "id": "lesson-h3-12",
+  "bank": "H3",
+  "term": 1,
+  "title": "Tuần 12: Thầy cô trong mắt em – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Khi kể về thầy cô, em nên chọn điều gì?",
+      "opts": [
+        "Tin đồn chưa biết đúng sai",
+        "Điểm số của bạn khác",
+        "Việc làm và kỷ niệm có thật"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Việc làm và kỷ niệm có thật."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn gặp khó khi làm quà tặng cô, em nên làm gì?",
+      "opts": [
+        "Chê quà không đẹp",
+        "Giúp bạn hoàn thiện trong khả năng",
+        "Làm thay rồi nhận công"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Giúp bạn hoàn thiện trong khả năng."
+    },
+    {
+      "type": "mc",
+      "q": "Món quà nào thể hiện lòng biết ơn phù hợp?",
+      "opts": [
+        "Quà đắt tiền vì muốn được ưu tiên",
+        "Đồ lấy của bạn",
+        "Thiệp tự làm kèm lời chúc chân thành"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Thiệp tự làm kèm lời chúc chân thành."
+    },
+    {
+      "type": "mc",
+      "q": "Khi thầy góp ý bài làm, em nên phản ứng thế nào?",
+      "opts": [
+        "Lắng nghe để sửa và tiến bộ",
+        "Không quan tâm",
+        "Bực tức bỏ bài"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Lắng nghe để sửa và tiến bộ."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn thể hiện sự biết ơn hằng ngày, em nên làm gì?",
+      "opts": [
+        "Chỉ khen thầy cô khi được điểm cao",
+        "Chỉ tặng quà một ngày",
+        "Chăm học, lễ phép và có trách nhiệm"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Chăm học, lễ phép và có trách nhiệm."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu chưa hiểu lời hướng dẫn, em nên làm gì?",
+      "opts": [
+        "Giả vờ hiểu",
+        "Hỏi lại lễ phép",
+        "Nói chuyện riêng"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Hỏi lại lễ phép."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lời chúc, nội dung nào thích hợp?",
+      "opts": [
+        "So sánh thầy cô với người khác",
+        "Chúc thầy cô sức khỏe và niềm vui",
+        "Yêu cầu thầy cô cho điểm cao"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Chúc thầy cô sức khỏe và niềm vui."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm làm sản phẩm tri ân cần tổ chức thế nào?",
+      "opts": [
+        "Giành quyền quyết định",
+        "Bỏ bạn làm chậm",
+        "Phân công và góp ý nhẹ nhàng"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Phân công và góp ý nhẹ nhàng."
+    },
+    {
+      "type": "tl",
+      "q": "Ngày Nhà giáo Việt Nam là ngày nào?",
+      "answer": "20/11",
+      "accepted": [
+        "20/11",
+        "20 tháng 11",
+        "20-11",
+        "20.11"
+      ],
+      "explain": "Đáp án gợi ý: 20/11."
+    },
+    {
+      "type": "tl",
+      "q": "Tấm giấy trang trí dùng để viết lời chúc gọi là gì?",
+      "answer": "Thiệp",
+      "accepted": [
+        "Thiệp",
+        "thiệp chúc mừng",
+        "tấm thiệp"
+      ],
+      "explain": "Đáp án gợi ý: Thiệp."
+    }
+  ]
+}

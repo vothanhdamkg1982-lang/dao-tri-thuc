@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-h3-03",
+  "bank": "H3",
+  "term": 1,
+  "title": "Tuần 3: Ngôi sao của tôi, ngôi sao của bạn – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Một bạn vẽ giỏi, một bạn kể chuyện hay. Điều này gợi ý gì?",
+      "opts": [
+        "Chỉ vẽ giỏi mới là tài năng",
+        "Mỗi bạn có điểm mạnh khác nhau",
+        "Bạn kể chuyện không có thế mạnh"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Mỗi bạn có điểm mạnh khác nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Khi làm ngôi sao ghi ưu điểm, em nên ghi điều gì?",
+      "opts": [
+        "Thành tích chưa từng có",
+        "Điểm yếu bịa ra của bạn",
+        "Một khả năng thật của mình"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Một khả năng thật của mình."
+    },
+    {
+      "type": "mc",
+      "q": "Em nhận ra bạn rất kiên trì dù làm chậm. Nên nói gì?",
+      "opts": [
+        "Giục bạn bỏ cuộc",
+        "Chê bạn vì không nhanh",
+        "Khen bạn đã cố gắng đến cùng"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Khen bạn đã cố gắng đến cùng."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu chưa giỏi một việc, cách nào giúp em tiến bộ?",
+      "opts": [
+        "Chỉ nhìn bạn làm",
+        "Luyện tập từng bước và nhờ góp ý",
+        "Không bao giờ thử lại"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Luyện tập từng bước và nhờ góp ý."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm cần trang trí và trình bày. Phân công hợp lý ra sao?",
+      "opts": [
+        "Giao việc theo thế mạnh và mong muốn của từng bạn",
+        "Một bạn làm tất cả",
+        "Bắt các bạn làm việc giống nhau"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Giao việc theo thế mạnh và mong muốn của từng bạn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi nghe bạn giới thiệu ngôi sao của mình, em làm gì?",
+      "opts": [
+        "Ngắt lời để khoe mình",
+        "Lắng nghe và nhận xét tích cực",
+        "Cười khi bạn nói chậm"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Lắng nghe và nhận xét tích cực."
+    },
+    {
+      "type": "mc",
+      "q": "Em nên chọn lời khen nào?",
+      "opts": [
+        "Bạn hơn hẳn tất cả mọi người",
+        "Bạn không được mắc lỗi",
+        "Bạn phối hợp rất tốt với nhóm"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Bạn phối hợp rất tốt với nhóm."
+    },
+    {
+      "type": "mc",
+      "q": "Ngôi sao của em và bạn cùng được trưng bày nhằm mục đích gì?",
+      "opts": [
+        "Nhận ra giá trị riêng và học hỏi nhau",
+        "Xếp hạng giá trị con người",
+        "Chỉ chọn một bạn để khen"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Nhận ra giá trị riêng và học hỏi nhau."
+    },
+    {
+      "type": "tl",
+      "q": "Khả năng nổi bật của một người được gọi là gì?",
+      "answer": "Điểm mạnh",
+      "accepted": [
+        "Điểm mạnh",
+        "thế mạnh",
+        "ưu điểm"
+      ],
+      "explain": "Đáp án gợi ý: Điểm mạnh."
+    },
+    {
+      "type": "tl",
+      "q": "Khi muốn làm tốt hơn một kỹ năng, em cần thường xuyên làm gì?",
+      "answer": "Luyện tập",
+      "accepted": [
+        "Luyện tập",
+        "rèn luyện",
+        "tập luyện"
+      ],
+      "explain": "Đáp án gợi ý: Luyện tập."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-h2-30",
+  "bank": "H2",
+  "term": 2,
+  "title": "Bài 30: Giữ gìn vệ sinh môi trường – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Sau giờ ăn, em nên bỏ vỏ bánh ở đâu?",
+      "opts": [
+        "Thùng rác phù hợp",
+        "Ngăn bàn",
+        "Gốc cây ngoài sân"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Thùng rác phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Thấy vòi nước chảy sau khi dùng, em nên?",
+      "opts": [
+        "Để nước chảy tiếp",
+        "Mở thêm vòi",
+        "Khóa vòi nếu an toàn và báo nếu bị hỏng"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Khóa vòi nếu an toàn và báo nếu bị hỏng."
+    },
+    {
+      "type": "mc",
+      "q": "Khi quét lớp, cách nào giữ vệ sinh tốt?",
+      "opts": [
+        "Quét rác ra hành lang",
+        "Đẩy rác dưới bàn",
+        "Gom rác đúng nơi, không làm bụi bay vào bạn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Gom rác đúng nơi, không làm bụi bay vào bạn."
+    },
+    {
+      "type": "mc",
+      "q": "Vật sắc nhọn trong rác cần xử lí thế nào?",
+      "opts": [
+        "Bỏ vào túi áo",
+        "Nắm chặt để nhặt nhanh",
+        "Báo người lớn, không nhặt tay không"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Báo người lớn, không nhặt tay không."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao cần giữ môi trường sạch?",
+      "opts": [
+        "Để rác tự biến mất",
+        "Để khỏi phải rửa tay",
+        "Giúp giảm nguy cơ bệnh và tạo nơi sống dễ chịu"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Giúp giảm nguy cơ bệnh và tạo nơi sống dễ chịu."
+    },
+    {
+      "type": "mc",
+      "q": "Chai còn dùng được, em nên?",
+      "opts": [
+        "Đốt ngay tại sân",
+        "Vứt xuống cống",
+        "Tận dụng phù hợp hoặc phân loại theo hướng dẫn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Tận dụng phù hợp hoặc phân loại theo hướng dẫn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi rác có mùi khó chịu, em nên?",
+      "opts": [
+        "Dùng tay bới rác",
+        "Báo người phụ trách và đổ đúng nơi",
+        "Giấu rác trong lớp"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Báo người phụ trách và đổ đúng nơi."
+    },
+    {
+      "type": "mc",
+      "q": "Việc nào duy trì vệ sinh tốt?",
+      "opts": [
+        "Bỏ rác đúng chỗ hằng ngày",
+        "Chỉ làm sạch trước ngày kiểm tra",
+        "Chỉ nhắc người khác mà mình không làm"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Bỏ rác đúng chỗ hằng ngày."
+    },
+    {
+      "type": "tl",
+      "q": "Sau khi dọn rác, cần rửa gì bằng xà phòng?",
+      "answer": "Tay",
+      "accepted": [
+        "Tay",
+        "bàn tay",
+        "hai tay",
+        "rửa tay"
+      ],
+      "explain": "Đáp án gợi ý: Tay."
+    },
+    {
+      "type": "tl",
+      "q": "Nơi chứa rác đúng quy định trong lớp gọi là gì?",
+      "answer": "Thùng rác",
+      "accepted": [
+        "Thùng rác",
+        "sọt rác"
+      ],
+      "explain": "Đáp án gợi ý: Thùng rác."
+    }
+  ]
+}

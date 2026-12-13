@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "bank": "T3",
+  "term": 2,
+  "title": "Ôn tập cuối học kỳ II",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Thư mục Học tập đang trống. Muốn lưu bài theo môn, em nên làm gì?",
+      "opts": [
+        "Để máy tự đoán môn",
+        "Chỉ đổi màu màn hình",
+        "Tạo các thư mục con theo môn"
+      ],
+      "correct": 2,
+      "explain": "Ghi nhớ: Tạo các thư mục con theo môn."
+    },
+    {
+      "type": "mc",
+      "q": "Người lạ hỏi số điện thoại của bố mẹ qua trò chơi. Em nên làm gì?",
+      "opts": [
+        "Không trả lời thông tin và báo người lớn",
+        "Hỏi thêm số của họ để trao đổi",
+        "Gửi số ngay"
+      ],
+      "correct": 0,
+      "explain": "Ghi nhớ: Không trả lời thông tin và báo người lớn."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi trang có quá nhiều chữ nhỏ. Em nên chỉnh thế nào?",
+      "opts": [
+        "Rút gọn ý và chia thành các trang phù hợp",
+        "Chèn hình che chữ",
+        "Thêm chữ nhỏ hơn"
+      ],
+      "correct": 0,
+      "explain": "Ghi nhớ: Rút gọn ý và chia thành các trang phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Mô hình trên máy tính khác thế giới thật ở điểm nào?",
+      "opts": [
+        "Có thể chạm vào vật thật qua màn hình",
+        "Là biểu diễn giúp học, không phải vật thật",
+        "Luôn đúng mọi chi tiết và tỉ lệ"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: Là biểu diễn giúp học, không phải vật thật."
+    },
+    {
+      "type": "mc",
+      "q": "Kéo thả đúng cách gồm thao tác nào?",
+      "opts": [
+        "Nhấn nút phải liên tục",
+        "Thả nút trước rồi mới kéo",
+        "Giữ nút trái, di chuyển, thả tại đích"
+      ],
+      "correct": 2,
+      "explain": "Ghi nhớ: Giữ nút trái, di chuyển, thả tại đích."
+    },
+    {
+      "type": "mc",
+      "q": "Một hướng dẫn thiếu bước dán hai mảnh đã cắt. Kết quả có thể ra sao?",
+      "opts": [
+        "Các mảnh tự đổi màu",
+        "Sản phẩm tự hoàn chỉnh",
+        "Sản phẩm chưa được ghép hoàn chỉnh"
+      ],
+      "correct": 2,
+      "explain": "Ghi nhớ: Sản phẩm chưa được ghép hoàn chỉnh."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu hôm nay là thứ Hai thì mặc đồng phục. Hôm nay thứ Ba, có thể kết luận gì từ riêng quy tắc đó?",
+      "opts": [
+        "Chắc chắn phải mặc đồng phục",
+        "Quy tắc thứ Hai không quyết định việc mặc hôm nay",
+        "Chắc chắn cấm mặc đồng phục"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: Quy tắc thứ Hai không quyết định việc mặc hôm nay."
+    },
+    {
+      "type": "mc",
+      "q": "Máy tính giúp nhóm làm bài nhanh nhưng điều gì vẫn do người quyết định?",
+      "opts": [
+        "Mọi phép tính đều phải làm tay",
+        "Không được lưu bài",
+        "Chọn nội dung đúng và phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Ghi nhớ: Chọn nội dung đúng và phù hợp."
+    },
+    {
+      "type": "tl",
+      "q": "Sau khi sử dụng tài khoản trên máy chung, em cần làm thao tác gì?",
+      "answer": "đăng xuất",
+      "accepted": [
+        "đăng xuất",
+        "thoát tài khoản",
+        "log out",
+        "logout",
+        "sign out"
+      ],
+      "explain": "Đáp án tham khảo: đăng xuất."
+    },
+    {
+      "type": "tl",
+      "q": "Trong câu 'Nếu trời nắng thì đội mũ', điều kiện là gì?",
+      "answer": "trời nắng",
+      "accepted": [
+        "trời nắng",
+        "nắng"
+      ],
+      "explain": "Đáp án tham khảo: trời nắng."
+    }
+  ]
+}

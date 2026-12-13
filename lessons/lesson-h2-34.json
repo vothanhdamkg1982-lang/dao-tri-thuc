@@ -1,0 +1,121 @@
+{
+  "v": 1,
+  "id": "lesson-h2-34",
+  "bank": "H2",
+  "term": 2,
+  "title": "Bài 34: Lao động an toàn – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Khi giúp người lớn quét sân, em cần?",
+      "opts": [
+        "Quét giữa đường xe chạy",
+        "Cầm dụng cụ sắc nhọn chạy chơi",
+        "Dùng dụng cụ vừa sức và tránh nơi nguy hiểm"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Dùng dụng cụ vừa sức và tránh nơi nguy hiểm."
+    },
+    {
+      "type": "mc",
+      "q": "Người làm việc ở nơi nhiều bụi cần gì?",
+      "opts": [
+        "Không cần bảo hộ nếu quen việc",
+        "Chỉ áo đẹp",
+        "Vật bảo hộ phù hợp theo quy định"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Vật bảo hộ phù hợp theo quy định."
+    },
+    {
+      "type": "mc",
+      "q": "Thấy người lớn dùng máy đang chạy, em nên?",
+      "opts": [
+        "Giữ khoảng cách an toàn và không chạm máy",
+        "Đưa vật vào máy",
+        "Đến gần sờ thử"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Giữ khoảng cách an toàn và không chạm máy."
+    },
+    {
+      "type": "mc",
+      "q": "Khi dụng cụ bị hỏng, em nên?",
+      "opts": [
+        "Cố làm đến khi xong",
+        "Dừng sử dụng và báo người lớn",
+        "Tự sửa thiết bị điện"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Dừng sử dụng và báo người lớn."
+    },
+    {
+      "type": "mc",
+      "q": "Em muốn giúp bê đồ rất nặng. Em nên?",
+      "opts": [
+        "Chọn việc vừa sức hoặc nhờ người lớn",
+        "Cố bê một mình",
+        "Rủ bạn nhỏ cùng bê dù quá sức"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Chọn việc vừa sức hoặc nhờ người lớn."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao cần nghe hướng dẫn trước khi lao động?",
+      "opts": [
+        "Để không cần dùng bảo hộ",
+        "Biết cách làm và phòng tránh tai nạn",
+        "Để làm nhanh bất kể an toàn"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Biết cách làm và phòng tránh tai nạn."
+    },
+    {
+      "type": "mc",
+      "q": "Sau khi dùng dụng cụ, em cần?",
+      "opts": [
+        "Ném vào góc sân",
+        "Để ngay lối đi",
+        "Cất đúng nơi và kiểm tra nếu có hỏng"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Cất đúng nơi và kiểm tra nếu có hỏng."
+    },
+    {
+      "type": "mc",
+      "q": "Khi cảm thấy mệt trong lúc làm việc, em nên?",
+      "opts": [
+        "Cố làm dù chóng mặt",
+        "Giấu để được khen",
+        "Dừng nghỉ và báo người lớn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Dừng nghỉ và báo người lớn."
+    },
+    {
+      "type": "tl",
+      "q": "Vật bảo hộ dùng để che và bảo vệ bàn tay gọi là gì?",
+      "answer": "Găng tay",
+      "accepted": [
+        "Găng tay",
+        "bao tay",
+        "găng tay bảo hộ"
+      ],
+      "explain": "Đáp án gợi ý: Găng tay."
+    },
+    {
+      "type": "tl",
+      "q": "Nếu dụng cụ điện bị hỏng, em cần báo ai?",
+      "answer": "Người lớn",
+      "accepted": [
+        "Người lớn",
+        "thầy cô",
+        "bố mẹ",
+        "cha mẹ",
+        "giáo viên"
+      ],
+      "explain": "Đáp án gợi ý: Người lớn."
+    }
+  ]
+}

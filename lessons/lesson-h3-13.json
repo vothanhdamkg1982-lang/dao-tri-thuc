@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "id": "lesson-h3-13",
+  "bank": "H3",
+  "term": 1,
+  "title": "Tuần 13: Tự sắp xếp đồ dùng ngăn nắp – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Sách vở và bút đang để lẫn. Em nên làm gì?",
+      "opts": [
+        "Nhét tất cả vào một túi",
+        "Để nguyên cho dễ nhìn",
+        "Phân loại theo công dụng rồi cất"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Phân loại theo công dụng rồi cất."
+    },
+    {
+      "type": "mc",
+      "q": "Đồ dùng thường xuyên nên đặt ở đâu?",
+      "opts": [
+        "Dưới các đồ nặng",
+        "Nơi dễ lấy và dễ cất lại",
+        "Trên nóc tủ cao"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Nơi dễ lấy và dễ cất lại."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn tìm nhanh vở từng môn, cách nào hiệu quả?",
+      "opts": [
+        "Xếp theo môn và ghi nhãn",
+        "Mỗi ngày đổi chỗ không nhớ",
+        "Xếp theo số trang ngẫu nhiên"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Xếp theo môn và ghi nhãn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi dùng kéo xong, em nên làm gì?",
+      "opts": [
+        "Bỏ chung với đồ ăn",
+        "Cất ở vị trí an toàn",
+        "Để cạnh mép bàn"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Cất ở vị trí an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn mượn đồ dùng rồi trả, em nên làm gì?",
+      "opts": [
+        "Để trên lối đi",
+        "Đặt ở bất kỳ chỗ nào",
+        "Kiểm tra và cất đúng nơi"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Kiểm tra và cất đúng nơi."
+    },
+    {
+      "type": "mc",
+      "q": "Đồ vật không còn sử dụng nên xử lý thế nào?",
+      "opts": [
+        "Vứt tất cả ra sân",
+        "Phân loại và nhờ người lớn quyết định",
+        "Giấu dưới giường"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Phân loại và nhờ người lớn quyết định."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao nên sắp xếp đồ dùng theo nhóm?",
+      "opts": [
+        "Để tủ trông đầy hơn",
+        "Để không cần dọn lại",
+        "Dễ tìm và giữ gìn đồ tốt hơn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Dễ tìm và giữ gìn đồ tốt hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn duy trì sự ngăn nắp, em nên làm gì?",
+      "opts": [
+        "Cất lại ngay sau khi dùng",
+        "Chỉ dọn mỗi học kỳ",
+        "Chờ người thân làm"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Cất lại ngay sau khi dùng."
+    },
+    {
+      "type": "tl",
+      "q": "Việc chia đồ vật thành các nhóm gọi là gì?",
+      "answer": "Phân loại",
+      "accepted": [
+        "Phân loại",
+        "chia nhóm",
+        "sắp xếp theo nhóm"
+      ],
+      "explain": "Đáp án gợi ý: Phân loại."
+    },
+    {
+      "type": "tl",
+      "q": "Điền từ: Dùng xong, em cất đồ vào đúng ...",
+      "answer": "Vị trí",
+      "accepted": [
+        "Vị trí",
+        "chỗ",
+        "chỗ quy định",
+        "vị trí quy định"
+      ],
+      "explain": "Đáp án gợi ý: Vị trí."
+    }
+  ]
+}

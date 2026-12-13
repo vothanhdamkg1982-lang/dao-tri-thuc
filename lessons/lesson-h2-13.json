@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-h2-13",
+  "bank": "H2",
+  "term": 1,
+  "title": "Bài 13: Em tự làm lấy việc của mình – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Việc nào em có thể tự làm trước khi đến lớp?",
+      "opts": [
+        "Tự sửa dây điện",
+        "Chuẩn bị sách vở theo thời khóa biểu",
+        "Tự lái xe máy"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Chuẩn bị sách vở theo thời khóa biểu."
+    },
+    {
+      "type": "mc",
+      "q": "Khi tự mặc áo mà cài lệch cúc, em nên?",
+      "opts": [
+        "Tháo và cài lại từ từ",
+        "Bỏ luôn áo",
+        "Chờ người lớn làm mọi lần"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Tháo và cài lại từ từ."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao cần tự phục vụ bản thân?",
+      "opts": [
+        "Để không phải nghe hướng dẫn",
+        "Để chủ động và rèn kĩ năng",
+        "Để không bao giờ cần giúp đỡ"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Để chủ động và rèn kĩ năng."
+    },
+    {
+      "type": "mc",
+      "q": "Em chưa biết thắt dây giày. Em nên?",
+      "opts": [
+        "Bỏ dây giày đi",
+        "Bắt bạn thắt hộ mỗi ngày",
+        "Nhờ hướng dẫn rồi tự luyện"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Nhờ hướng dẫn rồi tự luyện."
+    },
+    {
+      "type": "mc",
+      "q": "Sau khi ngủ dậy, em có thể tự làm gì?",
+      "opts": [
+        "Gấp chăn phù hợp sức mình",
+        "Đợi người lớn dọn hết",
+        "Để chăn dưới sàn"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Gấp chăn phù hợp sức mình."
+    },
+    {
+      "type": "mc",
+      "q": "Khi công việc nguy hiểm hoặc quá sức, em cần?",
+      "opts": [
+        "Cố làm một mình",
+        "Nhờ người lớn giúp",
+        "Giấu để khỏi bị nhắc"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Nhờ người lớn giúp."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tự chuẩn bị cặp nhưng quên vở. Bạn nên?",
+      "opts": [
+        "Kiểm tra danh sách lần sau",
+        "Đổ lỗi cho người khác",
+        "Không tự chuẩn bị nữa"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Kiểm tra danh sách lần sau."
+    },
+    {
+      "type": "mc",
+      "q": "Thói quen tự làm việc nên rèn thế nào?",
+      "opts": [
+        "Làm việc vượt khả năng",
+        "Thực hành đều đặn từng việc vừa sức",
+        "Chỉ làm khi có thưởng"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Thực hành đều đặn từng việc vừa sức."
+    },
+    {
+      "type": "tl",
+      "q": "Việc tự chăm lo những nhu cầu hằng ngày của mình gọi là gì?",
+      "answer": "Tự phục vụ bản thân",
+      "accepted": [
+        "Tự phục vụ bản thân",
+        "tự phục vụ"
+      ],
+      "explain": "Đáp án gợi ý: Tự phục vụ bản thân."
+    },
+    {
+      "type": "tl",
+      "q": "Trước khi xếp sách vở, em xem bảng nào để biết môn học?",
+      "answer": "Thời khóa biểu",
+      "accepted": [
+        "Thời khóa biểu",
+        "thời khoá biểu",
+        "tkb"
+      ],
+      "explain": "Đáp án gợi ý: Thời khóa biểu."
+    }
+  ]
+}

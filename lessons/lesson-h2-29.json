@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "id": "lesson-h2-29",
+  "bank": "H2",
+  "term": 2,
+  "title": "Bài 29: Bảo vệ cảnh quan quê em – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Thấy rác trên bãi cát, em nên?",
+      "opts": [
+        "Nhặt rác an toàn đúng nơi hoặc báo người lớn",
+        "Để gió thổi đi",
+        "Đẩy rác xuống biển"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Nhặt rác an toàn đúng nơi hoặc báo người lớn."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn muốn bẻ cành hoa ở nơi công cộng. Em nên?",
+      "opts": [
+        "Bẻ cùng bạn",
+        "Nhắc bạn chỉ ngắm và giữ nguyên cây",
+        "Giấu cành đã bẻ"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Nhắc bạn chỉ ngắm và giữ nguyên cây."
+    },
+    {
+      "type": "mc",
+      "q": "Khi tham quan di tích, hành vi nào đúng?",
+      "opts": [
+        "Tuân thủ hướng dẫn và không làm hỏng hiện vật",
+        "Khắc tên lên tường",
+        "Tự lấy đồ trưng bày"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Tuân thủ hướng dẫn và không làm hỏng hiện vật."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm dọn cảnh quan thấy mảnh kính vỡ, em nên?",
+      "opts": [
+        "Không chạm tay, báo người lớn xử lí",
+        "Nhặt tay không",
+        "Đá kính ra xa"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Không chạm tay, báo người lớn xử lí."
+    },
+    {
+      "type": "mc",
+      "q": "Một nơi đẹp nhưng có nhiều rác, em có thể?",
+      "opts": [
+        "Tham gia hoạt động dọn vệ sinh vừa sức",
+        "Bỏ thêm rác vì đã bẩn",
+        "Chỉ chụp ảnh chê bai"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Tham gia hoạt động dọn vệ sinh vừa sức."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao không nên đổ rác xuống biển?",
+      "opts": [
+        "Vì rác sẽ biến mất ngay",
+        "Vì chỉ làm nước đổi màu chút ít",
+        "Làm hại sinh vật và cảnh quan"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Làm hại sinh vật và cảnh quan."
+    },
+    {
+      "type": "mc",
+      "q": "Khi làm biển nhắc bảo vệ cảnh quan, nội dung nào phù hợp?",
+      "opts": [
+        "Hãy bẻ cây làm kỉ niệm",
+        "Hãy bỏ rác đúng nơi quy định",
+        "Hãy vứt rác nơi vắng"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Hãy bỏ rác đúng nơi quy định."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn cảnh quan luôn đẹp, việc nào tốt nhất?",
+      "opts": [
+        "Giữ gìn mỗi ngày và cùng nhắc nhau",
+        "Chỉ dọn khi có khách",
+        "Chờ người khác dọn"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Giữ gìn mỗi ngày và cùng nhắc nhau."
+    },
+    {
+      "type": "tl",
+      "q": "Đồ bỏ đi cần cho vào vật chứa nào ở nơi công cộng?",
+      "answer": "Thùng rác",
+      "accepted": [
+        "Thùng rác",
+        "sọt rác",
+        "thùng đựng rác"
+      ],
+      "explain": "Đáp án gợi ý: Thùng rác."
+    },
+    {
+      "type": "tl",
+      "q": "Khi thấy mảnh kính vỡ, em nên báo ai?",
+      "answer": "Người lớn",
+      "accepted": [
+        "Người lớn",
+        "thầy cô",
+        "bảo vệ",
+        "giáo viên"
+      ],
+      "explain": "Đáp án gợi ý: Người lớn."
+    }
+  ]
+}

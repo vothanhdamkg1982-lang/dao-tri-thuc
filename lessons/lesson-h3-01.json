@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-h3-01",
+  "bank": "H3",
+  "term": 1,
+  "title": "Tuần 1: Chân dung em – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Khi vẽ chân dung tự họa, em nên quan sát điều gì?",
+      "opts": [
+        "Mẫu tranh của bạn rồi chép y nguyên",
+        "Chỉ màu áo của bạn",
+        "Nét riêng của khuôn mặt mình"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Nét riêng của khuôn mặt mình."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn có mái tóc khác em, điều đó cho thấy gì?",
+      "opts": [
+        "Chỉ một kiểu tóc là đẹp",
+        "Mỗi người có nét riêng đáng tôn trọng",
+        "Bạn cần đổi kiểu tóc giống em"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Mỗi người có nét riêng đáng tôn trọng."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn nhận ra hình dáng của mình, vật nào hữu ích nhất?",
+      "opts": [
+        "Hộp bút",
+        "Thước kẻ",
+        "Gương"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Gương."
+    },
+    {
+      "type": "mc",
+      "q": "Khi giới thiệu chân dung, em nói thế nào?",
+      "opts": [
+        "Chê chân dung của bạn",
+        "Giấu tranh vì không giống mẫu",
+        "Nêu đặc điểm của mình một cách tự tin"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Nêu đặc điểm của mình một cách tự tin."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn chưa hài lòng với bức tự họa, em nên làm gì?",
+      "opts": [
+        "So sánh bạn với người nổi tiếng",
+        "Động viên bạn quan sát và vẽ thêm",
+        "Xé tranh của bạn"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Động viên bạn quan sát và vẽ thêm."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm, hai bạn có nét giống nhau thì sao?",
+      "opts": [
+        "Hai bạn chắc chắn giống nhau mọi mặt",
+        "Vẫn có thể có những đặc điểm riêng khác nhau",
+        "Một bạn phải đổi tên"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Vẫn có thể có những đặc điểm riêng khác nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu được góp ý về tranh, em nên phản hồi ra sao?",
+      "opts": [
+        "Giận người góp ý",
+        "Bắt mọi người khen",
+        "Lắng nghe và chọn điều phù hợp để sửa"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Lắng nghe và chọn điều phù hợp để sửa."
+    },
+    {
+      "type": "mc",
+      "q": "Điều quan trọng nhất của tranh chân dung trong hoạt động này là gì?",
+      "opts": [
+        "Thi xem ai đẹp nhất",
+        "Nhận ra và trân trọng nét riêng",
+        "Vẽ đúng một kiểu cho cả lớp"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Nhận ra và trân trọng nét riêng."
+    },
+    {
+      "type": "tl",
+      "q": "Tên loại tranh vẽ khuôn mặt chính mình là gì?",
+      "answer": "Tự họa",
+      "accepted": [
+        "Tự họa",
+        "chân dung tự họa",
+        "tranh tự họa"
+      ],
+      "explain": "Đáp án gợi ý: Tự họa."
+    },
+    {
+      "type": "tl",
+      "q": "Vật phản chiếu giúp em quan sát khuôn mặt là gì?",
+      "answer": "Gương",
+      "accepted": [
+        "Gương",
+        "cái gương"
+      ],
+      "explain": "Đáp án gợi ý: Gương."
+    }
+  ]
+}

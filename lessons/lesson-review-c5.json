@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "bank": "C5",
+  "term": 2,
+  "title": "Ôn tập cuối học kỳ II",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Xe không chạy dù đã bật công tắc, bước kiểm tra an toàn đầu tiên?",
+      "opts": [
+        "Nối trực tiếp vào điện lưới",
+        "Tháo động cơ đang chạy",
+        "Tắt công tắc, kiểm tra pin và các mối nối theo hướng dẫn"
+      ],
+      "correct": 2,
+      "explain": "Ghi nhớ: Tắt công tắc, kiểm tra pin và các mối nối theo hướng dẫn."
+    },
+    {
+      "type": "mc",
+      "q": "Xe bị lệch hướng khi chạy. Nên kiểm tra gì?",
+      "opts": [
+        "Trục, bánh xe và sự cân đối của mô hình",
+        "Chỉ màu thân xe",
+        "Tên pin"
+      ],
+      "correct": 0,
+      "explain": "Ghi nhớ: Trục, bánh xe và sự cân đối của mô hình."
+    },
+    {
+      "type": "mc",
+      "q": "Khi lắp pin, cần chú ý gì?",
+      "opts": [
+        "Dùng pin rò rỉ",
+        "Đúng cực và loại pin theo hướng dẫn",
+        "Lắp tùy cực"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: Đúng cực và loại pin theo hướng dẫn."
+    },
+    {
+      "type": "mc",
+      "q": "Cánh quạt bị vướng vào giá đỡ, cách xử lí?",
+      "opts": [
+        "Tăng gió mạnh bất chấp vướng",
+        "Ngừng thử và điều chỉnh để cánh quay tự do",
+        "Đưa tay vào cánh đang quay"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: Ngừng thử và điều chỉnh để cánh quay tự do."
+    },
+    {
+      "type": "mc",
+      "q": "Mô hình cánh quay nhưng đèn không sáng. Nên kiểm tra gì sau khi ngừng thử?",
+      "opts": [
+        "Mối nối, chiều hoặc điều kiện hoạt động của bộ phát và đèn",
+        "Chỉ màu cánh",
+        "Đổi sang điện lưới"
+      ],
+      "correct": 0,
+      "explain": "Ghi nhớ: Mối nối, chiều hoặc điều kiện hoạt động của bộ phát và đèn."
+    },
+    {
+      "type": "mc",
+      "q": "Để so sánh mô hình ở hai mức gió, cách thử hợp lí?",
+      "opts": [
+        "Giữ cấu hình mô hình, thay mức gió và quan sát",
+        "Đổi cả dây, đèn và cánh cùng lúc",
+        "Đoán kết quả không thử"
+      ],
+      "correct": 0,
+      "explain": "Ghi nhớ: Giữ cấu hình mô hình, thay mức gió và quan sát."
+    },
+    {
+      "type": "mc",
+      "q": "Khi che kín tấm pin, đèn của mô hình có thể thế nào?",
+      "opts": [
+        "Tự tạo nhiều điện hơn",
+        "Mờ hoặc tắt nếu không có nguồn điện khác",
+        "Luôn sáng hơn"
+      ],
+      "correct": 1,
+      "explain": "Ghi nhớ: Mờ hoặc tắt nếu không có nguồn điện khác."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn thử ảnh hưởng của ánh sáng, nên làm thế nào?",
+      "opts": [
+        "Giữ mạch giống nhau và thay đổi mức chiếu sáng",
+        "Đổi đồng thời mọi chi tiết",
+        "Không quan sát kết quả"
+      ],
+      "correct": 0,
+      "explain": "Ghi nhớ: Giữ mạch giống nhau và thay đổi mức chiếu sáng."
+    },
+    {
+      "type": "tl",
+      "q": "Bộ phận đóng hoặc ngắt mạch để điều khiển xe gọi là gì?",
+      "answer": "công tắc",
+      "accepted": [
+        "công tắc",
+        "nút công tắc"
+      ],
+      "explain": "Đáp án tham khảo: công tắc."
+    },
+    {
+      "type": "tl",
+      "q": "Tấm pin mặt trời biến năng lượng ánh sáng thành dạng năng lượng gì?",
+      "answer": "điện năng",
+      "accepted": [
+        "điện năng",
+        "điện",
+        "năng lượng điện"
+      ],
+      "explain": "Đáp án tham khảo: điện năng."
+    }
+  ]
+}

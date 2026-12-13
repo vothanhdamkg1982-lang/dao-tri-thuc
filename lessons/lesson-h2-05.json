@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-h2-05",
+  "bank": "H2",
+  "term": 1,
+  "title": "Bài 5: Vui Trung thu – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Khi làm đèn lồng giấy Trung thu, em nên chọn vật liệu nào?",
+      "opts": [
+        "Giấy màu sạch, phù hợp",
+        "Dây thép nhọn",
+        "Mảnh kính vỡ"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Giấy màu sạch, phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn thiếu giấy màu làm đèn lồng. Em nên?",
+      "opts": [
+        "Bắt bạn bỏ chơi",
+        "Giấu giấy của mình",
+        "Chia sẻ nếu có thể"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Chia sẻ nếu có thể."
+    },
+    {
+      "type": "mc",
+      "q": "Khi cắt các đường song song trên giấy gấp để làm đèn lồng, em cần?",
+      "opts": [
+        "Chừa phần mép để giấy không rời nhau",
+        "Xé giấy thành vụn",
+        "Cắt rời toàn bộ tờ giấy"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Chừa phần mép để giấy không rời nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Khi cùng làm đồ Trung thu, em nên?",
+      "opts": [
+        "Giành hết dụng cụ",
+        "Phân công việc và hỗ trợ nhau",
+        "Chỉ nhìn bạn làm"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Phân công việc và hỗ trợ nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Sau khi mở tờ giấy đã cắt các đường song song, em cần làm gì để tạo thân đèn?",
+      "opts": [
+        "Vò giấy thành viên tròn",
+        "Uốn và dán hai mép phù hợp",
+        "Xé các dải giấy rời nhau"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Uốn và dán hai mép phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Khi tham gia rước đèn, hành động nào an toàn?",
+      "opts": [
+        "Dùng lửa gần giấy",
+        "Chạy tách khỏi nhóm",
+        "Đi cùng nhóm, theo hướng dẫn người lớn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Đi cùng nhóm, theo hướng dẫn người lớn."
+    },
+    {
+      "type": "mc",
+      "q": "Sau khi làm đồ chơi Trung thu, em làm gì?",
+      "opts": [
+        "Đẩy rác sang bàn bạn",
+        "Thu dọn giấy vụn đúng nơi",
+        "Bỏ dụng cụ xuống sàn"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Thu dọn giấy vụn đúng nơi."
+    },
+    {
+      "type": "mc",
+      "q": "Điều làm ngày hội vui hơn là gì?",
+      "opts": [
+        "Thi xem ai phá được nhiều đồ",
+        "Chỉ người có đồ đẹp được chơi",
+        "Cùng chia sẻ và tham gia an toàn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Cùng chia sẻ và tham gia an toàn."
+    },
+    {
+      "type": "tl",
+      "q": "Lễ hội vào rằm tháng Tám gọi là gì?",
+      "answer": "Trung thu",
+      "accepted": [
+        "Trung thu",
+        "tết Trung thu"
+      ],
+      "explain": "Đáp án gợi ý: Trung thu."
+    },
+    {
+      "type": "tl",
+      "q": "Sản phẩm làm bằng giấy để rước đèn Trung thu gọi là gì?",
+      "answer": "Đèn lồng",
+      "accepted": [
+        "Đèn lồng",
+        "lồng đèn",
+        "đèn Trung thu",
+        "đèn giấy"
+      ],
+      "explain": "Đáp án gợi ý: Đèn lồng."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-h3-21",
+  "bank": "H3",
+  "term": 2,
+  "title": "Tuần 21: Bếp nhà em – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Nhìn thấy dao sắc để gần mép bàn, em nên làm gì?",
+      "opts": [
+        "Đẩy dao xuống sàn",
+        "Cầm chạy quanh bếp",
+        "Báo người lớn cất an toàn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Báo người lớn cất an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi bếp đang nấu, em nên đứng ở đâu?",
+      "opts": [
+        "Trên ghế cạnh bếp",
+        "Cách xa vùng nóng và lối đi nấu nướng",
+        "Sát nồi nước sôi"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Cách xa vùng nóng và lối đi nấu nướng."
+    },
+    {
+      "type": "mc",
+      "q": "Thớt dùng cho thịt sống và thức ăn chín nên dùng thế nào?",
+      "opts": [
+        "Tách riêng hoặc làm sạch kỹ trước khi đổi mục đích",
+        "Chỉ lau bằng tay",
+        "Dùng ngay không rửa"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Tách riêng hoặc làm sạch kỹ trước khi đổi mục đích."
+    },
+    {
+      "type": "mc",
+      "q": "Việc nào phù hợp với học sinh khi giúp bếp?",
+      "opts": [
+        "Tự sửa bếp gas",
+        "Tự chiên dầu nóng",
+        "Nhặt rau theo hướng dẫn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Nhặt rau theo hướng dẫn."
+    },
+    {
+      "type": "mc",
+      "q": "Thấy nước đổ trên sàn bếp, em nên làm gì?",
+      "opts": [
+        "Báo và lau sạch nếu an toàn",
+        "Che bằng giấy rồi bỏ đi",
+        "Chạy qua chỗ ướt"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Báo và lau sạch nếu an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Dụng cụ sạch sau khi dùng nên làm gì?",
+      "opts": [
+        "Cất đúng vị trí khô ráo",
+        "Để lẫn với rác",
+        "Đặt cạnh đồ sống bẩn"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Cất đúng vị trí khô ráo."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu ngửi thấy mùi gas bất thường, em nên làm gì?",
+      "opts": [
+        "Bật đèn để tìm chỗ rò",
+        "Châm lửa để kiểm tra",
+        "Rời khu vực, báo ngay người lớn, không bật tắt điện"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Rời khu vực, báo ngay người lớn, không bật tắt điện."
+    },
+    {
+      "type": "mc",
+      "q": "Một gian bếp gọn gàng cần có đặc điểm nào?",
+      "opts": [
+        "Đồ vật phủ kín sàn",
+        "Thức ăn sống để cạnh đồ chín",
+        "Đồ dùng sắp xếp hợp lý, lối đi thông thoáng"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Đồ dùng sắp xếp hợp lý, lối đi thông thoáng."
+    },
+    {
+      "type": "tl",
+      "q": "Dụng cụ thường dùng làm mặt phẳng để cắt thực phẩm gọi là gì?",
+      "answer": "Thớt",
+      "accepted": [
+        "Thớt",
+        "cái thớt",
+        "tấm thớt"
+      ],
+      "explain": "Đáp án gợi ý: Thớt."
+    },
+    {
+      "type": "tl",
+      "q": "Trước khi giúp chế biến thức ăn, cần làm gì với đôi tay?",
+      "answer": "Rửa tay",
+      "accepted": [
+        "Rửa tay",
+        "rửa tay sạch",
+        "rửa tay bằng xà phòng"
+      ],
+      "explain": "Đáp án gợi ý: Rửa tay."
+    }
+  ]
+}

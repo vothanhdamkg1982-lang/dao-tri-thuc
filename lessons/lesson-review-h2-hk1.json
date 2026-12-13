@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "id": "lesson-review-h2-hk1",
+  "bank": "H2",
+  "term": 1,
+  "title": "Ôn tập cuối học kỳ I – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Khi chơi làm máy ảnh, bạn đang tạo dáng, em nên?",
+      "opts": [
+        "Mỉm cười và động viên bạn",
+        "Chê dáng của bạn",
+        "Ép bạn tạo dáng giống mình"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Mỉm cười và động viên bạn."
+    },
+    {
+      "type": "mc",
+      "q": "Trong trò Bàn tay biết nói, em muốn diễn tả một con vật. Em nên?",
+      "opts": [
+        "Nói ngay tên con vật",
+        "Viết tên con vật lên bảng",
+        "Dùng động tác bàn tay để bạn đoán"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Dùng động tác bàn tay để bạn đoán."
+    },
+    {
+      "type": "mc",
+      "q": "Sách và bút để lẫn lộn, em nên?",
+      "opts": [
+        "Dồn tất cả xuống sàn",
+        "Cất hết vào một túi khó tìm",
+        "Xếp sách riêng và bút vào hộp"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Xếp sách riêng và bút vào hộp."
+    },
+    {
+      "type": "mc",
+      "q": "Em có 10 nghìn đồng và cần mua bút 7 nghìn. Em nên?",
+      "opts": [
+        "Vứt phần tiền thừa",
+        "Mua bút cần thiết, giữ phần còn lại",
+        "Mua đồ chơi hết tiền"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Mua bút cần thiết, giữ phần còn lại."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn bị ngã ở sân trường, em nên?",
+      "opts": [
+        "Kéo bạn dậy thật mạnh",
+        "Cười rồi chạy đi",
+        "Hỏi thăm và báo thầy cô nếu cần"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Hỏi thăm và báo thầy cô nếu cần."
+    },
+    {
+      "type": "mc",
+      "q": "Việc nào em có thể tự làm trước khi đến lớp?",
+      "opts": [
+        "Tự sửa dây điện",
+        "Chuẩn bị sách vở theo thời khóa biểu",
+        "Tự lái xe máy"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Chuẩn bị sách vở theo thời khóa biểu."
+    },
+    {
+      "type": "mc",
+      "q": "Trời nóng, em nên chọn áo nào?",
+      "opts": [
+        "Áo mưa kín cả ngày",
+        "Áo khoác dày",
+        "Áo thoáng, thấm mồ hôi"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Áo thoáng, thấm mồ hôi."
+    },
+    {
+      "type": "mc",
+      "q": "Mẹ đi làm về mệt, em có thể?",
+      "opts": [
+        "Đòi mẹ chơi ngay",
+        "Hỏi thăm và giúp việc vừa sức",
+        "Bật nhạc thật lớn"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Hỏi thăm và giúp việc vừa sức."
+    },
+    {
+      "type": "tl",
+      "q": "Đồ bẩn cần giặt nên để vào đâu?",
+      "answer": "Giỏ đồ bẩn",
+      "accepted": [
+        "Giỏ đồ bẩn",
+        "giỏ quần áo bẩn",
+        "sọt đồ bẩn",
+        "chậu đồ bẩn"
+      ],
+      "explain": "Đáp án gợi ý: Giỏ đồ bẩn."
+    },
+    {
+      "type": "tl",
+      "q": "Trước khi xếp sách vở, em xem bảng nào để biết môn học?",
+      "answer": "Thời khóa biểu",
+      "accepted": [
+        "Thời khóa biểu",
+        "thời khoá biểu",
+        "tkb"
+      ],
+      "explain": "Đáp án gợi ý: Thời khóa biểu."
+    }
+  ]
+}

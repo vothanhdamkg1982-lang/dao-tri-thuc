@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-h3-07",
+  "bank": "H3",
+  "term": 1,
+  "title": "Tuần 7: Ứng xử với đồ cũ – Tiết 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Chiếc áo còn tốt nhưng em mặc chật. Nên làm gì?",
+      "opts": [
+        "Giặt sạch rồi tặng hoặc chuyển cho người cần",
+        "Vứt ngay vào biển",
+        "Cắt bỏ dù còn dùng tốt"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Giặt sạch rồi tặng hoặc chuyển cho người cần."
+    },
+    {
+      "type": "mc",
+      "q": "Đồ chơi gãy có cạnh sắc cần xử lý ra sao?",
+      "opts": [
+        "Đưa cho em bé chơi",
+        "Cất chung với đồ dùng tốt",
+        "Nhờ người lớn xử lý an toàn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Nhờ người lớn xử lý an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Sách cũ còn đọc được nên được phân loại vào đâu?",
+      "opts": [
+        "Nhóm có thể tiếp tục sử dụng",
+        "Nhóm phải đốt ngay",
+        "Nhóm rác nguy hiểm"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Nhóm có thể tiếp tục sử dụng."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao nên sửa đồ còn dùng được?",
+      "opts": [
+        "Tiết kiệm và giảm lượng rác",
+        "Để đồ hỏng nhanh hơn",
+        "Để mua thêm nhiều đồ"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Tiết kiệm và giảm lượng rác."
+    },
+    {
+      "type": "mc",
+      "q": "Khi tặng đồ cũ, điều nào quan trọng?",
+      "opts": [
+        "Đồ sạch, an toàn và còn hữu ích",
+        "Đóng gói mọi thứ hỏng",
+        "Tặng để khoe giá tiền"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Đồ sạch, an toàn và còn hữu ích."
+    },
+    {
+      "type": "mc",
+      "q": "Pin đã qua sử dụng nên xử lý thế nào?",
+      "opts": [
+        "Nhờ người lớn đưa đến nơi thu gom phù hợp",
+        "Vứt xuống nước",
+        "Bóc pin ra chơi"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Nhờ người lớn đưa đến nơi thu gom phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Em muốn biến hộp giấy thành hộp bút. Đây là việc gì?",
+      "opts": [
+        "Tận dụng lại đồ cũ",
+        "Tạo rác nguy hiểm",
+        "Lãng phí đồ mới"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Tận dụng lại đồ cũ."
+    },
+    {
+      "type": "mc",
+      "q": "Khi phân loại đồ cũ, tiêu chí nào hữu ích?",
+      "opts": [
+        "Tình trạng và khả năng sử dụng lại",
+        "Chỉ màu sắc",
+        "Chỉ kích thước"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Tình trạng và khả năng sử dụng lại."
+    },
+    {
+      "type": "tl",
+      "q": "Dùng lại đồ còn tốt thay vì vứt bỏ gọi là gì?",
+      "answer": "Tái sử dụng",
+      "accepted": [
+        "Tái sử dụng",
+        "sử dụng lại",
+        "dùng lại"
+      ],
+      "explain": "Đáp án gợi ý: Tái sử dụng."
+    },
+    {
+      "type": "tl",
+      "q": "Trước khi tặng áo cũ còn tốt, cần làm gì để bảo đảm vệ sinh?",
+      "answer": "Giặt sạch",
+      "accepted": [
+        "Giặt sạch",
+        "giặt",
+        "giặt áo"
+      ],
+      "explain": "Đáp án gợi ý: Giặt sạch."
+    }
+  ]
+}

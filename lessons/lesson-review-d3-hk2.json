@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-review-d3-hk2",
+  "bank": "D3",
+  "term": 2,
+  "title": "Ôn tập cuối học kỳ II",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Nhóm giao em chuẩn bị tranh cho ngày mai. Em nên?",
+      "opts": [
+        "Lập kế hoạch và chuẩn bị đúng hạn",
+        "Để bạn tự chuẩn bị thay",
+        "Chờ bạn hỏi mới bắt đầu"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Lập kế hoạch và chuẩn bị đúng hạn."
+    },
+    {
+      "type": "mc",
+      "q": "Em vẽ tốt nhưng đọc còn chậm. Nhận xét nào phù hợp?",
+      "opts": [
+        "Em có điểm mạnh và điểm cần rèn luyện",
+        "Em chỉ nên vẽ, không cần đọc",
+        "Em không có điểm mạnh vì đọc chậm"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Em có điểm mạnh và điểm cần rèn luyện."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn góp ý em nói hơi nhỏ khi thuyết trình. Em nên?",
+      "opts": [
+        "Giận bạn vì góp ý",
+        "Không bao giờ thuyết trình nữa",
+        "Lắng nghe và luyện nói rõ hơn"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Lắng nghe và luyện nói rõ hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Hai bạn cùng muốn một quyển truyện. Cách nào công bằng?",
+      "opts": [
+        "Cất sách để không ai đọc",
+        "Thỏa thuận đọc luân phiên",
+        "Ai giật được trước thì đọc"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Thỏa thuận đọc luân phiên."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn vô tình làm rơi bút của em. Em nên?",
+      "opts": [
+        "Bình tĩnh hỏi bạn và cùng nhặt bút",
+        "Ném bút của bạn xuống",
+        "Kết luận bạn cố tình"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Bình tĩnh hỏi bạn và cùng nhặt bút."
+    },
+    {
+      "type": "mc",
+      "q": "Đường có vỉa hè rộng, em nên đi ở đâu?",
+      "opts": [
+        "Giữa lòng đường",
+        "Sát xe đang chạy",
+        "Trên vỉa hè"
+      ],
+      "correct": 2,
+      "explain": "Cách phù hợp: Trên vỉa hè."
+    },
+    {
+      "type": "mc",
+      "q": "Đèn dành cho người đi bộ đang đỏ, đường vắng. Em nên?",
+      "opts": [
+        "Đi theo người đang vượt đèn",
+        "Dừng chờ tín hiệu cho phép",
+        "Chạy qua vì không có xe gần"
+      ],
+      "correct": 1,
+      "explain": "Cách phù hợp: Dừng chờ tín hiệu cho phép."
+    },
+    {
+      "type": "mc",
+      "q": "Khi ngồi sau xe máy, mũ bảo hiểm cần thế nào?",
+      "opts": [
+        "Đội đúng cách và cài quai vừa khít",
+        "Đội nhưng không cài quai",
+        "Chỉ cầm mũ trên tay"
+      ],
+      "correct": 0,
+      "explain": "Cách phù hợp: Đội đúng cách và cài quai vừa khít."
+    },
+    {
+      "type": "tl",
+      "q": "Điều em làm tốt được gọi là điểm gì?",
+      "answer": "Điểm mạnh",
+      "accepted": [
+        "Điểm mạnh",
+        "mạnh"
+      ],
+      "explain": "Đáp án gợi ý: Điểm mạnh."
+    },
+    {
+      "type": "tl",
+      "q": "Tín hiệu đèn đỏ dành cho người đi bộ yêu cầu làm gì?",
+      "answer": "Dừng lại",
+      "accepted": [
+        "Dừng lại",
+        "dừng",
+        "chờ",
+        "đứng chờ"
+      ],
+      "explain": "Đáp án gợi ý: Dừng lại."
+    }
+  ]
+}
