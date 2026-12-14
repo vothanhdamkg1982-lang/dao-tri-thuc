@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m2-52",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 52: Viết số thành tổng các trăm, chục, đơn vị",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "2 trăm, 7 chục và 3 đơn vị viết thành số nào?",
+      "opts": [
+        "272",
+        "274",
+        "273"
+      ],
+      "correct": 2,
+      "explain": "200+70+3=273."
+    },
+    {
+      "type": "mc",
+      "q": "Giá trị chữ số 2 trong 273 là?",
+      "opts": [
+        "200",
+        "20",
+        "2"
+      ],
+      "correct": 0,
+      "explain": "Ở hàng trăm."
+    },
+    {
+      "type": "mc",
+      "q": "Giá trị chữ số 7 trong 273 là?",
+      "opts": [
+        "7",
+        "700",
+        "70"
+      ],
+      "correct": 2,
+      "explain": "Ở hàng chục."
+    },
+    {
+      "type": "mc",
+      "q": "Giá trị chữ số 3 trong 273 là?",
+      "opts": [
+        "300",
+        "3",
+        "30"
+      ],
+      "correct": 1,
+      "explain": "Ở hàng đơn vị."
+    },
+    {
+      "type": "mc",
+      "q": "Tổng nào biểu diễn đúng 273?",
+      "opts": [
+        "200 + 70 + 3",
+        "700 + 20 + 3",
+        "200 + 30 + 7"
+      ],
+      "correct": 0,
+      "explain": "Phân tích theo trăm, chục, đơn vị."
+    },
+    {
+      "type": "mc",
+      "q": "2 trăm và 7 chục, không có đơn vị, là số nào?",
+      "opts": [
+        "270",
+        "269",
+        "271"
+      ],
+      "correct": 0,
+      "explain": "200+70."
+    },
+    {
+      "type": "mc",
+      "q": "Số 273 có chữ số hàng chục là?",
+      "opts": [
+        "3",
+        "2",
+        "7"
+      ],
+      "correct": 2,
+      "explain": "Hàng chục đứng giữa."
+    },
+    {
+      "type": "mc",
+      "q": "Số 273 có chữ số hàng trăm là?",
+      "opts": [
+        "3",
+        "2",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "Hàng trăm là 2."
+    },
+    {
+      "type": "tl",
+      "q": "Viết số có 3 trăm, 2 chục, 7 đơn vị. (Chỉ nhập số.)",
+      "answer": "327",
+      "accepted": [
+        "327"
+      ],
+      "explain": "Viết lần lượt ba chữ số."
+    },
+    {
+      "type": "tl",
+      "q": "Viết số có 7 trăm, 0 chục, 3 đơn vị. (Chỉ nhập số.)",
+      "answer": "703",
+      "accepted": [
+        "703"
+      ],
+      "explain": "Chữ số hàng chục là 0."
+    }
+  ]
+}

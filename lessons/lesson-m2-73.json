@@ -1,0 +1,121 @@
+{
+  "v": 1,
+  "id": "lesson-m2-73",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 73: Ôn tập đo lường",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "6 dm bằng bao nhiêu cm?",
+      "opts": [
+        "60",
+        "59",
+        "61"
+      ],
+      "correct": 0,
+      "explain": "1 dm = 10 cm; 6 dm = 60 cm."
+    },
+    {
+      "type": "mc",
+      "q": "Có tờ 100 đồng và tờ 200 đồng. Tổng mệnh giá bao nhiêu đồng?",
+      "opts": [
+        "400",
+        "300",
+        "200"
+      ],
+      "correct": 1,
+      "explain": "100+200=300."
+    },
+    {
+      "type": "mc",
+      "q": "8 giờ bằng bao nhiêu phút?",
+      "opts": [
+        "479",
+        "481",
+        "480"
+      ],
+      "correct": 2,
+      "explain": "8 × 60 = 480."
+    },
+    {
+      "type": "mc",
+      "q": "Có 12 kg gạo, thêm 4 kg. Có tất cả bao nhiêu kg?",
+      "opts": [
+        "16",
+        "17",
+        "15"
+      ],
+      "correct": 0,
+      "explain": "12 + 4 = 16."
+    },
+    {
+      "type": "mc",
+      "q": "Có 7 lít nước, thêm 6 lít. Có tất cả bao nhiêu lít?",
+      "opts": [
+        "14",
+        "13",
+        "12"
+      ],
+      "correct": 1,
+      "explain": "7 + 6 = 13."
+    },
+    {
+      "type": "mc",
+      "q": "6 m bằng bao nhiêu dm?",
+      "opts": [
+        "60",
+        "61",
+        "59"
+      ],
+      "correct": 0,
+      "explain": "1 m = 10 dm."
+    },
+    {
+      "type": "mc",
+      "q": "Một ví có tổng 1000 đồng, trong đó có tờ 200 đồng. Lấy tờ đó ra, còn bao nhiêu đồng?",
+      "opts": [
+        "900",
+        "800",
+        "700"
+      ],
+      "correct": 1,
+      "explain": "1000−200=800."
+    },
+    {
+      "type": "mc",
+      "q": "Một tiết hoạt động kéo dài 15 phút, nghỉ thêm 10 phút. Tổng thời gian (phút)?",
+      "opts": [
+        "26",
+        "24",
+        "25"
+      ],
+      "correct": 2,
+      "explain": "15+10=25."
+    },
+    {
+      "type": "tl",
+      "q": "Có 16 kg gạo, dùng 4 kg. Còn bao nhiêu kg? (Chỉ nhập số.)",
+      "answer": "12",
+      "accepted": [
+        "12",
+        "mười hai",
+        "12 kg",
+        "12kg"
+      ],
+      "explain": "16 − 4 = 12."
+    },
+    {
+      "type": "tl",
+      "q": "Có 13 lít nước, dùng 6 lít. Còn bao nhiêu lít? (Chỉ nhập số.)",
+      "answer": "7",
+      "accepted": [
+        "7",
+        "bảy",
+        "7 lít",
+        "7lít"
+      ],
+      "explain": "13 − 6 = 7."
+    }
+  ]
+}

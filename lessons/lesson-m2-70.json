@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m2-70",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 70: Ôn tập phép cộng, phép trừ trong phạm vi 1000",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền số: 278 + 119 = …",
+      "opts": [
+        "397",
+        "396",
+        "398"
+      ],
+      "correct": 0,
+      "explain": "278 + 119 = 397."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 856 - 562 = …",
+      "opts": [
+        "293",
+        "295",
+        "294"
+      ],
+      "correct": 2,
+      "explain": "856 - 562 = 294."
+    },
+    {
+      "type": "mc",
+      "q": "Có 679 quyển vở, có thêm 262 quyển. Có tất cả bao nhiêu quyển?",
+      "opts": [
+        "942",
+        "940",
+        "941"
+      ],
+      "correct": 2,
+      "explain": "679 + 262 = 941."
+    },
+    {
+      "type": "mc",
+      "q": "Có 709 quyển vở, cho đi 221 quyển. Còn bao nhiêu quyển?",
+      "opts": [
+        "489",
+        "488",
+        "487"
+      ],
+      "correct": 1,
+      "explain": "709 - 221 = 488."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 589 + … = 727.",
+      "opts": [
+        "139",
+        "138",
+        "137"
+      ],
+      "correct": 1,
+      "explain": "589 + 138 = 727."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 280 - … = 59.",
+      "opts": [
+        "221",
+        "220",
+        "222"
+      ],
+      "correct": 0,
+      "explain": "280 - 221 = 59."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 446 + 405. Kết quả nào đúng?",
+      "opts": [
+        "853",
+        "851",
+        "852"
+      ],
+      "correct": 1,
+      "explain": "Tính được 851."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 929 - 548. Kết quả nào đúng?",
+      "opts": [
+        "382",
+        "383",
+        "381"
+      ],
+      "correct": 2,
+      "explain": "Tính được 381."
+    },
+    {
+      "type": "tl",
+      "q": "Nhóm có 188 que tính, thêm 754 que. Số que sau đó là? (Chỉ nhập số.)",
+      "answer": "942",
+      "accepted": [
+        "942"
+      ],
+      "explain": "188 + 754 = 942."
+    },
+    {
+      "type": "tl",
+      "q": "Nhóm có 532 que tính, bớt 504 que. Số que sau đó là? (Chỉ nhập số.)",
+      "answer": "28",
+      "accepted": [
+        "28"
+      ],
+      "explain": "532 - 504 = 28."
+    }
+  ]
+}

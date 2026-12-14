@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m2-62",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 62: Phép trừ (có nhớ) trong phạm vi 1000",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền số: 981 - 393 = …",
+      "opts": [
+        "588",
+        "589",
+        "587"
+      ],
+      "correct": 0,
+      "explain": "981 - 393 = 588."
+    },
+    {
+      "type": "mc",
+      "q": "Có 445 quyển vở, cho đi 148 quyển. Còn bao nhiêu quyển?",
+      "opts": [
+        "297",
+        "298",
+        "296"
+      ],
+      "correct": 0,
+      "explain": "445 - 148 = 297."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 773 - … = 382.",
+      "opts": [
+        "391",
+        "392",
+        "390"
+      ],
+      "correct": 0,
+      "explain": "773 - 391 = 382."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 647 - 192. Kết quả nào đúng?",
+      "opts": [
+        "456",
+        "457",
+        "455"
+      ],
+      "correct": 2,
+      "explain": "Tính được 455."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm có 991 que tính, bớt 497 que. Số que sau đó là?",
+      "opts": [
+        "494",
+        "495",
+        "493"
+      ],
+      "correct": 0,
+      "explain": "991 - 497 = 494."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm số bị che: … - 435 = 83.",
+      "opts": [
+        "517",
+        "519",
+        "518"
+      ],
+      "correct": 2,
+      "explain": "518 - 435 = 83."
+    },
+    {
+      "type": "mc",
+      "q": "Phép tính nào có kết quả bằng 815?",
+      "opts": [
+        "933 - 120",
+        "933 - 118",
+        "933 - 119"
+      ],
+      "correct": 1,
+      "explain": "933 - 118 = 815."
+    },
+    {
+      "type": "mc",
+      "q": "Một giỏ có 780 quả, cho đi 655 quả. Có bao nhiêu quả sau đó?",
+      "opts": [
+        "124",
+        "125",
+        "126"
+      ],
+      "correct": 1,
+      "explain": "780 - 655 = 125."
+    },
+    {
+      "type": "tl",
+      "q": "Điền kết quả của 355 - 178. (Chỉ nhập số.)",
+      "answer": "177",
+      "accepted": [
+        "177"
+      ],
+      "explain": "355 - 178 = 177."
+    },
+    {
+      "type": "tl",
+      "q": "Điền số còn thiếu: 510 - … = 385. (Chỉ nhập số.)",
+      "answer": "125",
+      "accepted": [
+        "125"
+      ],
+      "explain": "510 - 125 = 385."
+    }
+  ]
+}

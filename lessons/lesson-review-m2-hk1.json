@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-review-m2-hk1",
+  "bank": "M2",
+  "term": 1,
+  "title": "Ôn tập cuối học kỳ I",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tia số có các vạch cách nhau một đơn vị: 78 — 79 — ? — 81. Số còn thiếu?",
+      "opts": [
+        "80",
+        "81",
+        "79"
+      ],
+      "correct": 0,
+      "explain": "Mỗi vạch tăng thêm 1."
+    },
+    {
+      "type": "mc",
+      "q": "Tổ 1 có 22 bạn, tổ 2 có 30 bạn. Tổ 1 ít hơn bao nhiêu bạn?",
+      "opts": [
+        "9",
+        "7",
+        "8"
+      ],
+      "correct": 2,
+      "explain": "30 − 22 = 8."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 4 + … = 10.",
+      "opts": [
+        "5",
+        "7",
+        "6"
+      ],
+      "correct": 2,
+      "explain": "4 + 6 = 10."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 10 - 8. Kết quả nào đúng?",
+      "opts": [
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": 0,
+      "explain": "Tính được 2."
+    },
+    {
+      "type": "mc",
+      "q": "Hai phần gạo có 11 kg và 6 kg. Phần thứ nhất nhiều hơn bao nhiêu kg?",
+      "opts": [
+        "5",
+        "6",
+        "4"
+      ],
+      "correct": 0,
+      "explain": "11 − 6 = 5."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm số bị che: … + 57 = 84.",
+      "opts": [
+        "28",
+        "27",
+        "26"
+      ],
+      "correct": 1,
+      "explain": "27 + 57 = 84."
+    },
+    {
+      "type": "mc",
+      "q": "Hai điểm P và Q được nối bằng một nét thẳng. Đó là gì?",
+      "opts": [
+        "Hình tròn",
+        "Đoạn thẳng PQ",
+        "Đường cong"
+      ],
+      "correct": 1,
+      "explain": "Nối hai điểm bằng nét thẳng tạo đoạn thẳng."
+    },
+    {
+      "type": "mc",
+      "q": "Bắt đầu lúc 2 giờ, kết thúc lúc 2 giờ 15 phút. Kéo dài bao nhiêu phút?",
+      "opts": [
+        "16",
+        "15",
+        "14"
+      ],
+      "correct": 1,
+      "explain": "Hai thời điểm cách nhau 15 phút."
+    },
+    {
+      "type": "tl",
+      "q": "Điền kết quả của 63 - 35. (Chỉ nhập số.)",
+      "answer": "28",
+      "accepted": [
+        "28"
+      ],
+      "explain": "63 - 35 = 28."
+    },
+    {
+      "type": "tl",
+      "q": "Ngày 8 là hai ngày sau ngày bao nhiêu? (Chỉ nhập số.)",
+      "answer": "6",
+      "accepted": [
+        "6",
+        "sáu"
+      ],
+      "explain": "Lùi hai ngày."
+    }
+  ]
+}

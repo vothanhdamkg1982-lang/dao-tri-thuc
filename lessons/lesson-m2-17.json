@@ -1,0 +1,121 @@
+{
+  "v": 1,
+  "id": "lesson-m2-17",
+  "bank": "M2",
+  "term": 1,
+  "title": "Bài 17: Thực hành và trải nghiệm với các đơn vị ki-lô-gam, lít",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Có 11 kg gạo, thêm 7 kg. Có tất cả bao nhiêu kg?",
+      "opts": [
+        "17",
+        "18",
+        "19"
+      ],
+      "correct": 1,
+      "explain": "11 + 7 = 18."
+    },
+    {
+      "type": "mc",
+      "q": "Có 13 lít nước, thêm 11 lít. Có tất cả bao nhiêu lít?",
+      "opts": [
+        "24",
+        "23",
+        "25"
+      ],
+      "correct": 0,
+      "explain": "13 + 11 = 24."
+    },
+    {
+      "type": "mc",
+      "q": "Có 18 kg gạo, dùng 7 kg. Còn bao nhiêu kg?",
+      "opts": [
+        "11",
+        "12",
+        "10"
+      ],
+      "correct": 0,
+      "explain": "18 − 7 = 11."
+    },
+    {
+      "type": "mc",
+      "q": "Có 24 lít nước, dùng 11 lít. Còn bao nhiêu lít?",
+      "opts": [
+        "13",
+        "14",
+        "12"
+      ],
+      "correct": 0,
+      "explain": "24 − 11 = 13."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn đo gạo theo kg, dùng dụng cụ nào?",
+      "opts": [
+        "thước kẻ",
+        "cân",
+        "đồng hồ"
+      ],
+      "correct": 1,
+      "explain": "Dùng cân."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn đo nước theo lít, dùng dụng cụ nào?",
+      "opts": [
+        "ca có vạch chia",
+        "đồng hồ",
+        "thước kẻ"
+      ],
+      "correct": 0,
+      "explain": "Dùng ca có vạch chia."
+    },
+    {
+      "type": "mc",
+      "q": "Đơn vị phù hợp để đo lượng gạo trong bài này?",
+      "opts": [
+        "giờ",
+        "kg",
+        "lít"
+      ],
+      "correct": 1,
+      "explain": "Dùng kg."
+    },
+    {
+      "type": "mc",
+      "q": "Đơn vị phù hợp để đo lượng nước trong bài này?",
+      "opts": [
+        "giờ",
+        "kg",
+        "lít"
+      ],
+      "correct": 2,
+      "explain": "Dùng lít."
+    },
+    {
+      "type": "tl",
+      "q": "Hai phần gạo có 11 kg và 7 kg. Phần thứ nhất nhiều hơn bao nhiêu kg? (Chỉ nhập số.)",
+      "answer": "4",
+      "accepted": [
+        "4",
+        "bốn",
+        "4 kg",
+        "4kg"
+      ],
+      "explain": "11 − 7 = 4."
+    },
+    {
+      "type": "tl",
+      "q": "Hai phần nước có 13 lít và 11 lít. Phần thứ nhất nhiều hơn bao nhiêu lít? (Chỉ nhập số.)",
+      "answer": "2",
+      "accepted": [
+        "2",
+        "hai",
+        "2 lít",
+        "2lít"
+      ],
+      "explain": "13 − 11 = 2."
+    }
+  ]
+}

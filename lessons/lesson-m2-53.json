@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m2-53",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 53: So sánh các số có ba chữ số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền dấu: 343 … 453.",
+      "opts": [
+        ">",
+        "=",
+        "<"
+      ],
+      "correct": 2,
+      "explain": "343 bé hơn 453."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 453 … 343.",
+      "opts": [
+        "<",
+        ">",
+        "="
+      ],
+      "correct": 1,
+      "explain": "453 lớn hơn 343."
+    },
+    {
+      "type": "mc",
+      "q": "Hai bạn có cùng 974 viên bi. Số bi hai bạn thế nào?",
+      "opts": [
+        "Bằng nhau",
+        "Bạn thứ nhất nhiều hơn",
+        "Bạn thứ hai nhiều hơn"
+      ],
+      "correct": 0,
+      "explain": "Ghép mỗi viên của bạn này với một viên của bạn kia, không thừa viên nào."
+    },
+    {
+      "type": "mc",
+      "q": "An có 343 que, Bình có 453 que. Ai nhiều que hơn?",
+      "opts": [
+        "An",
+        "Bình",
+        "Hai bạn bằng nhau"
+      ],
+      "correct": 1,
+      "explain": "453 lớn hơn 343."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn số bé nhất: 657, 655, 656.",
+      "opts": [
+        "656",
+        "655",
+        "657"
+      ],
+      "correct": 1,
+      "explain": "655 bé nhất."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn số lớn nhất: 655, 657, 656.",
+      "opts": [
+        "655",
+        "657",
+        "656"
+      ],
+      "correct": 1,
+      "explain": "657 lớn nhất."
+    },
+    {
+      "type": "mc",
+      "q": "Cách xếp từ bé đến lớn nào đúng?",
+      "opts": [
+        "453, 343",
+        "343, 453",
+        "453, 453"
+      ],
+      "correct": 1,
+      "explain": "343 < 453."
+    },
+    {
+      "type": "mc",
+      "q": "Số nào lớn hơn 655 nhưng bé hơn 657?",
+      "opts": [
+        "655",
+        "657",
+        "656"
+      ],
+      "correct": 2,
+      "explain": "Số duy nhất là 656."
+    },
+    {
+      "type": "tl",
+      "q": "Hai nhóm có 343 và 453 vật. Nhóm ít vật hơn có mấy vật? (Chỉ nhập số.)",
+      "answer": "343",
+      "accepted": [
+        "343"
+      ],
+      "explain": "343 ít hơn 453."
+    },
+    {
+      "type": "tl",
+      "q": "Số đứng giữa 655 và 657 là? (Chỉ nhập số.)",
+      "answer": "656",
+      "accepted": [
+        "656"
+      ],
+      "explain": "655, 656, 657."
+    }
+  ]
+}

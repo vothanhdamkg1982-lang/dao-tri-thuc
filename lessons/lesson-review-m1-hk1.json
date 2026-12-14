@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-review-m1-hk1",
+  "bank": "M1",
+  "term": 1,
+  "title": "Ôn tập cuối học kỳ I",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Có bao nhiêu chấm tròn? ● ● ● ● ● ● ● ",
+      "opts": [
+        "8",
+        "7",
+        "6"
+      ],
+      "correct": 1,
+      "explain": "Đếm từng chấm được 7."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm đỏ: ● ● ● ● ● ●. Nhóm xanh: ■ ■ ■. Nhóm nào ít vật hơn?",
+      "opts": [
+        "Nhóm đỏ",
+        "Nhóm xanh",
+        "Bằng nhau"
+      ],
+      "correct": 1,
+      "explain": "Nhóm xanh có ít vật hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Hai bạn có cùng 10 viên bi. Số bi hai bạn thế nào?",
+      "opts": [
+        "Bằng nhau",
+        "Bạn thứ hai nhiều hơn",
+        "Bạn thứ nhất nhiều hơn"
+      ],
+      "correct": 0,
+      "explain": "Ghép mỗi viên của bạn này với một viên của bạn kia, không thừa viên nào."
+    },
+    {
+      "type": "mc",
+      "q": "6 gồm mấy và 4?",
+      "opts": [
+        "2",
+        "1",
+        "3"
+      ],
+      "correct": 0,
+      "explain": "2 và 4 tạo thành 6."
+    },
+    {
+      "type": "mc",
+      "q": "Hình nào không cùng loại với hai hình còn lại: ● ■ ●?",
+      "opts": [
+        "● bên trái",
+        "■",
+        "● bên phải"
+      ],
+      "correct": 1,
+      "explain": "Hai hình tròn giống nhau; hình vuông khác."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm số bị che: … + 7 = 10.",
+      "opts": [
+        "3",
+        "4",
+        "2"
+      ],
+      "correct": 0,
+      "explain": "3 + 7 = 10."
+    },
+    {
+      "type": "mc",
+      "q": "Phép tính nào có kết quả bằng 4?",
+      "opts": [
+        "5 - 2",
+        "5 - 3",
+        "5 - 1"
+      ],
+      "correct": 2,
+      "explain": "5 - 1 = 4."
+    },
+    {
+      "type": "mc",
+      "q": "Hàng có Lan đứng trước Mai, Mai đứng trước Hoa, cùng nhìn về trước. Ai đứng giữa?",
+      "opts": [
+        "Lan",
+        "Mai",
+        "Hoa"
+      ],
+      "correct": 1,
+      "explain": "Mai đứng giữa Lan và Hoa."
+    },
+    {
+      "type": "tl",
+      "q": "Nhóm có 2 que tính, thêm 1 que. Số que sau đó là? (Chỉ nhập số.)",
+      "answer": "3",
+      "accepted": [
+        "3",
+        "ba"
+      ],
+      "explain": "2 + 1 = 3."
+    },
+    {
+      "type": "tl",
+      "q": "Hộp sữa giấy dạng hình hộp chữ nhật là khối gì? (Trả lời ngắn.)",
+      "answer": "Khối hộp chữ nhật",
+      "accepted": [
+        "Khối hộp chữ nhật",
+        "hộp chữ nhật"
+      ],
+      "explain": "Hộp dạng hình hộp chữ nhật."
+    }
+  ]
+}

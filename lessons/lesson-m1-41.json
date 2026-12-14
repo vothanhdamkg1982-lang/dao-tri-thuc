@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-m1-41",
+  "bank": "M1",
+  "term": 2,
+  "title": "Bài 41: Ôn tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "2 chục và 5 đơn vị là số nào?",
+      "opts": [
+        "25",
+        "35",
+        "15"
+      ],
+      "correct": 0,
+      "explain": "2 chục là 20; thêm 5 được 25."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 73 + 13 = …",
+      "opts": [
+        "86",
+        "85",
+        "87"
+      ],
+      "correct": 0,
+      "explain": "73 + 13 = 86."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 94 - 21 = …",
+      "opts": [
+        "72",
+        "73",
+        "74"
+      ],
+      "correct": 1,
+      "explain": "94 - 21 = 73."
+    },
+    {
+      "type": "mc",
+      "q": "Đầu bút ở vạch 0, cuối bút ở vạch 15 trên thước cm. Bút dài bao nhiêu cm?",
+      "opts": [
+        "16",
+        "14",
+        "15"
+      ],
+      "correct": 2,
+      "explain": "Từ 0 đến 15 là 15 cm."
+    },
+    {
+      "type": "mc",
+      "q": "Đồng hồ 🕚 chỉ mấy giờ đúng?",
+      "opts": [
+        "10",
+        "12",
+        "11"
+      ],
+      "correct": 2,
+      "explain": "Kim phút ở số 12, kim giờ chỉ 11."
+    },
+    {
+      "type": "mc",
+      "q": "Hình nào có dạng giống mặt đồng hồ tròn?",
+      "opts": [
+        "Hình vuông",
+        "Hình tròn",
+        "Hình tam giác"
+      ],
+      "correct": 1,
+      "explain": "Mặt đồng hồ tròn có dạng hình tròn."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ số hàng chục của 25 là?",
+      "opts": [
+        "3",
+        "1",
+        "2"
+      ],
+      "correct": 2,
+      "explain": "2 ở hàng chục."
+    },
+    {
+      "type": "mc",
+      "q": "Có 42 quyển vở, có thêm 47 quyển. Có tất cả bao nhiêu quyển?",
+      "opts": [
+        "88",
+        "89",
+        "90"
+      ],
+      "correct": 1,
+      "explain": "42 + 47 = 89."
+    },
+    {
+      "type": "tl",
+      "q": "Có 69 quyển vở, cho đi 51 quyển. Còn bao nhiêu quyển? (Chỉ nhập số.)",
+      "answer": "18",
+      "accepted": [
+        "18"
+      ],
+      "explain": "69 - 51 = 18."
+    },
+    {
+      "type": "tl",
+      "q": "Đo chiều dài bút chì, đơn vị nào phù hợp nhất? (Trả lời ngắn.)",
+      "answer": "cm",
+      "accepted": [
+        "cm",
+        "xăng-ti-mét",
+        "xentimet",
+        "xăng ti mét"
+      ],
+      "explain": "Xăng-ti-mét là đơn vị đo độ dài."
+    }
+  ]
+}

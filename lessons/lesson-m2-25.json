@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m2-25",
+  "bank": "M2",
+  "term": 1,
+  "title": "Bài 25: Điểm, đoạn thẳng, đường thẳng, đường cong, ba điểm thẳng hàng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Ba điểm A, B, C cùng nằm trên một đường thẳng. Ba điểm đó có đặc điểm gì?",
+      "opts": [
+        "Không thẳng hàng",
+        "Thẳng hàng",
+        "Tạo thành hình tròn"
+      ],
+      "correct": 1,
+      "explain": "Ba điểm cùng trên một đường thẳng."
+    },
+    {
+      "type": "mc",
+      "q": "Hình A●────●B có hai đầu được đánh dấu. Hình đó là gì?",
+      "opts": [
+        "Hình tròn",
+        "Đoạn thẳng AB",
+        "Đường cong"
+      ],
+      "correct": 1,
+      "explain": "Đoạn thẳng có hai đầu mút."
+    },
+    {
+      "type": "mc",
+      "q": "Đường nào có thể vẽ bằng thước thẳng?",
+      "opts": [
+        "Đường tròn",
+        "Đường cong hình cung",
+        "Đoạn thẳng"
+      ],
+      "correct": 2,
+      "explain": "Thước thẳng giúp vẽ đoạn thẳng."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn kiểm tra ba điểm có thẳng hàng không, nên dùng gì?",
+      "opts": [
+        "Thước thẳng",
+        "Đồng hồ",
+        "Cân"
+      ],
+      "correct": 0,
+      "explain": "Đặt cạnh thước qua các điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Đặt thước đi qua A và B, C cũng nằm trên cạnh thước. Kết luận?",
+      "opts": [
+        "A, B, C thẳng hàng",
+        "C luôn là trung điểm",
+        "A, B, C tạo tam giác"
+      ],
+      "correct": 0,
+      "explain": "C cùng đường thẳng với A và B."
+    },
+    {
+      "type": "mc",
+      "q": "Đoạn thẳng có hai đầu mút M và N được gọi là gì?",
+      "opts": [
+        "Đoạn thẳng MN",
+        "Đường cong MN",
+        "Đoạn thẳng MP"
+      ],
+      "correct": 0,
+      "explain": "Gọi tên theo hai đầu mút."
+    },
+    {
+      "type": "mc",
+      "q": "Hai điểm P và Q được nối bằng một nét thẳng. Đó là gì?",
+      "opts": [
+        "Hình tròn",
+        "Đoạn thẳng PQ",
+        "Đường cong"
+      ],
+      "correct": 1,
+      "explain": "Nối hai điểm bằng nét thẳng tạo đoạn thẳng."
+    },
+    {
+      "type": "mc",
+      "q": "Trên một đường thẳng đã đánh dấu A và B. Điểm C nằm ngoài đường thẳng đó. Ba điểm có thẳng hàng không?",
+      "opts": [
+        "Thẳng hàng",
+        "Không thẳng hàng",
+        "Luôn trùng nhau"
+      ],
+      "correct": 1,
+      "explain": "C không nằm trên đường thẳng AB."
+    },
+    {
+      "type": "tl",
+      "q": "Một đoạn thẳng có bao nhiêu đầu mút? (Chỉ nhập số.)",
+      "answer": "2",
+      "accepted": [
+        "2",
+        "hai"
+      ],
+      "explain": "Đoạn thẳng được giới hạn bởi hai đầu mút."
+    },
+    {
+      "type": "tl",
+      "q": "Vẽ hai điểm A, B rồi dùng thước nối lại. Đoạn thẳng vừa vẽ có tên gì? (Trả lời ngắn.)",
+      "answer": "AB",
+      "accepted": [
+        "AB",
+        "đoạn thẳng AB"
+      ],
+      "explain": "Hai đầu mút là A và B."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-review-m1-hk2",
+  "bank": "M1",
+  "term": 2,
+  "title": "Ôn tập cuối học kỳ II",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "8 chục và 5 đơn vị là số nào?",
+      "opts": [
+        "75",
+        "85",
+        "95"
+      ],
+      "correct": 1,
+      "explain": "8 chục là 80; thêm 5 được 85."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 32 … 15.",
+      "opts": [
+        "=",
+        "<",
+        ">"
+      ],
+      "correct": 2,
+      "explain": "32 lớn hơn 15."
+    },
+    {
+      "type": "mc",
+      "q": "Dây A dài 5 cm, dây B dài 12 cm. Dây nào dài hơn?",
+      "opts": [
+        "Dây A",
+        "Dây B",
+        "Hai dây bằng nhau"
+      ],
+      "correct": 1,
+      "explain": "12 cm > 5 cm."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 33 + 5. Kết quả nào đúng?",
+      "opts": [
+        "40",
+        "38",
+        "39"
+      ],
+      "correct": 1,
+      "explain": "Tính được 38."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm có 20 que tính, thêm 56 que. Số que sau đó là?",
+      "opts": [
+        "77",
+        "75",
+        "76"
+      ],
+      "correct": 2,
+      "explain": "20 + 56 = 76."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm số bị che: … - 8 = 21.",
+      "opts": [
+        "29",
+        "30",
+        "28"
+      ],
+      "correct": 0,
+      "explain": "29 - 8 = 21."
+    },
+    {
+      "type": "mc",
+      "q": "Đồng hồ chỉ 2 giờ. Một giờ sau là mấy giờ?",
+      "opts": [
+        "3",
+        "4",
+        "2"
+      ],
+      "correct": 0,
+      "explain": "2 giờ rồi đến 3 giờ."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu hôm nay thứ hai, hôm qua nghỉ. Hôm qua là ngày nào?",
+      "opts": [
+        "thứ bảy",
+        "chủ nhật",
+        "thứ ba"
+      ],
+      "correct": 1,
+      "explain": "Chủ nhật liền trước thứ hai."
+    },
+    {
+      "type": "tl",
+      "q": "Điền kết quả của 48 - 34. (Chỉ nhập số.)",
+      "answer": "14",
+      "accepted": [
+        "14"
+      ],
+      "explain": "48 - 34 = 14."
+    },
+    {
+      "type": "tl",
+      "q": "Một tuần có bao nhiêu ngày? (Chỉ nhập số.)",
+      "answer": "7",
+      "accepted": [
+        "7",
+        "bảy",
+        "7 ngày",
+        "7ngày"
+      ],
+      "explain": "Đếm từ thứ hai đến chủ nhật."
+    }
+  ]
+}

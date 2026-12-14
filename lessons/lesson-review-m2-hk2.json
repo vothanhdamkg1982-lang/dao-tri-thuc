@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-review-m2-hk2",
+  "bank": "M2",
+  "term": 2,
+  "title": "Ôn tập cuối học kỳ II",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "10 nhóm, mỗi nhóm 2 bút. Có bao nhiêu bút?",
+      "opts": [
+        "19",
+        "20",
+        "21"
+      ],
+      "correct": 1,
+      "explain": "2 × 10 = 20."
+    },
+    {
+      "type": "mc",
+      "q": "40 : 5 = ?",
+      "opts": [
+        "8",
+        "7",
+        "9"
+      ],
+      "correct": 0,
+      "explain": "5 × 8 = 40."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn xếp một lon hình trụ đứng vững, nên đặt mặt nào xuống bàn?",
+      "opts": [
+        "Mặt đáy phẳng",
+        "Mặt cong",
+        "Mé bên của lon"
+      ],
+      "correct": 0,
+      "explain": "Mặt đáy phẳng giúp lon đứng."
+    },
+    {
+      "type": "mc",
+      "q": "Giá trị chữ số 3 trong 273 là?",
+      "opts": [
+        "300",
+        "3",
+        "30"
+      ],
+      "correct": 1,
+      "explain": "Ở hàng đơn vị."
+    },
+    {
+      "type": "mc",
+      "q": "Đo quãng đường giữa hai xã, đơn vị phù hợp?",
+      "opts": [
+        "dm",
+        "km",
+        "cm"
+      ],
+      "correct": 1,
+      "explain": "Ki-lô-mét phù hợp với quãng đường dài."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm số bị che: … + 146 = 627.",
+      "opts": [
+        "482",
+        "481",
+        "480"
+      ],
+      "correct": 1,
+      "explain": "481 + 146 = 627."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi ● là một bạn. Đỏ: ● ● ● ● ; Xanh: ● ● ● ; Vàng: ● ● ● ● ● ● . Nhóm nhiều nhất hơn nhóm ít nhất bao nhiêu bạn?",
+      "opts": [
+        "2",
+        "4",
+        "3"
+      ],
+      "correct": 2,
+      "explain": "Lấy số lớn nhất trừ số bé nhất."
+    },
+    {
+      "type": "mc",
+      "q": "Gieo xúc xắc chuẩn một lần. Xuất hiện mặt 6 là?",
+      "opts": [
+        "Có thể nhưng không chắc chắn",
+        "Chắc chắn",
+        "Không thể"
+      ],
+      "correct": 0,
+      "explain": "Mặt 6 có trên xúc xắc, nhưng không phải lần nào cũng ra 6."
+    },
+    {
+      "type": "tl",
+      "q": "Điền kết quả của 355 - 178. (Chỉ nhập số.)",
+      "answer": "177",
+      "accepted": [
+        "177"
+      ],
+      "explain": "355 - 178 = 177."
+    },
+    {
+      "type": "tl",
+      "q": "Điền số: 5 × … = 35. (Chỉ nhập số.)",
+      "answer": "7",
+      "accepted": [
+        "7",
+        "bảy"
+      ],
+      "explain": "5 × 7 = 35."
+    }
+  ]
+}

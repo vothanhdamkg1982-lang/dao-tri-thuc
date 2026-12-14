@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m2-23",
+  "bank": "M2",
+  "term": 1,
+  "title": "Bài 23: Phép trừ (có nhớ) số có hai chữ số cho số có hai chữ số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền số: 46 - 37 = …",
+      "opts": [
+        "9",
+        "10",
+        "8"
+      ],
+      "correct": 0,
+      "explain": "46 - 37 = 9."
+    },
+    {
+      "type": "mc",
+      "q": "Có 88 quyển vở, cho đi 59 quyển. Còn bao nhiêu quyển?",
+      "opts": [
+        "30",
+        "28",
+        "29"
+      ],
+      "correct": 2,
+      "explain": "88 - 59 = 29."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 80 - … = 34.",
+      "opts": [
+        "47",
+        "45",
+        "46"
+      ],
+      "correct": 2,
+      "explain": "80 - 46 = 34."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 62 - 14. Kết quả nào đúng?",
+      "opts": [
+        "49",
+        "48",
+        "50"
+      ],
+      "correct": 1,
+      "explain": "Tính được 48."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm có 80 que tính, bớt 18 que. Số que sau đó là?",
+      "opts": [
+        "62",
+        "61",
+        "63"
+      ],
+      "correct": 0,
+      "explain": "80 - 18 = 62."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm số bị che: … - 38 = 45.",
+      "opts": [
+        "84",
+        "83",
+        "82"
+      ],
+      "correct": 1,
+      "explain": "83 - 38 = 45."
+    },
+    {
+      "type": "mc",
+      "q": "Phép tính nào có kết quả bằng 6?",
+      "opts": [
+        "64 - 59",
+        "64 - 58",
+        "64 - 60"
+      ],
+      "correct": 1,
+      "explain": "64 - 58 = 6."
+    },
+    {
+      "type": "mc",
+      "q": "Một giỏ có 41 quả, cho đi 28 quả. Có bao nhiêu quả sau đó?",
+      "opts": [
+        "12",
+        "13",
+        "14"
+      ],
+      "correct": 1,
+      "explain": "41 - 28 = 13."
+    },
+    {
+      "type": "tl",
+      "q": "Điền kết quả của 63 - 35. (Chỉ nhập số.)",
+      "answer": "28",
+      "accepted": [
+        "28"
+      ],
+      "explain": "63 - 35 = 28."
+    },
+    {
+      "type": "tl",
+      "q": "Điền số còn thiếu: 67 - … = 9. (Chỉ nhập số.)",
+      "answer": "58",
+      "accepted": [
+        "58"
+      ],
+      "explain": "67 - 58 = 9."
+    }
+  ]
+}

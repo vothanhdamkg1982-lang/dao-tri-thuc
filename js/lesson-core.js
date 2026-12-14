@@ -1,6 +1,6 @@
 /* Shared, pure lesson validation and share format. Only lesson fields are exported. */
 const DTTLesson=(()=>{
- const bankNames={T3:'Tin học lớp 3',T4:'Tin học lớp 4',T5:'Tin học lớp 5',C3:'Công nghệ lớp 3',C4:'Công nghệ lớp 4',C5:'Công nghệ lớp 5',D3:'Đạo đức lớp 3',H2:'Hoạt động trải nghiệm lớp 2',H3:'Hoạt động trải nghiệm lớp 3',K4:'Khoa học lớp 4',K5:'Khoa học lớp 5'};
+ const bankNames={T3:'Tin học lớp 3',T4:'Tin học lớp 4',T5:'Tin học lớp 5',C3:'Công nghệ lớp 3',C4:'Công nghệ lớp 4',C5:'Công nghệ lớp 5',D3:'Đạo đức lớp 3',H2:'Hoạt động trải nghiệm lớp 2',H3:'Hoạt động trải nghiệm lớp 3',K4:'Khoa học lớp 4',K5:'Khoa học lớp 5',M1:'Toán lớp 1',M2:'Toán lớp 2'};
  const maxQuestions=100, maxBytes=180000;
  const str=(s,n)=>typeof s==='string'&&s.trim().length>0&&s.length<=n;
  function normalize(s){return String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/gi,'d').toLowerCase().trim().replace(/[.,;:!?]+$/g,'').replace(/[\s,;]+/g,' ').replace(/\s*([+\-×*/=])\s*/g,'$1').trim();}

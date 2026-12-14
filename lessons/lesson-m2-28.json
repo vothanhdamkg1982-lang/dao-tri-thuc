@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m2-28",
+  "bank": "M2",
+  "term": 1,
+  "title": "Bài 28: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đường gấp khúc gồm ba đoạn dài 5, 10, 11 cm. Tổng độ dài là bao nhiêu cm?",
+      "opts": [
+        "25",
+        "26",
+        "27"
+      ],
+      "correct": 1,
+      "explain": "5+10+11=26."
+    },
+    {
+      "type": "mc",
+      "q": "Ba điểm A, B, C cùng nằm trên một đường thẳng. Ba điểm đó có đặc điểm gì?",
+      "opts": [
+        "Thẳng hàng",
+        "Tạo thành hình tròn",
+        "Không thẳng hàng"
+      ],
+      "correct": 0,
+      "explain": "Ba điểm cùng trên một đường thẳng."
+    },
+    {
+      "type": "mc",
+      "q": "Hình nào có dạng giống mặt đồng hồ tròn?",
+      "opts": [
+        "Hình tam giác",
+        "Hình vuông",
+        "Hình tròn"
+      ],
+      "correct": 2,
+      "explain": "Mặt đồng hồ tròn có dạng hình tròn."
+    },
+    {
+      "type": "mc",
+      "q": "Đường gấp khúc có hai đoạn dài 5 và 10 cm. Độ dài là bao nhiêu cm?",
+      "opts": [
+        "15",
+        "14",
+        "16"
+      ],
+      "correct": 0,
+      "explain": "5+10=15."
+    },
+    {
+      "type": "mc",
+      "q": "Hình A●────●B có hai đầu được đánh dấu. Hình đó là gì?",
+      "opts": [
+        "Hình tròn",
+        "Đường cong",
+        "Đoạn thẳng AB"
+      ],
+      "correct": 2,
+      "explain": "Đoạn thẳng có hai đầu mút."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn nhóm có toàn hình vuông: ■ ■ ● / ■ ■ ■ / ▲ ■ ■.",
+      "opts": [
+        "■ ■ ●",
+        "■ ■ ■",
+        "▲ ■ ■"
+      ],
+      "correct": 1,
+      "explain": "Ba hình trong nhóm đều là hình vuông."
+    },
+    {
+      "type": "mc",
+      "q": "Đường gấp khúc dài 26 cm, hai đoạn đầu dài 5 và 10 cm. Đoạn còn lại dài bao nhiêu?",
+      "opts": [
+        "12",
+        "10",
+        "11"
+      ],
+      "correct": 2,
+      "explain": "26−5−10=11."
+    },
+    {
+      "type": "mc",
+      "q": "Đường nào có thể vẽ bằng thước thẳng?",
+      "opts": [
+        "Đường cong hình cung",
+        "Đường tròn",
+        "Đoạn thẳng"
+      ],
+      "correct": 2,
+      "explain": "Thước thẳng giúp vẽ đoạn thẳng."
+    },
+    {
+      "type": "tl",
+      "q": "Hình nào không cùng loại với hai hình còn lại: ● ■ ●? (Nhập tên hình hoặc ký hiệu.)",
+      "answer": "■",
+      "accepted": [
+        "■",
+        "hình vuông"
+      ],
+      "explain": "Hai hình tròn giống nhau; hình vuông khác."
+    },
+    {
+      "type": "tl",
+      "q": "Đường gấp khúc gồm ba đoạn nối tiếp. Có mấy đoạn thẳng? (Chỉ nhập số.)",
+      "answer": "3",
+      "accepted": [
+        "3",
+        "ba"
+      ],
+      "explain": "Đếm ba đoạn nối nhau."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-m2-15",
+  "bank": "M2",
+  "term": 1,
+  "title": "Bài 15: Ki-lô-gam",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Có 11 kg gạo, thêm 6 kg. Có tất cả bao nhiêu kg?",
+      "opts": [
+        "16",
+        "18",
+        "17"
+      ],
+      "correct": 2,
+      "explain": "11 + 6 = 17."
+    },
+    {
+      "type": "mc",
+      "q": "Có 17 kg gạo, dùng 6 kg. Còn bao nhiêu kg?",
+      "opts": [
+        "12",
+        "11",
+        "10"
+      ],
+      "correct": 1,
+      "explain": "17 − 6 = 11."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn đo gạo theo kg, dùng dụng cụ nào?",
+      "opts": [
+        "cân",
+        "thước kẻ",
+        "đồng hồ"
+      ],
+      "correct": 0,
+      "explain": "Dùng cân."
+    },
+    {
+      "type": "mc",
+      "q": "Đơn vị phù hợp để đo lượng gạo trong bài này?",
+      "opts": [
+        "giờ",
+        "lít",
+        "kg"
+      ],
+      "correct": 2,
+      "explain": "Dùng kg."
+    },
+    {
+      "type": "mc",
+      "q": "Hai phần gạo có 11 kg và 6 kg. Phần thứ nhất nhiều hơn bao nhiêu kg?",
+      "opts": [
+        "5",
+        "6",
+        "4"
+      ],
+      "correct": 0,
+      "explain": "11 − 6 = 5."
+    },
+    {
+      "type": "mc",
+      "q": "Cần 17 kg gạo, đã có 11 kg. Cần thêm bao nhiêu kg?",
+      "opts": [
+        "6",
+        "7",
+        "5"
+      ],
+      "correct": 0,
+      "explain": "17 − 11 = 6."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách ghi đúng kết quả đo gạo:",
+      "opts": [
+        "11 cm",
+        "11 kg",
+        "11 giờ"
+      ],
+      "correct": 1,
+      "explain": "Đơn vị đúng là kg."
+    },
+    {
+      "type": "mc",
+      "q": "Phần A 6 kg, phần B hơn A 11 kg. B có bao nhiêu kg?",
+      "opts": [
+        "18",
+        "17",
+        "16"
+      ],
+      "correct": 1,
+      "explain": "6 + 11 = 17."
+    },
+    {
+      "type": "tl",
+      "q": "Có 17 kg, lấy đi 11 kg. Nhập số kg còn lại.",
+      "answer": "6",
+      "accepted": [
+        "6",
+        "sáu",
+        "6 kg",
+        "6kg"
+      ],
+      "explain": "17 − 11 = 6."
+    },
+    {
+      "type": "tl",
+      "q": "Ghép hai phần 11 kg và 6 kg. Nhập tổng số kg.",
+      "answer": "17",
+      "accepted": [
+        "17"
+      ],
+      "explain": "11 + 6 = 17."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m2-75",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 75: Ôn tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "4 trăm, 3 chục và 7 đơn vị viết thành số nào?",
+      "opts": [
+        "436",
+        "438",
+        "437"
+      ],
+      "correct": 2,
+      "explain": "400+30+7=437."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 154 + 794 = …",
+      "opts": [
+        "948",
+        "947",
+        "949"
+      ],
+      "correct": 0,
+      "explain": "154 + 794 = 948."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 820 - 555 = …",
+      "opts": [
+        "265",
+        "264",
+        "266"
+      ],
+      "correct": 0,
+      "explain": "820 - 555 = 265."
+    },
+    {
+      "type": "mc",
+      "q": "6 nhóm, mỗi nhóm 5 bút. Có bao nhiêu bút?",
+      "opts": [
+        "31",
+        "30",
+        "29"
+      ],
+      "correct": 1,
+      "explain": "5 × 6 = 30."
+    },
+    {
+      "type": "mc",
+      "q": "Số quả: cam 7, táo 3, lê 4. Tổng số quả là bao nhiêu?",
+      "opts": [
+        "14",
+        "15",
+        "13"
+      ],
+      "correct": 0,
+      "explain": "7+3+4=14."
+    },
+    {
+      "type": "mc",
+      "q": "4 dm bằng bao nhiêu cm?",
+      "opts": [
+        "40",
+        "39",
+        "41"
+      ],
+      "correct": 0,
+      "explain": "1 dm = 10 cm; 4 dm = 40 cm."
+    },
+    {
+      "type": "mc",
+      "q": "Vật nào có dạng khối trụ rõ nhất?",
+      "opts": [
+        "Lon nước hình trụ",
+        "Viên gạch dài",
+        "Quả bóng"
+      ],
+      "correct": 0,
+      "explain": "Lon có dạng khối trụ."
+    },
+    {
+      "type": "mc",
+      "q": "Giá trị chữ số 4 trong 437 là?",
+      "opts": [
+        "4",
+        "40",
+        "400"
+      ],
+      "correct": 2,
+      "explain": "Ở hàng trăm."
+    },
+    {
+      "type": "tl",
+      "q": "Có 466 quyển vở, có thêm 104 quyển. Có tất cả bao nhiêu quyển? (Chỉ nhập số.)",
+      "answer": "570",
+      "accepted": [
+        "570"
+      ],
+      "explain": "466 + 104 = 570."
+    },
+    {
+      "type": "tl",
+      "q": "Có 950 quyển vở, cho đi 317 quyển. Còn bao nhiêu quyển? (Chỉ nhập số.)",
+      "answer": "633",
+      "accepted": [
+        "633"
+      ],
+      "explain": "950 - 317 = 633."
+    }
+  ]
+}

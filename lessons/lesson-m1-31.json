@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m1-31",
+  "bank": "M1",
+  "term": 2,
+  "title": "Bài 31: Phép trừ số có hai chữ số cho số có một chữ số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền số: 85 - 5 = …",
+      "opts": [
+        "81",
+        "80",
+        "79"
+      ],
+      "correct": 1,
+      "explain": "85 - 5 = 80."
+    },
+    {
+      "type": "mc",
+      "q": "Có 92 quyển vở, cho đi 1 quyển. Còn bao nhiêu quyển?",
+      "opts": [
+        "90",
+        "91",
+        "92"
+      ],
+      "correct": 1,
+      "explain": "92 - 1 = 91."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 31 - … = 30.",
+      "opts": [
+        "2",
+        "0",
+        "1"
+      ],
+      "correct": 2,
+      "explain": "31 - 1 = 30."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 36 - 6. Kết quả nào đúng?",
+      "opts": [
+        "32",
+        "30",
+        "31"
+      ],
+      "correct": 1,
+      "explain": "Tính được 30."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm có 99 que tính, bớt 3 que. Số que sau đó là?",
+      "opts": [
+        "96",
+        "97",
+        "95"
+      ],
+      "correct": 0,
+      "explain": "99 - 3 = 96."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm số bị che: … - 8 = 21.",
+      "opts": [
+        "29",
+        "30",
+        "28"
+      ],
+      "correct": 0,
+      "explain": "29 - 8 = 21."
+    },
+    {
+      "type": "mc",
+      "q": "Phép tính nào có kết quả bằng 11?",
+      "opts": [
+        "12 - 1",
+        "12 - 2",
+        "12 - 3"
+      ],
+      "correct": 0,
+      "explain": "12 - 1 = 11."
+    },
+    {
+      "type": "mc",
+      "q": "Một giỏ có 15 quả, cho đi 2 quả. Có bao nhiêu quả sau đó?",
+      "opts": [
+        "13",
+        "12",
+        "14"
+      ],
+      "correct": 0,
+      "explain": "15 - 2 = 13."
+    },
+    {
+      "type": "tl",
+      "q": "Điền kết quả của 74 - 1. (Chỉ nhập số.)",
+      "answer": "73",
+      "accepted": [
+        "73"
+      ],
+      "explain": "74 - 1 = 73."
+    },
+    {
+      "type": "tl",
+      "q": "Điền số còn thiếu: 54 - … = 52. (Chỉ nhập số.)",
+      "answer": "2",
+      "accepted": [
+        "2",
+        "hai"
+      ],
+      "explain": "54 - 2 = 52."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m2-37",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 37: Phép nhân",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "8 nhóm, mỗi nhóm 2 bút. Có bao nhiêu bút?",
+      "opts": [
+        "16",
+        "15",
+        "17"
+      ],
+      "correct": 0,
+      "explain": "2 × 8 = 16."
+    },
+    {
+      "type": "mc",
+      "q": "2 nhóm, mỗi nhóm 5 bút. Có bao nhiêu bút?",
+      "opts": [
+        "9",
+        "10",
+        "11"
+      ],
+      "correct": 1,
+      "explain": "5 × 2 = 10."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 2 × 5.",
+      "opts": [
+        "9",
+        "10",
+        "11"
+      ],
+      "correct": 1,
+      "explain": "Lấy 2 lặp lại 5 lần."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 5 × 3.",
+      "opts": [
+        "15",
+        "14",
+        "16"
+      ],
+      "correct": 0,
+      "explain": "Lấy 5 lặp lại 3 lần."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 2 × … = 14.",
+      "opts": [
+        "6",
+        "8",
+        "7"
+      ],
+      "correct": 2,
+      "explain": "2 × 7 = 14."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 5 × … = 45.",
+      "opts": [
+        "10",
+        "8",
+        "9"
+      ],
+      "correct": 2,
+      "explain": "5 × 9 = 45."
+    },
+    {
+      "type": "mc",
+      "q": "Tổng 2 + 2 + 2 + 2 + 2 + 2 + 2 + 2 + 2 viết bằng phép nhân nào?",
+      "opts": [
+        "2 × 8",
+        "2 × 9",
+        "2 × 10"
+      ],
+      "correct": 1,
+      "explain": "Lấy 2 lặp lại 9 lần."
+    },
+    {
+      "type": "mc",
+      "q": "Tổng 5 + 5 + 5 + 5 + 5 viết bằng phép nhân nào?",
+      "opts": [
+        "5 × 5",
+        "5 × 6",
+        "5 × 4"
+      ],
+      "correct": 0,
+      "explain": "Lấy 5 lặp lại 5 lần."
+    },
+    {
+      "type": "tl",
+      "q": "3 đĩa, mỗi đĩa 2 quả. Có bao nhiêu quả? (Chỉ nhập số.)",
+      "answer": "6",
+      "accepted": [
+        "6",
+        "sáu"
+      ],
+      "explain": "2 × 3 = 6."
+    },
+    {
+      "type": "tl",
+      "q": "10 đĩa, mỗi đĩa 5 quả. Có bao nhiêu quả? (Chỉ nhập số.)",
+      "answer": "50",
+      "accepted": [
+        "50"
+      ],
+      "explain": "5 × 10 = 50."
+    }
+  ]
+}

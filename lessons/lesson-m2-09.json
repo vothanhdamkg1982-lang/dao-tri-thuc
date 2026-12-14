@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m2-09",
+  "bank": "M2",
+  "term": 1,
+  "title": "Bài 9: Bài toán về thêm, bớt một số đơn vị",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền số: 4 + 3 = …",
+      "opts": [
+        "8",
+        "7",
+        "6"
+      ],
+      "correct": 1,
+      "explain": "4 + 3 = 7."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 5 - 4 = …",
+      "opts": [
+        "0",
+        "1",
+        "2"
+      ],
+      "correct": 1,
+      "explain": "5 - 4 = 1."
+    },
+    {
+      "type": "mc",
+      "q": "Có 2 quyển vở, có thêm 15 quyển. Có tất cả bao nhiêu quyển?",
+      "opts": [
+        "18",
+        "16",
+        "17"
+      ],
+      "correct": 2,
+      "explain": "2 + 15 = 17."
+    },
+    {
+      "type": "mc",
+      "q": "Có 14 quyển vở, cho đi 9 quyển. Còn bao nhiêu quyển?",
+      "opts": [
+        "5",
+        "6",
+        "4"
+      ],
+      "correct": 0,
+      "explain": "14 - 9 = 5."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 16 + … = 18.",
+      "opts": [
+        "3",
+        "1",
+        "2"
+      ],
+      "correct": 2,
+      "explain": "16 + 2 = 18."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 13 - … = 6.",
+      "opts": [
+        "7",
+        "8",
+        "6"
+      ],
+      "correct": 0,
+      "explain": "13 - 7 = 6."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 7 + 9. Kết quả nào đúng?",
+      "opts": [
+        "16",
+        "17",
+        "18"
+      ],
+      "correct": 0,
+      "explain": "Tính được 16."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 10 - 6. Kết quả nào đúng?",
+      "opts": [
+        "4",
+        "6",
+        "5"
+      ],
+      "correct": 0,
+      "explain": "Tính được 4."
+    },
+    {
+      "type": "tl",
+      "q": "Nhóm có 11 que tính, thêm 7 que. Số que sau đó là? (Chỉ nhập số.)",
+      "answer": "18",
+      "accepted": [
+        "18"
+      ],
+      "explain": "11 + 7 = 18."
+    },
+    {
+      "type": "tl",
+      "q": "Nhóm có 18 que tính, bớt 12 que. Số que sau đó là? (Chỉ nhập số.)",
+      "answer": "6",
+      "accepted": [
+        "6",
+        "sáu"
+      ],
+      "explain": "18 - 12 = 6."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m2-58",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 58: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "6 dm bằng bao nhiêu cm?",
+      "opts": [
+        "61",
+        "59",
+        "60"
+      ],
+      "correct": 2,
+      "explain": "1 dm = 10 cm; 6 dm = 60 cm."
+    },
+    {
+      "type": "mc",
+      "q": "Có tờ 200 đồng và tờ 500 đồng. Tổng mệnh giá bao nhiêu đồng?",
+      "opts": [
+        "600",
+        "800",
+        "700"
+      ],
+      "correct": 2,
+      "explain": "200+500=700."
+    },
+    {
+      "type": "mc",
+      "q": "Đầu bút ở vạch 0, cuối bút ở vạch 15 trên thước cm. Bút dài bao nhiêu cm?",
+      "opts": [
+        "16",
+        "15",
+        "14"
+      ],
+      "correct": 1,
+      "explain": "Từ 0 đến 15 là 15 cm."
+    },
+    {
+      "type": "mc",
+      "q": "6 m bằng bao nhiêu dm?",
+      "opts": [
+        "59",
+        "60",
+        "61"
+      ],
+      "correct": 1,
+      "explain": "1 m = 10 dm."
+    },
+    {
+      "type": "mc",
+      "q": "Một ví có tổng 1000 đồng, trong đó có tờ 200 đồng. Lấy tờ đó ra, còn bao nhiêu đồng?",
+      "opts": [
+        "800",
+        "700",
+        "900"
+      ],
+      "correct": 0,
+      "explain": "1000−200=800."
+    },
+    {
+      "type": "mc",
+      "q": "Đo chiều dài bút chì, đơn vị nào phù hợp nhất?",
+      "opts": [
+        "cm",
+        "giờ",
+        "ngày"
+      ],
+      "correct": 0,
+      "explain": "Xăng-ti-mét là đơn vị đo độ dài."
+    },
+    {
+      "type": "mc",
+      "q": "6 m bằng bao nhiêu cm?",
+      "opts": [
+        "601",
+        "599",
+        "600"
+      ],
+      "correct": 2,
+      "explain": "1 m = 100 cm."
+    },
+    {
+      "type": "mc",
+      "q": "Hai tờ nào có tổng mệnh giá 200 đồng?",
+      "opts": [
+        "Hai tờ 500 đồng",
+        "Hai tờ 200 đồng",
+        "Hai tờ 100 đồng"
+      ],
+      "correct": 2,
+      "explain": "100+100=200."
+    },
+    {
+      "type": "tl",
+      "q": "Dây A dài 10 cm, dây B dài 15 cm. Dây nào dài hơn? (Trả lời ngắn.)",
+      "answer": "Dây B",
+      "accepted": [
+        "Dây B",
+        "B"
+      ],
+      "explain": "15 cm > 10 cm."
+    },
+    {
+      "type": "tl",
+      "q": "Đo chiều dài sân trường, đơn vị nào phù hợp nhất? (Trả lời ngắn.)",
+      "answer": "m",
+      "accepted": [
+        "m",
+        "mét"
+      ],
+      "explain": "Mét là đơn vị độ dài."
+    }
+  ]
+}

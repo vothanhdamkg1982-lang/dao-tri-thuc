@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m2-13",
+  "bank": "M2",
+  "term": 1,
+  "title": "Bài 13: Bài toán về nhiều hơn, ít hơn một số đơn vị",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Lan có 28 nhãn vở, Hà có 23. Lan nhiều hơn Hà bao nhiêu nhãn?",
+      "opts": [
+        "6",
+        "4",
+        "5"
+      ],
+      "correct": 2,
+      "explain": "28 − 23 = 5."
+    },
+    {
+      "type": "mc",
+      "q": "Tổ 1 có 23 bạn, tổ 2 có 28 bạn. Tổ 1 ít hơn bao nhiêu bạn?",
+      "opts": [
+        "4",
+        "5",
+        "6"
+      ],
+      "correct": 1,
+      "explain": "28 − 23 = 5."
+    },
+    {
+      "type": "mc",
+      "q": "Có 23 bút đỏ, bút xanh nhiều hơn 5 chiếc. Có bao nhiêu bút xanh?",
+      "opts": [
+        "27",
+        "28",
+        "29"
+      ],
+      "correct": 1,
+      "explain": "23 + 5 = 28."
+    },
+    {
+      "type": "mc",
+      "q": "Có 28 quả cam, số lê ít hơn 5 quả. Có bao nhiêu lê?",
+      "opts": [
+        "24",
+        "22",
+        "23"
+      ],
+      "correct": 2,
+      "explain": "28 − 5 = 23."
+    },
+    {
+      "type": "mc",
+      "q": "Hai dây dài 23 cm và 28 cm. Muốn tìm dây dài hơn bao nhiêu, dùng phép nào?",
+      "opts": [
+        "23 − 5",
+        "23 + 28",
+        "28 − 23"
+      ],
+      "correct": 2,
+      "explain": "Lấy số lớn trừ số bé."
+    },
+    {
+      "type": "mc",
+      "q": "Bình có 28 viên bi, An có ít hơn Bình 5 viên. An có bao nhiêu?",
+      "opts": [
+        "22",
+        "24",
+        "23"
+      ],
+      "correct": 2,
+      "explain": "28 − 5 = 23."
+    },
+    {
+      "type": "mc",
+      "q": "An có 23 bưu thiếp, Bình có 28. Bình phải cho đi bao nhiêu để số bưu thiếp của hai bạn bằng nhau?",
+      "opts": [
+        "5",
+        "6",
+        "4"
+      ],
+      "correct": 0,
+      "explain": "28 − 23 = 5."
+    },
+    {
+      "type": "mc",
+      "q": "Ngăn dưới có 23 sách, ngăn trên hơn 5 sách. Ngăn trên có bao nhiêu?",
+      "opts": [
+        "27",
+        "28",
+        "29"
+      ],
+      "correct": 1,
+      "explain": "23 + 5 = 28."
+    },
+    {
+      "type": "tl",
+      "q": "Rổ A có 28 quả, rổ B có 23. Rổ B cần thêm bao nhiêu quả để bằng A? (Chỉ nhập số.)",
+      "answer": "5",
+      "accepted": [
+        "5",
+        "năm"
+      ],
+      "explain": "23 + 5 = 28."
+    },
+    {
+      "type": "tl",
+      "q": "Mai có 23 sao; Hoa hơn Mai 5 sao. Hoa có mấy sao? (Chỉ nhập số.)",
+      "answer": "28",
+      "accepted": [
+        "28"
+      ],
+      "explain": "23 + 5 = 28."
+    }
+  ]
+}

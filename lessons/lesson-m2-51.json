@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m2-51",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 51: Số có ba chữ số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "4 trăm, 8 chục và 3 đơn vị viết thành số nào?",
+      "opts": [
+        "482",
+        "483",
+        "484"
+      ],
+      "correct": 1,
+      "explain": "400+80+3=483."
+    },
+    {
+      "type": "mc",
+      "q": "Giá trị chữ số 4 trong 483 là?",
+      "opts": [
+        "4",
+        "40",
+        "400"
+      ],
+      "correct": 2,
+      "explain": "Ở hàng trăm."
+    },
+    {
+      "type": "mc",
+      "q": "Giá trị chữ số 8 trong 483 là?",
+      "opts": [
+        "8",
+        "80",
+        "800"
+      ],
+      "correct": 1,
+      "explain": "Ở hàng chục."
+    },
+    {
+      "type": "mc",
+      "q": "Giá trị chữ số 3 trong 483 là?",
+      "opts": [
+        "3",
+        "300",
+        "30"
+      ],
+      "correct": 0,
+      "explain": "Ở hàng đơn vị."
+    },
+    {
+      "type": "mc",
+      "q": "Tổng nào biểu diễn đúng 483?",
+      "opts": [
+        "400 + 80 + 3",
+        "800 + 40 + 3",
+        "400 + 30 + 8"
+      ],
+      "correct": 0,
+      "explain": "Phân tích theo trăm, chục, đơn vị."
+    },
+    {
+      "type": "mc",
+      "q": "4 trăm và 8 chục, không có đơn vị, là số nào?",
+      "opts": [
+        "480",
+        "481",
+        "479"
+      ],
+      "correct": 0,
+      "explain": "400+80."
+    },
+    {
+      "type": "mc",
+      "q": "Số 483 có chữ số hàng chục là?",
+      "opts": [
+        "3",
+        "4",
+        "8"
+      ],
+      "correct": 2,
+      "explain": "Hàng chục đứng giữa."
+    },
+    {
+      "type": "mc",
+      "q": "Số 483 có chữ số hàng trăm là?",
+      "opts": [
+        "8",
+        "3",
+        "4"
+      ],
+      "correct": 2,
+      "explain": "Hàng trăm là 4."
+    },
+    {
+      "type": "tl",
+      "q": "Viết số có 3 trăm, 4 chục, 8 đơn vị. (Chỉ nhập số.)",
+      "answer": "348",
+      "accepted": [
+        "348"
+      ],
+      "explain": "Viết lần lượt ba chữ số."
+    },
+    {
+      "type": "tl",
+      "q": "Viết số có 8 trăm, 0 chục, 3 đơn vị. (Chỉ nhập số.)",
+      "answer": "803",
+      "accepted": [
+        "803"
+      ],
+      "explain": "Chữ số hàng chục là 0."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m1-01",
+  "bank": "M1",
+  "term": 1,
+  "title": "Bài 1: Các số 0, 1, 2, 3, 4, 5",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Có bao nhiêu chấm tròn? ● ",
+      "opts": [
+        "2",
+        "0",
+        "1"
+      ],
+      "correct": 2,
+      "explain": "Đếm từng chấm được 1."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số còn thiếu: 1, …, 3.",
+      "opts": [
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": 1,
+      "explain": "Số giữa 1 và 3 là 2."
+    },
+    {
+      "type": "mc",
+      "q": "Trong dãy 3, 2, …, số tiếp theo là số nào?",
+      "opts": [
+        "3",
+        "1",
+        "2"
+      ],
+      "correct": 1,
+      "explain": "Dãy giảm mỗi lần 1 nên tiếp theo là 1."
+    },
+    {
+      "type": "mc",
+      "q": "Trong các số 3, 1, 2, số bé nhất là?",
+      "opts": [
+        "2",
+        "1",
+        "3"
+      ],
+      "correct": 1,
+      "explain": "1 đứng trước 2 và 3."
+    },
+    {
+      "type": "mc",
+      "q": "Trong các số 1, 3, 2, số lớn nhất là?",
+      "opts": [
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": 2,
+      "explain": "3 đứng sau 1 và 2."
+    },
+    {
+      "type": "mc",
+      "q": "Đếm từ 1 đến 3, số đọc thứ hai là?",
+      "opts": [
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": 1,
+      "explain": "Thứ tự là 1, 2, 3."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi ● ứng với một bạn. Có bao nhiêu bạn? ● ",
+      "opts": [
+        "1",
+        "2",
+        "0"
+      ],
+      "correct": 0,
+      "explain": "Có 1 chấm, tương ứng 1 bạn."
+    },
+    {
+      "type": "mc",
+      "q": "Số nào đứng ngay sau 1 khi đếm tăng?",
+      "opts": [
+        "1",
+        "3",
+        "2"
+      ],
+      "correct": 2,
+      "explain": "Sau 1 là 2."
+    },
+    {
+      "type": "tl",
+      "q": "Số nào đứng ngay trước 3 khi đếm tăng? (Chỉ nhập số.)",
+      "answer": "2",
+      "accepted": [
+        "2",
+        "hai"
+      ],
+      "explain": "Trước 3 là 2."
+    },
+    {
+      "type": "tl",
+      "q": "Đếm ngược từ 3 về 1, số ở giữa là? (Chỉ nhập số.)",
+      "answer": "2",
+      "accepted": [
+        "2",
+        "hai"
+      ],
+      "explain": "3, 2, 1."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m2-40",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 40: Bảng nhân 5",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "9 nhóm, mỗi nhóm 5 bút. Có bao nhiêu bút?",
+      "opts": [
+        "45",
+        "46",
+        "44"
+      ],
+      "correct": 0,
+      "explain": "5 × 9 = 45."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 5 × 6.",
+      "opts": [
+        "30",
+        "31",
+        "29"
+      ],
+      "correct": 0,
+      "explain": "Lấy 5 lặp lại 6 lần."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 5 × … = 40.",
+      "opts": [
+        "8",
+        "9",
+        "7"
+      ],
+      "correct": 0,
+      "explain": "5 × 8 = 40."
+    },
+    {
+      "type": "mc",
+      "q": "Tổng 5 + 5 + 5 + 5 + 5 + 5 + 5 viết bằng phép nhân nào?",
+      "opts": [
+        "5 × 6",
+        "5 × 7",
+        "5 × 8"
+      ],
+      "correct": 1,
+      "explain": "Lấy 5 lặp lại 7 lần."
+    },
+    {
+      "type": "mc",
+      "q": "2 đĩa, mỗi đĩa 5 quả. Có bao nhiêu quả?",
+      "opts": [
+        "11",
+        "10",
+        "9"
+      ],
+      "correct": 1,
+      "explain": "5 × 2 = 10."
+    },
+    {
+      "type": "mc",
+      "q": "Phép nhân nào bằng 15?",
+      "opts": [
+        "5 × 3",
+        "5 × 2",
+        "5 × 4"
+      ],
+      "correct": 0,
+      "explain": "5 × 3 = 15."
+    },
+    {
+      "type": "mc",
+      "q": "Có 10 xe, mỗi xe chở 5 thùng. Có tất cả mấy thùng?",
+      "opts": [
+        "51",
+        "50",
+        "49"
+      ],
+      "correct": 1,
+      "explain": "5 × 10 = 50."
+    },
+    {
+      "type": "mc",
+      "q": "4 bạn, mỗi bạn 5 nhãn. Có tất cả mấy nhãn?",
+      "opts": [
+        "20",
+        "21",
+        "19"
+      ],
+      "correct": 0,
+      "explain": "5 × 4 = 20."
+    },
+    {
+      "type": "tl",
+      "q": "Điền số vào 5 × … = 50. (Chỉ nhập số.)",
+      "answer": "10",
+      "accepted": [
+        "10",
+        "mười"
+      ],
+      "explain": "5 × 10 = 50."
+    },
+    {
+      "type": "tl",
+      "q": "Tìm tích của 5 và 7. (Chỉ nhập số.)",
+      "answer": "35",
+      "accepted": [
+        "35"
+      ],
+      "explain": "5 × 7 = 35."
+    }
+  ]
+}

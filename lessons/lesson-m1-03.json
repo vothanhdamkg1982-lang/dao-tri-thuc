@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-m1-03",
+  "bank": "M1",
+  "term": 1,
+  "title": "Bài 3: Nhiều hơn, ít hơn, bằng nhau",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Nhóm A: ● ● ●. Nhóm B: ■ ■ ■ ■ ■ ■. Nhóm nào nhiều vật hơn?",
+      "opts": [
+        "Bằng nhau",
+        "Nhóm A",
+        "Nhóm B"
+      ],
+      "correct": 2,
+      "explain": "Ghép từng cặp, nhóm B còn thừa."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm đỏ: ● ● ● ● ● ●. Nhóm xanh: ■ ■ ■. Nhóm nào ít vật hơn?",
+      "opts": [
+        "Nhóm đỏ",
+        "Nhóm xanh",
+        "Bằng nhau"
+      ],
+      "correct": 1,
+      "explain": "Nhóm xanh có ít vật hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm 1: ▲ ▲ ▲. Nhóm 2: ■ ■ ■. Hai nhóm thế nào?",
+      "opts": [
+        "Bằng nhau",
+        "Nhóm 1 nhiều hơn",
+        "Nhóm 2 nhiều hơn"
+      ],
+      "correct": 0,
+      "explain": "Ghép từng cặp không thừa."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi bạn có một ghế và còn thừa một ghế. Số ghế thế nào so với số bạn?",
+      "opts": [
+        "Ít hơn",
+        "Nhiều hơn",
+        "Bằng nhau"
+      ],
+      "correct": 1,
+      "explain": "Ghế còn thừa."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi chiếc cốc được đặt trên một chiếc đĩa, không thừa cốc hay đĩa. Số cốc và đĩa thế nào?",
+      "opts": [
+        "Bằng nhau",
+        "Đĩa nhiều hơn",
+        "Cốc nhiều hơn"
+      ],
+      "correct": 0,
+      "explain": "Mỗi cốc ứng với đúng một đĩa."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi bạn nhận một quả, còn một bạn chưa có quả. Số quả thế nào so với số bạn?",
+      "opts": [
+        "Nhiều hơn",
+        "Ít hơn",
+        "Bằng nhau"
+      ],
+      "correct": 1,
+      "explain": "Có bạn chưa nhận được quả."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm A có 3 vật, nhóm B có 6 vật. Nhóm nào ít hơn?",
+      "opts": [
+        "B",
+        "A",
+        "Bằng nhau"
+      ],
+      "correct": 1,
+      "explain": "3 ít hơn 6."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm 1 có 6 vật, nhóm 2 có 3 vật. Nhóm nào nhiều hơn?",
+      "opts": [
+        "1",
+        "2",
+        "Bằng nhau"
+      ],
+      "correct": 0,
+      "explain": "6 nhiều hơn 3."
+    },
+    {
+      "type": "tl",
+      "q": "Mỗi chiếc lọ có một bông hoa, còn thừa một bông. Hoa nhiều hơn hay ít hơn lọ? (Trả lời ngắn.)",
+      "answer": "Nhiều hơn",
+      "accepted": [
+        "Nhiều hơn",
+        "nhiều"
+      ],
+      "explain": "Hoa còn thừa."
+    },
+    {
+      "type": "tl",
+      "q": "Mỗi bút có một nắp, không thừa bút hoặc nắp. Số bút và nắp thế nào? (Trả lời ngắn.)",
+      "answer": "Bằng nhau",
+      "accepted": [
+        "Bằng nhau",
+        "bằng",
+        "như nhau"
+      ],
+      "explain": "Ghép được từng cặp."
+    }
+  ]
+}

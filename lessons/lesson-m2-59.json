@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m2-59",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 59: Phép cộng (không nhớ) trong phạm vi 1000",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền số: 423 + 533 = …",
+      "opts": [
+        "955",
+        "957",
+        "956"
+      ],
+      "correct": 2,
+      "explain": "423 + 533 = 956."
+    },
+    {
+      "type": "mc",
+      "q": "Có 112 quyển vở, có thêm 871 quyển. Có tất cả bao nhiêu quyển?",
+      "opts": [
+        "983",
+        "982",
+        "984"
+      ],
+      "correct": 0,
+      "explain": "112 + 871 = 983."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 505 + … = 645.",
+      "opts": [
+        "139",
+        "140",
+        "141"
+      ],
+      "correct": 1,
+      "explain": "505 + 140 = 645."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 625 + 252. Kết quả nào đúng?",
+      "opts": [
+        "877",
+        "879",
+        "878"
+      ],
+      "correct": 0,
+      "explain": "Tính được 877."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm có 780 que tính, thêm 103 que. Số que sau đó là?",
+      "opts": [
+        "884",
+        "883",
+        "882"
+      ],
+      "correct": 1,
+      "explain": "780 + 103 = 883."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm số bị che: … + 370 = 592.",
+      "opts": [
+        "221",
+        "222",
+        "223"
+      ],
+      "correct": 1,
+      "explain": "222 + 370 = 592."
+    },
+    {
+      "type": "mc",
+      "q": "Phép tính nào có kết quả bằng 546?",
+      "opts": [
+        "315 + 232",
+        "315 + 231",
+        "315 + 233"
+      ],
+      "correct": 1,
+      "explain": "315 + 231 = 546."
+    },
+    {
+      "type": "mc",
+      "q": "Một giỏ có 736 quả, có thêm 163 quả. Có bao nhiêu quả sau đó?",
+      "opts": [
+        "900",
+        "899",
+        "898"
+      ],
+      "correct": 1,
+      "explain": "736 + 163 = 899."
+    },
+    {
+      "type": "tl",
+      "q": "Điền kết quả của 320 + 331. (Chỉ nhập số.)",
+      "answer": "651",
+      "accepted": [
+        "651"
+      ],
+      "explain": "320 + 331 = 651."
+    },
+    {
+      "type": "tl",
+      "q": "Điền số còn thiếu: 596 + … = 999. (Chỉ nhập số.)",
+      "answer": "403",
+      "accepted": [
+        "403"
+      ],
+      "explain": "596 + 403 = 999."
+    }
+  ]
+}

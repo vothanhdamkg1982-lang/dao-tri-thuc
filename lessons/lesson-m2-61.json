@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m2-61",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 61: Phép trừ (không nhớ) trong phạm vi 1000",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền số: 547 - 312 = …",
+      "opts": [
+        "236",
+        "235",
+        "234"
+      ],
+      "correct": 1,
+      "explain": "547 - 312 = 235."
+    },
+    {
+      "type": "mc",
+      "q": "Có 596 quyển vở, cho đi 134 quyển. Còn bao nhiêu quyển?",
+      "opts": [
+        "462",
+        "463",
+        "461"
+      ],
+      "correct": 0,
+      "explain": "596 - 134 = 462."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 899 - … = 62.",
+      "opts": [
+        "838",
+        "837",
+        "836"
+      ],
+      "correct": 1,
+      "explain": "899 - 837 = 62."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 733 - 331. Kết quả nào đúng?",
+      "opts": [
+        "402",
+        "403",
+        "404"
+      ],
+      "correct": 0,
+      "explain": "Tính được 402."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm có 191 que tính, bớt 181 que. Số que sau đó là?",
+      "opts": [
+        "9",
+        "10",
+        "11"
+      ],
+      "correct": 1,
+      "explain": "191 - 181 = 10."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm số bị che: … - 267 = 502.",
+      "opts": [
+        "769",
+        "768",
+        "770"
+      ],
+      "correct": 0,
+      "explain": "769 - 267 = 502."
+    },
+    {
+      "type": "mc",
+      "q": "Phép tính nào có kết quả bằng 569?",
+      "opts": [
+        "889 - 322",
+        "889 - 320",
+        "889 - 321"
+      ],
+      "correct": 1,
+      "explain": "889 - 320 = 569."
+    },
+    {
+      "type": "mc",
+      "q": "Một giỏ có 258 quả, cho đi 244 quả. Có bao nhiêu quả sau đó?",
+      "opts": [
+        "15",
+        "13",
+        "14"
+      ],
+      "correct": 2,
+      "explain": "258 - 244 = 14."
+    },
+    {
+      "type": "tl",
+      "q": "Điền kết quả của 923 - 722. (Chỉ nhập số.)",
+      "answer": "201",
+      "accepted": [
+        "201"
+      ],
+      "explain": "923 - 722 = 201."
+    },
+    {
+      "type": "tl",
+      "q": "Điền số còn thiếu: 996 - … = 323. (Chỉ nhập số.)",
+      "answer": "673",
+      "accepted": [
+        "673"
+      ],
+      "explain": "996 - 673 = 323."
+    }
+  ]
+}

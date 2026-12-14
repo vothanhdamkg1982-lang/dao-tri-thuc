@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m2-50",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 50: So sánh các số tròn trăm, tròn chục",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền dấu: 800 … 900.",
+      "opts": [
+        "=",
+        ">",
+        "<"
+      ],
+      "correct": 2,
+      "explain": "So sánh số trăm."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 800 … 60.",
+      "opts": [
+        ">",
+        "<",
+        "="
+      ],
+      "correct": 0,
+      "explain": "Số tròn trăm này lớn hơn số tròn chục có hai chữ số."
+    },
+    {
+      "type": "mc",
+      "q": "Số lớn nhất: 800, 900, 60.",
+      "opts": [
+        "800",
+        "900",
+        "60"
+      ],
+      "correct": 1,
+      "explain": "So sánh theo hàng trăm."
+    },
+    {
+      "type": "mc",
+      "q": "Số bé nhất: 800, 900, 60.",
+      "opts": [
+        "900",
+        "800",
+        "60"
+      ],
+      "correct": 2,
+      "explain": "Số có hai chữ số bé hơn số có ba chữ số."
+    },
+    {
+      "type": "mc",
+      "q": "Xếp các số 600, 200, 400 tăng dần.",
+      "opts": [
+        "400, 200, 600",
+        "200, 400, 600",
+        "600, 400, 200"
+      ],
+      "correct": 1,
+      "explain": "So sánh hàng trăm."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 10 chục … 100.",
+      "opts": [
+        "<",
+        "=",
+        ">"
+      ],
+      "correct": 1,
+      "explain": "10 chục là 100."
+    },
+    {
+      "type": "mc",
+      "q": "Số tròn trăm ngay sau 800 là?",
+      "opts": [
+        "899",
+        "901",
+        "900"
+      ],
+      "correct": 2,
+      "explain": "Tăng thêm 100."
+    },
+    {
+      "type": "mc",
+      "q": "Số tròn chục ngay trước 60 là?",
+      "opts": [
+        "50",
+        "49",
+        "51"
+      ],
+      "correct": 0,
+      "explain": "Giảm 10."
+    },
+    {
+      "type": "tl",
+      "q": "Trong 200, 70, 800, nhập số lớn nhất.",
+      "answer": "800",
+      "accepted": [
+        "800"
+      ],
+      "explain": "800 lớn nhất."
+    },
+    {
+      "type": "tl",
+      "q": "Trong 90, 500, 300, nhập số bé nhất.",
+      "answer": "90",
+      "accepted": [
+        "90"
+      ],
+      "explain": "90 bé nhất."
+    }
+  ]
+}

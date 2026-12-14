@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m1-19",
+  "bank": "M1",
+  "term": 1,
+  "title": "Bài 19: Ôn tập hình học",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hình nào có dạng giống mặt đồng hồ tròn?",
+      "opts": [
+        "Hình tam giác",
+        "Hình tròn",
+        "Hình vuông"
+      ],
+      "correct": 1,
+      "explain": "Mặt đồng hồ tròn có dạng hình tròn."
+    },
+    {
+      "type": "mc",
+      "q": "Đồ vật nào có dạng khối lập phương rõ nhất?",
+      "opts": [
+        "Xúc xắc hình lập phương",
+        "Quả bóng",
+        "Lon nước"
+      ],
+      "correct": 0,
+      "explain": "Xúc xắc dạng khối lập phương."
+    },
+    {
+      "type": "mc",
+      "q": "Theo thứ tự trái sang phải: An, Bình, Chi. Ai ở giữa?",
+      "opts": [
+        "An",
+        "Bình",
+        "Chi"
+      ],
+      "correct": 1,
+      "explain": "Bình đứng giữa An và Chi."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn nhóm có toàn hình vuông: ■ ■ ● / ■ ■ ■ / ▲ ■ ■.",
+      "opts": [
+        "■ ■ ●",
+        "▲ ■ ■",
+        "■ ■ ■"
+      ],
+      "correct": 2,
+      "explain": "Ba hình trong nhóm đều là hình vuông."
+    },
+    {
+      "type": "mc",
+      "q": "Đồ vật nào có dạng khối hộp chữ nhật rõ nhất?",
+      "opts": [
+        "Quả cam",
+        "Viên gạch hình hộp chữ nhật",
+        "Quả bóng"
+      ],
+      "correct": 1,
+      "explain": "Viên gạch có dạng khối hộp chữ nhật."
+    },
+    {
+      "type": "mc",
+      "q": "Theo thứ tự trái sang phải: ● ■ ▲. Hình ở bên phải hình vuông là gì?",
+      "opts": [
+        "Hình vuông",
+        "Hình tròn",
+        "Hình tam giác"
+      ],
+      "correct": 2,
+      "explain": "Tam giác ở ngay bên phải."
+    },
+    {
+      "type": "mc",
+      "q": "Hình nào không cùng loại với hai hình còn lại: ● ■ ●?",
+      "opts": [
+        "● bên phải",
+        "● bên trái",
+        "■"
+      ],
+      "correct": 2,
+      "explain": "Hai hình tròn giống nhau; hình vuông khác."
+    },
+    {
+      "type": "mc",
+      "q": "Một khối lập phương đặt trên bàn. Mặt tiếp xúc với bàn có dạng gì?",
+      "opts": [
+        "Hình tam giác",
+        "Hình tròn",
+        "Hình vuông"
+      ],
+      "correct": 2,
+      "explain": "Các mặt của khối lập phương đều là hình vuông."
+    },
+    {
+      "type": "tl",
+      "q": "Chim đậu trên cành, mèo đứng dưới gốc. Con nào ở cao hơn? (Trả lời ngắn.)",
+      "answer": "Chim",
+      "accepted": [
+        "Chim"
+      ],
+      "explain": "Chim ở trên cành."
+    },
+    {
+      "type": "tl",
+      "q": "Ghép hai hình vuông bằng nhau sát cạnh thành một hàng, được hình gì? (Trả lời ngắn.)",
+      "answer": "Hình chữ nhật",
+      "accepted": [
+        "Hình chữ nhật",
+        "chữ nhật"
+      ],
+      "explain": "Hai hình vuông ghép sát cạnh tạo hình chữ nhật."
+    }
+  ]
+}

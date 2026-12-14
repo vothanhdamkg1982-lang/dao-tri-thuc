@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m1-28",
+  "bank": "M1",
+  "term": 2,
+  "title": "Bài 28: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đầu bút ở vạch 0, cuối bút ở vạch 8 trên thước cm. Bút dài bao nhiêu cm?",
+      "opts": [
+        "9",
+        "8",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "Từ 0 đến 8 là 8 cm."
+    },
+    {
+      "type": "mc",
+      "q": "Hai băng giấy đặt chung một đầu. Băng đỏ vươn xa hơn băng xanh. Băng nào dài hơn?",
+      "opts": [
+        "Băng xanh",
+        "Băng đỏ",
+        "Hai băng bằng nhau"
+      ],
+      "correct": 1,
+      "explain": "So sánh đầu còn lại khi cùng điểm đầu."
+    },
+    {
+      "type": "mc",
+      "q": "Đo chiều dài bút chì, đơn vị nào phù hợp nhất?",
+      "opts": [
+        "ngày",
+        "giờ",
+        "cm"
+      ],
+      "correct": 2,
+      "explain": "Xăng-ti-mét là đơn vị đo độ dài."
+    },
+    {
+      "type": "mc",
+      "q": "Hai que có hai đầu trùng nhau khi đặt sát. Kết luận nào đúng?",
+      "opts": [
+        "Hai que dài bằng nhau",
+        "Que trên dài hơn",
+        "Que dưới dài hơn"
+      ],
+      "correct": 0,
+      "explain": "Hai đầu trùng nhau nên dài bằng nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Dây A dài 4 cm, dây B dài 8 cm. Dây nào dài hơn?",
+      "opts": [
+        "Dây B",
+        "Dây A",
+        "Hai dây bằng nhau"
+      ],
+      "correct": 0,
+      "explain": "8 cm > 4 cm."
+    },
+    {
+      "type": "mc",
+      "q": "Dải A dài hơn B, B dài hơn C. Dải nào ngắn nhất?",
+      "opts": [
+        "C",
+        "A",
+        "B"
+      ],
+      "correct": 0,
+      "explain": "C ngắn hơn cả B và A."
+    },
+    {
+      "type": "mc",
+      "q": "Đầu que ở vạch 0, cuối que ở vạch 6. Độ dài que (cm) là?",
+      "opts": [
+        "5",
+        "6",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "Đọc vạch cuối khi đầu ở 0."
+    },
+    {
+      "type": "mc",
+      "q": "Dải A ngắn hơn B, B ngắn hơn C. Dải nào dài nhất?",
+      "opts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct": 2,
+      "explain": "C dài hơn B và A."
+    },
+    {
+      "type": "tl",
+      "q": "Để đo đúng bằng thước, đầu vật nên đặt tại đâu? (Trả lời ngắn.)",
+      "answer": "Vạch 0",
+      "accepted": [
+        "Vạch 0",
+        "0",
+        "vạch số 0"
+      ],
+      "explain": "Đặt đầu vật tại vạch 0 rồi đọc vạch cuối."
+    },
+    {
+      "type": "tl",
+      "q": "Muốn so sánh hai que thẳng, trước hết cần làm gì? (Trả lời ngắn.)",
+      "answer": "Đặt chung một đầu",
+      "accepted": [
+        "Đặt chung một đầu",
+        "đặt cùng một đầu",
+        "đặt hai đầu trùng nhau"
+      ],
+      "explain": "Đặt chung một đầu giúp so sánh phần còn lại."
+    }
+  ]
+}

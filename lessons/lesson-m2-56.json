@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m2-56",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 56: Giới thiệu tiền Việt Nam",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Có tờ 500 đồng và tờ 100 đồng. Tổng mệnh giá bao nhiêu đồng?",
+      "opts": [
+        "600",
+        "700",
+        "500"
+      ],
+      "correct": 0,
+      "explain": "500+100=600."
+    },
+    {
+      "type": "mc",
+      "q": "Một ví có tổng 1000 đồng, trong đó có tờ 200 đồng. Lấy tờ đó ra, còn bao nhiêu đồng?",
+      "opts": [
+        "700",
+        "900",
+        "800"
+      ],
+      "correct": 2,
+      "explain": "1000−200=800."
+    },
+    {
+      "type": "mc",
+      "q": "Hai tờ nào có tổng mệnh giá 200 đồng?",
+      "opts": [
+        "Hai tờ 100 đồng",
+        "Hai tờ 200 đồng",
+        "Hai tờ 500 đồng"
+      ],
+      "correct": 0,
+      "explain": "100+100=200."
+    },
+    {
+      "type": "mc",
+      "q": "Có hai tờ 500 đồng. Tổng mệnh giá là bao nhiêu đồng?",
+      "opts": [
+        "900",
+        "1000",
+        "800"
+      ],
+      "correct": 1,
+      "explain": "500+500=1000."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn ghép đủ 700 đồng từ hai tờ, chọn cách nào?",
+      "opts": [
+        "200 và 200 đồng",
+        "500 và 100 đồng",
+        "500 và 200 đồng"
+      ],
+      "correct": 2,
+      "explain": "500+200=700."
+    },
+    {
+      "type": "mc",
+      "q": "Có hai tờ 500 đồng. Tổng mệnh giá bao nhiêu đồng?",
+      "opts": [
+        "900",
+        "1000",
+        "800"
+      ],
+      "correct": 1,
+      "explain": "500+500=1000."
+    },
+    {
+      "type": "mc",
+      "q": "Tờ nào có mệnh giá lớn hơn 200 đồng nhưng nhỏ hơn 1000 đồng?",
+      "opts": [
+        "100 đồng",
+        "1000 đồng",
+        "500 đồng"
+      ],
+      "correct": 2,
+      "explain": "200 < 500 < 1000."
+    },
+    {
+      "type": "mc",
+      "q": "Có 500 đồng, cần ghép đủ 700 đồng. Cần thêm bao nhiêu đồng?",
+      "opts": [
+        "200",
+        "100",
+        "300"
+      ],
+      "correct": 0,
+      "explain": "700−500=200."
+    },
+    {
+      "type": "tl",
+      "q": "Một tờ 100 và một tờ 500 đồng. Nhập tổng số tiền (đồng).",
+      "answer": "600",
+      "accepted": [
+        "600",
+        "600 đồng",
+        "600đồng"
+      ],
+      "explain": "100+500=600."
+    },
+    {
+      "type": "tl",
+      "q": "Hai tờ bằng nhau có tổng mệnh giá 1000 đồng. Mỗi tờ có mệnh giá bao nhiêu đồng? (Chỉ nhập số.)",
+      "answer": "500",
+      "accepted": [
+        "500",
+        "500 đồng",
+        "500đồng"
+      ],
+      "explain": "500+500=1000."
+    }
+  ]
+}

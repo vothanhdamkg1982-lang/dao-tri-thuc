@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m2-21",
+  "bank": "M2",
+  "term": 1,
+  "title": "Bài 21: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền số: 43 + 9 = …",
+      "opts": [
+        "51",
+        "53",
+        "52"
+      ],
+      "correct": 2,
+      "explain": "43 + 9 = 52."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 37 + 55 = …",
+      "opts": [
+        "92",
+        "91",
+        "93"
+      ],
+      "correct": 0,
+      "explain": "37 + 55 = 92."
+    },
+    {
+      "type": "mc",
+      "q": "Có 29 quyển vở, có thêm 4 quyển. Có tất cả bao nhiêu quyển?",
+      "opts": [
+        "33",
+        "34",
+        "32"
+      ],
+      "correct": 0,
+      "explain": "29 + 4 = 33."
+    },
+    {
+      "type": "mc",
+      "q": "Có 57 quyển vở, có thêm 18 quyển. Có tất cả bao nhiêu quyển?",
+      "opts": [
+        "76",
+        "75",
+        "74"
+      ],
+      "correct": 1,
+      "explain": "57 + 18 = 75."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 89 + … = 91.",
+      "opts": [
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": 1,
+      "explain": "89 + 2 = 91."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 28 + … = 51.",
+      "opts": [
+        "23",
+        "24",
+        "22"
+      ],
+      "correct": 0,
+      "explain": "28 + 23 = 51."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 19 + 9. Kết quả nào đúng?",
+      "opts": [
+        "29",
+        "28",
+        "30"
+      ],
+      "correct": 1,
+      "explain": "Tính được 28."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 16 + 75. Kết quả nào đúng?",
+      "opts": [
+        "92",
+        "93",
+        "91"
+      ],
+      "correct": 2,
+      "explain": "Tính được 91."
+    },
+    {
+      "type": "tl",
+      "q": "Nhóm có 88 que tính, thêm 7 que. Số que sau đó là? (Chỉ nhập số.)",
+      "answer": "95",
+      "accepted": [
+        "95"
+      ],
+      "explain": "88 + 7 = 95."
+    },
+    {
+      "type": "tl",
+      "q": "Nhóm có 17 que tính, thêm 76 que. Số que sau đó là? (Chỉ nhập số.)",
+      "answer": "93",
+      "accepted": [
+        "93"
+      ],
+      "explain": "17 + 76 = 93."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m2-48",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 48: Đơn vị, chục, trăm, nghìn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "6 trăm bằng bao nhiêu đơn vị?",
+      "opts": [
+        "600",
+        "601",
+        "599"
+      ],
+      "correct": 0,
+      "explain": "6 trăm là 600."
+    },
+    {
+      "type": "mc",
+      "q": "3 chục là số nào?",
+      "opts": [
+        "31",
+        "30",
+        "29"
+      ],
+      "correct": 1,
+      "explain": "3 chục là 30."
+    },
+    {
+      "type": "mc",
+      "q": "Số tròn trăm liền sau 600 là?",
+      "opts": [
+        "699",
+        "701",
+        "700"
+      ],
+      "correct": 2,
+      "explain": "Tăng thêm 100."
+    },
+    {
+      "type": "mc",
+      "q": "Số tròn chục liền trước 30 là?",
+      "opts": [
+        "21",
+        "20",
+        "19"
+      ],
+      "correct": 1,
+      "explain": "Giảm 10."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 600 … 700.",
+      "opts": [
+        "<",
+        "=",
+        ">"
+      ],
+      "correct": 0,
+      "explain": "So sánh hàng trăm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn số tròn trăm: 601, 600, 610.",
+      "opts": [
+        "600",
+        "610",
+        "601"
+      ],
+      "correct": 0,
+      "explain": "Hàng chục và đơn vị đều bằng 0."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn số tròn chục: 31, 30, 32.",
+      "opts": [
+        "32",
+        "31",
+        "30"
+      ],
+      "correct": 2,
+      "explain": "Hàng đơn vị bằng 0."
+    },
+    {
+      "type": "mc",
+      "q": "Đếm thêm một trăm từ 600 được bao nhiêu?",
+      "opts": [
+        "700",
+        "701",
+        "699"
+      ],
+      "correct": 0,
+      "explain": "600+100=700."
+    },
+    {
+      "type": "tl",
+      "q": "Có 6 hộp, mỗi hộp 100 que. Có bao nhiêu que? (Chỉ nhập số.)",
+      "answer": "600",
+      "accepted": [
+        "600"
+      ],
+      "explain": "6 trăm = 600."
+    },
+    {
+      "type": "tl",
+      "q": "Có 3 bó, mỗi bó 10 que. Nhập số que.",
+      "answer": "30",
+      "accepted": [
+        "30"
+      ],
+      "explain": "3 chục = 30."
+    }
+  ]
+}

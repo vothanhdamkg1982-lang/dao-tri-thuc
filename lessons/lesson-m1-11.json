@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m1-11",
+  "bank": "M1",
+  "term": 1,
+  "title": "Bài 11: Phép trừ trong phạm vi 10",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền số: 5 - 4 = …",
+      "opts": [
+        "2",
+        "0",
+        "1"
+      ],
+      "correct": 2,
+      "explain": "5 - 4 = 1."
+    },
+    {
+      "type": "mc",
+      "q": "Có 6 quyển vở, cho đi 2 quyển. Còn bao nhiêu quyển?",
+      "opts": [
+        "4",
+        "5",
+        "3"
+      ],
+      "correct": 0,
+      "explain": "6 - 2 = 4."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 9 - … = 8.",
+      "opts": [
+        "0",
+        "1",
+        "2"
+      ],
+      "correct": 1,
+      "explain": "9 - 1 = 8."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 5 - 4. Kết quả nào đúng?",
+      "opts": [
+        "2",
+        "3",
+        "1"
+      ],
+      "correct": 2,
+      "explain": "Tính được 1."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm có 1 que tính, bớt 1 que. Số que sau đó là?",
+      "opts": [
+        "2",
+        "0",
+        "1"
+      ],
+      "correct": 1,
+      "explain": "1 - 1 = 0."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm số bị che: … - 4 = 1.",
+      "opts": [
+        "5",
+        "4",
+        "6"
+      ],
+      "correct": 0,
+      "explain": "5 - 4 = 1."
+    },
+    {
+      "type": "mc",
+      "q": "Phép tính nào có kết quả bằng 4?",
+      "opts": [
+        "5 - 2",
+        "5 - 3",
+        "5 - 1"
+      ],
+      "correct": 2,
+      "explain": "5 - 1 = 4."
+    },
+    {
+      "type": "mc",
+      "q": "Một giỏ có 5 quả, cho đi 1 quả. Có bao nhiêu quả sau đó?",
+      "opts": [
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": 1,
+      "explain": "5 - 1 = 4."
+    },
+    {
+      "type": "tl",
+      "q": "Điền kết quả của 8 - 6. (Chỉ nhập số.)",
+      "answer": "2",
+      "accepted": [
+        "2",
+        "hai"
+      ],
+      "explain": "8 - 6 = 2."
+    },
+    {
+      "type": "tl",
+      "q": "Điền số còn thiếu: 8 - … = 6. (Chỉ nhập số.)",
+      "answer": "2",
+      "accepted": [
+        "2",
+        "hai"
+      ],
+      "explain": "8 - 2 = 6."
+    }
+  ]
+}

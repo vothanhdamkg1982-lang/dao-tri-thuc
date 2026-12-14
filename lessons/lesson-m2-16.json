@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m2-16",
+  "bank": "M2",
+  "term": 1,
+  "title": "Bài 16: Lít",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Có 5 lít nước, thêm 3 lít. Có tất cả bao nhiêu lít?",
+      "opts": [
+        "8",
+        "9",
+        "7"
+      ],
+      "correct": 0,
+      "explain": "5 + 3 = 8."
+    },
+    {
+      "type": "mc",
+      "q": "Có 8 lít nước, dùng 3 lít. Còn bao nhiêu lít?",
+      "opts": [
+        "5",
+        "4",
+        "6"
+      ],
+      "correct": 0,
+      "explain": "8 − 3 = 5."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn đo nước theo lít, dùng dụng cụ nào?",
+      "opts": [
+        "thước kẻ",
+        "ca có vạch chia",
+        "đồng hồ"
+      ],
+      "correct": 1,
+      "explain": "Dùng ca có vạch chia."
+    },
+    {
+      "type": "mc",
+      "q": "Đơn vị phù hợp để đo lượng nước trong bài này?",
+      "opts": [
+        "kg",
+        "lít",
+        "giờ"
+      ],
+      "correct": 1,
+      "explain": "Dùng lít."
+    },
+    {
+      "type": "mc",
+      "q": "Hai phần nước có 5 lít và 3 lít. Phần thứ nhất nhiều hơn bao nhiêu lít?",
+      "opts": [
+        "2",
+        "3",
+        "1"
+      ],
+      "correct": 0,
+      "explain": "5 − 3 = 2."
+    },
+    {
+      "type": "mc",
+      "q": "Cần 8 lít nước, đã có 5 lít. Cần thêm bao nhiêu lít?",
+      "opts": [
+        "3",
+        "4",
+        "2"
+      ],
+      "correct": 0,
+      "explain": "8 − 5 = 3."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách ghi đúng kết quả đo nước:",
+      "opts": [
+        "5 lít",
+        "5 giờ",
+        "5 cm"
+      ],
+      "correct": 0,
+      "explain": "Đơn vị đúng là lít."
+    },
+    {
+      "type": "mc",
+      "q": "Phần A 3 lít, phần B hơn A 5 lít. B có bao nhiêu lít?",
+      "opts": [
+        "9",
+        "8",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "3 + 5 = 8."
+    },
+    {
+      "type": "tl",
+      "q": "Có 8 lít, lấy đi 5 lít. Nhập số lít còn lại.",
+      "answer": "3",
+      "accepted": [
+        "3",
+        "ba",
+        "3 lít",
+        "3lít"
+      ],
+      "explain": "8 − 5 = 3."
+    },
+    {
+      "type": "tl",
+      "q": "Ghép hai phần 5 lít và 3 lít. Nhập tổng số lít.",
+      "answer": "8",
+      "accepted": [
+        "8",
+        "tám"
+      ],
+      "explain": "5 + 3 = 8."
+    }
+  ]
+}

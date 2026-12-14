@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m2-35",
+  "bank": "M2",
+  "term": 1,
+  "title": "Bài 35: Ôn tập đo lường",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Có 7 kg gạo, thêm 5 kg. Có tất cả bao nhiêu kg?",
+      "opts": [
+        "12",
+        "11",
+        "13"
+      ],
+      "correct": 0,
+      "explain": "7 + 5 = 12."
+    },
+    {
+      "type": "mc",
+      "q": "Có 6 lít nước, thêm 3 lít. Có tất cả bao nhiêu lít?",
+      "opts": [
+        "10",
+        "8",
+        "9"
+      ],
+      "correct": 2,
+      "explain": "6 + 3 = 9."
+    },
+    {
+      "type": "mc",
+      "q": "5 giờ bằng bao nhiêu phút?",
+      "opts": [
+        "299",
+        "301",
+        "300"
+      ],
+      "correct": 2,
+      "explain": "5 × 60 = 300."
+    },
+    {
+      "type": "mc",
+      "q": "Ngày 16 là chủ nhật. Ngày 17 là?",
+      "opts": [
+        "thứ hai",
+        "thứ ba",
+        "chủ nhật"
+      ],
+      "correct": 0,
+      "explain": "Ngày liền sau là thứ tiếp theo."
+    },
+    {
+      "type": "mc",
+      "q": "Có 12 kg gạo, dùng 5 kg. Còn bao nhiêu kg?",
+      "opts": [
+        "8",
+        "7",
+        "6"
+      ],
+      "correct": 1,
+      "explain": "12 − 5 = 7."
+    },
+    {
+      "type": "mc",
+      "q": "Có 9 lít nước, dùng 3 lít. Còn bao nhiêu lít?",
+      "opts": [
+        "5",
+        "6",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "9 − 3 = 6."
+    },
+    {
+      "type": "mc",
+      "q": "Một tiết hoạt động kéo dài 45 phút, nghỉ thêm 10 phút. Tổng thời gian (phút)?",
+      "opts": [
+        "54",
+        "56",
+        "55"
+      ],
+      "correct": 2,
+      "explain": "45+10=55."
+    },
+    {
+      "type": "mc",
+      "q": "Hôm nay ngày 16. Ngày mai là ngày bao nhiêu?",
+      "opts": [
+        "17",
+        "18",
+        "16"
+      ],
+      "correct": 0,
+      "explain": "Tăng một ngày."
+    },
+    {
+      "type": "tl",
+      "q": "Muốn đo gạo theo kg, dùng dụng cụ nào? (Trả lời ngắn.)",
+      "answer": "cân",
+      "accepted": [
+        "cân"
+      ],
+      "explain": "Dùng cân."
+    },
+    {
+      "type": "tl",
+      "q": "Muốn đo nước theo lít, dùng dụng cụ nào? (Trả lời ngắn.)",
+      "answer": "ca có vạch chia",
+      "accepted": [
+        "ca có vạch chia"
+      ],
+      "explain": "Dùng ca có vạch chia."
+    }
+  ]
+}

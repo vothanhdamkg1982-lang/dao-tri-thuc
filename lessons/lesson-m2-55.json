@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "id": "lesson-m2-55",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 55: Đề-xi-mét, mét, ki-lô-mét",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "7 dm bằng bao nhiêu cm?",
+      "opts": [
+        "70",
+        "69",
+        "71"
+      ],
+      "correct": 0,
+      "explain": "1 dm = 10 cm; 7 dm = 70 cm."
+    },
+    {
+      "type": "mc",
+      "q": "5 m bằng bao nhiêu dm?",
+      "opts": [
+        "49",
+        "50",
+        "51"
+      ],
+      "correct": 1,
+      "explain": "1 m = 10 dm."
+    },
+    {
+      "type": "mc",
+      "q": "7 m bằng bao nhiêu cm?",
+      "opts": [
+        "701",
+        "700",
+        "699"
+      ],
+      "correct": 1,
+      "explain": "1 m = 100 cm."
+    },
+    {
+      "type": "mc",
+      "q": "Đo chiều dài sân trường, đơn vị nào phù hợp nhất?",
+      "opts": [
+        "giờ",
+        "m",
+        "kg"
+      ],
+      "correct": 1,
+      "explain": "Mét là đơn vị độ dài."
+    },
+    {
+      "type": "mc",
+      "q": "Đo quãng đường giữa hai xã, đơn vị phù hợp?",
+      "opts": [
+        "dm",
+        "km",
+        "cm"
+      ],
+      "correct": 1,
+      "explain": "Ki-lô-mét phù hợp với quãng đường dài."
+    },
+    {
+      "type": "mc",
+      "q": "70 cm bằng bao nhiêu dm?",
+      "opts": [
+        "6",
+        "8",
+        "7"
+      ],
+      "correct": 2,
+      "explain": "70 cm = 7 dm."
+    },
+    {
+      "type": "mc",
+      "q": "500 cm bằng bao nhiêu m?",
+      "opts": [
+        "4",
+        "6",
+        "5"
+      ],
+      "correct": 2,
+      "explain": "500 cm = 5 m."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 7 m … 70 dm.",
+      "opts": [
+        ">",
+        "=",
+        "<"
+      ],
+      "correct": 1,
+      "explain": "Hai số đo bằng nhau."
+    },
+    {
+      "type": "tl",
+      "q": "1 km bằng bao nhiêu m? (Chỉ nhập số.)",
+      "answer": "1000",
+      "accepted": [
+        "1000",
+        "1000 m",
+        "1000m"
+      ],
+      "explain": "1 km = 1000 m."
+    },
+    {
+      "type": "tl",
+      "q": "50 dm bằng bao nhiêu m? (Chỉ nhập số.)",
+      "answer": "5",
+      "accepted": [
+        "5",
+        "năm",
+        "5 m",
+        "5m"
+      ],
+      "explain": "10 dm = 1 m."
+    }
+  ]
+}

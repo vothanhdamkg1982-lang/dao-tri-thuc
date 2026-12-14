@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m1-07",
+  "bank": "M1",
+  "term": 1,
+  "title": "Bài 7: Hình vuông, hình tròn, hình tam giác, hình chữ nhật",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Dãy ● ■ ● ■ ● … còn thiếu hình nào?",
+      "opts": [
+        "Hình vuông",
+        "Hình tam giác",
+        "Hình tròn"
+      ],
+      "correct": 0,
+      "explain": "Hình tròn và hình vuông luân phiên."
+    },
+    {
+      "type": "mc",
+      "q": "Mảnh giấy có dạng ▲. Cần tìm mảnh giống nó. Chọn hình nào?",
+      "opts": [
+        "■",
+        "●",
+        "▲"
+      ],
+      "correct": 2,
+      "explain": "Hai hình tam giác cùng dạng."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn mảnh ghép giống biển báo dạng tam giác.",
+      "opts": [
+        "■",
+        "▲",
+        "●"
+      ],
+      "correct": 1,
+      "explain": "Biển dạng tam giác ứng với ▲."
+    },
+    {
+      "type": "mc",
+      "q": "Có 3 hình tròn và 2 hình vuông. Nhóm nào nhiều hình hơn?",
+      "opts": [
+        "Hình tròn",
+        "Hình vuông",
+        "Hai nhóm bằng nhau"
+      ],
+      "correct": 0,
+      "explain": "Ba hình nhiều hơn hai hình."
+    },
+    {
+      "type": "mc",
+      "q": "Hình nào không cùng loại với hai hình còn lại: ● ■ ●?",
+      "opts": [
+        "● bên trái",
+        "■",
+        "● bên phải"
+      ],
+      "correct": 1,
+      "explain": "Hai hình tròn giống nhau; hình vuông khác."
+    },
+    {
+      "type": "mc",
+      "q": "Dãy ▲ ▲ ● ▲ ▲ … cần thêm hình nào?",
+      "opts": [
+        "▲",
+        "●",
+        "■"
+      ],
+      "correct": 1,
+      "explain": "Mẫu lặp lại hai tam giác và một hình tròn."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn hình không xuất hiện trong nhóm ■ ● ■.",
+      "opts": [
+        "Hình tròn",
+        "Hình tam giác",
+        "Hình vuông"
+      ],
+      "correct": 1,
+      "explain": "Nhóm chỉ có tròn và vuông."
+    },
+    {
+      "type": "mc",
+      "q": "Mặt chiếc khăn vuông có dạng gì?",
+      "opts": [
+        "Hình tam giác",
+        "Hình tròn",
+        "Hình vuông"
+      ],
+      "correct": 2,
+      "explain": "Khăn vuông có dạng hình vuông."
+    },
+    {
+      "type": "tl",
+      "q": "Trong nhóm ▲ ■ ▲, có bao nhiêu hình tam giác? (Chỉ nhập số.)",
+      "answer": "2",
+      "accepted": [
+        "2",
+        "hai"
+      ],
+      "explain": "Hai hình ở hai đầu là tam giác."
+    },
+    {
+      "type": "tl",
+      "q": "Chọn hình giống mặt một tờ giấy hình chữ nhật. (Trả lời ngắn.)",
+      "answer": "Hình chữ nhật",
+      "accepted": [
+        "Hình chữ nhật",
+        "chữ nhật"
+      ],
+      "explain": "Tờ giấy hình chữ nhật có dạng hình chữ nhật."
+    }
+  ]
+}

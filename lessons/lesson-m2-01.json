@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m2-01",
+  "bank": "M2",
+  "term": 1,
+  "title": "Bài 1: Ôn tập các số đến 100",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "5 chục và 8 đơn vị là số nào?",
+      "opts": [
+        "68",
+        "48",
+        "58"
+      ],
+      "correct": 2,
+      "explain": "5 chục là 50; thêm 8 được 58."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 3 … 60.",
+      "opts": [
+        ">",
+        "=",
+        "<"
+      ],
+      "correct": 2,
+      "explain": "3 bé hơn 60."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ số hàng chục của 58 là?",
+      "opts": [
+        "6",
+        "5",
+        "4"
+      ],
+      "correct": 1,
+      "explain": "5 ở hàng chục."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 60 … 3.",
+      "opts": [
+        "=",
+        ">",
+        "<"
+      ],
+      "correct": 1,
+      "explain": "60 lớn hơn 3."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ số hàng đơn vị của 58 là?",
+      "opts": [
+        "9",
+        "7",
+        "8"
+      ],
+      "correct": 2,
+      "explain": "8 ở hàng đơn vị."
+    },
+    {
+      "type": "mc",
+      "q": "Hai bạn có cùng 24 viên bi. Số bi hai bạn thế nào?",
+      "opts": [
+        "Bằng nhau",
+        "Bạn thứ nhất nhiều hơn",
+        "Bạn thứ hai nhiều hơn"
+      ],
+      "correct": 0,
+      "explain": "Ghép mỗi viên của bạn này với một viên của bạn kia, không thừa viên nào."
+    },
+    {
+      "type": "mc",
+      "q": "Số liền sau 58 là?",
+      "opts": [
+        "58",
+        "60",
+        "59"
+      ],
+      "correct": 2,
+      "explain": "Sau 58 là 59."
+    },
+    {
+      "type": "mc",
+      "q": "An có 3 que, Bình có 60 que. Ai nhiều que hơn?",
+      "opts": [
+        "Bình",
+        "Hai bạn bằng nhau",
+        "An"
+      ],
+      "correct": 0,
+      "explain": "60 lớn hơn 3."
+    },
+    {
+      "type": "tl",
+      "q": "Số liền trước 58 là? (Chỉ nhập số.)",
+      "answer": "57",
+      "accepted": [
+        "57"
+      ],
+      "explain": "Trước 58 là 57."
+    },
+    {
+      "type": "tl",
+      "q": "Chọn số bé nhất: 95, 93, 94. (Chỉ nhập số.)",
+      "answer": "93",
+      "accepted": [
+        "93"
+      ],
+      "explain": "93 bé nhất."
+    }
+  ]
+}

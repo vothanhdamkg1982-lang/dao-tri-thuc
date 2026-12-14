@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-m2-54",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 54: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "5 trăm, 6 chục và 3 đơn vị viết thành số nào?",
+      "opts": [
+        "564",
+        "563",
+        "562"
+      ],
+      "correct": 1,
+      "explain": "500+60+3=563."
+    },
+    {
+      "type": "mc",
+      "q": "8 trăm bằng bao nhiêu đơn vị?",
+      "opts": [
+        "800",
+        "799",
+        "801"
+      ],
+      "correct": 0,
+      "explain": "8 trăm là 800."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 302 … 917.",
+      "opts": [
+        "=",
+        "<",
+        ">"
+      ],
+      "correct": 1,
+      "explain": "302 bé hơn 917."
+    },
+    {
+      "type": "mc",
+      "q": "Giá trị chữ số 5 trong 563 là?",
+      "opts": [
+        "500",
+        "5",
+        "50"
+      ],
+      "correct": 0,
+      "explain": "Ở hàng trăm."
+    },
+    {
+      "type": "mc",
+      "q": "9 chục là số nào?",
+      "opts": [
+        "89",
+        "90",
+        "91"
+      ],
+      "correct": 1,
+      "explain": "9 chục là 90."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 917 … 302.",
+      "opts": [
+        ">",
+        "=",
+        "<"
+      ],
+      "correct": 0,
+      "explain": "917 lớn hơn 302."
+    },
+    {
+      "type": "mc",
+      "q": "Giá trị chữ số 6 trong 563 là?",
+      "opts": [
+        "60",
+        "6",
+        "600"
+      ],
+      "correct": 0,
+      "explain": "Ở hàng chục."
+    },
+    {
+      "type": "mc",
+      "q": "Số tròn trăm liền sau 800 là?",
+      "opts": [
+        "900",
+        "899",
+        "901"
+      ],
+      "correct": 0,
+      "explain": "Tăng thêm 100."
+    },
+    {
+      "type": "tl",
+      "q": "Hai bạn có cùng 213 viên bi. Số bi hai bạn thế nào? (Trả lời ngắn.)",
+      "answer": "Bằng nhau",
+      "accepted": [
+        "Bằng nhau",
+        "bằng",
+        "như nhau"
+      ],
+      "explain": "Ghép mỗi viên của bạn này với một viên của bạn kia, không thừa viên nào."
+    },
+    {
+      "type": "tl",
+      "q": "Giá trị chữ số 3 trong 563 là? (Chỉ nhập số.)",
+      "answer": "3",
+      "accepted": [
+        "3",
+        "ba"
+      ],
+      "explain": "Ở hàng đơn vị."
+    }
+  ]
+}

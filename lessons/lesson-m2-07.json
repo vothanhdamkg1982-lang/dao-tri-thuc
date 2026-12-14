@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m2-07",
+  "bank": "M2",
+  "term": 1,
+  "title": "Bài 7: Phép cộng (qua 10) trong phạm vi 20",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền số: 9 + 3 = …",
+      "opts": [
+        "12",
+        "11",
+        "13"
+      ],
+      "correct": 0,
+      "explain": "9 + 3 = 12."
+    },
+    {
+      "type": "mc",
+      "q": "Có 6 quyển vở, có thêm 9 quyển. Có tất cả bao nhiêu quyển?",
+      "opts": [
+        "15",
+        "16",
+        "14"
+      ],
+      "correct": 0,
+      "explain": "6 + 9 = 15."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 7 + … = 10.",
+      "opts": [
+        "4",
+        "2",
+        "3"
+      ],
+      "correct": 2,
+      "explain": "7 + 3 = 10."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 6 + 4. Kết quả nào đúng?",
+      "opts": [
+        "10",
+        "12",
+        "11"
+      ],
+      "correct": 0,
+      "explain": "Tính được 10."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm có 7 que tính, thêm 9 que. Số que sau đó là?",
+      "opts": [
+        "17",
+        "15",
+        "16"
+      ],
+      "correct": 2,
+      "explain": "7 + 9 = 16."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm số bị che: … + 18 = 20.",
+      "opts": [
+        "2",
+        "1",
+        "3"
+      ],
+      "correct": 0,
+      "explain": "2 + 18 = 20."
+    },
+    {
+      "type": "mc",
+      "q": "Phép tính nào có kết quả bằng 16?",
+      "opts": [
+        "9 + 7",
+        "9 + 9",
+        "9 + 8"
+      ],
+      "correct": 0,
+      "explain": "9 + 7 = 16."
+    },
+    {
+      "type": "mc",
+      "q": "Một giỏ có 5 quả, có thêm 8 quả. Có bao nhiêu quả sau đó?",
+      "opts": [
+        "14",
+        "12",
+        "13"
+      ],
+      "correct": 2,
+      "explain": "5 + 8 = 13."
+    },
+    {
+      "type": "tl",
+      "q": "Điền kết quả của 11 + 9. (Chỉ nhập số.)",
+      "answer": "20",
+      "accepted": [
+        "20"
+      ],
+      "explain": "11 + 9 = 20."
+    },
+    {
+      "type": "tl",
+      "q": "Điền số còn thiếu: 9 + … = 13. (Chỉ nhập số.)",
+      "answer": "4",
+      "accepted": [
+        "4",
+        "bốn"
+      ],
+      "explain": "9 + 4 = 13."
+    }
+  ]
+}

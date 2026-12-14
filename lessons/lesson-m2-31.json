@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m2-31",
+  "bank": "M2",
+  "term": 1,
+  "title": "Bài 31: Thực hành và trải nghiệm xem đồng hồ, xem lịch",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "6 giờ bằng bao nhiêu phút?",
+      "opts": [
+        "360",
+        "359",
+        "361"
+      ],
+      "correct": 0,
+      "explain": "6 × 60 = 360."
+    },
+    {
+      "type": "mc",
+      "q": "Ngày 17 là thứ ba. Ngày 18 là?",
+      "opts": [
+        "thứ ba",
+        "thứ tư",
+        "thứ năm"
+      ],
+      "correct": 1,
+      "explain": "Ngày liền sau là thứ tiếp theo."
+    },
+    {
+      "type": "mc",
+      "q": "Một tiết hoạt động kéo dài 15 phút, nghỉ thêm 10 phút. Tổng thời gian (phút)?",
+      "opts": [
+        "26",
+        "25",
+        "24"
+      ],
+      "correct": 1,
+      "explain": "15+10=25."
+    },
+    {
+      "type": "mc",
+      "q": "Hôm nay ngày 17. Ngày mai là ngày bao nhiêu?",
+      "opts": [
+        "18",
+        "17",
+        "19"
+      ],
+      "correct": 0,
+      "explain": "Tăng một ngày."
+    },
+    {
+      "type": "mc",
+      "q": "Từ 6 giờ đến 8 giờ cùng buổi là bao nhiêu giờ?",
+      "opts": [
+        "2",
+        "1",
+        "3"
+      ],
+      "correct": 0,
+      "explain": "Đếm hai giờ."
+    },
+    {
+      "type": "mc",
+      "q": "Hôm nay ngày 17. Hôm qua là ngày bao nhiêu?",
+      "opts": [
+        "17",
+        "15",
+        "16"
+      ],
+      "correct": 2,
+      "explain": "Giảm một ngày."
+    },
+    {
+      "type": "mc",
+      "q": "Kim phút chỉ số 6, kim giờ nằm giữa 7 và 8. Đồng hồ chỉ?",
+      "opts": [
+        "7 giờ 30 phút",
+        "7 giờ đúng",
+        "8 giờ 30 phút"
+      ],
+      "correct": 0,
+      "explain": "Kim phút ở số 6 là 30 phút."
+    },
+    {
+      "type": "mc",
+      "q": "Ngày cuối tháng 4 là ngày nào?",
+      "opts": [
+        "30 tháng 4",
+        "29 tháng 4",
+        "31 tháng 4"
+      ],
+      "correct": 0,
+      "explain": "Tháng 4 có 30 ngày."
+    },
+    {
+      "type": "tl",
+      "q": "Một ngày có bao nhiêu giờ? (Chỉ nhập số.)",
+      "answer": "24",
+      "accepted": [
+        "24",
+        "24 giờ",
+        "24giờ"
+      ],
+      "explain": "Một ngày có 24 giờ."
+    },
+    {
+      "type": "tl",
+      "q": "Tháng 12 có bao nhiêu ngày? (Chỉ nhập số.)",
+      "answer": "31",
+      "accepted": [
+        "31",
+        "31 ngày",
+        "31ngày"
+      ],
+      "explain": "Tháng 12 có 31 ngày."
+    }
+  ]
+}

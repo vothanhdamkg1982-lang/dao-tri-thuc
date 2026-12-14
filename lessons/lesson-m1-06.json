@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m1-06",
+  "bank": "M1",
+  "term": 1,
+  "title": "Bài 6: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Có bao nhiêu chấm tròn? ● ● ● ● ● ● ● ● ",
+      "opts": [
+        "8",
+        "7",
+        "9"
+      ],
+      "correct": 0,
+      "explain": "Đếm từng chấm được 8."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 4 … 9.",
+      "opts": [
+        "<",
+        "=",
+        ">"
+      ],
+      "correct": 0,
+      "explain": "4 bé hơn 9."
+    },
+    {
+      "type": "mc",
+      "q": "10 gồm 6 và mấy?",
+      "opts": [
+        "5",
+        "3",
+        "4"
+      ],
+      "correct": 2,
+      "explain": "Tách 10 thành 6 và 4."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số còn thiếu: 5, …, 7.",
+      "opts": [
+        "5",
+        "7",
+        "6"
+      ],
+      "correct": 2,
+      "explain": "Số giữa 5 và 7 là 6."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 9 … 4.",
+      "opts": [
+        "<",
+        ">",
+        "="
+      ],
+      "correct": 1,
+      "explain": "9 lớn hơn 4."
+    },
+    {
+      "type": "mc",
+      "q": "Có 8 hạt, 1 hạt màu đỏ, còn lại màu xanh. Có mấy hạt xanh?",
+      "opts": [
+        "8",
+        "7",
+        "6"
+      ],
+      "correct": 1,
+      "explain": "1 và 7 tạo thành 8."
+    },
+    {
+      "type": "mc",
+      "q": "Trong dãy 7, 6, …, số tiếp theo là số nào?",
+      "opts": [
+        "6",
+        "5",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "Dãy giảm mỗi lần 1 nên tiếp theo là 5."
+    },
+    {
+      "type": "mc",
+      "q": "Hai bạn có cùng 4 viên bi. Số bi hai bạn thế nào?",
+      "opts": [
+        "Bạn thứ nhất nhiều hơn",
+        "Bạn thứ hai nhiều hơn",
+        "Bằng nhau"
+      ],
+      "correct": 2,
+      "explain": "Ghép mỗi viên của bạn này với một viên của bạn kia, không thừa viên nào."
+    },
+    {
+      "type": "tl",
+      "q": "Nhóm 6 bút và nhóm 4 bút gộp lại có mấy bút? (Chỉ nhập số.)",
+      "answer": "10",
+      "accepted": [
+        "10",
+        "mười"
+      ],
+      "explain": "Gộp 6 với 4 được 10."
+    },
+    {
+      "type": "tl",
+      "q": "Trong các số 7, 5, 6, số bé nhất là? (Chỉ nhập số.)",
+      "answer": "5",
+      "accepted": [
+        "5",
+        "năm"
+      ],
+      "explain": "5 đứng trước 6 và 7."
+    }
+  ]
+}

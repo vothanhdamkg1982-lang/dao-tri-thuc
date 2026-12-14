@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m1-22",
+  "bank": "M1",
+  "term": 2,
+  "title": "Bài 22: So sánh số có hai chữ số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền dấu: 15 … 32.",
+      "opts": [
+        ">",
+        "=",
+        "<"
+      ],
+      "correct": 2,
+      "explain": "15 bé hơn 32."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 32 … 15.",
+      "opts": [
+        "=",
+        "<",
+        ">"
+      ],
+      "correct": 2,
+      "explain": "32 lớn hơn 15."
+    },
+    {
+      "type": "mc",
+      "q": "Hai bạn có cùng 46 viên bi. Số bi hai bạn thế nào?",
+      "opts": [
+        "Bạn thứ hai nhiều hơn",
+        "Bằng nhau",
+        "Bạn thứ nhất nhiều hơn"
+      ],
+      "correct": 1,
+      "explain": "Ghép mỗi viên của bạn này với một viên của bạn kia, không thừa viên nào."
+    },
+    {
+      "type": "mc",
+      "q": "An có 15 que, Bình có 32 que. Ai nhiều que hơn?",
+      "opts": [
+        "Hai bạn bằng nhau",
+        "Bình",
+        "An"
+      ],
+      "correct": 1,
+      "explain": "32 lớn hơn 15."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn số bé nhất: 95, 93, 94.",
+      "opts": [
+        "93",
+        "94",
+        "95"
+      ],
+      "correct": 0,
+      "explain": "93 bé nhất."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn số lớn nhất: 93, 95, 94.",
+      "opts": [
+        "93",
+        "95",
+        "94"
+      ],
+      "correct": 1,
+      "explain": "95 lớn nhất."
+    },
+    {
+      "type": "mc",
+      "q": "Cách xếp từ bé đến lớn nào đúng?",
+      "opts": [
+        "32, 15",
+        "15, 32",
+        "32, 32"
+      ],
+      "correct": 1,
+      "explain": "15 < 32."
+    },
+    {
+      "type": "mc",
+      "q": "Số nào lớn hơn 93 nhưng bé hơn 95?",
+      "opts": [
+        "95",
+        "93",
+        "94"
+      ],
+      "correct": 2,
+      "explain": "Số duy nhất là 94."
+    },
+    {
+      "type": "tl",
+      "q": "Hai nhóm có 15 và 32 vật. Nhóm ít vật hơn có mấy vật? (Chỉ nhập số.)",
+      "answer": "15",
+      "accepted": [
+        "15"
+      ],
+      "explain": "15 ít hơn 32."
+    },
+    {
+      "type": "tl",
+      "q": "Số đứng giữa 93 và 95 là? (Chỉ nhập số.)",
+      "answer": "94",
+      "accepted": [
+        "94"
+      ],
+      "explain": "93, 94, 95."
+    }
+  ]
+}

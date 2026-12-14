@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m2-69",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 69: Ôn tập phép cộng, phép trừ trong phạm vi 100",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền số: 58 + 16 = …",
+      "opts": [
+        "75",
+        "73",
+        "74"
+      ],
+      "correct": 2,
+      "explain": "58 + 16 = 74."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 41 - 37 = …",
+      "opts": [
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": 1,
+      "explain": "41 - 37 = 4."
+    },
+    {
+      "type": "mc",
+      "q": "Có 58 quyển vở, có thêm 22 quyển. Có tất cả bao nhiêu quyển?",
+      "opts": [
+        "81",
+        "80",
+        "79"
+      ],
+      "correct": 1,
+      "explain": "58 + 22 = 80."
+    },
+    {
+      "type": "mc",
+      "q": "Có 90 quyển vở, cho đi 23 quyển. Còn bao nhiêu quyển?",
+      "opts": [
+        "66",
+        "67",
+        "68"
+      ],
+      "correct": 1,
+      "explain": "90 - 23 = 67."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 27 + … = 61.",
+      "opts": [
+        "33",
+        "34",
+        "35"
+      ],
+      "correct": 1,
+      "explain": "27 + 34 = 61."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 86 - … = 69.",
+      "opts": [
+        "17",
+        "16",
+        "18"
+      ],
+      "correct": 0,
+      "explain": "86 - 17 = 69."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 39 + 52. Kết quả nào đúng?",
+      "opts": [
+        "92",
+        "91",
+        "93"
+      ],
+      "correct": 1,
+      "explain": "Tính được 91."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 31 - 15. Kết quả nào đúng?",
+      "opts": [
+        "18",
+        "16",
+        "17"
+      ],
+      "correct": 1,
+      "explain": "Tính được 16."
+    },
+    {
+      "type": "tl",
+      "q": "Nhóm có 48 que tính, thêm 45 que. Số que sau đó là? (Chỉ nhập số.)",
+      "answer": "93",
+      "accepted": [
+        "93"
+      ],
+      "explain": "48 + 45 = 93."
+    },
+    {
+      "type": "tl",
+      "q": "Nhóm có 80 que tính, bớt 13 que. Số que sau đó là? (Chỉ nhập số.)",
+      "answer": "67",
+      "accepted": [
+        "67"
+      ],
+      "explain": "80 - 13 = 67."
+    }
+  ]
+}

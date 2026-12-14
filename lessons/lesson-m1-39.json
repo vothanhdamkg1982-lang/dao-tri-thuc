@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m1-39",
+  "bank": "M1",
+  "term": 2,
+  "title": "Bài 39: Ôn tập các số và phép tính trong phạm vi 100",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "6 chục và 3 đơn vị là số nào?",
+      "opts": [
+        "73",
+        "53",
+        "63"
+      ],
+      "correct": 2,
+      "explain": "6 chục là 60; thêm 3 được 63."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 14 + 50 = …",
+      "opts": [
+        "65",
+        "64",
+        "63"
+      ],
+      "correct": 1,
+      "explain": "14 + 50 = 64."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 99 - 23 = …",
+      "opts": [
+        "75",
+        "77",
+        "76"
+      ],
+      "correct": 2,
+      "explain": "99 - 23 = 76."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ số hàng chục của 63 là?",
+      "opts": [
+        "5",
+        "7",
+        "6"
+      ],
+      "correct": 2,
+      "explain": "6 ở hàng chục."
+    },
+    {
+      "type": "mc",
+      "q": "Có 82 quyển vở, có thêm 13 quyển. Có tất cả bao nhiêu quyển?",
+      "opts": [
+        "94",
+        "95",
+        "96"
+      ],
+      "correct": 1,
+      "explain": "82 + 13 = 95."
+    },
+    {
+      "type": "mc",
+      "q": "Có 98 quyển vở, cho đi 42 quyển. Còn bao nhiêu quyển?",
+      "opts": [
+        "56",
+        "55",
+        "57"
+      ],
+      "correct": 0,
+      "explain": "98 - 42 = 56."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ số hàng đơn vị của 63 là?",
+      "opts": [
+        "2",
+        "4",
+        "3"
+      ],
+      "correct": 2,
+      "explain": "3 ở hàng đơn vị."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 20 + … = 30.",
+      "opts": [
+        "10",
+        "11",
+        "9"
+      ],
+      "correct": 0,
+      "explain": "20 + 10 = 30."
+    },
+    {
+      "type": "tl",
+      "q": "Điền số thích hợp: 83 - … = 42. (Chỉ nhập số.)",
+      "answer": "41",
+      "accepted": [
+        "41"
+      ],
+      "explain": "83 - 41 = 42."
+    },
+    {
+      "type": "tl",
+      "q": "Số liền sau 63 là? (Chỉ nhập số.)",
+      "answer": "64",
+      "accepted": [
+        "64"
+      ],
+      "explain": "Sau 63 là 64."
+    }
+  ]
+}

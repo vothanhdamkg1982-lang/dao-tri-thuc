@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m1-38",
+  "bank": "M1",
+  "term": 2,
+  "title": "Bài 38: Ôn tập các số và phép tính trong phạm vi 10",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Có bao nhiêu chấm tròn? ● ● ",
+      "opts": [
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": 1,
+      "explain": "Đếm từng chấm được 2."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 1 + 6 = …",
+      "opts": [
+        "6",
+        "7",
+        "8"
+      ],
+      "correct": 1,
+      "explain": "1 + 6 = 7."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 9 - 3 = …",
+      "opts": [
+        "7",
+        "6",
+        "5"
+      ],
+      "correct": 1,
+      "explain": "9 - 3 = 6."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số còn thiếu: 7, …, 9.",
+      "opts": [
+        "9",
+        "8",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "Số giữa 7 và 9 là 8."
+    },
+    {
+      "type": "mc",
+      "q": "Có 2 quyển vở, có thêm 5 quyển. Có tất cả bao nhiêu quyển?",
+      "opts": [
+        "8",
+        "6",
+        "7"
+      ],
+      "correct": 2,
+      "explain": "2 + 5 = 7."
+    },
+    {
+      "type": "mc",
+      "q": "Có 9 quyển vở, cho đi 7 quyển. Còn bao nhiêu quyển?",
+      "opts": [
+        "2",
+        "1",
+        "3"
+      ],
+      "correct": 0,
+      "explain": "9 - 7 = 2."
+    },
+    {
+      "type": "mc",
+      "q": "Trong dãy 9, 8, …, số tiếp theo là số nào?",
+      "opts": [
+        "9",
+        "7",
+        "8"
+      ],
+      "correct": 1,
+      "explain": "Dãy giảm mỗi lần 1 nên tiếp theo là 7."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 3 + … = 8.",
+      "opts": [
+        "5",
+        "6",
+        "4"
+      ],
+      "correct": 0,
+      "explain": "3 + 5 = 8."
+    },
+    {
+      "type": "tl",
+      "q": "Điền số thích hợp: 8 - … = 5. (Chỉ nhập số.)",
+      "answer": "3",
+      "accepted": [
+        "3",
+        "ba"
+      ],
+      "explain": "8 - 3 = 5."
+    },
+    {
+      "type": "tl",
+      "q": "Trong các số 9, 7, 8, số bé nhất là? (Chỉ nhập số.)",
+      "answer": "7",
+      "accepted": [
+        "7",
+        "bảy"
+      ],
+      "explain": "7 đứng trước 8 và 9."
+    }
+  ]
+}

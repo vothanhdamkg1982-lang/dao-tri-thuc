@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-m1-25",
+  "bank": "M1",
+  "term": 2,
+  "title": "Bài 25: Dài hơn, ngắn hơn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hai băng giấy đặt chung một đầu. Băng đỏ vươn xa hơn băng xanh. Băng nào dài hơn?",
+      "opts": [
+        "Băng đỏ",
+        "Hai băng bằng nhau",
+        "Băng xanh"
+      ],
+      "correct": 0,
+      "explain": "So sánh đầu còn lại khi cùng điểm đầu."
+    },
+    {
+      "type": "mc",
+      "q": "Hai que có hai đầu trùng nhau khi đặt sát. Kết luận nào đúng?",
+      "opts": [
+        "Que trên dài hơn",
+        "Hai que dài bằng nhau",
+        "Que dưới dài hơn"
+      ],
+      "correct": 1,
+      "explain": "Hai đầu trùng nhau nên dài bằng nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Dải A dài hơn B, B dài hơn C. Dải nào ngắn nhất?",
+      "opts": [
+        "C",
+        "B",
+        "A"
+      ],
+      "correct": 0,
+      "explain": "C ngắn hơn cả B và A."
+    },
+    {
+      "type": "mc",
+      "q": "Dải A ngắn hơn B, B ngắn hơn C. Dải nào dài nhất?",
+      "opts": [
+        "A",
+        "C",
+        "B"
+      ],
+      "correct": 1,
+      "explain": "C dài hơn B và A."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn so sánh hai que thẳng, trước hết cần làm gì?",
+      "opts": [
+        "Chỉ nhìn màu que",
+        "Đặt chung một đầu",
+        "Đặt lệch hai đầu"
+      ],
+      "correct": 1,
+      "explain": "Đặt chung một đầu giúp so sánh phần còn lại."
+    },
+    {
+      "type": "mc",
+      "q": "Dây đỏ và dây xanh dài bằng nhau. Dây vàng ngắn hơn dây đỏ. Dây nào ngắn hơn dây xanh?",
+      "opts": [
+        "Không có dây nào",
+        "Dây đỏ",
+        "Dây vàng"
+      ],
+      "correct": 2,
+      "explain": "Dây đỏ bằng dây xanh nên dây vàng ngắn hơn cả hai."
+    },
+    {
+      "type": "mc",
+      "q": "Hai bút đặt lệch đầu, một bút nhô ra nhiều hơn. Có thể kết luận ngay không?",
+      "opts": [
+        "Bút nhô ra luôn dài hơn",
+        "Hai bút luôn bằng nhau",
+        "Chưa, cần đặt cùng đầu"
+      ],
+      "correct": 2,
+      "explain": "Phải so sánh ở cùng điểm đầu."
+    },
+    {
+      "type": "mc",
+      "q": "Dải A dài hơn B; C dài bằng B. Dải nào dài nhất?",
+      "opts": [
+        "C",
+        "B",
+        "A"
+      ],
+      "correct": 2,
+      "explain": "A dài hơn cả B và C."
+    },
+    {
+      "type": "tl",
+      "q": "Dây đỏ ngắn hơn dây vàng; dây xanh dài bằng dây đỏ. Dây nào dài nhất? (Trả lời ngắn.)",
+      "answer": "Dây vàng",
+      "accepted": [
+        "Dây vàng",
+        "vàng"
+      ],
+      "explain": "Vàng dài hơn hai dây còn lại."
+    },
+    {
+      "type": "tl",
+      "q": "Hai que dài bằng nhau. Ghép thêm một đoạn vào que thứ nhất. Que nào dài hơn? (Trả lời ngắn.)",
+      "answer": "Que thứ nhất",
+      "accepted": [
+        "Que thứ nhất",
+        "que 1",
+        "que số 1"
+      ],
+      "explain": "Thêm đoạn làm que thứ nhất dài hơn."
+    }
+  ]
+}

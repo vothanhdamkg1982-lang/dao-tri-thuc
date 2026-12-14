@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m2-14",
+  "bank": "M2",
+  "term": 1,
+  "title": "Bài 14: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền số: 2 + 18 = …",
+      "opts": [
+        "21",
+        "20",
+        "19"
+      ],
+      "correct": 1,
+      "explain": "2 + 18 = 20."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 11 - 7 = …",
+      "opts": [
+        "4",
+        "5",
+        "3"
+      ],
+      "correct": 0,
+      "explain": "11 - 7 = 4."
+    },
+    {
+      "type": "mc",
+      "q": "Lan có 52 nhãn vở, Hà có 24. Lan nhiều hơn Hà bao nhiêu nhãn?",
+      "opts": [
+        "27",
+        "28",
+        "29"
+      ],
+      "correct": 1,
+      "explain": "52 − 24 = 28."
+    },
+    {
+      "type": "mc",
+      "q": "Có 7 quyển vở, có thêm 9 quyển. Có tất cả bao nhiêu quyển?",
+      "opts": [
+        "15",
+        "16",
+        "17"
+      ],
+      "correct": 1,
+      "explain": "7 + 9 = 16."
+    },
+    {
+      "type": "mc",
+      "q": "Có 17 quyển vở, cho đi 9 quyển. Còn bao nhiêu quyển?",
+      "opts": [
+        "9",
+        "8",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "17 - 9 = 8."
+    },
+    {
+      "type": "mc",
+      "q": "Tổ 1 có 24 bạn, tổ 2 có 52 bạn. Tổ 1 ít hơn bao nhiêu bạn?",
+      "opts": [
+        "27",
+        "28",
+        "29"
+      ],
+      "correct": 1,
+      "explain": "52 − 24 = 28."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 2 + … = 11.",
+      "opts": [
+        "9",
+        "10",
+        "8"
+      ],
+      "correct": 0,
+      "explain": "2 + 9 = 11."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 16 - … = 7.",
+      "opts": [
+        "8",
+        "9",
+        "10"
+      ],
+      "correct": 1,
+      "explain": "16 - 9 = 7."
+    },
+    {
+      "type": "tl",
+      "q": "Có 24 bút đỏ, bút xanh nhiều hơn 28 chiếc. Có bao nhiêu bút xanh? (Chỉ nhập số.)",
+      "answer": "52",
+      "accepted": [
+        "52"
+      ],
+      "explain": "24 + 28 = 52."
+    },
+    {
+      "type": "tl",
+      "q": "Bạn tính 2 + 9. Kết quả nào đúng? (Chỉ nhập số.)",
+      "answer": "11",
+      "accepted": [
+        "11",
+        "mười một"
+      ],
+      "explain": "Tính được 11."
+    }
+  ]
+}

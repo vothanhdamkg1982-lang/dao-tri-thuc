@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m1-24",
+  "bank": "M1",
+  "term": 2,
+  "title": "Bài 24: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "4 chục và 5 đơn vị là số nào?",
+      "opts": [
+        "55",
+        "45",
+        "35"
+      ],
+      "correct": 1,
+      "explain": "4 chục là 40; thêm 5 được 45."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 1 … 77.",
+      "opts": [
+        "=",
+        ">",
+        "<"
+      ],
+      "correct": 2,
+      "explain": "1 bé hơn 77."
+    },
+    {
+      "type": "mc",
+      "q": "8 chục và 4 đơn vị là số nào?",
+      "opts": [
+        "84",
+        "74",
+        "94"
+      ],
+      "correct": 0,
+      "explain": "8 chục là 80; thêm 4 được 84."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ số hàng chục của 45 là?",
+      "opts": [
+        "3",
+        "5",
+        "4"
+      ],
+      "correct": 2,
+      "explain": "4 ở hàng chục."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 77 … 1.",
+      "opts": [
+        "<",
+        "=",
+        ">"
+      ],
+      "correct": 2,
+      "explain": "77 lớn hơn 1."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ số hàng chục của 84 là?",
+      "opts": [
+        "7",
+        "8",
+        "9"
+      ],
+      "correct": 1,
+      "explain": "8 ở hàng chục."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ số hàng đơn vị của 45 là?",
+      "opts": [
+        "6",
+        "4",
+        "5"
+      ],
+      "correct": 2,
+      "explain": "5 ở hàng đơn vị."
+    },
+    {
+      "type": "mc",
+      "q": "Hai bạn có cùng 92 viên bi. Số bi hai bạn thế nào?",
+      "opts": [
+        "Bằng nhau",
+        "Bạn thứ hai nhiều hơn",
+        "Bạn thứ nhất nhiều hơn"
+      ],
+      "correct": 0,
+      "explain": "Ghép mỗi viên của bạn này với một viên của bạn kia, không thừa viên nào."
+    },
+    {
+      "type": "tl",
+      "q": "Chữ số hàng đơn vị của 84 là? (Chỉ nhập số.)",
+      "answer": "4",
+      "accepted": [
+        "4",
+        "bốn"
+      ],
+      "explain": "4 ở hàng đơn vị."
+    },
+    {
+      "type": "tl",
+      "q": "Số liền sau 45 là? (Chỉ nhập số.)",
+      "answer": "46",
+      "accepted": [
+        "46"
+      ],
+      "explain": "Sau 45 là 46."
+    }
+  ]
+}

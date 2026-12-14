@@ -1,0 +1,121 @@
+{
+  "v": 1,
+  "id": "lesson-m1-34",
+  "bank": "M1",
+  "term": 2,
+  "title": "Bài 34: Xem giờ đúng trên đồng hồ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đồng hồ 🕙 chỉ mấy giờ đúng?",
+      "opts": [
+        "10",
+        "11",
+        "9"
+      ],
+      "correct": 0,
+      "explain": "Kim phút ở số 12, kim giờ chỉ 10."
+    },
+    {
+      "type": "mc",
+      "q": "Kim dài ở số 12, kim ngắn chỉ số 3. Đồng hồ chỉ mấy giờ?",
+      "opts": [
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": 1,
+      "explain": "Đồng hồ chỉ 3 giờ."
+    },
+    {
+      "type": "mc",
+      "q": "Đồng hồ nào chỉ 2 giờ đúng?",
+      "opts": [
+        "🕓",
+        "🕒",
+        "🕑"
+      ],
+      "correct": 2,
+      "explain": "Kim dài ở số 12, kim ngắn ở số 2."
+    },
+    {
+      "type": "mc",
+      "q": "Đồng hồ 🕔 chỉ mấy giờ?",
+      "opts": [
+        "4",
+        "6",
+        "5"
+      ],
+      "correct": 2,
+      "explain": "Kim ngắn chỉ 5."
+    },
+    {
+      "type": "mc",
+      "q": "Khi đồng hồ chỉ 10 giờ đúng, kim dài ở số nào?",
+      "opts": [
+        "3",
+        "6",
+        "12"
+      ],
+      "correct": 2,
+      "explain": "Kim phút ở số 12 khi giờ đúng."
+    },
+    {
+      "type": "mc",
+      "q": "Đồng hồ nào chỉ 3 giờ?",
+      "opts": [
+        "🕒",
+        "🕖",
+        "🕕"
+      ],
+      "correct": 0,
+      "explain": "Chọn đồng hồ có kim giờ chỉ 3."
+    },
+    {
+      "type": "mc",
+      "q": "Đồng hồ chỉ 2 giờ. Một giờ sau là mấy giờ?",
+      "opts": [
+        "3",
+        "4",
+        "2"
+      ],
+      "correct": 0,
+      "explain": "2 giờ rồi đến 3 giờ."
+    },
+    {
+      "type": "mc",
+      "q": "Kim dài chỉ 12, kim ngắn chỉ 7. Cách đọc đúng?",
+      "opts": [
+        "7 giờ",
+        "6 giờ",
+        "12 giờ"
+      ],
+      "correct": 0,
+      "explain": "Kim ngắn chỉ giờ."
+    },
+    {
+      "type": "tl",
+      "q": "Đồng hồ 🕒. Nhập số giờ.",
+      "answer": "3",
+      "accepted": [
+        "3",
+        "ba",
+        "3 giờ",
+        "3giờ"
+      ],
+      "explain": "Kim giờ chỉ 3."
+    },
+    {
+      "type": "tl",
+      "q": "Kim phút chỉ 12, kim giờ chỉ 5. Nhập số giờ.",
+      "answer": "5",
+      "accepted": [
+        "5",
+        "năm",
+        "5 giờ",
+        "5giờ"
+      ],
+      "explain": "Đồng hồ chỉ 5 giờ đúng."
+    }
+  ]
+}

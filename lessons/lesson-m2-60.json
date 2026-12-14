@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m2-60",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 60: Phép cộng (có nhớ) trong phạm vi 1000",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền số: 669 + 141 = …",
+      "opts": [
+        "811",
+        "810",
+        "809"
+      ],
+      "correct": 1,
+      "explain": "669 + 141 = 810."
+    },
+    {
+      "type": "mc",
+      "q": "Có 476 quyển vở, có thêm 160 quyển. Có tất cả bao nhiêu quyển?",
+      "opts": [
+        "635",
+        "636",
+        "637"
+      ],
+      "correct": 1,
+      "explain": "476 + 160 = 636."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 247 + … = 970.",
+      "opts": [
+        "723",
+        "724",
+        "722"
+      ],
+      "correct": 0,
+      "explain": "247 + 723 = 970."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 579 + 418. Kết quả nào đúng?",
+      "opts": [
+        "999",
+        "997",
+        "998"
+      ],
+      "correct": 1,
+      "explain": "Tính được 997."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm có 197 que tính, thêm 481 que. Số que sau đó là?",
+      "opts": [
+        "679",
+        "677",
+        "678"
+      ],
+      "correct": 2,
+      "explain": "197 + 481 = 678."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm số bị che: … + 146 = 627.",
+      "opts": [
+        "482",
+        "481",
+        "480"
+      ],
+      "correct": 1,
+      "explain": "481 + 146 = 627."
+    },
+    {
+      "type": "mc",
+      "q": "Phép tính nào có kết quả bằng 563?",
+      "opts": [
+        "276 + 288",
+        "276 + 287",
+        "276 + 289"
+      ],
+      "correct": 1,
+      "explain": "276 + 287 = 563."
+    },
+    {
+      "type": "mc",
+      "q": "Một giỏ có 353 quả, có thêm 595 quả. Có bao nhiêu quả sau đó?",
+      "opts": [
+        "948",
+        "947",
+        "949"
+      ],
+      "correct": 0,
+      "explain": "353 + 595 = 948."
+    },
+    {
+      "type": "tl",
+      "q": "Điền kết quả của 457 + 105. (Chỉ nhập số.)",
+      "answer": "562",
+      "accepted": [
+        "562"
+      ],
+      "explain": "457 + 105 = 562."
+    },
+    {
+      "type": "tl",
+      "q": "Điền số còn thiếu: 156 + … = 720. (Chỉ nhập số.)",
+      "answer": "564",
+      "accepted": [
+        "564"
+      ],
+      "explain": "156 + 564 = 720."
+    }
+  ]
+}

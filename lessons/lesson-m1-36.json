@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m1-36",
+  "bank": "M1",
+  "term": 2,
+  "title": "Bài 36: Thực hành xem lịch và giờ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đồng hồ 🕓 chỉ mấy giờ đúng?",
+      "opts": [
+        "4",
+        "3",
+        "5"
+      ],
+      "correct": 0,
+      "explain": "Kim phút ở số 12, kim giờ chỉ 4."
+    },
+    {
+      "type": "mc",
+      "q": "Hôm nay là thứ năm. Ngày mai là?",
+      "opts": [
+        "thứ sáu",
+        "thứ tư",
+        "thứ năm"
+      ],
+      "correct": 0,
+      "explain": "Ngày mai là ngày tiếp theo."
+    },
+    {
+      "type": "mc",
+      "q": "Kim dài ở số 12, kim ngắn chỉ số 7. Đồng hồ chỉ mấy giờ?",
+      "opts": [
+        "8",
+        "6",
+        "7"
+      ],
+      "correct": 2,
+      "explain": "Đồng hồ chỉ 7 giờ."
+    },
+    {
+      "type": "mc",
+      "q": "Hôm nay là thứ hai. Hôm qua là?",
+      "opts": [
+        "thứ ba",
+        "thứ hai",
+        "chủ nhật"
+      ],
+      "correct": 2,
+      "explain": "Hôm qua là ngày liền trước."
+    },
+    {
+      "type": "mc",
+      "q": "Đồng hồ nào chỉ 8 giờ đúng?",
+      "opts": [
+        "🕗",
+        "🕘",
+        "🕙"
+      ],
+      "correct": 0,
+      "explain": "Kim dài ở số 12, kim ngắn ở số 8."
+    },
+    {
+      "type": "mc",
+      "q": "Sau thứ sáu hai ngày là?",
+      "opts": [
+        "chủ nhật",
+        "thứ bảy",
+        "thứ hai"
+      ],
+      "correct": 0,
+      "explain": "Đếm tiến hai ngày."
+    },
+    {
+      "type": "mc",
+      "q": "Đồng hồ 🕔 chỉ mấy giờ?",
+      "opts": [
+        "5",
+        "6",
+        "4"
+      ],
+      "correct": 0,
+      "explain": "Kim ngắn chỉ 5."
+    },
+    {
+      "type": "mc",
+      "q": "Sau chủ nhật là ngày nào?",
+      "opts": [
+        "thứ bảy",
+        "thứ hai",
+        "thứ ba"
+      ],
+      "correct": 1,
+      "explain": "Tuần mới bắt đầu thứ hai."
+    },
+    {
+      "type": "tl",
+      "q": "Khi đồng hồ chỉ 4 giờ đúng, kim dài ở số nào? (Chỉ nhập số.)",
+      "answer": "12",
+      "accepted": [
+        "12",
+        "mười hai"
+      ],
+      "explain": "Kim phút ở số 12 khi giờ đúng."
+    },
+    {
+      "type": "tl",
+      "q": "Một tuần có bao nhiêu ngày? (Chỉ nhập số.)",
+      "answer": "7",
+      "accepted": [
+        "7",
+        "bảy",
+        "7 ngày",
+        "7ngày"
+      ],
+      "explain": "Đếm từ thứ hai đến chủ nhật."
+    }
+  ]
+}

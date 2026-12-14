@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m2-65",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 65: Biểu đồ tranh",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Mỗi ● là một bạn. Đỏ: ● ● ● ● ; Xanh: ● ● ● ; Vàng: ● ● ● ● ● ● . Có bao nhiêu bạn chọn đỏ?",
+      "opts": [
+        "3",
+        "5",
+        "4"
+      ],
+      "correct": 2,
+      "explain": "Đếm chấm ở nhóm đỏ."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi ● là một bạn. Đỏ: ● ● ● ● ; Xanh: ● ● ● ; Vàng: ● ● ● ● ● ● . Có bao nhiêu bạn chọn xanh?",
+      "opts": [
+        "4",
+        "2",
+        "3"
+      ],
+      "correct": 2,
+      "explain": "Đếm chấm ở nhóm xanh."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi ● là một bạn. Đỏ: ● ● ● ● ; Xanh: ● ● ● ; Vàng: ● ● ● ● ● ● . Màu nào được chọn nhiều nhất?",
+      "opts": [
+        "xanh",
+        "đỏ",
+        "vàng"
+      ],
+      "correct": 2,
+      "explain": "So sánh số chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi ● là một bạn. Đỏ: ● ● ● ● ; Xanh: ● ● ● ; Vàng: ● ● ● ● ● ● . Màu nào được chọn ít nhất?",
+      "opts": [
+        "xanh",
+        "đỏ",
+        "vàng"
+      ],
+      "correct": 0,
+      "explain": "Tìm hàng ít chấm nhất."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi ● là một bạn. Đỏ: ● ● ● ● ; Xanh: ● ● ● ; Vàng: ● ● ● ● ● ● . Có bao nhiêu bạn chọn đỏ hoặc xanh?",
+      "opts": [
+        "8",
+        "6",
+        "7"
+      ],
+      "correct": 2,
+      "explain": "4+3=7."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi ● là một bạn. Đỏ: ● ● ● ● ; Xanh: ● ● ● ; Vàng: ● ● ● ● ● ● . Tổng số bạn?",
+      "opts": [
+        "12",
+        "13",
+        "14"
+      ],
+      "correct": 1,
+      "explain": "4+3+6=13."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi ● là một bạn. Đỏ: ● ● ● ● ; Xanh: ● ● ● ; Vàng: ● ● ● ● ● ● . Nhóm nhiều nhất hơn nhóm ít nhất bao nhiêu bạn?",
+      "opts": [
+        "2",
+        "4",
+        "3"
+      ],
+      "correct": 2,
+      "explain": "Lấy số lớn nhất trừ số bé nhất."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi ● là một bạn. Đỏ: ● ● ● ● ; Xanh: ● ● ● ; Vàng: ● ● ● ● ● ● . Nếu thêm một bạn chọn vàng thì nhóm vàng có bao nhiêu bạn?",
+      "opts": [
+        "7",
+        "6",
+        "8"
+      ],
+      "correct": 0,
+      "explain": "6+1=7."
+    },
+    {
+      "type": "tl",
+      "q": "Mỗi ● là một bạn. Đỏ: ● ● ● ● ; Xanh: ● ● ● ; Vàng: ● ● ● ● ● ● . Nhập số bạn chọn vàng.",
+      "answer": "6",
+      "accepted": [
+        "6",
+        "sáu"
+      ],
+      "explain": "Đếm chấm ở nhóm vàng."
+    },
+    {
+      "type": "tl",
+      "q": "Mỗi ● là một bạn. Đỏ: ● ● ● ● ; Xanh: ● ● ● ; Vàng: ● ● ● ● ● ● . Nếu bớt một bạn khỏi nhóm đỏ, nhóm đỏ còn bao nhiêu? (Chỉ nhập số.)",
+      "answer": "3",
+      "accepted": [
+        "3",
+        "ba"
+      ],
+      "explain": "4-1=3."
+    }
+  ]
+}

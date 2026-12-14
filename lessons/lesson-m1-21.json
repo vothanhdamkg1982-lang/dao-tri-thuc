@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m1-21",
+  "bank": "M1",
+  "term": 2,
+  "title": "Bài 21: Số có hai chữ số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "8 chục và 5 đơn vị là số nào?",
+      "opts": [
+        "75",
+        "85",
+        "95"
+      ],
+      "correct": 1,
+      "explain": "8 chục là 80; thêm 5 được 85."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ số hàng chục của 85 là?",
+      "opts": [
+        "7",
+        "9",
+        "8"
+      ],
+      "correct": 2,
+      "explain": "8 ở hàng chục."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ số hàng đơn vị của 85 là?",
+      "opts": [
+        "4",
+        "6",
+        "5"
+      ],
+      "correct": 2,
+      "explain": "5 ở hàng đơn vị."
+    },
+    {
+      "type": "mc",
+      "q": "Số liền sau 85 là?",
+      "opts": [
+        "86",
+        "87",
+        "85"
+      ],
+      "correct": 0,
+      "explain": "Sau 85 là 86."
+    },
+    {
+      "type": "mc",
+      "q": "Số liền trước 85 là?",
+      "opts": [
+        "83",
+        "85",
+        "84"
+      ],
+      "correct": 2,
+      "explain": "Trước 85 là 84."
+    },
+    {
+      "type": "mc",
+      "q": "Cách đọc đúng cấu tạo số 85?",
+      "opts": [
+        "8 chục, 6 đơn vị",
+        "9 chục, 5 đơn vị",
+        "8 chục, 5 đơn vị"
+      ],
+      "correct": 2,
+      "explain": "85 gồm 8 chục và 5 đơn vị."
+    },
+    {
+      "type": "mc",
+      "q": "Có 8 bó que (mỗi bó 10 que) và 5 que rời. Có bao nhiêu que?",
+      "opts": [
+        "86",
+        "84",
+        "85"
+      ],
+      "correct": 2,
+      "explain": "8 bó là 80 que; thêm 5 là 85."
+    },
+    {
+      "type": "mc",
+      "q": "Số nào nằm giữa 84 và 86?",
+      "opts": [
+        "85",
+        "86",
+        "84"
+      ],
+      "correct": 0,
+      "explain": "85 nằm giữa hai số đó."
+    },
+    {
+      "type": "tl",
+      "q": "Viết số có 5 chục, 8 đơn vị. (Chỉ nhập số.)",
+      "answer": "58",
+      "accepted": [
+        "58"
+      ],
+      "explain": "5 chục và 8 đơn vị."
+    },
+    {
+      "type": "tl",
+      "q": "85 có bao nhiêu chục? (Chỉ nhập số.)",
+      "answer": "8",
+      "accepted": [
+        "8",
+        "tám"
+      ],
+      "explain": "Hàng chục là 8."
+    }
+  ]
+}

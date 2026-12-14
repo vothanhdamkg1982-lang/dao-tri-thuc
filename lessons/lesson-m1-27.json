@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m1-27",
+  "bank": "M1",
+  "term": 2,
+  "title": "Bài 27: Thực hành ước lượng và đo độ dài",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đầu bút ở vạch 0, cuối bút ở vạch 14 trên thước cm. Bút dài bao nhiêu cm?",
+      "opts": [
+        "13",
+        "14",
+        "15"
+      ],
+      "correct": 1,
+      "explain": "Từ 0 đến 14 là 14 cm."
+    },
+    {
+      "type": "mc",
+      "q": "Đo chiều dài bút chì, đơn vị nào phù hợp nhất?",
+      "opts": [
+        "cm",
+        "giờ",
+        "ngày"
+      ],
+      "correct": 0,
+      "explain": "Xăng-ti-mét là đơn vị đo độ dài."
+    },
+    {
+      "type": "mc",
+      "q": "Dây A dài 9 cm, dây B dài 14 cm. Dây nào dài hơn?",
+      "opts": [
+        "Dây B",
+        "Hai dây bằng nhau",
+        "Dây A"
+      ],
+      "correct": 0,
+      "explain": "14 cm > 9 cm."
+    },
+    {
+      "type": "mc",
+      "q": "Đầu que ở vạch 0, cuối que ở vạch 6. Độ dài que (cm) là?",
+      "opts": [
+        "5",
+        "7",
+        "6"
+      ],
+      "correct": 2,
+      "explain": "Đọc vạch cuối khi đầu ở 0."
+    },
+    {
+      "type": "mc",
+      "q": "Để đo đúng bằng thước, đầu vật nên đặt tại đâu?",
+      "opts": [
+        "Vạch 0",
+        "Ngoài thước",
+        "Vạch bất kỳ rồi đọc ngay vạch cuối"
+      ],
+      "correct": 0,
+      "explain": "Đặt đầu vật tại vạch 0 rồi đọc vạch cuối."
+    },
+    {
+      "type": "mc",
+      "q": "Một băng giấy dài 9 cm, băng khác dài 14 cm. Băng ngắn hơn dài bao nhiêu cm?",
+      "opts": [
+        "9",
+        "8",
+        "10"
+      ],
+      "correct": 0,
+      "explain": "9 < 14."
+    },
+    {
+      "type": "mc",
+      "q": "Em ước lượng bút chì dài khoảng 15 cm. Cách kiểm tra là gì?",
+      "opts": [
+        "Dùng thước đo từ vạch 0",
+        "Cân bút",
+        "Đếm số ngón tay mà không đo"
+      ],
+      "correct": 0,
+      "explain": "Thước đo giúp xác nhận ước lượng."
+    },
+    {
+      "type": "mc",
+      "q": "Độ dài nào phù hợp với một chiếc tẩy nhỏ?",
+      "opts": [
+        "90 cm",
+        "6 cm",
+        "100 cm"
+      ],
+      "correct": 1,
+      "explain": "Tẩy nhỏ thường chỉ dài vài xăng-ti-mét."
+    },
+    {
+      "type": "tl",
+      "q": "Que đặt từ vạch 0 tới vạch 13. Viết độ dài theo cm (chỉ nhập số).",
+      "answer": "13",
+      "accepted": [
+        "13"
+      ],
+      "explain": "Que dài 13 cm."
+    },
+    {
+      "type": "tl",
+      "q": "Dải A dài 9 cm, B dài 14 cm. Dải dài hơn dài bao nhiêu cm? (Chỉ nhập số.)",
+      "answer": "14",
+      "accepted": [
+        "14",
+        "14 cm",
+        "14cm"
+      ],
+      "explain": "14 lớn hơn 9."
+    }
+  ]
+}

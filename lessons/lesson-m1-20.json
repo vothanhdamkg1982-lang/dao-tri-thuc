@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m1-20",
+  "bank": "M1",
+  "term": 1,
+  "title": "Bài 20: Ôn tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền số: 1 + 6 = …",
+      "opts": [
+        "7",
+        "6",
+        "8"
+      ],
+      "correct": 0,
+      "explain": "1 + 6 = 7."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 6 - 5 = …",
+      "opts": [
+        "2",
+        "0",
+        "1"
+      ],
+      "correct": 2,
+      "explain": "6 - 5 = 1."
+    },
+    {
+      "type": "mc",
+      "q": "Có bao nhiêu chấm tròn? ● ● ● ● ● ● ● ● ",
+      "opts": [
+        "9",
+        "7",
+        "8"
+      ],
+      "correct": 2,
+      "explain": "Đếm từng chấm được 8."
+    },
+    {
+      "type": "mc",
+      "q": "Hình nào có dạng giống mặt đồng hồ tròn?",
+      "opts": [
+        "Hình tam giác",
+        "Hình vuông",
+        "Hình tròn"
+      ],
+      "correct": 2,
+      "explain": "Mặt đồng hồ tròn có dạng hình tròn."
+    },
+    {
+      "type": "mc",
+      "q": "Đồ vật nào có dạng khối lập phương rõ nhất?",
+      "opts": [
+        "Lon nước",
+        "Xúc xắc hình lập phương",
+        "Quả bóng"
+      ],
+      "correct": 1,
+      "explain": "Xúc xắc dạng khối lập phương."
+    },
+    {
+      "type": "mc",
+      "q": "Có 2 quyển vở, có thêm 7 quyển. Có tất cả bao nhiêu quyển?",
+      "opts": [
+        "9",
+        "10",
+        "8"
+      ],
+      "correct": 0,
+      "explain": "2 + 7 = 9."
+    },
+    {
+      "type": "mc",
+      "q": "Có 9 quyển vở, cho đi 9 quyển. Còn bao nhiêu quyển?",
+      "opts": [
+        "1",
+        "2",
+        "0"
+      ],
+      "correct": 2,
+      "explain": "9 - 9 = 0."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số còn thiếu: 7, …, 9.",
+      "opts": [
+        "8",
+        "7",
+        "9"
+      ],
+      "correct": 0,
+      "explain": "Số giữa 7 và 9 là 8."
+    },
+    {
+      "type": "tl",
+      "q": "Chọn nhóm có toàn hình vuông: ■ ■ ● / ■ ■ ■ / ▲ ■ ■. (Trả lời ngắn.)",
+      "answer": "■ ■ ■",
+      "accepted": [
+        "■ ■ ■",
+        "ba hình vuông",
+        "3 hình vuông"
+      ],
+      "explain": "Ba hình trong nhóm đều là hình vuông."
+    },
+    {
+      "type": "tl",
+      "q": "Đồ vật nào có dạng khối hộp chữ nhật rõ nhất? (Trả lời ngắn.)",
+      "answer": "Viên gạch hình hộp chữ nhật",
+      "accepted": [
+        "Viên gạch hình hộp chữ nhật",
+        "viên gạch",
+        "gạch"
+      ],
+      "explain": "Viên gạch có dạng khối hộp chữ nhật."
+    }
+  ]
+}

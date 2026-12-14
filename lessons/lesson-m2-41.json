@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m2-41",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 41: Phép chia",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Có 14 quả chia đều thành 2 túi. Mỗi túi mấy quả?",
+      "opts": [
+        "6",
+        "8",
+        "7"
+      ],
+      "correct": 2,
+      "explain": "14 : 2 = 7."
+    },
+    {
+      "type": "mc",
+      "q": "Có 45 quả chia đều thành 5 túi. Mỗi túi mấy quả?",
+      "opts": [
+        "8",
+        "10",
+        "9"
+      ],
+      "correct": 2,
+      "explain": "45 : 5 = 9."
+    },
+    {
+      "type": "mc",
+      "q": "20 : 2 = ?",
+      "opts": [
+        "9",
+        "10",
+        "11"
+      ],
+      "correct": 1,
+      "explain": "2 × 10 = 20."
+    },
+    {
+      "type": "mc",
+      "q": "35 : 5 = ?",
+      "opts": [
+        "6",
+        "7",
+        "8"
+      ],
+      "correct": 1,
+      "explain": "5 × 7 = 35."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi hộp có 2 bút. Có 10 bút thì cần mấy hộp?",
+      "opts": [
+        "6",
+        "4",
+        "5"
+      ],
+      "correct": 2,
+      "explain": "10 : 2 = 5."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi hộp có 5 bút. Có 10 bút thì cần mấy hộp?",
+      "opts": [
+        "3",
+        "2",
+        "1"
+      ],
+      "correct": 1,
+      "explain": "10 : 5 = 2."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: … : 2 = 3.",
+      "opts": [
+        "5",
+        "7",
+        "6"
+      ],
+      "correct": 2,
+      "explain": "3 × 2 = 6."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: … : 5 = 3.",
+      "opts": [
+        "16",
+        "14",
+        "15"
+      ],
+      "correct": 2,
+      "explain": "3 × 5 = 15."
+    },
+    {
+      "type": "tl",
+      "q": "Điền số: 16 : … = 8. (Chỉ nhập số.)",
+      "answer": "2",
+      "accepted": [
+        "2",
+        "hai"
+      ],
+      "explain": "16 : 2 = 8."
+    },
+    {
+      "type": "tl",
+      "q": "Điền số: 50 : … = 10. (Chỉ nhập số.)",
+      "answer": "5",
+      "accepted": [
+        "5",
+        "năm"
+      ],
+      "explain": "50 : 5 = 10."
+    }
+  ]
+}

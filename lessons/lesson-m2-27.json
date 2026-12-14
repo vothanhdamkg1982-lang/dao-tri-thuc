@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m2-27",
+  "bank": "M2",
+  "term": 1,
+  "title": "Bài 27: Thực hành gấp, cắt, ghép, xếp hình, vẽ đoạn thẳng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hình nào có dạng giống mặt đồng hồ tròn?",
+      "opts": [
+        "Hình tròn",
+        "Hình tam giác",
+        "Hình vuông"
+      ],
+      "correct": 0,
+      "explain": "Mặt đồng hồ tròn có dạng hình tròn."
+    },
+    {
+      "type": "mc",
+      "q": "Ba điểm A, B, C cùng nằm trên một đường thẳng. Ba điểm đó có đặc điểm gì?",
+      "opts": [
+        "Thẳng hàng",
+        "Không thẳng hàng",
+        "Tạo thành hình tròn"
+      ],
+      "correct": 0,
+      "explain": "Ba điểm cùng trên một đường thẳng."
+    },
+    {
+      "type": "mc",
+      "q": "Đầu bút ở vạch 0, cuối bút ở vạch 14 trên thước cm. Bút dài bao nhiêu cm?",
+      "opts": [
+        "14",
+        "13",
+        "15"
+      ],
+      "correct": 0,
+      "explain": "Từ 0 đến 14 là 14 cm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn nhóm có toàn hình vuông: ■ ■ ● / ■ ■ ■ / ▲ ■ ■.",
+      "opts": [
+        "■ ■ ■",
+        "▲ ■ ■",
+        "■ ■ ●"
+      ],
+      "correct": 0,
+      "explain": "Ba hình trong nhóm đều là hình vuông."
+    },
+    {
+      "type": "mc",
+      "q": "Hình A●────●B có hai đầu được đánh dấu. Hình đó là gì?",
+      "opts": [
+        "Đoạn thẳng AB",
+        "Đường cong",
+        "Hình tròn"
+      ],
+      "correct": 0,
+      "explain": "Đoạn thẳng có hai đầu mút."
+    },
+    {
+      "type": "mc",
+      "q": "Đo chiều dài bút chì, đơn vị nào phù hợp nhất?",
+      "opts": [
+        "giờ",
+        "cm",
+        "ngày"
+      ],
+      "correct": 1,
+      "explain": "Xăng-ti-mét là đơn vị đo độ dài."
+    },
+    {
+      "type": "mc",
+      "q": "Hình nào không cùng loại với hai hình còn lại: ● ■ ●?",
+      "opts": [
+        "● bên phải",
+        "● bên trái",
+        "■"
+      ],
+      "correct": 2,
+      "explain": "Hai hình tròn giống nhau; hình vuông khác."
+    },
+    {
+      "type": "mc",
+      "q": "Đường nào có thể vẽ bằng thước thẳng?",
+      "opts": [
+        "Đường cong hình cung",
+        "Đường tròn",
+        "Đoạn thẳng"
+      ],
+      "correct": 2,
+      "explain": "Thước thẳng giúp vẽ đoạn thẳng."
+    },
+    {
+      "type": "tl",
+      "q": "Dây A dài 10 cm, dây B dài 14 cm. Dây nào dài hơn? (Trả lời ngắn.)",
+      "answer": "Dây B",
+      "accepted": [
+        "Dây B",
+        "B"
+      ],
+      "explain": "14 cm > 10 cm."
+    },
+    {
+      "type": "tl",
+      "q": "Ghép hai hình vuông bằng nhau sát cạnh thành một hàng, được hình gì? (Trả lời ngắn.)",
+      "answer": "Hình chữ nhật",
+      "accepted": [
+        "Hình chữ nhật",
+        "chữ nhật"
+      ],
+      "explain": "Hai hình vuông ghép sát cạnh tạo hình chữ nhật."
+    }
+  ]
+}

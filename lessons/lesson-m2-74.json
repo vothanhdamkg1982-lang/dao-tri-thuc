@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m2-74",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 74: Ôn tập kiểm đếm số liệu và lựa chọn khả năng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Số quả: cam 7, táo 9, lê 3. Tổng số quả là bao nhiêu?",
+      "opts": [
+        "20",
+        "18",
+        "19"
+      ],
+      "correct": 2,
+      "explain": "7+9+3=19."
+    },
+    {
+      "type": "mc",
+      "q": "Hộp chỉ có bi đỏ. Lấy ngẫu nhiên một viên, lấy được bi đỏ là khả năng nào?",
+      "opts": [
+        "Không thể",
+        "Có thể nhưng không chắc chắn",
+        "Chắc chắn"
+      ],
+      "correct": 2,
+      "explain": "Mọi viên đều đỏ."
+    },
+    {
+      "type": "mc",
+      "q": "Số quả: cam 7, táo 9, lê 3. Loại nào nhiều nhất?",
+      "opts": [
+        "lê",
+        "táo",
+        "cam"
+      ],
+      "correct": 1,
+      "explain": "So sánh ba số."
+    },
+    {
+      "type": "mc",
+      "q": "Hộp chỉ có bi xanh. Lấy một viên bi đỏ là khả năng nào?",
+      "opts": [
+        "Chắc chắn",
+        "Không thể",
+        "Có thể nhưng không chắc chắn"
+      ],
+      "correct": 1,
+      "explain": "Không có viên đỏ trong hộp."
+    },
+    {
+      "type": "mc",
+      "q": "Số quả: cam 7, táo 9, lê 3. Loại nào ít nhất?",
+      "opts": [
+        "táo",
+        "lê",
+        "cam"
+      ],
+      "correct": 1,
+      "explain": "Tìm số bé nhất."
+    },
+    {
+      "type": "mc",
+      "q": "Hộp có bi đỏ và xanh. Lấy một viên đỏ là khả năng nào?",
+      "opts": [
+        "Chắc chắn",
+        "Không thể",
+        "Có thể nhưng không chắc chắn"
+      ],
+      "correct": 2,
+      "explain": "Có cả hai màu."
+    },
+    {
+      "type": "mc",
+      "q": "Số quả: cam 7, táo 9, lê 3. Có bao nhiêu quả cam và táo?",
+      "opts": [
+        "17",
+        "15",
+        "16"
+      ],
+      "correct": 2,
+      "explain": "7+9=16."
+    },
+    {
+      "type": "mc",
+      "q": "Túi chỉ có bút chì. Lấy một chiếc thước từ túi là khả năng nào?",
+      "opts": [
+        "Có thể nhưng không chắc chắn",
+        "Chắc chắn",
+        "Không thể"
+      ],
+      "correct": 2,
+      "explain": "Túi không có thước."
+    },
+    {
+      "type": "tl",
+      "q": "Số quả: cam 7, táo 9, lê 3. Loại nhiều nhất hơn loại ít nhất bao nhiêu quả? (Chỉ nhập số.)",
+      "answer": "6",
+      "accepted": [
+        "6",
+        "sáu"
+      ],
+      "explain": "Lấy số lớn nhất trừ số bé nhất."
+    },
+    {
+      "type": "tl",
+      "q": "Túi có cả thẻ hình tròn và vuông. Lấy thẻ hình vuông là khả năng nào? (Trả lời ngắn.)",
+      "answer": "Có thể nhưng không chắc chắn",
+      "accepted": [
+        "Có thể nhưng không chắc chắn",
+        "có thể"
+      ],
+      "explain": "Cả hai hình đều có mặt."
+    }
+  ]
+}

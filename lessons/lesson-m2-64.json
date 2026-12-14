@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m2-64",
+  "bank": "M2",
+  "term": 2,
+  "title": "Bài 64: Thu thập, phân loại, kiểm đếm số liệu",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Số quả: cam 7, táo 4, lê 8. Tổng số quả là bao nhiêu?",
+      "opts": [
+        "20",
+        "18",
+        "19"
+      ],
+      "correct": 2,
+      "explain": "7+4+8=19."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi ● là một bạn. Đỏ: ● ● ● ● ; Xanh: ● ● ● ● ● ● ● ● ; Vàng: ● ● ● . Có bao nhiêu bạn chọn đỏ?",
+      "opts": [
+        "4",
+        "5",
+        "3"
+      ],
+      "correct": 0,
+      "explain": "Đếm chấm ở nhóm đỏ."
+    },
+    {
+      "type": "mc",
+      "q": "Số quả: cam 7, táo 4, lê 8. Loại nào nhiều nhất?",
+      "opts": [
+        "cam",
+        "lê",
+        "táo"
+      ],
+      "correct": 1,
+      "explain": "So sánh ba số."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi ● là một bạn. Đỏ: ● ● ● ● ; Xanh: ● ● ● ● ● ● ● ● ; Vàng: ● ● ● . Có bao nhiêu bạn chọn xanh?",
+      "opts": [
+        "8",
+        "9",
+        "7"
+      ],
+      "correct": 0,
+      "explain": "Đếm chấm ở nhóm xanh."
+    },
+    {
+      "type": "mc",
+      "q": "Số quả: cam 7, táo 4, lê 8. Loại nào ít nhất?",
+      "opts": [
+        "cam",
+        "táo",
+        "lê"
+      ],
+      "correct": 1,
+      "explain": "Tìm số bé nhất."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi ● là một bạn. Đỏ: ● ● ● ● ; Xanh: ● ● ● ● ● ● ● ● ; Vàng: ● ● ● . Màu nào được chọn nhiều nhất?",
+      "opts": [
+        "vàng",
+        "đỏ",
+        "xanh"
+      ],
+      "correct": 2,
+      "explain": "So sánh số chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Số quả: cam 7, táo 4, lê 8. Có bao nhiêu quả cam và táo?",
+      "opts": [
+        "10",
+        "12",
+        "11"
+      ],
+      "correct": 2,
+      "explain": "7+4=11."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi ● là một bạn. Đỏ: ● ● ● ● ; Xanh: ● ● ● ● ● ● ● ● ; Vàng: ● ● ● . Màu nào được chọn ít nhất?",
+      "opts": [
+        "đỏ",
+        "vàng",
+        "xanh"
+      ],
+      "correct": 1,
+      "explain": "Tìm hàng ít chấm nhất."
+    },
+    {
+      "type": "tl",
+      "q": "Số quả: cam 7, táo 4, lê 8. Loại nhiều nhất hơn loại ít nhất bao nhiêu quả? (Chỉ nhập số.)",
+      "answer": "4",
+      "accepted": [
+        "4",
+        "bốn"
+      ],
+      "explain": "Lấy số lớn nhất trừ số bé nhất."
+    },
+    {
+      "type": "tl",
+      "q": "Mỗi ● là một bạn. Đỏ: ● ● ● ● ; Xanh: ● ● ● ● ● ● ● ● ; Vàng: ● ● ● . Có bao nhiêu bạn chọn đỏ hoặc xanh? (Chỉ nhập số.)",
+      "answer": "12",
+      "accepted": [
+        "12",
+        "mười hai"
+      ],
+      "explain": "4+8=12."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m1-33",
+  "bank": "M1",
+  "term": 2,
+  "title": "Bài 33: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền số: 10 + 77 = …",
+      "opts": [
+        "87",
+        "86",
+        "88"
+      ],
+      "correct": 0,
+      "explain": "10 + 77 = 87."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 98 - 16 = …",
+      "opts": [
+        "81",
+        "83",
+        "82"
+      ],
+      "correct": 2,
+      "explain": "98 - 16 = 82."
+    },
+    {
+      "type": "mc",
+      "q": "Có 10 quyển vở, có thêm 82 quyển. Có tất cả bao nhiêu quyển?",
+      "opts": [
+        "92",
+        "93",
+        "91"
+      ],
+      "correct": 0,
+      "explain": "10 + 82 = 92."
+    },
+    {
+      "type": "mc",
+      "q": "Có 98 quyển vở, cho đi 88 quyển. Còn bao nhiêu quyển?",
+      "opts": [
+        "11",
+        "9",
+        "10"
+      ],
+      "correct": 2,
+      "explain": "98 - 88 = 10."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 10 + … = 24.",
+      "opts": [
+        "15",
+        "14",
+        "13"
+      ],
+      "correct": 1,
+      "explain": "10 + 14 = 24."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số thích hợp: 85 - … = 73.",
+      "opts": [
+        "11",
+        "12",
+        "13"
+      ],
+      "correct": 1,
+      "explain": "85 - 12 = 73."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 25 + 31. Kết quả nào đúng?",
+      "opts": [
+        "57",
+        "56",
+        "58"
+      ],
+      "correct": 1,
+      "explain": "Tính được 56."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn tính 99 - 13. Kết quả nào đúng?",
+      "opts": [
+        "87",
+        "86",
+        "88"
+      ],
+      "correct": 1,
+      "explain": "Tính được 86."
+    },
+    {
+      "type": "tl",
+      "q": "Nhóm có 32 que tính, thêm 10 que. Số que sau đó là? (Chỉ nhập số.)",
+      "answer": "42",
+      "accepted": [
+        "42"
+      ],
+      "explain": "32 + 10 = 42."
+    },
+    {
+      "type": "tl",
+      "q": "Nhóm có 87 que tính, bớt 51 que. Số que sau đó là? (Chỉ nhập số.)",
+      "answer": "36",
+      "accepted": [
+        "36"
+      ],
+      "explain": "87 - 51 = 36."
+    }
+  ]
+}

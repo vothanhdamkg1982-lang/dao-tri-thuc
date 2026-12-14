@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m2-06",
+  "bank": "M2",
+  "term": 1,
+  "title": "Bài 6: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "6 chục và 3 đơn vị là số nào?",
+      "opts": [
+        "63",
+        "53",
+        "73"
+      ],
+      "correct": 0,
+      "explain": "6 chục là 60; thêm 3 được 63."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 74 + 24 = …",
+      "opts": [
+        "97",
+        "99",
+        "98"
+      ],
+      "correct": 2,
+      "explain": "74 + 24 = 98."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 96 - 94 = …",
+      "opts": [
+        "3",
+        "1",
+        "2"
+      ],
+      "correct": 2,
+      "explain": "96 - 94 = 2."
+    },
+    {
+      "type": "mc",
+      "q": "Lan có 43 nhãn vở, Hà có 15. Lan nhiều hơn Hà bao nhiêu nhãn?",
+      "opts": [
+        "28",
+        "27",
+        "29"
+      ],
+      "correct": 0,
+      "explain": "43 − 15 = 28."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ số hàng chục của 63 là?",
+      "opts": [
+        "7",
+        "6",
+        "5"
+      ],
+      "correct": 1,
+      "explain": "6 ở hàng chục."
+    },
+    {
+      "type": "mc",
+      "q": "Có 31 quyển vở, có thêm 15 quyển. Có tất cả bao nhiêu quyển?",
+      "opts": [
+        "46",
+        "47",
+        "45"
+      ],
+      "correct": 0,
+      "explain": "31 + 15 = 46."
+    },
+    {
+      "type": "mc",
+      "q": "Có 96 quyển vở, cho đi 76 quyển. Còn bao nhiêu quyển?",
+      "opts": [
+        "20",
+        "19",
+        "21"
+      ],
+      "correct": 0,
+      "explain": "96 - 76 = 20."
+    },
+    {
+      "type": "mc",
+      "q": "Tổ 1 có 15 bạn, tổ 2 có 43 bạn. Tổ 1 ít hơn bao nhiêu bạn?",
+      "opts": [
+        "28",
+        "27",
+        "29"
+      ],
+      "correct": 0,
+      "explain": "43 − 15 = 28."
+    },
+    {
+      "type": "tl",
+      "q": "Chữ số hàng đơn vị của 63 là? (Chỉ nhập số.)",
+      "answer": "3",
+      "accepted": [
+        "3",
+        "ba"
+      ],
+      "explain": "3 ở hàng đơn vị."
+    },
+    {
+      "type": "tl",
+      "q": "Điền số thích hợp: 10 + … = 37. (Chỉ nhập số.)",
+      "answer": "27",
+      "accepted": [
+        "27"
+      ],
+      "explain": "10 + 27 = 37."
+    }
+  ]
+}
