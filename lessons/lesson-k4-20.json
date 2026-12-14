@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-k4-20",
+  "bank": "K4",
+  "term": 2,
+  "title": "Bài 20: Nấm ăn và nấm trong chế biến thực phẩm",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Nấm rơm mua từ nguồn an toàn có thể dùng làm gì?",
+      "opts": [
+        "Ăn bất kì nấm lạ vì giống nấm rơm",
+        "Thay thế toàn bộ các nhóm thực phẩm",
+        "Chế biến thức ăn theo cách phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Nấm ăn góp phần đa dạng bữa ăn."
+    },
+    {
+      "type": "mc",
+      "q": "Bột bánh mì nở khi dùng nấm men phù hợp vì sao?",
+      "opts": [
+        "Bột tự đông đặc",
+        "Men tạo thêm bột mì nguyên chất",
+        "Nấm men tạo khí trong quá trình lên men"
+      ],
+      "correct": 2,
+      "explain": "Khí làm bột có nhiều lỗ nhỏ."
+    },
+    {
+      "type": "mc",
+      "q": "Khi làm bánh có men, vì sao cần điều kiện ủ thích hợp?",
+      "opts": [
+        "Men không bị ảnh hưởng bởi nhiệt độ",
+        "Giúp men hoạt động phù hợp",
+        "Nhiệt độ càng cao càng tốt"
+      ],
+      "correct": 1,
+      "explain": "Men hoạt động trong điều kiện nhất định."
+    },
+    {
+      "type": "mc",
+      "q": "Mua nấm ăn nên lựa chọn thế nào?",
+      "opts": [
+        "Nấm lạ mọc ven đường",
+        "Nấm có dấu hiệu hỏng",
+        "Nguồn rõ ràng, còn tươi, bảo quản đúng"
+      ],
+      "correct": 2,
+      "explain": "Nguồn và bảo quản ảnh hưởng an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Nấm ăn đóng góp gì cho bữa ăn?",
+      "opts": [
+        "Chỉ tạo màu không có giá trị",
+        "Chất dinh dưỡng và sự đa dạng thực phẩm",
+        "Đủ mọi chất nên không cần món khác"
+      ],
+      "correct": 1,
+      "explain": "Cần phối hợp nhiều nhóm thực phẩm."
+    },
+    {
+      "type": "mc",
+      "q": "Khi chế biến nấm, cách nào phù hợp?",
+      "opts": [
+        "Rửa và nấu theo hướng dẫn an toàn",
+        "Dùng nấm không rõ nguồn",
+        "Ăn thử mọi nấm sống"
+      ],
+      "correct": 0,
+      "explain": "Chọn và chế biến nấm đúng cách."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn so sánh bột có men và không men trong thực hành, cần giữ gì giống nhau?",
+      "opts": [
+        "Đổi cả loại bột và nhiệt độ",
+        "Chỉ giống màu bát",
+        "Lượng bột, nước và điều kiện ủ"
+      ],
+      "correct": 2,
+      "explain": "Chỉ thay yếu tố men để so sánh."
+    },
+    {
+      "type": "mc",
+      "q": "Tại sao không thể coi mọi nấm là nấm ăn?",
+      "opts": [
+        "Nấm không có loài khác nhau",
+        "Một số nấm độc hoặc gây hỏng thực phẩm",
+        "Mọi nấm đều có cùng độc tính"
+      ],
+      "correct": 1,
+      "explain": "Chỉ sử dụng nấm ăn xác định an toàn."
+    },
+    {
+      "type": "tl",
+      "q": "Loại nấm giúp bột bánh mì nở gọi là gì?",
+      "answer": "Nấm men",
+      "accepted": [
+        "Nấm men",
+        "men bánh mì"
+      ],
+      "explain": "Nấm men tạo khí khi lên men."
+    },
+    {
+      "type": "tl",
+      "q": "Quá trình nấm men biến đổi chất trong bột tạo khí gọi là gì?",
+      "answer": "Lên men",
+      "accepted": [
+        "Lên men",
+        "sự lên men"
+      ],
+      "explain": "Lên men giúp bột nở."
+    }
+  ]
+}

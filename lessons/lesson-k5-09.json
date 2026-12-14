@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-k5-09",
+  "bank": "K5",
+  "term": 1,
+  "title": "Bài 9: Mạch điện đơn giản. Vật dẫn điện và vật cách điện",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Mạch pin, dây và bóng đèn bị ngắt tại một điểm. Bóng đèn sẽ thế nào?",
+      "opts": [
+        "Không sáng",
+        "Sáng hơn",
+        "Luôn sáng như cũ"
+      ],
+      "correct": 0,
+      "explain": "Dòng điện cần mạch kín."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn thử vật có dẫn điện không, dùng mạch nào?",
+      "opts": [
+        "Ổ điện lưới trong nhà",
+        "Dây điện hở đang có điện",
+        "Mạch pin điện áp thấp có bóng đèn, theo hướng dẫn giáo viên"
+      ],
+      "correct": 2,
+      "explain": "Chỉ thực hành với nguồn an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Đưa một đoạn dây đồng vào chỗ hở của mạch thử, bóng sáng. Kết luận gì?",
+      "opts": [
+        "Đồng là vật cách điện",
+        "Pin đã hết",
+        "Đồng dẫn điện trong điều kiện thử"
+      ],
+      "correct": 2,
+      "explain": "Mạch được nối kín qua đồng."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao dây điện thường có vỏ nhựa?",
+      "opts": [
+        "Nhựa làm lõi đồng biến mất",
+        "Nhựa tạo ra điện",
+        "Nhựa thông thường cách điện"
+      ],
+      "correct": 2,
+      "explain": "Vỏ cách điện hạn chế chạm lõi."
+    },
+    {
+      "type": "mc",
+      "q": "Bóng không sáng dù công tắc đóng. Kiểm tra an toàn điều gì trước?",
+      "opts": [
+        "Chạm hai cực pin bằng vật kim loại lâu",
+        "Dùng điện lưới thay pin",
+        "Pin và các mối nối của mạch điện áp thấp"
+      ],
+      "correct": 2,
+      "explain": "Pin hết hoặc mối nối hở có thể làm đèn không sáng."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu thay dây nối bằng que nhựa khô thông thường, đèn thường thế nào?",
+      "opts": [
+        "Luôn nhấp nháy",
+        "Sáng mạnh hơn",
+        "Không sáng"
+      ],
+      "correct": 2,
+      "explain": "Nhựa khô thường cách điện."
+    },
+    {
+      "type": "mc",
+      "q": "Một mạch có công tắc mở và pin tốt. Muốn đèn sáng cần làm gì?",
+      "opts": [
+        "Bọc cả hai cực pin bằng giấy",
+        "Đóng công tắc để mạch kín",
+        "Tháo một dây"
+      ],
+      "correct": 1,
+      "explain": "Công tắc đóng nối mạch."
+    },
+    {
+      "type": "mc",
+      "q": "Hai vật cần thử lần lượt, muốn so sánh công bằng nên giữ gì giống nhau?",
+      "opts": [
+        "Pin, bóng đèn và các dây nối",
+        "Chỉ màu vật",
+        "Thay pin khác nhau mỗi lần"
+      ],
+      "correct": 0,
+      "explain": "Giữ điều kiện thử như nhau."
+    },
+    {
+      "type": "tl",
+      "q": "Mạch có đường dẫn liên tục từ nguồn qua đèn về nguồn gọi là mạch gì?",
+      "answer": "Mạch kín",
+      "accepted": [
+        "Mạch kín",
+        "mạch điện kín"
+      ],
+      "explain": "Mạch kín cho dòng điện chạy khi nguồn hoạt động."
+    },
+    {
+      "type": "tl",
+      "q": "Vật cho dòng điện đi qua được gọi là vật gì?",
+      "answer": "Dẫn điện",
+      "accepted": [
+        "Dẫn điện",
+        "vật dẫn điện"
+      ],
+      "explain": "Vật dẫn điện cho dòng điện đi qua."
+    }
+  ]
+}

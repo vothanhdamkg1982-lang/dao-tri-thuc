@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-k5-10",
+  "bank": "K5",
+  "term": 1,
+  "title": "Bài 10: Năng lượng chất đốt",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Bếp gas cháy làm nồi nước nóng. Năng lượng chủ yếu chuyển thành gì?",
+      "opts": [
+        "Năng lượng gió",
+        "Âm thanh duy nhất",
+        "Nhiệt"
+      ],
+      "correct": 2,
+      "explain": "Sự cháy giải phóng nhiệt."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao không đốt than trong phòng kín?",
+      "opts": [
+        "Than chỉ cháy ngoài trời",
+        "Phòng kín làm than biến thành nước",
+        "Có nguy cơ ngộ độc khí và thiếu thông khí"
+      ],
+      "correct": 2,
+      "explain": "Khí độc có thể tích tụ."
+    },
+    {
+      "type": "mc",
+      "q": "Khi ngửi thấy mùi gas, học sinh nên làm gì?",
+      "opts": [
+        "Bật đèn để tìm chỗ rò",
+        "Rời nơi nguy hiểm và báo người lớn, không bật công tắc",
+        "Châm lửa thử"
+      ],
+      "correct": 1,
+      "explain": "Tia lửa có thể gây cháy nổ."
+    },
+    {
+      "type": "mc",
+      "q": "Đậy nắp nồi khi phù hợp giúp tiết kiệm chất đốt vì sao?",
+      "opts": [
+        "Tạo thêm nhiên liệu",
+        "Làm lửa tự tăng mãi",
+        "Giảm thất thoát nhiệt"
+      ],
+      "correct": 2,
+      "explain": "Nhiệt được giữ tốt hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Dùng bếp phù hợp và thông thoáng giúp gì?",
+      "opts": [
+        "Giảm nguy cơ tích tụ khí có hại",
+        "Không cần người lớn giám sát",
+        "Làm mọi loại khói vô hại"
+      ],
+      "correct": 0,
+      "explain": "Thông thoáng giúp giảm tích tụ khí."
+    },
+    {
+      "type": "mc",
+      "q": "Chất đốt nào thuộc dạng khí khi sử dụng thông thường?",
+      "opts": [
+        "Khí gas",
+        "Dầu hỏa lỏng",
+        "Than củi"
+      ],
+      "correct": 0,
+      "explain": "Gas dùng ở dạng khí khi thoát ra từ bình."
+    },
+    {
+      "type": "mc",
+      "q": "Không đun nấu khi không cần thiết có lợi gì?",
+      "opts": [
+        "Giảm tiêu hao nhiên liệu",
+        "Làm chất đốt không bao giờ hết",
+        "Tăng khói trong bếp"
+      ],
+      "correct": 0,
+      "explain": "Tiết kiệm nhiên liệu giảm lãng phí."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao cần tắt bếp sau khi nấu xong?",
+      "opts": [
+        "Để tạo thêm nhiệt không giới hạn",
+        "Tránh lãng phí và nguy cơ cháy",
+        "Để bếp tự sinh gas"
+      ],
+      "correct": 1,
+      "explain": "Tắt bếp ngăn cháy tiếp."
+    },
+    {
+      "type": "tl",
+      "q": "Dạng năng lượng chủ yếu làm nước nóng khi đốt nhiên liệu là gì?",
+      "answer": "Nhiệt năng",
+      "accepted": [
+        "Nhiệt năng",
+        "nhiệt"
+      ],
+      "explain": "Sự cháy giải phóng nhiệt."
+    },
+    {
+      "type": "tl",
+      "q": "Chất đốt dạng khí thường dùng trong bếp gia đình được gọi là gì?",
+      "answer": "Gas",
+      "accepted": [
+        "Gas",
+        "khí gas",
+        "khí ga"
+      ],
+      "explain": "Gas là nhiên liệu dễ cháy cần sử dụng an toàn."
+    }
+  ]
+}

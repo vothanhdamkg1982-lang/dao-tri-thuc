@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-k4-07",
+  "bank": "K4",
+  "term": 1,
+  "title": "Bài 7: Ôn tập chủ đề Chất",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Nước chảy xuống rãnh thấp dựa vào tính chất gì?",
+      "opts": [
+        "Chảy từ cao xuống thấp",
+        "Không có khả năng chảy",
+        "Luôn chảy ngược dốc"
+      ],
+      "correct": 0,
+      "explain": "Độ dốc giúp nước thoát."
+    },
+    {
+      "type": "mc",
+      "q": "Giọt nước trên lá buổi sáng có thể hình thành nhờ gì?",
+      "opts": [
+        "Nước đông đặc thành hơi",
+        "Lá hóa thành nước",
+        "Hơi nước ngưng tụ"
+      ],
+      "correct": 2,
+      "explain": "Hơi nước gặp lạnh có thể ngưng tụ."
+    },
+    {
+      "type": "mc",
+      "q": "Nước đục qua lọc thô đã chắc chắn uống được chưa?",
+      "opts": [
+        "Chưa, có thể còn chất gây hại",
+        "Rồi, vì lọc loại hết hóa chất",
+        "Rồi, nếu nhìn trong"
+      ],
+      "correct": 0,
+      "explain": "Lọc thô không bảo đảm nước uống an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Bóng chứa khí phồng lên cho thấy gì?",
+      "opts": [
+        "Không khí chiếm chỗ",
+        "Khí chỉ là ánh sáng",
+        "Khí không chiếm chỗ"
+      ],
+      "correct": 0,
+      "explain": "Không khí có thể tích."
+    },
+    {
+      "type": "mc",
+      "q": "Thành phần khí cần cho sự cháy là gì?",
+      "opts": [
+        "Ôxi",
+        "Nitơ",
+        "Hơi nước"
+      ],
+      "correct": 0,
+      "explain": "Ôxi duy trì sự cháy."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao gió có thể làm thuyền buồm chuyển động?",
+      "opts": [
+        "Không khí chuyển động tác dụng lên buồm",
+        "Không khí là nước lỏng",
+        "Buồm tự tạo năng lượng từ màu sắc"
+      ],
+      "correct": 0,
+      "explain": "Gió có thể tác dụng lực lên buồm."
+    },
+    {
+      "type": "mc",
+      "q": "Thấy rác trôi xuống nguồn nước, biện pháp nào phù hợp?",
+      "opts": [
+        "Thu gom an toàn và ngăn xả rác",
+        "Đốt rác bên bờ nước",
+        "Đẩy rác xuống sâu hơn"
+      ],
+      "correct": 0,
+      "explain": "Bảo vệ nguồn nước cần giảm nguồn ô nhiễm."
+    },
+    {
+      "type": "mc",
+      "q": "Khi cảnh báo bão được phát, hành động nào đúng?",
+      "opts": [
+        "Theo hướng dẫn chính thức và tìm nơi an toàn",
+        "Ra bờ biển chụp ảnh",
+        "Trú dưới cây lớn"
+      ],
+      "correct": 0,
+      "explain": "Cảnh báo giúp phòng tránh tai nạn."
+    },
+    {
+      "type": "tl",
+      "q": "Nước chuyển từ thể lỏng sang thể khí gọi là gì?",
+      "answer": "Bay hơi",
+      "accepted": [
+        "Bay hơi",
+        "sự bay hơi"
+      ],
+      "explain": "Nước nhận nhiệt và bay hơi."
+    },
+    {
+      "type": "tl",
+      "q": "Chất khí chiếm phần lớn không khí thông thường là gì?",
+      "answer": "Nitơ",
+      "accepted": [
+        "Nitơ",
+        "nitrogen",
+        "ni tơ"
+      ],
+      "explain": "Nitơ chiếm phần lớn thể tích không khí."
+    }
+  ]
+}

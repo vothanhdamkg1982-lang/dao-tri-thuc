@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-k5-08",
+  "bank": "K5",
+  "term": 1,
+  "title": "Bài 8: Sử dụng năng lượng điện",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Khi rời phòng đủ ánh sáng tự nhiên, em nên làm gì?",
+      "opts": [
+        "Tắt đèn và thiết bị không cần dùng",
+        "Rút dây bằng cách giật mạnh",
+        "Bật thêm đèn"
+      ],
+      "correct": 0,
+      "explain": "Tắt thiết bị giúp tiết kiệm và an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Tay đang ướt, muốn bật công tắc điện thì nên làm gì?",
+      "opts": [
+        "Chạm ngay bằng tay ướt",
+        "Lau khô tay trước",
+        "Dùng vật kim loại chạm ổ điện"
+      ],
+      "correct": 1,
+      "explain": "Nước có thể làm tăng nguy cơ điện giật."
+    },
+    {
+      "type": "mc",
+      "q": "Dây điện bị hở lớp cách điện, em nên làm gì?",
+      "opts": [
+        "Tránh xa và báo người lớn",
+        "Tự dùng tay quấn lại khi đang có điện",
+        "Dùng nước rửa dây"
+      ],
+      "correct": 0,
+      "explain": "Dây hở có nguy cơ điện giật."
+    },
+    {
+      "type": "mc",
+      "q": "Quạt đang chạy dù không có người trong phòng. Việc phù hợp là gì?",
+      "opts": [
+        "Tắt quạt nếu không cần thiết",
+        "Tăng tốc độ quạt",
+        "Để quạt chạy cả ngày"
+      ],
+      "correct": 0,
+      "explain": "Giảm lãng phí điện."
+    },
+    {
+      "type": "mc",
+      "q": "Cùng mức chiếu sáng, chọn bóng đèn tiêu thụ ít điện hơn có lợi gì?",
+      "opts": [
+        "Tiết kiệm điện năng",
+        "Tăng số giờ chạy không cần thiết",
+        "Luôn làm điện áp cao hơn"
+      ],
+      "correct": 0,
+      "explain": "Hiệu suất tốt giúp giảm tiêu thụ."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao không cắm quá nhiều thiết bị công suất lớn vào một ổ?",
+      "opts": [
+        "Làm điện tự sinh thêm",
+        "Giúp dây điện bền hơn",
+        "Có nguy cơ quá tải, nóng và cháy"
+      ],
+      "correct": 2,
+      "explain": "Quá tải có thể gây nóng."
+    },
+    {
+      "type": "mc",
+      "q": "Tủ lạnh cần hoạt động bảo quản thức ăn. Cách tiết kiệm phù hợp?",
+      "opts": [
+        "Tắt điện tủ nhiều giờ mỗi ngày tùy ý",
+        "Hạn chế mở cửa lâu",
+        "Mở cửa để làm mát phòng"
+      ],
+      "correct": 1,
+      "explain": "Mở lâu làm thất thoát nhiệt lạnh."
+    },
+    {
+      "type": "mc",
+      "q": "Khi thấy thiết bị điện có mùi khét, học sinh nên làm gì?",
+      "opts": [
+        "Tránh chạm, báo người lớn xử lí an toàn",
+        "Tiếp tục sử dụng",
+        "Dội nước vào thiết bị đang có điện"
+      ],
+      "correct": 0,
+      "explain": "Mùi khét có thể báo sự cố điện."
+    },
+    {
+      "type": "tl",
+      "q": "Thiết bị dùng để đóng, ngắt điện trong mạch gọi là gì?",
+      "answer": "Công tắc",
+      "accepted": [
+        "Công tắc",
+        "công tắc điện"
+      ],
+      "explain": "Công tắc điều khiển đóng ngắt mạch."
+    },
+    {
+      "type": "tl",
+      "q": "Hiện tượng dùng nhiều thiết bị vượt khả năng chịu tải của ổ điện gọi là gì?",
+      "answer": "Quá tải",
+      "accepted": [
+        "Quá tải",
+        "quá tải điện"
+      ],
+      "explain": "Quá tải gây nguy cơ phát nóng."
+    }
+  ]
+}

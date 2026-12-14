@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-review-k4-hk2",
+  "bank": "K4",
+  "term": 2,
+  "title": "Ôn tập cuối học kỳ II",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Nấm men rất nhỏ, cần dụng cụ gì để thấy rõ tế bào?",
+      "opts": [
+        "Thước kẻ",
+        "Kính hiển vi phù hợp",
+        "Ống nhòm"
+      ],
+      "correct": 1,
+      "explain": "Nấm men có kích thước hiển vi."
+    },
+    {
+      "type": "mc",
+      "q": "Mua nấm ăn nên lựa chọn thế nào?",
+      "opts": [
+        "Nấm lạ mọc ven đường",
+        "Nấm có dấu hiệu hỏng",
+        "Nguồn rõ ràng, còn tươi, bảo quản đúng"
+      ],
+      "correct": 2,
+      "explain": "Nguồn và bảo quản ảnh hưởng an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao cơ thể cần nước?",
+      "opts": [
+        "Tham gia nhiều hoạt động sống và điều hòa cơ thể",
+        "Chỉ làm mát miệng",
+        "Thay thế hoàn toàn thức ăn"
+      ],
+      "correct": 0,
+      "explain": "Nước cần cho nhiều chức năng."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao không nên bỏ bữa sáng thường xuyên?",
+      "opts": [
+        "Có thể thiếu năng lượng và chất dinh dưỡng cho hoạt động",
+        "Bỏ bữa luôn giúp học tốt hơn",
+        "Cơ thể không cần ăn buổi sáng"
+      ],
+      "correct": 0,
+      "explain": "Ăn uống đều đặn giúp đáp ứng nhu cầu."
+    },
+    {
+      "type": "mc",
+      "q": "Khi nghi ngờ thiếu chất dinh dưỡng, em nên làm gì?",
+      "opts": [
+        "Trao đổi người lớn và được tư vấn y tế nếu cần",
+        "Bỏ ăn để thử",
+        "Tự uống nhiều viên bổ sung tùy ý"
+      ],
+      "correct": 0,
+      "explain": "Cần chăm sóc đúng hướng dẫn."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu sau khi ăn có triệu chứng nghi ngộ độc, học sinh cần làm gì?",
+      "opts": [
+        "Tự dùng thuốc tùy ý",
+        "Báo người lớn và tìm trợ giúp y tế phù hợp",
+        "Giấu triệu chứng"
+      ],
+      "correct": 1,
+      "explain": "Cần xử lí đúng và kịp thời."
+    },
+    {
+      "type": "mc",
+      "q": "Trong chuỗi cỏ → châu chấu → ếch, mũi tên biểu thị gì?",
+      "opts": [
+        "Sinh vật trước là thức ăn của sinh vật sau",
+        "Mọi sinh vật có cùng thức ăn",
+        "Ếch là thức ăn của cỏ"
+      ],
+      "correct": 0,
+      "explain": "Mũi tên biểu thị chiều truyền thức ăn và năng lượng."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu cỏ giảm nhiều, thỏ ăn cỏ có thể gặp vấn đề gì?",
+      "opts": [
+        "Thức ăn tăng trong mọi trường hợp",
+        "Thiếu thức ăn",
+        "Không bao giờ bị ảnh hưởng"
+      ],
+      "correct": 1,
+      "explain": "Thỏ phụ thuộc nguồn cỏ."
+    },
+    {
+      "type": "tl",
+      "q": "Nhóm chất có nhiều trong cơm, khoai dùng cung cấp năng lượng gọi là gì?",
+      "answer": "Chất bột đường",
+      "accepted": [
+        "Chất bột đường",
+        "bột đường",
+        "chất đường bột"
+      ],
+      "explain": "Bột đường cung cấp năng lượng."
+    },
+    {
+      "type": "tl",
+      "q": "Việc dùng riêng dụng cụ cho đồ sống và chín giúp tránh hiện tượng gì?",
+      "answer": "Nhiễm bẩn chéo",
+      "accepted": [
+        "Nhiễm bẩn chéo",
+        "nhiễm chéo"
+      ],
+      "explain": "Vi sinh vật có thể truyền từ đồ sống sang đồ chín."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-k4-09",
+  "bank": "K4",
+  "term": 1,
+  "title": "Bài 9: Vai trò của ánh sáng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Cây xanh để lâu trong nơi quá tối thường sinh trưởng kém vì sao?",
+      "opts": [
+        "Không có đất trên lá",
+        "Ánh sáng chỉ để trang trí",
+        "Thiếu ánh sáng cho quang hợp"
+      ],
+      "correct": 2,
+      "explain": "Cây cần ánh sáng tạo chất dinh dưỡng."
+    },
+    {
+      "type": "mc",
+      "q": "Khi đọc sách, chọn vị trí nào tốt cho mắt?",
+      "opts": [
+        "Ánh sáng chiếu thẳng mạnh vào mắt",
+        "Đủ ánh sáng, không bị chói",
+        "Phòng tối chỉ có màn hình sáng"
+      ],
+      "correct": 1,
+      "explain": "Ánh sáng phù hợp giúp nhìn rõ."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao đèn giao thông có vai trò quan trọng ban đêm?",
+      "opts": [
+        "Làm mọi xe chạy nhanh hơn",
+        "Thay thế việc quan sát đường",
+        "Cung cấp tín hiệu nhìn thấy để điều tiết giao thông"
+      ],
+      "correct": 2,
+      "explain": "Tín hiệu ánh sáng giúp giao thông an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Không nên nhìn thẳng mặt trời vì sao?",
+      "opts": [
+        "Nhìn lâu làm mắt khỏe hơn",
+        "Mặt trời không có ánh sáng",
+        "Ánh sáng mạnh có thể làm tổn thương mắt"
+      ],
+      "correct": 2,
+      "explain": "Ánh sáng quá mạnh có thể gây hại."
+    },
+    {
+      "type": "mc",
+      "q": "Khi học gần cửa sổ, cách tận dụng ánh sáng hợp lí là gì?",
+      "opts": [
+        "Bố trí bàn đủ sáng và tránh chói",
+        "Che kín cửa dù phòng tối",
+        "Để ánh sáng chiếu thẳng vào mắt"
+      ],
+      "correct": 0,
+      "explain": "Tận dụng ánh sáng tự nhiên phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Động vật sống về đêm có thể khác động vật sống ban ngày ở điểm nào?",
+      "opts": [
+        "Thích nghi với điều kiện ánh sáng khác nhau",
+        "Không có mắt ở mọi loài",
+        "Không cần môi trường"
+      ],
+      "correct": 0,
+      "explain": "Sinh vật thích nghi với điều kiện sống."
+    },
+    {
+      "type": "mc",
+      "q": "Hai cây giống nhau được chăm sóc như nhau, chỉ khác ánh sáng. Mục đích thí nghiệm?",
+      "opts": [
+        "Tìm hiểu ảnh hưởng của loại đất",
+        "Tìm hiểu màu chậu",
+        "Tìm hiểu ảnh hưởng của ánh sáng đến cây"
+      ],
+      "correct": 2,
+      "explain": "Chỉ thay đổi yếu tố ánh sáng."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao cần tắt đèn khi không cần chiếu sáng?",
+      "opts": [
+        "Để cây không cần ánh sáng",
+        "Tiết kiệm năng lượng",
+        "Làm mắt không còn cần ánh sáng"
+      ],
+      "correct": 1,
+      "explain": "Chiếu sáng cần năng lượng."
+    },
+    {
+      "type": "tl",
+      "q": "Quá trình cây xanh dùng ánh sáng để tạo chất dinh dưỡng gọi là gì?",
+      "answer": "Quang hợp",
+      "accepted": [
+        "Quang hợp",
+        "sự quang hợp"
+      ],
+      "explain": "Ánh sáng cung cấp năng lượng cho quang hợp."
+    },
+    {
+      "type": "tl",
+      "q": "Cảm giác khó chịu do ánh sáng quá mạnh chiếu vào mắt gọi là gì?",
+      "answer": "Chói mắt",
+      "accepted": [
+        "Chói mắt",
+        "chói"
+      ],
+      "explain": "Cần tránh ánh sáng gây chói."
+    }
+  ]
+}

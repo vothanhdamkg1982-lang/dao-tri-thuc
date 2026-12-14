@@ -1,0 +1,8 @@
+KIEM THU V2.2A.1
+Node: science_test.js PASS – 223 lessons total, 61 new, 610 new questions, 4 reviews, JSON, encoding, answer aliases.
+Node: curriculum_test.js PASS – 162 original lessons, 1620 original questions.
+Node --check: six updated JS files PASS.
+Chromium: science_browser_test.py PASS – K4/K5 both semesters, all 65 new lesson/review sets can start, four-team boat race + wheel, score, next question, edit/share, mocked student link, wrong restart, 10/10. Simulated local storage and fictional rosters, audio disabled.
+Chromium: h3_browser_test.py PASS – D3/H2/H3 menus both terms, race, editor/share, student replay, storage preservation.
+Node: cloud_mock_test.js PASS – simulated sync, conflict, local preservation, auth gate.
+Not tested: actual teacher machine, live GitHub Pages deployment, actual Supabase, Vietnamese voice on device, pedagogical review or empirical difficulty.

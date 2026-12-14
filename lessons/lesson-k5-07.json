@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-k5-07",
+  "bank": "K5",
+  "term": 1,
+  "title": "Bài 7: Vai trò của năng lượng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Xe đồ chơi chạy bằng pin dừng khi pin hết. Điều này cho thấy gì?",
+      "opts": [
+        "Xe cần năng lượng để hoạt động",
+        "Xe cần thêm màu sơn",
+        "Pin chỉ để trang trí"
+      ],
+      "correct": 0,
+      "explain": "Pin cung cấp năng lượng điện."
+    },
+    {
+      "type": "mc",
+      "q": "Khi cơ thể chạy, năng lượng chủ yếu lấy từ đâu?",
+      "opts": [
+        "Thức ăn",
+        "Ánh sáng phản chiếu từ áo",
+        "Không khí như một loại nhiên liệu"
+      ],
+      "correct": 0,
+      "explain": "Cơ thể sử dụng năng lượng từ thức ăn."
+    },
+    {
+      "type": "mc",
+      "q": "Quạt điện đang quay, năng lượng điện giúp tạo ra dạng hoạt động nào?",
+      "opts": [
+        "Sự đông đặc",
+        "Chuyển động",
+        "Sự hòa tan muối"
+      ],
+      "correct": 1,
+      "explain": "Động cơ làm cánh quạt chuyển động."
+    },
+    {
+      "type": "mc",
+      "q": "Ánh nắng làm ấm áo phơi ngoài trời, nguồn năng lượng là gì?",
+      "opts": [
+        "Mặt đất lạnh",
+        "Mặt trời",
+        "Gió do quạt pin"
+      ],
+      "correct": 1,
+      "explain": "Mặt trời cung cấp ánh sáng và nhiệt."
+    },
+    {
+      "type": "mc",
+      "q": "Khi không còn năng lượng cung cấp, đèn pin thông thường sẽ thế nào?",
+      "opts": [
+        "Tự tạo pin mới",
+        "Sáng mạnh hơn mãi",
+        "Ngừng phát sáng"
+      ],
+      "correct": 2,
+      "explain": "Đèn cần nguồn điện."
+    },
+    {
+      "type": "mc",
+      "q": "Trong bếp, năng lượng giúp thực hiện công việc nào?",
+      "opts": [
+        "Làm mọi vật mất khối lượng",
+        "Làm nóng và nấu chín thức ăn",
+        "Tự tạo thêm thức ăn"
+      ],
+      "correct": 1,
+      "explain": "Nhiệt làm thức ăn nóng lên."
+    },
+    {
+      "type": "mc",
+      "q": "Cây xanh cần ánh sáng để làm gì?",
+      "opts": [
+        "Thay thế hoàn toàn nước",
+        "Tạo chất dinh dưỡng nhờ quang hợp",
+        "Hút đất thành lá nguyên vẹn"
+      ],
+      "correct": 1,
+      "explain": "Ánh sáng cung cấp năng lượng quang hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao cần sử dụng năng lượng tiết kiệm?",
+      "opts": [
+        "Giảm lãng phí tài nguyên và chi phí",
+        "Vì mọi nguồn năng lượng đều vô tận",
+        "Vì thiết bị tắt vẫn hoạt động như cũ"
+      ],
+      "correct": 0,
+      "explain": "Tiết kiệm giúp giảm tiêu hao."
+    },
+    {
+      "type": "tl",
+      "q": "Nguồn năng lượng trực tiếp của tấm pin mặt trời là gì?",
+      "answer": "Ánh sáng mặt trời",
+      "accepted": [
+        "Ánh sáng mặt trời",
+        "mặt trời",
+        "năng lượng mặt trời"
+      ],
+      "explain": "Pin chuyển năng lượng ánh sáng thành điện."
+    },
+    {
+      "type": "tl",
+      "q": "Cơ thể lấy năng lượng để vận động chủ yếu từ đâu?",
+      "answer": "Thức ăn",
+      "accepted": [
+        "Thức ăn",
+        "thực phẩm"
+      ],
+      "explain": "Chất dinh dưỡng cung cấp năng lượng."
+    }
+  ]
+}

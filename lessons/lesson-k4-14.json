@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-k4-14",
+  "bank": "K4",
+  "term": 1,
+  "title": "Bài 14: Ôn tập chủ đề Năng lượng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trong phòng tối, để nhìn rõ vật cần gì?",
+      "opts": [
+        "Ánh sáng từ vật truyền đến mắt",
+        "Chỉ cần nhiệt",
+        "Chỉ cần âm thanh"
+      ],
+      "correct": 0,
+      "explain": "Ánh sáng giúp mắt nhận biết vật."
+    },
+    {
+      "type": "mc",
+      "q": "Bóng của tấm bìa hình thành vì sao?",
+      "opts": [
+        "Tấm bìa cản ánh sáng",
+        "Tấm bìa tự phát nhiệt",
+        "Tấm bìa tạo âm"
+      ],
+      "correct": 0,
+      "explain": "Vật cản tạo bóng."
+    },
+    {
+      "type": "mc",
+      "q": "Mặt trống phát âm khi được gõ nhờ gì?",
+      "opts": [
+        "Ngưng tụ",
+        "Rung động",
+        "Nóng chảy"
+      ],
+      "correct": 1,
+      "explain": "Rung động tạo âm."
+    },
+    {
+      "type": "mc",
+      "q": "Để bảo vệ tai khi nghe nhạc nên làm gì?",
+      "opts": [
+        "Tăng âm lượng tối đa",
+        "Nghe âm lớn liên tục",
+        "Giữ âm lượng vừa phải"
+      ],
+      "correct": 2,
+      "explain": "Âm lớn có thể hại tai."
+    },
+    {
+      "type": "mc",
+      "q": "Nhiệt truyền từ cốc nước nóng sang tay lạnh theo hướng nào?",
+      "opts": [
+        "Không truyền",
+        "Từ lạnh đến nóng tự nhiên",
+        "Từ nóng đến lạnh"
+      ],
+      "correct": 2,
+      "explain": "Nhiệt truyền theo chênh lệch nhiệt độ."
+    },
+    {
+      "type": "mc",
+      "q": "Tay cầm nồi cần vật liệu có đặc điểm gì?",
+      "opts": [
+        "Dễ nóng chảy",
+        "Dẫn nhiệt tốt nhất",
+        "Dẫn nhiệt kém và phù hợp chịu nhiệt"
+      ],
+      "correct": 2,
+      "explain": "Giúp giảm nguy cơ bỏng."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn đo nhiệt độ chính xác, dùng gì?",
+      "opts": [
+        "Nhiệt kế",
+        "Thước",
+        "Cân"
+      ],
+      "correct": 0,
+      "explain": "Nhiệt kế đo nhiệt độ."
+    },
+    {
+      "type": "mc",
+      "q": "Bố trí bàn học nào hợp lí?",
+      "opts": [
+        "Ánh sáng chiếu thẳng vào mắt",
+        "Tối, cạnh loa mở lớn",
+        "Đủ sáng, tránh chói và giảm tiếng ồn"
+      ],
+      "correct": 2,
+      "explain": "Điều kiện phù hợp bảo vệ mắt và tai."
+    },
+    {
+      "type": "tl",
+      "q": "Ánh sáng truyền theo đường nào trong môi trường trong suốt đồng tính?",
+      "answer": "Đường thẳng",
+      "accepted": [
+        "Đường thẳng",
+        "thẳng"
+      ],
+      "explain": "Ánh sáng truyền thẳng trong điều kiện này."
+    },
+    {
+      "type": "tl",
+      "q": "Vật rung động có thể tạo ra hiện tượng gì mà tai nghe được?",
+      "answer": "Âm thanh",
+      "accepted": [
+        "Âm thanh",
+        "âm",
+        "tiếng"
+      ],
+      "explain": "Rung động tạo âm."
+    }
+  ]
+}

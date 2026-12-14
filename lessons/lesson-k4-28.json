@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-k4-28",
+  "bank": "K4",
+  "term": 2,
+  "title": "Bài 28: Ôn tập chủ đề Con người và sức khỏe",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Bữa ăn chỉ có cơm lâu dài có nguy cơ gì?",
+      "opts": [
+        "Đủ mọi chất trong mọi trường hợp",
+        "Thiếu một số chất dinh dưỡng",
+        "Không liên quan đến sức khỏe"
+      ],
+      "correct": 1,
+      "explain": "Ăn đa dạng giúp đáp ứng nhu cầu."
+    },
+    {
+      "type": "mc",
+      "q": "Cá và đậu cung cấp nhiều nhóm chất nào?",
+      "opts": [
+        "Chỉ chất bột đường",
+        "Chất đạm",
+        "Chỉ nước"
+      ],
+      "correct": 1,
+      "explain": "Đạm cần cho xây dựng cơ thể."
+    },
+    {
+      "type": "mc",
+      "q": "Thiếu sắt có thể liên quan vấn đề nào?",
+      "opts": [
+        "Thiếu máu do thiếu sắt",
+        "Đuối nước",
+        "Còi xương do thiếu vitamin D duy nhất"
+      ],
+      "correct": 0,
+      "explain": "Sắt cần để tạo hồng cầu."
+    },
+    {
+      "type": "mc",
+      "q": "Bảo quản thức ăn chín cạnh thịt sống có nguy cơ gì?",
+      "opts": [
+        "Thay thế tủ lạnh",
+        "Nhiễm bẩn chéo",
+        "Tăng an toàn"
+      ],
+      "correct": 1,
+      "explain": "Cần tách đồ sống và chín."
+    },
+    {
+      "type": "mc",
+      "q": "Khi thực phẩm có dấu hiệu hỏng, cần làm gì?",
+      "opts": [
+        "Chia cho các bạn",
+        "Không ăn, báo người lớn",
+        "Nếm thử"
+      ],
+      "correct": 1,
+      "explain": "Thực phẩm hỏng có thể không an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Cách phòng đuối nước khi đi tàu là gì?",
+      "opts": [
+        "Đứng trên mạn tàu chơi",
+        "Mặc áo phao đúng cách và tuân thủ hướng dẫn",
+        "Bỏ áo phao cho thoải mái"
+      ],
+      "correct": 1,
+      "explain": "Áo phao và quy tắc an toàn giảm nguy cơ."
+    },
+    {
+      "type": "mc",
+      "q": "Khi thấy bạn gặp nạn dưới nước, học sinh nên làm gì?",
+      "opts": [
+        "Không báo ai",
+        "Gọi người lớn hoặc cứu hộ ngay",
+        "Tự nhảy xuống dù không được huấn luyện"
+      ],
+      "correct": 1,
+      "explain": "Cần gọi trợ giúp và tránh nguy hiểm cho mình."
+    },
+    {
+      "type": "mc",
+      "q": "Thói quen nào giúp sức khỏe lâu dài?",
+      "opts": [
+        "Chỉ ăn một món và thức khuya",
+        "Bỏ bữa thường xuyên",
+        "Ăn cân bằng, vệ sinh, vận động và nghỉ ngơi phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Nhiều thói quen phối hợp giúp bảo vệ sức khỏe."
+    },
+    {
+      "type": "tl",
+      "q": "Chế độ ăn đa dạng với lượng phù hợp gọi là gì?",
+      "answer": "Ăn uống cân bằng",
+      "accepted": [
+        "Ăn uống cân bằng",
+        "chế độ ăn uống cân bằng",
+        "ăn cân đối"
+      ],
+      "explain": "Cần đủ và phù hợp nhu cầu."
+    },
+    {
+      "type": "tl",
+      "q": "Dụng cụ mặc giúp nổi khi đi tàu gọi là gì?",
+      "answer": "Áo phao",
+      "accepted": [
+        "Áo phao",
+        "áo phao cứu sinh"
+      ],
+      "explain": "Mặc áo phao theo hướng dẫn."
+    }
+  ]
+}

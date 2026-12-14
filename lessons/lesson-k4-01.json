@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-k4-01",
+  "bank": "K4",
+  "term": 1,
+  "title": "Bài 1: Tính chất của nước và nước với cuộc sống",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đổ cùng lượng nước từ chai sang bát, nước thay đổi gì?",
+      "opts": [
+        "Tự mất hết thể tích",
+        "Thành phần hóa học",
+        "Hình dạng theo vật chứa"
+      ],
+      "correct": 2,
+      "explain": "Nước lỏng không có hình dạng cố định."
+    },
+    {
+      "type": "mc",
+      "q": "Nước mưa chảy vào rãnh thấp nhờ tính chất nào?",
+      "opts": [
+        "Không thể chảy lan",
+        "Chảy từ cao xuống thấp",
+        "Luôn chảy từ thấp lên cao"
+      ],
+      "correct": 1,
+      "explain": "Trọng lực làm nước chảy xuống nơi thấp."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn lau nước đổ trên bàn, chọn vật nào?",
+      "opts": [
+        "Tấm nhựa không thấm",
+        "Miếng kính",
+        "Khăn vải thấm nước"
+      ],
+      "correct": 2,
+      "explain": "Khăn có khả năng thấm nước."
+    },
+    {
+      "type": "mc",
+      "q": "Khuấy đường vào nước, đường không còn nhìn thấy. Điều này cho thấy gì?",
+      "opts": [
+        "Nước hòa tan mọi chất",
+        "Đường không còn tồn tại",
+        "Nước hòa tan được đường"
+      ],
+      "correct": 2,
+      "explain": "Đường vẫn có trong dung dịch."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn kiểm tra nước hòa tan cát hay không, cách nào hợp lí?",
+      "opts": [
+        "Đổ cát vào cốc rỗng",
+        "Cho cát vào nước, khuấy và quan sát",
+        "Chỉ nhìn màu cát"
+      ],
+      "correct": 1,
+      "explain": "Thử trực tiếp và quan sát hạt cát."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao mái nhà thường có độ dốc?",
+      "opts": [
+        "Giúp nước mưa đứng yên",
+        "Giúp nước mưa thoát xuống dễ dàng",
+        "Làm nước không còn thấm"
+      ],
+      "correct": 1,
+      "explain": "Nước chảy từ nơi cao xuống thấp."
+    },
+    {
+      "type": "mc",
+      "q": "Nước tinh khiết trong cốc ở điều kiện thường có đặc điểm nào?",
+      "opts": [
+        "Luôn có màu xanh",
+        "Luôn có mùi thơm",
+        "Không màu, không mùi, không vị"
+      ],
+      "correct": 2,
+      "explain": "Đây là các tính chất quan sát được của nước tinh khiết."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao cây cần được tưới nước phù hợp?",
+      "opts": [
+        "Nước thay thế mọi chất dinh dưỡng",
+        "Nước cần cho hoạt động sống của cây",
+        "Cây chỉ cần nước, không cần ánh sáng"
+      ],
+      "correct": 1,
+      "explain": "Nước là một trong các điều kiện sống."
+    },
+    {
+      "type": "tl",
+      "q": "Tính chất giúp khăn hút nước đổ trên bàn gọi là gì?",
+      "answer": "Thấm nước",
+      "accepted": [
+        "Thấm nước",
+        "khả năng thấm nước"
+      ],
+      "explain": "Khăn vải có khả năng thấm nước."
+    },
+    {
+      "type": "tl",
+      "q": "Nước chảy tự nhiên từ nơi cao xuống nơi nào?",
+      "answer": "Nơi thấp",
+      "accepted": [
+        "Nơi thấp",
+        "thấp",
+        "chỗ thấp"
+      ],
+      "explain": "Nước chảy xuống theo độ dốc."
+    }
+  ]
+}

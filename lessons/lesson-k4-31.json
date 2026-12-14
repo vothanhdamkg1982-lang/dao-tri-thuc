@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-k4-31",
+  "bank": "K4",
+  "term": 2,
+  "title": "Bài 31: Ôn tập chủ đề Sinh vật và môi trường",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Chuỗi nào đúng nếu cào cào ăn cỏ và ếch ăn cào cào?",
+      "opts": [
+        "Cỏ → cào cào → ếch",
+        "Cào cào → ếch → cỏ",
+        "Ếch → cỏ → cào cào"
+      ],
+      "correct": 0,
+      "explain": "Chiều mũi tên từ thức ăn đến sinh vật ăn."
+    },
+    {
+      "type": "mc",
+      "q": "Trong chuỗi lúa → chuột → rắn, mắt xích sản xuất là gì?",
+      "opts": [
+        "Rắn",
+        "Lúa",
+        "Chuột"
+      ],
+      "correct": 1,
+      "explain": "Lúa là cây xanh quang hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu thỏ giảm mạnh, cáo ăn thỏ có thể bị ảnh hưởng gì?",
+      "opts": [
+        "Không liên quan",
+        "Tăng con mồi chắc chắn",
+        "Giảm nguồn thức ăn"
+      ],
+      "correct": 2,
+      "explain": "Các mắt xích liên hệ với nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao bảo vệ thực vật có thể bảo vệ nhiều động vật?",
+      "opts": [
+        "Động vật chỉ sống nhờ ánh sáng trực tiếp",
+        "Thực vật luôn ăn động vật",
+        "Duy trì nguồn thức ăn và sinh cảnh"
+      ],
+      "correct": 2,
+      "explain": "Thực vật là nền tảng của nhiều chuỗi thức ăn."
+    },
+    {
+      "type": "mc",
+      "q": "Cùng một loài chim có thể ăn sâu và hạt. Điều này cho thấy gì?",
+      "opts": [
+        "Chim là cây xanh",
+        "Mỗi loài chỉ có một nguồn thức ăn",
+        "Một loài có thể tham gia nhiều chuỗi thức ăn"
+      ],
+      "correct": 2,
+      "explain": "Quan hệ thức ăn đa dạng."
+    },
+    {
+      "type": "mc",
+      "q": "Khi tảo giảm mạnh trong ao, nhóm động vật ăn tảo có thể thế nào?",
+      "opts": [
+        "Thiếu thức ăn",
+        "Không cần thức ăn",
+        "Luôn tăng số lượng"
+      ],
+      "correct": 0,
+      "explain": "Tảo là nguồn thức ăn của nhóm này."
+    },
+    {
+      "type": "mc",
+      "q": "Một người muốn giữ cân bằng tự nhiên, cách nào phù hợp?",
+      "opts": [
+        "Xả rác vào ao",
+        "Phá cây để chỉ giữ động vật",
+        "Bảo vệ sinh cảnh và hạn chế gây ô nhiễm"
+      ],
+      "correct": 2,
+      "explain": "Sinh vật cần môi trường sống phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Để đánh giá tác động của việc trồng cây, cách nào khoa học?",
+      "opts": [
+        "Quan sát và ghi nhận sự xuất hiện sinh vật theo thời gian",
+        "Kết luận ngay không quan sát",
+        "Chỉ nhìn màu biển tên"
+      ],
+      "correct": 0,
+      "explain": "Dữ liệu quan sát giúp đánh giá."
+    },
+    {
+      "type": "tl",
+      "q": "Trong chuỗi cỏ → châu chấu → chim, sinh vật sản xuất là gì?",
+      "answer": "Cỏ",
+      "accepted": [
+        "Cỏ",
+        "cây cỏ"
+      ],
+      "explain": "Cỏ quang hợp tạo chất hữu cơ."
+    },
+    {
+      "type": "tl",
+      "q": "Quan hệ ăn và bị ăn nối tiếp giữa các sinh vật gọi là gì?",
+      "answer": "Chuỗi thức ăn",
+      "accepted": [
+        "Chuỗi thức ăn",
+        "chuỗi dinh dưỡng"
+      ],
+      "explain": "Chuỗi mô tả sự truyền thức ăn."
+    }
+  ]
+}

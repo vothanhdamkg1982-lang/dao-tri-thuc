@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-k5-15",
+  "bank": "K5",
+  "term": 1,
+  "title": "Bài 15: Sinh sản của động vật",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Gà con phát triển từ trứng đã thụ tinh trong điều kiện phù hợp. Gà thuộc nhóm nào?",
+      "opts": [
+        "Động vật đẻ con",
+        "Động vật đẻ trứng",
+        "Động vật không sinh sản"
+      ],
+      "correct": 1,
+      "explain": "Gà đẻ trứng."
+    },
+    {
+      "type": "mc",
+      "q": "Mèo con phát triển trong cơ thể mèo mẹ rồi được sinh ra. Mèo thuộc nhóm nào?",
+      "opts": [
+        "Động vật nảy mầm",
+        "Động vật đẻ trứng ra ngoài",
+        "Động vật đẻ con"
+      ],
+      "correct": 2,
+      "explain": "Mèo là động vật đẻ con."
+    },
+    {
+      "type": "mc",
+      "q": "Vai trò của tế bào sinh dục đực và cái trong sinh sản hữu tính là gì?",
+      "opts": [
+        "Tạo lá cho động vật",
+        "Chỉ cung cấp nước cho trứng",
+        "Kết hợp khi thụ tinh để hình thành hợp tử"
+      ],
+      "correct": 2,
+      "explain": "Hợp tử hình thành từ sự kết hợp của hai tế bào sinh dục."
+    },
+    {
+      "type": "mc",
+      "q": "Không phải mọi quả trứng gà đều nở thành gà con. Vì sao?",
+      "opts": [
+        "Chỉ cần vỏ trứng đẹp",
+        "Mọi trứng đều tự nở nếu để ngoài nắng",
+        "Cần trứng được thụ tinh và điều kiện ấp thích hợp"
+      ],
+      "correct": 2,
+      "explain": "Phôi phát triển khi có điều kiện phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Cá và mèo khác nhau ở cách sinh sản thông thường nào?",
+      "opts": [
+        "Nhiều loài cá đẻ trứng, mèo đẻ con",
+        "Cả hai đều đẻ trứng ra ngoài",
+        "Cả hai đều mọc từ hạt"
+      ],
+      "correct": 0,
+      "explain": "Động vật có hình thức sinh sản khác nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Gà mẹ ấp trứng có tác dụng gì?",
+      "opts": [
+        "Làm trứng hóa thành đá",
+        "Làm trứng không cần không khí",
+        "Duy trì nhiệt độ thích hợp cho phôi"
+      ],
+      "correct": 2,
+      "explain": "Nhiệt độ thích hợp giúp phôi phát triển."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao cần bảo vệ nơi sinh sản của rùa biển?",
+      "opts": [
+        "Ngăn rùa trở về biển",
+        "Làm rùa không cần sinh sản",
+        "Giúp trứng và con non có cơ hội phát triển"
+      ],
+      "correct": 2,
+      "explain": "Môi trường sinh sản ảnh hưởng thế hệ sau."
+    },
+    {
+      "type": "mc",
+      "q": "Con non của động vật cùng loài thường giống bố mẹ ở điểm nào?",
+      "opts": [
+        "Có nhiều đặc điểm của loài",
+        "Luôn giống hệt mọi đặc điểm",
+        "Không có điểm chung"
+      ],
+      "correct": 0,
+      "explain": "Con non mang đặc điểm di truyền nhưng có khác biệt."
+    },
+    {
+      "type": "tl",
+      "q": "Sự kết hợp tế bào sinh dục đực và cái gọi là gì?",
+      "answer": "Thụ tinh",
+      "accepted": [
+        "Thụ tinh",
+        "sự thụ tinh"
+      ],
+      "explain": "Thụ tinh tạo hợp tử."
+    },
+    {
+      "type": "tl",
+      "q": "Động vật sinh con phát triển trong cơ thể mẹ như mèo thuộc nhóm nào?",
+      "answer": "Đẻ con",
+      "accepted": [
+        "Đẻ con",
+        "động vật đẻ con"
+      ],
+      "explain": "Mèo sinh con non."
+    }
+  ]
+}

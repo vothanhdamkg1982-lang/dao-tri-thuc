@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-k4-24",
+  "bank": "K4",
+  "term": 2,
+  "title": "Bài 24: Chế độ ăn uống cân bằng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Bữa ăn gồm cơm, cá, rau và quả có ưu điểm gì?",
+      "opts": [
+        "Chỉ cung cấp chất béo",
+        "Thay thế hoàn toàn nước uống",
+        "Có nhiều nhóm chất dinh dưỡng"
+      ],
+      "correct": 2,
+      "explain": "Đa dạng thực phẩm giúp cân bằng dinh dưỡng."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn bữa phụ phù hợp hơn khi có thể?",
+      "opts": [
+        "Chỉ nước ngọt và kẹo hằng ngày",
+        "Trái cây và nước uống phù hợp",
+        "Bỏ mọi bữa phụ dù đói"
+      ],
+      "correct": 1,
+      "explain": "Thực phẩm đa dạng giúp bổ sung dinh dưỡng."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao không nên chỉ ăn món yêu thích trong nhiều ngày?",
+      "opts": [
+        "Mọi món đều có đủ các chất",
+        "Cơ thể không cần đa dạng",
+        "Dễ thiếu hoặc thừa một số chất"
+      ],
+      "correct": 2,
+      "explain": "Ăn đa dạng hỗ trợ cân bằng."
+    },
+    {
+      "type": "mc",
+      "q": "Hai bạn khác mức vận động có cần ăn giống hệt nhau không?",
+      "opts": [
+        "Có, luôn cùng lượng thức ăn",
+        "Không, nhu cầu có thể khác nhau",
+        "Chỉ cần dựa vào chiều cao"
+      ],
+      "correct": 1,
+      "explain": "Nhu cầu phụ thuộc nhiều yếu tố."
+    },
+    {
+      "type": "mc",
+      "q": "Khi ăn thực phẩm nhiều đường, muối hoặc chất béo, nguyên tắc nào phù hợp?",
+      "opts": [
+        "Thay thế toàn bộ bữa chính",
+        "Hạn chế lượng và tần suất phù hợp",
+        "Ăn càng nhiều càng tốt"
+      ],
+      "correct": 1,
+      "explain": "Cần điều độ và cân đối."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao không nên bỏ bữa sáng thường xuyên?",
+      "opts": [
+        "Có thể thiếu năng lượng và chất dinh dưỡng cho hoạt động",
+        "Bỏ bữa luôn giúp học tốt hơn",
+        "Cơ thể không cần ăn buổi sáng"
+      ],
+      "correct": 0,
+      "explain": "Ăn uống đều đặn giúp đáp ứng nhu cầu."
+    },
+    {
+      "type": "mc",
+      "q": "Một bạn muốn có thực đơn cân bằng, cách nào hợp lí?",
+      "opts": [
+        "Phối hợp nhiều nhóm thức ăn và uống nước phù hợp",
+        "Chỉ ăn một nhóm chất",
+        "Chỉ uống nước ngọt"
+      ],
+      "correct": 0,
+      "explain": "Cần phối hợp các nhóm chất."
+    },
+    {
+      "type": "mc",
+      "q": "Vận động phù hợp kết hợp ăn uống cân bằng có ích gì?",
+      "opts": [
+        "Hỗ trợ phát triển khỏe mạnh",
+        "Thay thế hoàn toàn giấc ngủ",
+        "Cho phép ăn uống tùy ý không giới hạn"
+      ],
+      "correct": 0,
+      "explain": "Nhiều thói quen cùng hỗ trợ sức khỏe."
+    },
+    {
+      "type": "tl",
+      "q": "Chế độ ăn có đủ các nhóm chất với lượng phù hợp được gọi là gì?",
+      "answer": "Chế độ ăn uống cân bằng",
+      "accepted": [
+        "Chế độ ăn uống cân bằng",
+        "ăn cân bằng",
+        "ăn uống cân đối",
+        "chế độ ăn cân bằng"
+      ],
+      "explain": "Cân bằng là đủ và phù hợp, không phải bằng nhau tuyệt đối."
+    },
+    {
+      "type": "tl",
+      "q": "Rau quả cung cấp thành phần nào hỗ trợ hoạt động tiêu hóa, ngoài vitamin và chất khoáng?",
+      "answer": "Chất xơ",
+      "accepted": [
+        "Chất xơ",
+        "xơ"
+      ],
+      "explain": "Chất xơ hỗ trợ tiêu hóa."
+    }
+  ]
+}

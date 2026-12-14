@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-k5-20",
+  "bank": "K5",
+  "term": 2,
+  "title": "Bài 20: Vi khuẩn gây bệnh ở người và cách phòng tránh",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Vì sao rửa tay sau khi đi vệ sinh giúp phòng bệnh?",
+      "opts": [
+        "Giảm vi khuẩn có thể truyền vào miệng hoặc thức ăn",
+        "Làm mọi thức ăn chín",
+        "Chỉ thay đổi màu da"
+      ],
+      "correct": 0,
+      "explain": "Tay có thể mang tác nhân gây bệnh."
+    },
+    {
+      "type": "mc",
+      "q": "Thực phẩm đã nấu chín đặt cạnh thịt sống dễ gặp vấn đề gì?",
+      "opts": [
+        "Tăng dinh dưỡng tự động",
+        "Trở nên vô khuẩn",
+        "Nhiễm bẩn chéo"
+      ],
+      "correct": 2,
+      "explain": "Vi khuẩn từ thịt sống có thể truyền sang thức ăn chín."
+    },
+    {
+      "type": "mc",
+      "q": "Khi có dấu hiệu tiêu chảy kéo dài, học sinh nên làm gì?",
+      "opts": [
+        "Báo người lớn và được chăm sóc y tế phù hợp",
+        "Tự uống kháng sinh tùy ý",
+        "Giấu bệnh"
+      ],
+      "correct": 0,
+      "explain": "Người lớn và nhân viên y tế giúp xử lí đúng."
+    },
+    {
+      "type": "mc",
+      "q": "Nước uống không bảo đảm vệ sinh có thể gây nguy cơ gì?",
+      "opts": [
+        "Mang tác nhân gây bệnh đường tiêu hóa",
+        "Thay thế được việc rửa tay",
+        "Luôn có lợi cho ruột"
+      ],
+      "correct": 0,
+      "explain": "Nước nhiễm bẩn có thể truyền bệnh."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn ho, hắt hơi. Hành động nào giảm lây nhiễm?",
+      "opts": [
+        "Che bằng khăn giấy hoặc khuỷu tay và vệ sinh tay",
+        "Dùng chung khăn bẩn",
+        "Ho trực tiếp vào bạn"
+      ],
+      "correct": 0,
+      "explain": "Giảm phát tán dịch tiết."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao không tự ý dùng thuốc kháng sinh?",
+      "opts": [
+        "Kháng sinh chữa mọi bệnh",
+        "Kháng sinh là thức ăn",
+        "Cần dùng đúng chỉ định, dùng sai có thể gây hại và kháng thuốc"
+      ],
+      "correct": 2,
+      "explain": "Dùng thuốc theo hướng dẫn chuyên môn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi thấy thức ăn có mùi lạ, nên làm gì?",
+      "opts": [
+        "Không ăn, báo người lớn",
+        "Trộn với thức ăn mới",
+        "Nếm thử nhiều lần"
+      ],
+      "correct": 0,
+      "explain": "Dấu hiệu hỏng cần được xử lí an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Biện pháp nào kết hợp tốt để giảm bệnh qua thức ăn?",
+      "opts": [
+        "Chỉ chọn đồ ăn đẹp",
+        "Rửa tay, ăn chín uống an toàn, bảo quản đúng",
+        "Chỉ rửa bát, bỏ qua rửa tay"
+      ],
+      "correct": 1,
+      "explain": "Nhiều biện pháp phối hợp giảm nguy cơ."
+    },
+    {
+      "type": "tl",
+      "q": "Khi vi khuẩn từ thực phẩm sống truyền sang thức ăn chín, hiện tượng đó gọi là gì?",
+      "answer": "Nhiễm bẩn chéo",
+      "accepted": [
+        "Nhiễm bẩn chéo",
+        "nhiễm chéo"
+      ],
+      "explain": "Tách thực phẩm sống và chín giúp phòng tránh."
+    },
+    {
+      "type": "tl",
+      "q": "Trước khi ăn, cần rửa tay bằng nước sạch và chất làm sạch nào?",
+      "answer": "Xà phòng",
+      "accepted": [
+        "Xà phòng",
+        "xà bông"
+      ],
+      "explain": "Xà phòng hỗ trợ loại bỏ tác nhân gây bệnh."
+    }
+  ]
+}

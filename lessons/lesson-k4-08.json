@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-k4-08",
+  "bank": "K4",
+  "term": 1,
+  "title": "Bài 8: Ánh sáng và sự truyền ánh sáng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trong phòng tối, vì sao khó nhìn thấy quyển sách?",
+      "opts": [
+        "Mắt chỉ nhìn được vật phát nhiệt",
+        "Không đủ ánh sáng từ sách truyền đến mắt",
+        "Sách biến mất"
+      ],
+      "correct": 1,
+      "explain": "Muốn nhìn vật cần ánh sáng tới mắt."
+    },
+    {
+      "type": "mc",
+      "q": "Mặt trăng nhìn sáng chủ yếu do đâu?",
+      "opts": [
+        "Phản xạ ánh sáng mặt trời",
+        "Đốt nhiên liệu trên bề mặt",
+        "Tự phát sáng như mặt trời"
+      ],
+      "correct": 0,
+      "explain": "Mặt trăng phản xạ ánh sáng."
+    },
+    {
+      "type": "mc",
+      "q": "Đặt tấm bìa đục giữa đèn và màn, điều gì xảy ra?",
+      "opts": [
+        "Có thể xuất hiện bóng tối trên màn",
+        "Màn tự phát sáng mạnh hơn",
+        "Ánh sáng xuyên qua hoàn toàn"
+      ],
+      "correct": 0,
+      "explain": "Vật cản ánh sáng tạo bóng."
+    },
+    {
+      "type": "mc",
+      "q": "Trong môi trường trong suốt đồng tính, ánh sáng thường truyền thế nào?",
+      "opts": [
+        "Luôn vòng quanh mọi vật cản",
+        "Chỉ theo đường tròn",
+        "Theo đường thẳng"
+      ],
+      "correct": 2,
+      "explain": "Ánh sáng truyền thẳng trong điều kiện này."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn ánh sáng đi qua cửa mà ít bị cản, chọn vật liệu gì?",
+      "opts": [
+        "Gỗ dày",
+        "Bìa cứng",
+        "Kính trong"
+      ],
+      "correct": 2,
+      "explain": "Kính trong cho nhiều ánh sáng truyền qua."
+    },
+    {
+      "type": "mc",
+      "q": "Đưa vật cản lại gần đèn nhỏ, giữ màn cố định, bóng thường thay đổi thế nào?",
+      "opts": [
+        "Luôn biến mất",
+        "Lớn hơn",
+        "Không thể thay đổi"
+      ],
+      "correct": 1,
+      "explain": "Vị trí vật cản ảnh hưởng kích thước bóng."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao nhìn được một vật không tự phát sáng vào ban ngày?",
+      "opts": [
+        "Vật luôn tự phát sáng",
+        "Vật phản xạ ánh sáng tới mắt",
+        "Mắt phát ánh sáng mạnh ra vật"
+      ],
+      "correct": 1,
+      "explain": "Ánh sáng phản xạ giúp ta nhìn vật."
+    },
+    {
+      "type": "mc",
+      "q": "Để kiểm tra ánh sáng truyền thẳng, cách bố trí nào phù hợp?",
+      "opts": [
+        "Chỉ nghe tiếng đèn",
+        "Quan sát qua các lỗ nhỏ thẳng hàng và khi lệch hàng",
+        "Đổi màu bàn"
+      ],
+      "correct": 1,
+      "explain": "So sánh đường đi của ánh sáng qua các lỗ."
+    },
+    {
+      "type": "tl",
+      "q": "Vùng phía sau vật cản không nhận ánh sáng trực tiếp gọi là gì?",
+      "answer": "Bóng tối",
+      "accepted": [
+        "Bóng tối",
+        "bóng của vật"
+      ],
+      "explain": "Vật cản tạo vùng bóng."
+    },
+    {
+      "type": "tl",
+      "q": "Vật tự phát ra ánh sáng được gọi là gì?",
+      "answer": "Nguồn sáng",
+      "accepted": [
+        "Nguồn sáng",
+        "vật phát sáng"
+      ],
+      "explain": "Ví dụ đèn đang sáng và mặt trời."
+    }
+  ]
+}

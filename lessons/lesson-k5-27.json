@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-k5-27",
+  "bank": "K5",
+  "term": 2,
+  "title": "Bài 27: Ôn tập chủ đề Con người và sức khoẻ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trình tự nào đúng về sự hình thành cơ thể người?",
+      "opts": [
+        "Phát triển thai, sinh ra, thụ tinh",
+        "Sinh ra, thụ tinh, phát triển thai",
+        "Thụ tinh, phát triển thai, sinh ra"
+      ],
+      "correct": 2,
+      "explain": "Thai phát triển trước khi trẻ ra đời."
+    },
+    {
+      "type": "mc",
+      "q": "Ở tuổi dậy thì, tốc độ phát triển khác nhau giữa các bạn có nghĩa gì?",
+      "opts": [
+        "Đó có thể là khác biệt tự nhiên",
+        "Ai khác biệt đều có lỗi",
+        "Mọi bạn phải phát triển giống nhau"
+      ],
+      "correct": 0,
+      "explain": "Phát triển cơ thể có sự khác biệt cá nhân."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn thói quen hỗ trợ sức khỏe tuổi dậy thì?",
+      "opts": [
+        "Dùng chung đồ vệ sinh cá nhân",
+        "Bỏ bữa và thức khuya thường xuyên",
+        "Ăn đủ chất, ngủ đủ và vệ sinh cá nhân"
+      ],
+      "correct": 2,
+      "explain": "Thói quen tốt giúp phát triển khỏe mạnh."
+    },
+    {
+      "type": "mc",
+      "q": "Khi phân công hoạt động nhóm, nên dựa vào gì?",
+      "opts": [
+        "Chỉ giới tính",
+        "Chỉ chiều cao",
+        "Năng lực, sở thích và sự công bằng"
+      ],
+      "correct": 2,
+      "explain": "Mọi học sinh đều có cơ hội tham gia."
+    },
+    {
+      "type": "mc",
+      "q": "Khi nhận yêu cầu gửi ảnh riêng tư qua mạng, nên làm gì?",
+      "opts": [
+        "Đăng công khai ảnh",
+        "Không gửi và báo người lớn đáng tin cậy",
+        "Gửi nếu được hứa quà"
+      ],
+      "correct": 1,
+      "explain": "Bảo vệ hình ảnh và thông tin cá nhân."
+    },
+    {
+      "type": "mc",
+      "q": "Người cao tuổi có khả năng di chuyển khác nhau. Hỗ trợ thế nào?",
+      "opts": [
+        "Ép mọi người làm giống nhau",
+        "Không bao giờ hỗ trợ",
+        "Hỏi nhu cầu và giúp phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Tôn trọng khả năng mỗi người."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu bị người khác xâm hại, trẻ có lỗi không?",
+      "opts": [
+        "Không, người xâm hại chịu trách nhiệm",
+        "Có, nếu trẻ quen người đó",
+        "Có, nếu trẻ không phản kháng"
+      ],
+      "correct": 0,
+      "explain": "Trẻ có quyền được bảo vệ."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn buồn kéo dài và khó ngủ, cách hỗ trợ nào phù hợp?",
+      "opts": [
+        "Khuyên giấu kín",
+        "Lắng nghe, khuyến khích chia sẻ với người lớn đáng tin cậy",
+        "Chê bạn yếu đuối"
+      ],
+      "correct": 1,
+      "explain": "Sức khỏe tinh thần cần được quan tâm."
+    },
+    {
+      "type": "tl",
+      "q": "Tế bào đầu tiên hình thành sau thụ tinh gọi là gì?",
+      "answer": "Hợp tử",
+      "accepted": [
+        "Hợp tử",
+        "tế bào hợp tử"
+      ],
+      "explain": "Hợp tử phát triển thành phôi."
+    },
+    {
+      "type": "tl",
+      "q": "Tổng đài bảo vệ trẻ em ở Việt Nam có số nào?",
+      "answer": "111",
+      "accepted": [
+        "111",
+        "số 111",
+        "tổng đài 111"
+      ],
+      "explain": "Trẻ có thể tìm trợ giúp qua 111."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-k5-30",
+  "bank": "K5",
+  "term": 2,
+  "title": "Bài 30: Ôn tập chủ đề Sinh vật và môi trường",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Khi rừng ngập mặn bị phá, nhiều loài có thể mất gì?",
+      "opts": [
+        "Toàn bộ ánh sáng mặt trời",
+        "Khả năng sinh sản của mọi loài ngay lập tức",
+        "Nơi sống và nguồn thức ăn"
+      ],
+      "correct": 2,
+      "explain": "Mất sinh cảnh ảnh hưởng sinh vật."
+    },
+    {
+      "type": "mc",
+      "q": "Nguồn nước bị ô nhiễm ảnh hưởng cả cá và con người vì sao?",
+      "opts": [
+        "Nước là điều kiện sống và tài nguyên quan trọng",
+        "Chỉ cá cần nước",
+        "Nước ô nhiễm luôn an toàn"
+      ],
+      "correct": 0,
+      "explain": "Nguồn nước liên quan đến sức khỏe sinh vật."
+    },
+    {
+      "type": "mc",
+      "q": "Cách nào giảm nguy cơ rác nhựa trôi ra biển?",
+      "opts": [
+        "Đốt nhựa ngoài trời",
+        "Vứt rác ở bãi triều",
+        "Giảm đồ nhựa dùng một lần và thu gom đúng nơi"
+      ],
+      "correct": 2,
+      "explain": "Giảm phát sinh và thu gom ngăn rác thất thoát."
+    },
+    {
+      "type": "mc",
+      "q": "Cây xanh giúp hạn chế xói mòn nhờ gì?",
+      "opts": [
+        "Rễ giữ đất và tán lá giảm tác động mưa",
+        "Làm gió luôn ngừng",
+        "Làm đất không còn nước"
+      ],
+      "correct": 0,
+      "explain": "Thảm thực vật bảo vệ đất."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao cần xử lí nước thải?",
+      "opts": [
+        "Giảm chất ô nhiễm vượt khả năng tiếp nhận của môi trường",
+        "Môi trường không có giới hạn",
+        "Nước thải luôn làm sạch sông"
+      ],
+      "correct": 0,
+      "explain": "Môi trường có khả năng tiếp nhận hữu hạn."
+    },
+    {
+      "type": "mc",
+      "q": "Một lớp muốn biết hoạt động giảm rác có hiệu quả. Nên làm gì?",
+      "opts": [
+        "Đếm số khẩu hiệu",
+        "So sánh lượng rác trước và sau trong điều kiện tương tự",
+        "Chỉ nhìn màu thùng rác"
+      ],
+      "correct": 1,
+      "explain": "Dữ liệu thực tế giúp đánh giá."
+    },
+    {
+      "type": "mc",
+      "q": "Thực hiện vệ sinh bãi biển, học sinh nên tuân theo nguyên tắc nào?",
+      "opts": [
+        "Có người lớn hướng dẫn, tránh vật sắc nhọn và vùng nước nguy hiểm",
+        "Tự bơi ra xa nhặt rác",
+        "Cầm vật nguy hiểm bằng tay trần"
+      ],
+      "correct": 0,
+      "explain": "Bảo vệ môi trường phải đi cùng an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Kết luận nào đúng về quan hệ người và môi trường?",
+      "opts": [
+        "Con người phụ thuộc vào môi trường và có trách nhiệm bảo vệ môi trường",
+        "Mọi tác động của con người đều có lợi",
+        "Con người không cần tài nguyên"
+      ],
+      "correct": 0,
+      "explain": "Môi trường cung cấp điều kiện sống và bị ảnh hưởng bởi hoạt động con người."
+    },
+    {
+      "type": "tl",
+      "q": "Nơi sống của sinh vật được gọi là gì?",
+      "answer": "Môi trường sống",
+      "accepted": [
+        "Môi trường sống",
+        "môi trường",
+        "sinh cảnh"
+      ],
+      "explain": "Môi trường đáp ứng các nhu cầu sống."
+    },
+    {
+      "type": "tl",
+      "q": "Biện pháp dùng lại vật dụng nhiều lần để giảm rác gọi là gì?",
+      "answer": "Tái sử dụng",
+      "accepted": [
+        "Tái sử dụng",
+        "sử dụng lại",
+        "dùng lại"
+      ],
+      "explain": "Tái sử dụng giảm lượng chất thải."
+    }
+  ]
+}

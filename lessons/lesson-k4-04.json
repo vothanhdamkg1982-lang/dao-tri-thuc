@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "id": "lesson-k4-04",
+  "bank": "K4",
+  "term": 1,
+  "title": "Bài 4: Không khí có ở đâu? Tính chất và thành phần của không khí",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Úp cốc rỗng thẳng đứng xuống nước, giấy ở đáy cốc có thể vẫn khô vì sao?",
+      "opts": [
+        "Cốc không có gì bên trong",
+        "Không khí trong cốc chiếm chỗ",
+        "Nước biến thành khí hết"
+      ],
+      "correct": 1,
+      "explain": "Không khí cản nước vào phần cốc còn chứa khí."
+    },
+    {
+      "type": "mc",
+      "q": "Khi bóp bóng có khí, bóng đổi hình dạng. Điều này cho thấy gì?",
+      "opts": [
+        "Không khí không có hình dạng cố định",
+        "Không khí là chất rắn",
+        "Không khí không chiếm chỗ"
+      ],
+      "correct": 0,
+      "explain": "Khí có thể thay đổi hình dạng theo vật chứa."
+    },
+    {
+      "type": "mc",
+      "q": "Bịt đầu xilanh chứa khí rồi đẩy nhẹ pít-tông. Điều gì có thể xảy ra?",
+      "opts": [
+        "Khí hóa thành đất",
+        "Khí bị nén",
+        "Pít-tông không bao giờ dịch chuyển"
+      ],
+      "correct": 1,
+      "explain": "Không khí có thể bị nén."
+    },
+    {
+      "type": "mc",
+      "q": "Kéo pít-tông của xilanh kín nhẹ ra, không khí có thể thế nào?",
+      "opts": [
+        "Giãn ra",
+        "Thành nước ngay",
+        "Biến mất hoàn toàn"
+      ],
+      "correct": 0,
+      "explain": "Khí có thể giãn nở."
+    },
+    {
+      "type": "mc",
+      "q": "Thành phần nào chiếm phần lớn không khí thông thường?",
+      "opts": [
+        "Ôxi",
+        "Nitơ",
+        "Cacbon đioxit"
+      ],
+      "correct": 1,
+      "explain": "Nitơ chiếm phần lớn không khí."
+    },
+    {
+      "type": "mc",
+      "q": "Không khí còn có thành phần nào thay đổi theo độ ẩm?",
+      "opts": [
+        "Chỉ nitơ",
+        "Hơi nước",
+        "Chỉ ôxi"
+      ],
+      "correct": 1,
+      "explain": "Lượng hơi nước thay đổi theo điều kiện."
+    },
+    {
+      "type": "mc",
+      "q": "Khi quạt làm rèm cửa chuyển động, có thể nhận biết gì?",
+      "opts": [
+        "Không khí đang chuyển động",
+        "Rèm tự tạo khí rắn",
+        "Không khí không tồn tại"
+      ],
+      "correct": 0,
+      "explain": "Gió là không khí chuyển động."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao không nhìn thấy không khí sạch bằng mắt thường?",
+      "opts": [
+        "Không khí chỉ có ban đêm",
+        "Không khí luôn nằm dưới đất",
+        "Không khí thông thường trong suốt, không màu"
+      ],
+      "correct": 2,
+      "explain": "Không khí thường không màu."
+    },
+    {
+      "type": "tl",
+      "q": "Chất khí trong không khí cần cho hô hấp của người là gì?",
+      "answer": "Ôxi",
+      "accepted": [
+        "Ôxi",
+        "oxi",
+        "oxygen",
+        "ô xy"
+      ],
+      "explain": "Ôxi cần cho hô hấp."
+    },
+    {
+      "type": "tl",
+      "q": "Thành phần chiếm phần lớn thể tích không khí là gì?",
+      "answer": "Nitơ",
+      "accepted": [
+        "Nitơ",
+        "nitrogen",
+        "ni tơ"
+      ],
+      "explain": "Nitơ chiếm phần lớn không khí."
+    }
+  ]
+}

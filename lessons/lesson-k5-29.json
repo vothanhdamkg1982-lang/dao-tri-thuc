@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-k5-29",
+  "bank": "K5",
+  "term": 2,
+  "title": "Bài 29: Tác động của con người và một số biện pháp bảo vệ môi trường",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Chặt cây trên sườn dốc làm tăng nguy cơ nào?",
+      "opts": [
+        "Giảm dòng chảy mặt trong mọi trường hợp",
+        "Tăng thảm thực vật",
+        "Xói mòn và mất nơi sống"
+      ],
+      "correct": 2,
+      "explain": "Mất cây làm đất ít được bảo vệ."
+    },
+    {
+      "type": "mc",
+      "q": "Rác nhựa trôi ra biển có thể gây hậu quả nào?",
+      "opts": [
+        "Tạo thức ăn an toàn cho mọi loài",
+        "Làm biển tự sạch nhanh",
+        "Động vật mắc kẹt hoặc nuốt phải rác"
+      ],
+      "correct": 2,
+      "explain": "Rác nhựa gây hại sinh vật."
+    },
+    {
+      "type": "mc",
+      "q": "Để giảm rác dùng một lần ở trường, cách nào tốt?",
+      "opts": [
+        "Mỗi ngày lấy nhiều chai nhựa mới",
+        "Đốt mọi rác trong lớp",
+        "Dùng bình nước và đồ dùng có thể tái sử dụng"
+      ],
+      "correct": 2,
+      "explain": "Tái sử dụng giúp giảm lượng rác."
+    },
+    {
+      "type": "mc",
+      "q": "Khi thấy người xả rác xuống biển, em nên làm gì phù hợp?",
+      "opts": [
+        "Báo người lớn và nhắc nhở an toàn nếu phù hợp",
+        "Xả thêm rác",
+        "Tự xuống nước nhặt rác nguy hiểm"
+      ],
+      "correct": 0,
+      "explain": "Bảo vệ môi trường nhưng phải bảo đảm an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao xử lí nước thải trước khi xả ra môi trường?",
+      "opts": [
+        "Giảm chất ô nhiễm đi vào nguồn nước",
+        "Làm nước thải có thêm rác",
+        "Không cần vì sông luôn tự làm sạch hết"
+      ],
+      "correct": 0,
+      "explain": "Xử lí giảm tác động gây hại."
+    },
+    {
+      "type": "mc",
+      "q": "Một lớp phân loại rác giấy, nhựa và rác hữu cơ đúng hướng dẫn. Lợi ích gì?",
+      "opts": [
+        "Làm rác tự biến mất",
+        "Tạo điều kiện xử lí và tái chế phù hợp",
+        "Không cần giảm phát sinh rác"
+      ],
+      "correct": 1,
+      "explain": "Phân loại giúp quản lí rác hiệu quả."
+    },
+    {
+      "type": "mc",
+      "q": "Trồng cây bản địa phù hợp ở sân trường có thể mang lại lợi ích gì?",
+      "opts": [
+        "Làm cây không cần chăm sóc",
+        "Tạo bóng mát và hỗ trợ môi trường sống",
+        "Luôn thay thế mọi hệ sinh thái"
+      ],
+      "correct": 1,
+      "explain": "Cây phù hợp hỗ trợ sinh vật và cảnh quan."
+    },
+    {
+      "type": "mc",
+      "q": "Kế hoạch bảo vệ môi trường nào dễ đánh giá hiệu quả nhất?",
+      "opts": [
+        "Ghi lượng rác trước và sau khi giảm đồ dùng một lần",
+        "Đổi tên thùng rác mà không đo gì",
+        "Chỉ nói sẽ bảo vệ môi trường"
+      ],
+      "correct": 0,
+      "explain": "So sánh dữ liệu giúp đánh giá kết quả."
+    },
+    {
+      "type": "tl",
+      "q": "Dùng lại bình nước nhiều lần thay cho chai dùng một lần thuộc biện pháp gì?",
+      "answer": "Tái sử dụng",
+      "accepted": [
+        "Tái sử dụng",
+        "dùng lại",
+        "sử dụng lại"
+      ],
+      "explain": "Tái sử dụng giảm phát sinh rác."
+    },
+    {
+      "type": "tl",
+      "q": "Việc chia rác theo từng nhóm trước khi thu gom gọi là gì?",
+      "answer": "Phân loại rác",
+      "accepted": [
+        "Phân loại rác",
+        "phân loại chất thải"
+      ],
+      "explain": "Phân loại hỗ trợ xử lí và tái chế."
+    }
+  ]
+}

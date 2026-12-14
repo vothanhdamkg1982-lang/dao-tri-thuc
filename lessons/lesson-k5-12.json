@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-k5-12",
+  "bank": "K5",
+  "term": 1,
+  "title": "Bài 12: Ôn tập chủ đề Năng lượng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Một quạt chạy bằng pin, nguồn cung cấp năng lượng trực tiếp là gì?",
+      "opts": [
+        "Cánh quạt",
+        "Pin",
+        "Vỏ nhựa"
+      ],
+      "correct": 1,
+      "explain": "Pin cung cấp điện để động cơ quay."
+    },
+    {
+      "type": "mc",
+      "q": "Cơ thể chạy bộ và bóng đèn phát sáng có điểm chung gì?",
+      "opts": [
+        "Đều dùng ánh sáng mặt trời trực tiếp",
+        "Đều dùng pin",
+        "Đều cần năng lượng"
+      ],
+      "correct": 2,
+      "explain": "Năng lượng giúp các hoạt động diễn ra."
+    },
+    {
+      "type": "mc",
+      "q": "Bóng đèn trong mạch pin không sáng do công tắc mở. Cách khắc phục?",
+      "opts": [
+        "Cắt dây",
+        "Đóng công tắc",
+        "Thay dây bằng nhựa"
+      ],
+      "correct": 1,
+      "explain": "Mạch phải kín."
+    },
+    {
+      "type": "mc",
+      "q": "Vật nào thường dùng để bọc dây đồng vì cách điện?",
+      "opts": [
+        "Dây sắt",
+        "Lá nhôm",
+        "Nhựa"
+      ],
+      "correct": 2,
+      "explain": "Nhựa thường cách điện."
+    },
+    {
+      "type": "mc",
+      "q": "Biện pháp nào giảm lượng gas khi nấu cùng một lượng nước?",
+      "opts": [
+        "Bật bếp trước khi đặt nồi rất lâu",
+        "Mở nắp suốt thời gian đun",
+        "Dùng nồi phù hợp, đậy nắp khi an toàn"
+      ],
+      "correct": 2,
+      "explain": "Giảm thất thoát nhiệt."
+    },
+    {
+      "type": "mc",
+      "q": "Thấy dây điện bị hở, em cần làm gì?",
+      "opts": [
+        "Chạm thử",
+        "Dội nước",
+        "Giữ khoảng cách và báo người lớn"
+      ],
+      "correct": 2,
+      "explain": "Tránh nguy cơ điện giật."
+    },
+    {
+      "type": "mc",
+      "q": "Điểm chung của thủy điện và điện gió là gì?",
+      "opts": [
+        "Dùng năng lượng chuyển động làm quay tua-bin",
+        "Đều cần pin hóa học làm nguồn chính",
+        "Đều đốt than"
+      ],
+      "correct": 0,
+      "explain": "Dòng nước và gió có thể làm tua-bin quay."
+    },
+    {
+      "type": "mc",
+      "q": "Một lớp học sáng tự nhiên nhưng vẫn bật nhiều đèn. Giải pháp?",
+      "opts": [
+        "Để nguyên cả ngày",
+        "Tắt những đèn không cần thiết",
+        "Đóng rèm và bật thêm đèn"
+      ],
+      "correct": 1,
+      "explain": "Tận dụng ánh sáng phù hợp giúp tiết kiệm."
+    },
+    {
+      "type": "tl",
+      "q": "Mạch điện bị ngắt tại công tắc là mạch gì?",
+      "answer": "Mạch hở",
+      "accepted": [
+        "Mạch hở",
+        "mạch điện hở"
+      ],
+      "explain": "Dòng điện không có đường đi liên tục."
+    },
+    {
+      "type": "tl",
+      "q": "Tua-bin của nhà máy thủy điện sử dụng năng lượng của gì?",
+      "answer": "Nước chảy",
+      "accepted": [
+        "Nước chảy",
+        "dòng nước",
+        "năng lượng nước chảy"
+      ],
+      "explain": "Dòng nước làm quay tua-bin."
+    }
+  ]
+}

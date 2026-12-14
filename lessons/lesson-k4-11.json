@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-k4-11",
+  "bank": "K4",
+  "term": 1,
+  "title": "Bài 11: Âm thanh trong cuộc sống",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Âm thanh của chuông trường có tác dụng gì?",
+      "opts": [
+        "Báo hiệu thời điểm hoạt động",
+        "Tăng ánh sáng",
+        "Thay thế mọi lời hướng dẫn"
+      ],
+      "correct": 0,
+      "explain": "Âm thanh giúp truyền tín hiệu."
+    },
+    {
+      "type": "mc",
+      "q": "Khi nghe nhạc qua tai nghe, cách nào an toàn hơn?",
+      "opts": [
+        "Bật âm lượng tối đa nhiều giờ",
+        "Tăng âm lượng để át mọi tiếng ồn",
+        "Âm lượng vừa phải và nghỉ nghe định kì"
+      ],
+      "correct": 2,
+      "explain": "Âm lớn kéo dài có thể hại thính lực."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng máy khoan lớn gần lớp học ảnh hưởng gì?",
+      "opts": [
+        "Có thể gây mất tập trung và khó chịu",
+        "Luôn giúp học tốt hơn",
+        "Không tác động đến người nghe"
+      ],
+      "correct": 0,
+      "explain": "Tiếng ồn có thể ảnh hưởng học tập."
+    },
+    {
+      "type": "mc",
+      "q": "Biện pháp nào giảm tiếng ồn tại nguồn?",
+      "opts": [
+        "Giảm âm lượng loa",
+        "Mở thêm nhiều loa",
+        "Đứng sát loa"
+      ],
+      "correct": 0,
+      "explain": "Giảm nguồn phát giúp giảm tiếng ồn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi cần làm việc gần nguồn tiếng ồn lớn, người lớn có thể sử dụng gì?",
+      "opts": [
+        "Thiết bị bảo vệ tai phù hợp",
+        "Kính râm thay cho bảo vệ tai",
+        "Giấy viết đặt trước mắt"
+      ],
+      "correct": 0,
+      "explain": "Bảo vệ tai giảm tiếp xúc tiếng ồn."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao không nên bấm còi xe tùy tiện gần trường?",
+      "opts": [
+        "Tạo ánh sáng an toàn",
+        "Gây tiếng ồn không cần thiết",
+        "Giúp mọi học sinh tập trung"
+      ],
+      "correct": 1,
+      "explain": "Giảm tiếng ồn bảo vệ môi trường học."
+    },
+    {
+      "type": "mc",
+      "q": "Âm thanh nào có ích trong tình huống khẩn cấp?",
+      "opts": [
+        "Tiếng gõ ngẫu nhiên không có ý nghĩa",
+        "Tiếng loa nhạc lớn che mất báo động",
+        "Chuông báo động đúng lúc"
+      ],
+      "correct": 2,
+      "explain": "Tín hiệu âm thanh có thể cảnh báo nguy hiểm."
+    },
+    {
+      "type": "mc",
+      "q": "Một nhóm muốn giảm tiếng ồn truyền từ hành lang vào lớp. Biện pháp phù hợp?",
+      "opts": [
+        "Đóng cửa phù hợp và nhắc giữ trật tự",
+        "Mở thêm loa trong lớp",
+        "Tăng tiếng ồn hành lang"
+      ],
+      "correct": 0,
+      "explain": "Giảm nguồn và cản đường truyền âm."
+    },
+    {
+      "type": "tl",
+      "q": "Âm thanh gây khó chịu hoặc ảnh hưởng sinh hoạt được gọi là gì?",
+      "answer": "Tiếng ồn",
+      "accepted": [
+        "Tiếng ồn"
+      ],
+      "explain": "Tiếng ồn có thể ảnh hưởng sức khỏe."
+    },
+    {
+      "type": "tl",
+      "q": "Cơ quan tiếp nhận âm thanh của người là gì?",
+      "answer": "Tai",
+      "accepted": [
+        "Tai",
+        "tai người"
+      ],
+      "explain": "Tai giúp tiếp nhận âm thanh."
+    }
+  ]
+}

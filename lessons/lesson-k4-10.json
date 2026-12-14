@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-k4-10",
+  "bank": "K4",
+  "term": 1,
+  "title": "Bài 10: Âm thanh và sự truyền âm thanh",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Gõ vào mặt trống, vì sao có âm thanh?",
+      "opts": [
+        "Mặt trống rung động",
+        "Mặt trống phát ánh sáng",
+        "Trống không có chuyển động nào"
+      ],
+      "correct": 0,
+      "explain": "Vật rung động có thể phát âm."
+    },
+    {
+      "type": "mc",
+      "q": "Khi chạm nhẹ vào dây đàn đang rung làm dây dừng, âm thay đổi thế nào?",
+      "opts": [
+        "Âm luôn to hơn",
+        "Âm yếu đi hoặc ngừng",
+        "Âm không liên quan đến dây"
+      ],
+      "correct": 1,
+      "explain": "Âm do rung động tạo ra."
+    },
+    {
+      "type": "mc",
+      "q": "Áp tai vào bàn nghe tiếng gõ nhẹ ở đầu kia cho thấy gì?",
+      "opts": [
+        "Bàn không thể truyền âm",
+        "Âm truyền qua chất rắn",
+        "Âm chỉ truyền qua ánh sáng"
+      ],
+      "correct": 1,
+      "explain": "Chất rắn có thể truyền âm."
+    },
+    {
+      "type": "mc",
+      "q": "Nghe người nói qua không khí chứng tỏ điều gì?",
+      "opts": [
+        "Âm chỉ truyền qua nước",
+        "Âm truyền qua chất khí",
+        "Không khí ngăn mọi âm"
+      ],
+      "correct": 1,
+      "explain": "Không khí truyền âm."
+    },
+    {
+      "type": "mc",
+      "q": "Âm có thể truyền trong nước không?",
+      "opts": [
+        "Không, nước không có hạt vật chất",
+        "Không, chỉ qua chất rắn",
+        "Có, âm truyền qua chất lỏng"
+      ],
+      "correct": 2,
+      "explain": "Nước có thể truyền âm."
+    },
+    {
+      "type": "mc",
+      "q": "Càng xa nguồn âm thông thường, âm nghe được thường thế nào?",
+      "opts": [
+        "Luôn to hơn",
+        "Nhỏ hơn",
+        "Luôn không đổi"
+      ],
+      "correct": 1,
+      "explain": "Âm thường yếu dần khi khoảng cách tăng."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn tìm hiểu tác dụng của rung động lên độ to, cần giữ gì giống nhau?",
+      "opts": [
+        "Chỉ giữ màu vật",
+        "Thay cả nguồn và khoảng cách",
+        "Nguồn âm và vị trí nghe, chỉ thay đổi mức rung"
+      ],
+      "correct": 2,
+      "explain": "Thí nghiệm công bằng giúp so sánh."
+    },
+    {
+      "type": "mc",
+      "q": "Hai bạn kéo căng dây điện thoại cốc giấy để nghe nhau. Dây giúp gì?",
+      "opts": [
+        "Truyền rung động giữa hai cốc",
+        "Tạo ánh sáng",
+        "Ngăn âm truyền"
+      ],
+      "correct": 0,
+      "explain": "Dây căng có thể truyền rung động."
+    },
+    {
+      "type": "tl",
+      "q": "Hoạt động qua lại rất nhanh của mặt trống khi phát âm gọi là gì?",
+      "answer": "Rung động",
+      "accepted": [
+        "Rung động",
+        "dao động",
+        "sự rung động"
+      ],
+      "explain": "Vật rung động tạo âm."
+    },
+    {
+      "type": "tl",
+      "q": "Môi trường chất khí phổ biến truyền tiếng nói đến tai là gì?",
+      "answer": "Không khí",
+      "accepted": [
+        "Không khí",
+        "khí không khí"
+      ],
+      "explain": "Âm truyền qua không khí."
+    }
+  ]
+}

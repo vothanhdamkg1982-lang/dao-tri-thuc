@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "id": "lesson-k4-06",
+  "bank": "K4",
+  "term": 1,
+  "title": "Bài 6: Gió, bão và phòng chống bão",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Gió làm lá cây chuyển động. Gió thực chất là gì?",
+      "opts": [
+        "Không khí chuyển động",
+        "Ánh sáng truyền qua lá",
+        "Nước bay hơi thành lá"
+      ],
+      "correct": 0,
+      "explain": "Không khí chuyển động tạo gió."
+    },
+    {
+      "type": "mc",
+      "q": "Không khí nóng thường bốc lên, không khí mát chuyển đến. Điều này góp phần tạo gì?",
+      "opts": [
+        "Gió",
+        "Đất mới",
+        "Nước đá"
+      ],
+      "correct": 0,
+      "explain": "Sự chênh lệch nhiệt độ có thể tạo chuyển động không khí."
+    },
+    {
+      "type": "mc",
+      "q": "Khi cờ bay mạnh hơn bình thường, có thể suy ra gì?",
+      "opts": [
+        "Gió tại nơi đó có thể mạnh hơn",
+        "Không còn không khí",
+        "Nhiệt độ chắc chắn thấp hơn"
+      ],
+      "correct": 0,
+      "explain": "Cờ phản ứng với luồng gió."
+    },
+    {
+      "type": "mc",
+      "q": "Khi có cảnh báo bão, gia đình nên làm gì?",
+      "opts": [
+        "Ra bờ biển xem sóng",
+        "Theo dõi tin chính thức và chuẩn bị nơi trú an toàn",
+        "Đi thuyền nhỏ để thử gió"
+      ],
+      "correct": 1,
+      "explain": "Tuân thủ hướng dẫn phòng chống bão."
+    },
+    {
+      "type": "mc",
+      "q": "Trong bão mạnh, vì sao không trú dưới cây lớn?",
+      "opts": [
+        "Cây ngăn mọi nguy hiểm",
+        "Cây hoặc cành có thể gãy đổ",
+        "Cây chắc chắn không bao giờ gãy"
+      ],
+      "correct": 1,
+      "explain": "Gió mạnh có thể làm đổ cây."
+    },
+    {
+      "type": "mc",
+      "q": "Sau bão thấy dây điện đứt, em nên làm gì?",
+      "opts": [
+        "Giữ khoảng cách và báo người lớn",
+        "Bước qua vũng nước gần dây",
+        "Nhặt dây lên"
+      ],
+      "correct": 0,
+      "explain": "Có nguy cơ điện giật."
+    },
+    {
+      "type": "mc",
+      "q": "Ở đảo, khi có lệnh hạn chế tàu thuyền vì bão, việc phù hợp là gì?",
+      "opts": [
+        "Đi tàu nhỏ để tránh kiểm tra",
+        "Tự quyết định vì trời còn sáng",
+        "Tuân thủ lệnh và không ra khơi"
+      ],
+      "correct": 2,
+      "explain": "Cảnh báo nhằm giảm nguy cơ tai nạn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi gió lớn, vì sao cần tránh cửa kính dễ vỡ?",
+      "opts": [
+        "Đồ vật bị gió cuốn hoặc kính vỡ có thể gây thương tích",
+        "Cửa kính làm bão yếu đi",
+        "Kính luôn chống mọi sức gió"
+      ],
+      "correct": 0,
+      "explain": "Giữ khoảng cách với vật dễ vỡ."
+    },
+    {
+      "type": "tl",
+      "q": "Không khí chuyển động được gọi là gì?",
+      "answer": "Gió",
+      "accepted": [
+        "Gió",
+        "luồng gió"
+      ],
+      "explain": "Gió là sự chuyển động của không khí."
+    },
+    {
+      "type": "tl",
+      "q": "Khi có bão, cần theo dõi cảnh báo từ cơ quan dự báo chuyên môn nào?",
+      "answer": "Cơ quan khí tượng",
+      "accepted": [
+        "Cơ quan khí tượng",
+        "đài khí tượng",
+        "cơ quan khí tượng thủy văn",
+        "trung tâm dự báo khí tượng thủy văn",
+        "trung tâm dự báo thời tiết"
+      ],
+      "explain": "Thông tin chính thức giúp ứng phó phù hợp."
+    }
+  ]
+}

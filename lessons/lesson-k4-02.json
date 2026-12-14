@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-k4-02",
+  "bank": "K4",
+  "term": 1,
+  "title": "Bài 2: Sự chuyển thể của nước và vòng tuần hoàn của nước trong tự nhiên",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Vũng nước biến mất dần sau ngày nắng. Quá trình chính là gì?",
+      "opts": [
+        "Bay hơi",
+        "Đông đặc",
+        "Ngưng tụ"
+      ],
+      "correct": 0,
+      "explain": "Nước lỏng chuyển thành hơi."
+    },
+    {
+      "type": "mc",
+      "q": "Nước đá để ngoài trời chuyển thành nước lỏng gọi là gì?",
+      "opts": [
+        "Bay hơi",
+        "Đông đặc",
+        "Nóng chảy"
+      ],
+      "correct": 2,
+      "explain": "Nước đá nhận nhiệt và tan."
+    },
+    {
+      "type": "mc",
+      "q": "Giọt nước đọng ngoài cốc lạnh hình thành từ đâu?",
+      "opts": [
+        "Nước thấm qua thành cốc nguyên vẹn",
+        "Thủy tinh chuyển thành nước",
+        "Hơi nước trong không khí ngưng tụ"
+      ],
+      "correct": 2,
+      "explain": "Hơi nước gặp lạnh thành giọt."
+    },
+    {
+      "type": "mc",
+      "q": "Khi hơi nước bốc lên cao và gặp lạnh, điều gì có thể hình thành?",
+      "opts": [
+        "Đất đá rơi lên trời",
+        "Nước biển hóa thành muối trên mây",
+        "Những giọt nước nhỏ tạo mây"
+      ],
+      "correct": 2,
+      "explain": "Hơi nước ngưng tụ góp phần tạo mây."
+    },
+    {
+      "type": "mc",
+      "q": "Nước mưa rơi xuống đất có thể đi đâu?",
+      "opts": [
+        "Chỉ biến mất khỏi Trái Đất",
+        "Thấm vào đất hoặc chảy về sông, hồ, biển",
+        "Luôn đông đặc ngay"
+      ],
+      "correct": 1,
+      "explain": "Nước tiếp tục tham gia vòng tuần hoàn."
+    },
+    {
+      "type": "mc",
+      "q": "Mặt trời góp phần duy trì vòng tuần hoàn nước bằng cách nào?",
+      "opts": [
+        "Ngăn nước bay hơi",
+        "Làm mọi giọt nước đông đặc",
+        "Cung cấp nhiệt thúc đẩy bay hơi"
+      ],
+      "correct": 2,
+      "explain": "Năng lượng mặt trời thúc đẩy quá trình bay hơi."
+    },
+    {
+      "type": "mc",
+      "q": "Hai khăn ướt giống nhau, một trải rộng, một gấp lại. Trong cùng điều kiện khăn nào thường khô nhanh hơn?",
+      "opts": [
+        "Khăn gấp",
+        "Khăn trải rộng",
+        "Luôn khô cùng lúc"
+      ],
+      "correct": 1,
+      "explain": "Diện tích tiếp xúc lớn thuận lợi cho bay hơi."
+    },
+    {
+      "type": "mc",
+      "q": "Trình tự nào đúng với một phần vòng tuần hoàn nước?",
+      "opts": [
+        "Bay hơi, ngưng tụ, mưa",
+        "Ngưng tụ, nóng chảy, bay hơi bắt buộc",
+        "Mưa, đông đặc, nóng chảy bắt buộc"
+      ],
+      "correct": 0,
+      "explain": "Hơi nước ngưng tụ, giọt nước lớn có thể rơi thành mưa."
+    },
+    {
+      "type": "tl",
+      "q": "Hơi nước chuyển thành giọt nước gọi là gì?",
+      "answer": "Ngưng tụ",
+      "accepted": [
+        "Ngưng tụ",
+        "sự ngưng tụ"
+      ],
+      "explain": "Hơi gặp lạnh chuyển sang thể lỏng."
+    },
+    {
+      "type": "tl",
+      "q": "Nước lỏng thành nước đá gọi là gì?",
+      "answer": "Đông đặc",
+      "accepted": [
+        "Đông đặc",
+        "sự đông đặc"
+      ],
+      "explain": "Nước mất nhiệt và chuyển sang thể rắn."
+    }
+  ]
+}

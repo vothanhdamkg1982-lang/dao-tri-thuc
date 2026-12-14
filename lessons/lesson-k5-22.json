@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-k5-22",
+  "bank": "K5",
+  "term": 2,
+  "title": "Bài 22: Sự hình thành cơ thể người",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Cơ thể người bắt đầu hình thành sau sự kết hợp của hai tế bào nào?",
+      "opts": [
+        "Hai tế bào lá",
+        "Hai tế bào da",
+        "Trứng và tinh trùng"
+      ],
+      "correct": 2,
+      "explain": "Trứng và tinh trùng kết hợp trong thụ tinh."
+    },
+    {
+      "type": "mc",
+      "q": "Hợp tử hình thành khi nào?",
+      "opts": [
+        "Khi trẻ mọc răng",
+        "Sau khi trứng và tinh trùng kết hợp",
+        "Khi trẻ bắt đầu đi học"
+      ],
+      "correct": 1,
+      "explain": "Hợp tử là tế bào đầu tiên sau thụ tinh."
+    },
+    {
+      "type": "mc",
+      "q": "Phôi phát triển thành thai nhi chủ yếu ở đâu?",
+      "opts": [
+        "Tử cung người mẹ",
+        "Dạ dày",
+        "Phổi"
+      ],
+      "correct": 0,
+      "explain": "Tử cung là nơi thai phát triển."
+    },
+    {
+      "type": "mc",
+      "q": "Tại sao sức khỏe của người mẹ trong thai kỳ quan trọng?",
+      "opts": [
+        "Thai nhi không liên quan đến sức khỏe mẹ",
+        "Chỉ ảnh hưởng đến màu quần áo",
+        "Ảnh hưởng đến điều kiện phát triển của thai nhi"
+      ],
+      "correct": 2,
+      "explain": "Chăm sóc thai kỳ hỗ trợ sức khỏe mẹ và thai."
+    },
+    {
+      "type": "mc",
+      "q": "Trình tự nào phù hợp với sự hình thành cơ thể người?",
+      "opts": [
+        "Thụ tinh, phát triển phôi và thai, sinh ra",
+        "Sinh ra, thụ tinh, phát triển phôi",
+        "Phát triển thai, sinh ra, thụ tinh"
+      ],
+      "correct": 0,
+      "explain": "Các giai đoạn diễn ra theo trình tự."
+    },
+    {
+      "type": "mc",
+      "q": "Thai nhi nhận chất dinh dưỡng và ôxi từ mẹ qua hệ thống nào?",
+      "opts": [
+        "Nhau thai và dây rốn",
+        "Phổi hít không khí bên ngoài trực tiếp",
+        "Miệng ăn trực tiếp thức ăn của mẹ"
+      ],
+      "correct": 0,
+      "explain": "Nhau thai và dây rốn tham gia trao đổi."
+    },
+    {
+      "type": "mc",
+      "q": "Người mẹ cần khám thai theo hướng dẫn vì sao?",
+      "opts": [
+        "Để quyết định mọi đặc điểm của em bé",
+        "Để thay thế hoàn toàn ăn uống",
+        "Theo dõi sức khỏe mẹ và sự phát triển của thai"
+      ],
+      "correct": 2,
+      "explain": "Khám giúp theo dõi và phát hiện vấn đề."
+    },
+    {
+      "type": "mc",
+      "q": "Sau khi sinh, cơ thể trẻ tiếp tục thế nào?",
+      "opts": [
+        "Lớn lên và phát triển qua nhiều giai đoạn",
+        "Ngừng phát triển hoàn toàn",
+        "Quay lại thành hợp tử"
+      ],
+      "correct": 0,
+      "explain": "Cơ thể tiếp tục sinh trưởng."
+    },
+    {
+      "type": "tl",
+      "q": "Tế bào hình thành ngay sau thụ tinh gọi là gì?",
+      "answer": "Hợp tử",
+      "accepted": [
+        "Hợp tử",
+        "tế bào hợp tử"
+      ],
+      "explain": "Hợp tử phát triển qua nhiều lần phân chia."
+    },
+    {
+      "type": "tl",
+      "q": "Cơ quan của mẹ nơi thai nhi phát triển gọi là gì?",
+      "answer": "Tử cung",
+      "accepted": [
+        "Tử cung",
+        "dạ con"
+      ],
+      "explain": "Thai phát triển trong tử cung."
+    }
+  ]
+}

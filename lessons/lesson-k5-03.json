@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-k5-03",
+  "bank": "K5",
+  "term": 1,
+  "title": "Bài 3: Hỗn hợp và dung dịch",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Muối tan hết trong nước, không còn thấy hạt muối. Nhận xét nào đúng?",
+      "opts": [
+        "Muối biến thành cát",
+        "Muối đã biến mất hoàn toàn",
+        "Muối vẫn có trong dung dịch"
+      ],
+      "correct": 2,
+      "explain": "Chất tan vẫn tồn tại trong dung dịch."
+    },
+    {
+      "type": "mc",
+      "q": "Trộn cát với nước rồi để yên. Vì sao cát lắng xuống?",
+      "opts": [
+        "Cát không tan trong nước",
+        "Nước biến thành chất rắn",
+        "Cát đã tạo dung dịch"
+      ],
+      "correct": 0,
+      "explain": "Hạt cát không hòa tan và có thể lắng."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn tách cát khỏi hỗn hợp cát và nước, chọn cách nào?",
+      "opts": [
+        "Thêm muối vào hỗn hợp",
+        "Khuấy lâu để cát tan",
+        "Lọc qua giấy hoặc vải lọc phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Lọc giữ lại hạt rắn không tan."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn thu lại muối từ nước muối, cách nào phù hợp?",
+      "opts": [
+        "Để lắng như cát",
+        "Lọc bằng rây thô",
+        "Làm nước bay hơi"
+      ],
+      "correct": 2,
+      "explain": "Nước bay hơi, muối còn lại."
+    },
+    {
+      "type": "mc",
+      "q": "Hai cốc nước giống nhau, cho cùng lượng đường, một cốc được khuấy. Cốc nào thường tan nhanh hơn?",
+      "opts": [
+        "Cốc không khuấy",
+        "Khuấy làm đường không tan",
+        "Cốc được khuấy"
+      ],
+      "correct": 2,
+      "explain": "Khuấy tăng tiếp xúc giữa đường và nước."
+    },
+    {
+      "type": "mc",
+      "q": "Nước đường khác hỗn hợp gạo và đậu ở điểm nào?",
+      "opts": [
+        "Đường hòa tan, còn gạo và đậu vẫn phân biệt được",
+        "Nước đường chỉ có một chất",
+        "Gạo và đậu hòa tan hết"
+      ],
+      "correct": 0,
+      "explain": "Dung dịch là hỗn hợp đồng nhất."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn tách đinh sắt nhỏ ra khỏi cát, có thể dùng gì?",
+      "opts": [
+        "Giấy thấm nước",
+        "Nam châm",
+        "Đèn pin"
+      ],
+      "correct": 1,
+      "explain": "Nam châm hút sắt."
+    },
+    {
+      "type": "mc",
+      "q": "Một cốc nước trong có thể chứa chất tan không?",
+      "opts": [
+        "Không, chất tan luôn nhìn thấy",
+        "Chỉ có khi nước đục",
+        "Có, ví dụ nước muối loãng"
+      ],
+      "correct": 2,
+      "explain": "Dung dịch có thể trong suốt."
+    },
+    {
+      "type": "tl",
+      "q": "Hỗn hợp đồng nhất thu được khi đường tan hết trong nước gọi là gì?",
+      "answer": "Dung dịch",
+      "accepted": [
+        "Dung dịch",
+        "dung dịch đường"
+      ],
+      "explain": "Chất tan phân bố đều trong dung môi."
+    },
+    {
+      "type": "tl",
+      "q": "Phương pháp dùng giấy lọc để giữ lại cát gọi là gì?",
+      "answer": "Lọc",
+      "accepted": [
+        "Lọc",
+        "lọc hỗn hợp"
+      ],
+      "explain": "Lọc tách hạt không tan khỏi chất lỏng."
+    }
+  ]
+}

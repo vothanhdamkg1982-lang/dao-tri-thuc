@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-k5-18",
+  "bank": "K5",
+  "term": 2,
+  "title": "Bài 18: Vi khuẩn xung quanh chúng ta",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tay nhìn sạch có chắc chắn không có vi khuẩn không?",
+      "opts": [
+        "Không, nhiều vi khuẩn quá nhỏ để nhìn bằng mắt thường",
+        "Có, nhìn sạch là vô khuẩn",
+        "Chỉ có vi khuẩn khi tay ướt"
+      ],
+      "correct": 0,
+      "explain": "Vi khuẩn rất nhỏ."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn quan sát hình dạng vi khuẩn thường cần dụng cụ gì?",
+      "opts": [
+        "Kính râm",
+        "Kính hiển vi phù hợp",
+        "Ống nhòm"
+      ],
+      "correct": 1,
+      "explain": "Kính hiển vi giúp quan sát vật rất nhỏ."
+    },
+    {
+      "type": "mc",
+      "q": "Nhận xét nào đúng về nơi sống của vi khuẩn?",
+      "opts": [
+        "Có thể có trong đất, nước, không khí và cơ thể sinh vật",
+        "Chỉ có trong bệnh viện",
+        "Chỉ có trên vật nhìn bẩn"
+      ],
+      "correct": 0,
+      "explain": "Vi khuẩn phân bố rộng."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao không thể kết luận mọi vi khuẩn đều có hại?",
+      "opts": [
+        "Vi khuẩn chỉ sống ngoài Trái Đất",
+        "Có vi khuẩn có ích và có loại gây hại",
+        "Vi khuẩn không bao giờ tương tác với người"
+      ],
+      "correct": 1,
+      "explain": "Vi khuẩn có nhiều vai trò."
+    },
+    {
+      "type": "mc",
+      "q": "Vi khuẩn có thể có dạng cầu hoặc que. Điều này cho thấy gì?",
+      "opts": [
+        "Vi khuẩn luôn lớn bằng hạt gạo",
+        "Chúng có nhiều hình dạng",
+        "Mọi vi khuẩn có hình dạng giống nhau"
+      ],
+      "correct": 1,
+      "explain": "Hình dạng vi khuẩn đa dạng."
+    },
+    {
+      "type": "mc",
+      "q": "Thức ăn để ở nhiệt độ không phù hợp lâu có thể hỏng do đâu?",
+      "opts": [
+        "Vi khuẩn chỉ sống trong đất",
+        "Mọi thức ăn tự hóa thành đá",
+        "Vi sinh vật, trong đó có vi khuẩn, có thể phát triển"
+      ],
+      "correct": 2,
+      "explain": "Điều kiện môi trường ảnh hưởng sự phát triển."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao không nên tự nuôi vi khuẩn chưa biết từ tay bẩn ở nhà?",
+      "opts": [
+        "Vi khuẩn luôn vô hại",
+        "Có thể tạo điều kiện cho vi sinh vật gây hại phát triển",
+        "Vi khuẩn không cần điều kiện sống"
+      ],
+      "correct": 1,
+      "explain": "Chỉ quan sát theo phương pháp an toàn của giáo viên."
+    },
+    {
+      "type": "mc",
+      "q": "Cách giảm vi khuẩn trên tay trước bữa ăn là gì?",
+      "opts": [
+        "Rửa tay với xà phòng và nước sạch",
+        "Nhìn tay rồi không rửa",
+        "Chỉ lau vào áo"
+      ],
+      "correct": 0,
+      "explain": "Rửa tay giúp loại bỏ vi sinh vật."
+    },
+    {
+      "type": "tl",
+      "q": "Dụng cụ quan sát vi khuẩn có độ phóng đại phù hợp gọi là gì?",
+      "answer": "Kính hiển vi",
+      "accepted": [
+        "Kính hiển vi",
+        "kính hiển vi quang học"
+      ],
+      "explain": "Vi khuẩn thường không nhìn rõ bằng mắt thường."
+    },
+    {
+      "type": "tl",
+      "q": "Vật rất nhỏ có thể mang dạng cầu, que và sống ở nhiều môi trường trong bài này gọi là gì?",
+      "answer": "Vi khuẩn",
+      "accepted": [
+        "Vi khuẩn"
+      ],
+      "explain": "Vi khuẩn là nhóm sinh vật kích thước hiển vi."
+    }
+  ]
+}

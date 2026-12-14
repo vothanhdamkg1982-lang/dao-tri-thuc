@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-k4-22",
+  "bank": "K4",
+  "term": 2,
+  "title": "Bài 22: Ôn tập chủ đề Nấm",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Vì sao không xếp nấm chung với cây xanh dựa vào khả năng quang hợp?",
+      "opts": [
+        "Nấm luôn có lá xanh",
+        "Nấm luôn sống dưới nước",
+        "Nấm không tự quang hợp như cây xanh"
+      ],
+      "correct": 2,
+      "explain": "Nấm lấy chất dinh dưỡng từ môi trường."
+    },
+    {
+      "type": "mc",
+      "q": "Nấm men giúp bánh mì nở do tạo gì?",
+      "opts": [
+        "Đá lạnh",
+        "Khí trong quá trình lên men",
+        "Ánh sáng mạnh"
+      ],
+      "correct": 1,
+      "explain": "Khí tạo lỗ xốp trong bột."
+    },
+    {
+      "type": "mc",
+      "q": "Nấm mốc thường dễ phát triển trong điều kiện nào?",
+      "opts": [
+        "Luôn khô tuyệt đối",
+        "Không có nguồn dinh dưỡng",
+        "Ẩm và có chất dinh dưỡng phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Điều kiện sống ảnh hưởng nấm."
+    },
+    {
+      "type": "mc",
+      "q": "Khi thấy bánh mì bị mốc, xử lí nào phù hợp?",
+      "opts": [
+        "Không ăn và báo người lớn",
+        "Cạo phần mốc rồi chắc chắn an toàn",
+        "Cho bạn thử trước"
+      ],
+      "correct": 0,
+      "explain": "Nấm mốc có thể lan sâu."
+    },
+    {
+      "type": "mc",
+      "q": "Nấm lạ ngoài tự nhiên có thể ăn thử để nhận biết không?",
+      "opts": [
+        "Không, có nguy cơ ngộ độc",
+        "Có, nếu màu đẹp",
+        "Có, nếu rửa sạch"
+      ],
+      "correct": 0,
+      "explain": "Không tự nếm nấm lạ."
+    },
+    {
+      "type": "mc",
+      "q": "Nấm ăn an toàn được dùng như thế nào?",
+      "opts": [
+        "Ăn bất kỳ nấm nào",
+        "Chế biến phù hợp cùng các thực phẩm khác",
+        "Thay thế mọi loại thức ăn"
+      ],
+      "correct": 1,
+      "explain": "Nấm ăn là một phần bữa ăn đa dạng."
+    },
+    {
+      "type": "mc",
+      "q": "Để hạn chế nấm làm hỏng thực phẩm, cần làm gì?",
+      "opts": [
+        "Bỏ qua dấu hiệu hỏng",
+        "Để thực phẩm ở nơi ẩm",
+        "Bảo quản đúng hướng dẫn và kiểm tra hạn dùng"
+      ],
+      "correct": 2,
+      "explain": "Bảo quản hợp lí giúp giảm nguy cơ."
+    },
+    {
+      "type": "mc",
+      "q": "Nhận xét chung đúng nhất?",
+      "opts": [
+        "Nấm có vai trò có ích và có thể gây hại",
+        "Tất cả nấm đều độc",
+        "Tất cả nấm đều ăn được"
+      ],
+      "correct": 0,
+      "explain": "Cần phân biệt vai trò và sử dụng an toàn."
+    },
+    {
+      "type": "tl",
+      "q": "Nấm có ích thường dùng trong làm bánh mì là gì?",
+      "answer": "Nấm men",
+      "accepted": [
+        "Nấm men",
+        "men bánh mì"
+      ],
+      "explain": "Nấm men giúp bột nở."
+    },
+    {
+      "type": "tl",
+      "q": "Dụng cụ cần dùng để quan sát rõ tế bào nấm men là gì?",
+      "answer": "Kính hiển vi",
+      "accepted": [
+        "Kính hiển vi",
+        "kính hiển vi quang học"
+      ],
+      "explain": "Nấm men có kích thước rất nhỏ."
+    }
+  ]
+}

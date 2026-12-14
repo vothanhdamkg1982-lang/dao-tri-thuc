@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-review-k4-hk1",
+  "bank": "K4",
+  "term": 1,
+  "title": "Ôn tập cuối học kỳ I",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Muốn lau nước đổ trên bàn, chọn vật nào?",
+      "opts": [
+        "Tấm nhựa không thấm",
+        "Miếng kính",
+        "Khăn vải thấm nước"
+      ],
+      "correct": 2,
+      "explain": "Khăn có khả năng thấm nước."
+    },
+    {
+      "type": "mc",
+      "q": "Vứt rác xuống kênh có thể gây hậu quả gì?",
+      "opts": [
+        "Giúp cá luôn khỏe",
+        "Ô nhiễm nước và ảnh hưởng sinh vật",
+        "Tăng chất lượng nước"
+      ],
+      "correct": 1,
+      "explain": "Rác làm suy giảm môi trường nước."
+    },
+    {
+      "type": "mc",
+      "q": "Giải pháp nào góp phần bảo vệ không khí trong lành?",
+      "opts": [
+        "Giảm đốt rác và trồng cây phù hợp",
+        "Đốt nhựa để giảm rác",
+        "Cho xe nổ máy lâu khi không cần"
+      ],
+      "correct": 0,
+      "explain": "Giảm nguồn phát thải."
+    },
+    {
+      "type": "mc",
+      "q": "Đưa vật cản lại gần đèn nhỏ, giữ màn cố định, bóng thường thay đổi thế nào?",
+      "opts": [
+        "Luôn biến mất",
+        "Lớn hơn",
+        "Không thể thay đổi"
+      ],
+      "correct": 1,
+      "explain": "Vị trí vật cản ảnh hưởng kích thước bóng."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn tìm hiểu tác dụng của rung động lên độ to, cần giữ gì giống nhau?",
+      "opts": [
+        "Chỉ giữ màu vật",
+        "Thay cả nguồn và khoảng cách",
+        "Nguồn âm và vị trí nghe, chỉ thay đổi mức rung"
+      ],
+      "correct": 2,
+      "explain": "Thí nghiệm công bằng giúp so sánh."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn so sánh mức nguội của hai cốc nước, nên giữ gì giống nhau?",
+      "opts": [
+        "Chỉ màu cốc",
+        "Thay đồng thời nhiều yếu tố",
+        "Lượng nước và nhiệt độ ban đầu"
+      ],
+      "correct": 2,
+      "explain": "Kiểm soát điều kiện ban đầu để so sánh."
+    },
+    {
+      "type": "mc",
+      "q": "Hai cây giống nhau chỉ khác lượng nước tưới. Cách bố trí giúp tìm hiểu yếu tố nào?",
+      "opts": [
+        "Nước đối với sự sống của cây",
+        "Màu chậu",
+        "Loại cây"
+      ],
+      "correct": 0,
+      "explain": "Chỉ lượng nước được thay đổi."
+    },
+    {
+      "type": "mc",
+      "q": "Cây có dấu hiệu thiếu sáng, em nên làm gì?",
+      "opts": [
+        "Chỉ đổi màu chậu",
+        "Đặt sâu hơn trong tối",
+        "Chuyển đến vị trí có ánh sáng phù hợp với loài"
+      ],
+      "correct": 2,
+      "explain": "Cây cần ánh sáng thích hợp."
+    },
+    {
+      "type": "tl",
+      "q": "Không khí chuyển động được gọi là gì?",
+      "answer": "Gió",
+      "accepted": [
+        "Gió",
+        "luồng gió"
+      ],
+      "explain": "Gió là sự chuyển động của không khí."
+    },
+    {
+      "type": "tl",
+      "q": "Đơn vị thường ghi trên nhiệt kế ở Việt Nam là độ gì?",
+      "answer": "Độ C",
+      "accepted": [
+        "Độ C",
+        "C",
+        "°C",
+        "độ Celsius"
+      ],
+      "explain": "Độ C là đơn vị đo nhiệt độ thông dụng."
+    }
+  ]
+}

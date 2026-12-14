@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-k4-18",
+  "bank": "K4",
+  "term": 2,
+  "title": "Bài 18: Ôn tập chủ đề Thực vật và động vật",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Cây xanh và động vật đều cần điều kiện nào?",
+      "opts": [
+        "Chỉ đất",
+        "Nước và không khí",
+        "Chỉ ánh sáng trực tiếp"
+      ],
+      "correct": 1,
+      "explain": "Cả hai cần nước và trao đổi khí."
+    },
+    {
+      "type": "mc",
+      "q": "Cây xanh khác nhiều động vật ở khả năng nào?",
+      "opts": [
+        "Không cần không khí",
+        "Tự tạo chất dinh dưỡng nhờ quang hợp",
+        "Không cần nước"
+      ],
+      "correct": 1,
+      "explain": "Cây xanh sử dụng ánh sáng để quang hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu chậu cây luôn ngập nước, rễ có thể thiếu gì?",
+      "opts": [
+        "Ánh sáng chiếu trực tiếp",
+        "Không khí",
+        "Màu sắc"
+      ],
+      "correct": 1,
+      "explain": "Ngập úng làm giảm không khí trong đất."
+    },
+    {
+      "type": "mc",
+      "q": "Cá trong bể cần điều kiện nào?",
+      "opts": [
+        "Nước không có ôxi",
+        "Chỉ có thức ăn, không cần nước",
+        "Nước phù hợp và đủ ôxi hòa tan"
+      ],
+      "correct": 2,
+      "explain": "Cá cần môi trường đáp ứng hô hấp."
+    },
+    {
+      "type": "mc",
+      "q": "Khi vật nuôi bỏ ăn, học sinh nên làm gì?",
+      "opts": [
+        "Tự dùng thuốc tùy ý",
+        "Báo người lớn để theo dõi và chăm sóc",
+        "Ép ăn bằng mọi cách"
+      ],
+      "correct": 1,
+      "explain": "Chăm sóc phù hợp bảo vệ vật nuôi."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách theo dõi sinh trưởng cây khoa học?",
+      "opts": [
+        "Chỉ thay chậu mỗi ngày",
+        "Ghi chiều cao và số lá theo thời gian",
+        "Chỉ hỏi màu yêu thích"
+      ],
+      "correct": 1,
+      "explain": "Dữ liệu giúp so sánh."
+    },
+    {
+      "type": "mc",
+      "q": "Hai cây chỉ khác điều kiện ánh sáng giúp kiểm tra yếu tố nào?",
+      "opts": [
+        "Ánh sáng",
+        "Nhiệt độ nếu nhiệt độ giống nhau",
+        "Loại đất nếu đất giống nhau"
+      ],
+      "correct": 0,
+      "explain": "Chỉ thay một yếu tố cần nghiên cứu."
+    },
+    {
+      "type": "mc",
+      "q": "Bài học chung khi chăm sóc sinh vật là gì?",
+      "opts": [
+        "Mọi loài đều cần điều kiện y hệt",
+        "Đáp ứng nhu cầu sống phù hợp từng loài",
+        "Cứ nhiều thức ăn hoặc nước là tốt"
+      ],
+      "correct": 1,
+      "explain": "Nhu cầu sống khác nhau giữa các loài."
+    },
+    {
+      "type": "tl",
+      "q": "Quá trình cây xanh tạo chất dinh dưỡng nhờ ánh sáng gọi là gì?",
+      "answer": "Quang hợp",
+      "accepted": [
+        "Quang hợp",
+        "sự quang hợp"
+      ],
+      "explain": "Cây xanh quang hợp khi có điều kiện thích hợp."
+    },
+    {
+      "type": "tl",
+      "q": "Chất khí động vật và thực vật sử dụng khi hô hấp là gì?",
+      "answer": "Ôxi",
+      "accepted": [
+        "Ôxi",
+        "oxi",
+        "oxygen"
+      ],
+      "explain": "Hô hấp cần ôxi."
+    }
+  ]
+}

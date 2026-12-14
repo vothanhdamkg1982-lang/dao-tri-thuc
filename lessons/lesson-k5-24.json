@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-k5-24",
+  "bank": "K5",
+  "term": 2,
+  "title": "Bài 24: Nam và nữ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Bạn nữ thích lắp mô hình, bạn nam thích vẽ tranh. Nhận xét nào phù hợp?",
+      "opts": [
+        "Bạn nữ không được lắp mô hình",
+        "Sở thích không bị giới hạn bởi giới tính",
+        "Bạn nam không được vẽ"
+      ],
+      "correct": 1,
+      "explain": "Mỗi người có sở thích và khả năng riêng."
+    },
+    {
+      "type": "mc",
+      "q": "Khi phân công trực nhật, cách nào công bằng?",
+      "opts": [
+        "Chỉ bạn nữ quét lớp",
+        "Chỉ bạn nam làm mọi việc",
+        "Phân theo khả năng và luân phiên giữa các bạn"
+      ],
+      "correct": 2,
+      "explain": "Cả nam và nữ đều có thể tham gia công việc phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Một bạn nói chỉ nam mới có thể làm bác sĩ. Em nên giải thích thế nào?",
+      "opts": [
+        "Cả nam và nữ đều có thể làm bác sĩ nếu đáp ứng yêu cầu nghề nghiệp",
+        "Nghề bác sĩ phụ thuộc hoàn toàn vào giới tính",
+        "Chỉ nữ mới làm được"
+      ],
+      "correct": 0,
+      "explain": "Cơ hội nghề nghiệp không nên bị giới hạn bởi định kiến giới."
+    },
+    {
+      "type": "mc",
+      "q": "Khi học về khác biệt cơ thể ở tuổi dậy thì, thái độ nào đúng?",
+      "opts": [
+        "Ép mọi người kể chuyện riêng",
+        "Tôn trọng và không trêu chọc người khác",
+        "So sánh để chê bai"
+      ],
+      "correct": 1,
+      "explain": "Sự khác biệt cơ thể cần được tôn trọng."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm, bạn nào nên được chọn làm trưởng nhóm?",
+      "opts": [
+        "Luôn chọn bạn nữ",
+        "Bạn có khả năng phù hợp và được nhóm tin tưởng",
+        "Luôn chọn bạn nam"
+      ],
+      "correct": 1,
+      "explain": "Khả năng và trách nhiệm là tiêu chí phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn không muốn chia sẻ thông tin riêng về cơ thể. Em nên làm gì?",
+      "opts": [
+        "Tôn trọng quyền riêng tư của bạn",
+        "Ép bạn trả lời",
+        "Đăng câu chuyện của bạn lên mạng"
+      ],
+      "correct": 0,
+      "explain": "Mỗi người có quyền giữ riêng tư."
+    },
+    {
+      "type": "mc",
+      "q": "Khi có bạn bị chê vì chọn môn thể thao không theo định kiến giới, em nên làm gì?",
+      "opts": [
+        "Cười theo",
+        "Động viên bạn và tôn trọng sở thích",
+        "Yêu cầu bạn đổi môn"
+      ],
+      "correct": 1,
+      "explain": "Mọi học sinh có quyền tham gia phù hợp khả năng."
+    },
+    {
+      "type": "mc",
+      "q": "Nam và nữ đều cần điều kiện nào để phát triển khỏe mạnh?",
+      "opts": [
+        "Chỉ một nhóm cần ngủ đủ",
+        "Dinh dưỡng, vệ sinh, nghỉ ngơi và vận động phù hợp",
+        "Chỉ một nhóm cần được học tập"
+      ],
+      "correct": 1,
+      "explain": "Các nhu cầu cơ bản đều quan trọng."
+    },
+    {
+      "type": "tl",
+      "q": "Nguyên tắc cho nam và nữ cơ hội học tập như nhau gọi là bình đẳng gì?",
+      "answer": "Bình đẳng giới",
+      "accepted": [
+        "Bình đẳng giới",
+        "giới"
+      ],
+      "explain": "Bình đẳng giới là tôn trọng quyền và cơ hội của mọi người."
+    },
+    {
+      "type": "tl",
+      "q": "Khi bạn không muốn chia sẻ thông tin cá nhân, em cần tôn trọng quyền gì?",
+      "answer": "Quyền riêng tư",
+      "accepted": [
+        "Quyền riêng tư",
+        "sự riêng tư",
+        "riêng tư"
+      ],
+      "explain": "Không ép người khác cung cấp thông tin riêng."
+    }
+  ]
+}

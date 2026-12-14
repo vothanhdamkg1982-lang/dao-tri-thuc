@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-review-k5-hk2",
+  "bank": "K5",
+  "term": 2,
+  "title": "Ôn tập cuối học kỳ II",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Nhận xét nào đúng về nơi sống của vi khuẩn?",
+      "opts": [
+        "Có thể có trong đất, nước, không khí và cơ thể sinh vật",
+        "Chỉ có trong bệnh viện",
+        "Chỉ có trên vật nhìn bẩn"
+      ],
+      "correct": 0,
+      "explain": "Vi khuẩn phân bố rộng."
+    },
+    {
+      "type": "mc",
+      "q": "Rau muối chua đúng cách có vị chua do đâu?",
+      "opts": [
+        "Quá trình lên men của vi khuẩn lactic",
+        "Muối tự biến thành axit trong mọi trường hợp",
+        "Rau tự biến thành giấm nguyên chất"
+      ],
+      "correct": 0,
+      "explain": "Vi khuẩn lactic tạo axit."
+    },
+    {
+      "type": "mc",
+      "q": "Trình tự nào phù hợp với sự hình thành cơ thể người?",
+      "opts": [
+        "Thụ tinh, phát triển phôi và thai, sinh ra",
+        "Sinh ra, thụ tinh, phát triển phôi",
+        "Phát triển thai, sinh ra, thụ tinh"
+      ],
+      "correct": 0,
+      "explain": "Các giai đoạn diễn ra theo trình tự."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao không nên trêu bạn vì bạn dậy thì sớm hoặc muộn?",
+      "opts": [
+        "Tốc độ phát triển của mỗi người có thể khác nhau",
+        "Mọi bạn phải giống nhau",
+        "Phát triển khác nhau là lỗi của bạn"
+      ],
+      "correct": 0,
+      "explain": "Sự khác biệt tự nhiên cần được tôn trọng."
+    },
+    {
+      "type": "mc",
+      "q": "Khi có bạn bị chê vì chọn môn thể thao không theo định kiến giới, em nên làm gì?",
+      "opts": [
+        "Cười theo",
+        "Động viên bạn và tôn trọng sở thích",
+        "Yêu cầu bạn đổi môn"
+      ],
+      "correct": 1,
+      "explain": "Mọi học sinh có quyền tham gia phù hợp khả năng."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao không nên dùng chung đồ vệ sinh cá nhân?",
+      "opts": [
+        "Có thể truyền vi sinh vật và không bảo đảm vệ sinh",
+        "Dùng chung làm cơ thể phát triển nhanh",
+        "Đồ dùng sẽ tự sạch hơn"
+      ],
+      "correct": 0,
+      "explain": "Dùng riêng giúp giảm nguy cơ lây nhiễm."
+    },
+    {
+      "type": "mc",
+      "q": "Rừng cung cấp cho chim những điều kiện nào?",
+      "opts": [
+        "Chỉ tiếng ồn",
+        "Nơi ở, thức ăn và nơi sinh sản",
+        "Chỉ màu sắc"
+      ],
+      "correct": 1,
+      "explain": "Môi trường cung cấp điều kiện sống."
+    },
+    {
+      "type": "mc",
+      "q": "Rác nhựa trôi ra biển có thể gây hậu quả nào?",
+      "opts": [
+        "Tạo thức ăn an toàn cho mọi loài",
+        "Làm biển tự sạch nhanh",
+        "Động vật mắc kẹt hoặc nuốt phải rác"
+      ],
+      "correct": 2,
+      "explain": "Rác nhựa gây hại sinh vật."
+    },
+    {
+      "type": "tl",
+      "q": "Tế bào hình thành ngay sau thụ tinh gọi là gì?",
+      "answer": "Hợp tử",
+      "accepted": [
+        "Hợp tử",
+        "tế bào hợp tử"
+      ],
+      "explain": "Hợp tử phát triển qua nhiều lần phân chia."
+    },
+    {
+      "type": "tl",
+      "q": "Để giữ vệ sinh răng miệng, ngoài kem đánh răng, mỗi người cần dùng riêng vật dụng nào?",
+      "answer": "Bàn chải đánh răng",
+      "accepted": [
+        "Bàn chải đánh răng",
+        "bàn chải"
+      ],
+      "explain": "Dùng bàn chải riêng giúp giữ vệ sinh."
+    }
+  ]
+}

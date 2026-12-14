@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-review-k5-hk1",
+  "bank": "K5",
+  "term": 1,
+  "title": "Ôn tập cuối học kỳ I",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Cây trồng trong đất quá khô dễ héo chủ yếu vì sao?",
+      "opts": [
+        "Đất mất toàn bộ chất khoáng",
+        "Lá không còn nhận ánh sáng",
+        "Rễ thiếu nước để hút"
+      ],
+      "correct": 2,
+      "explain": "Nước trong đất là nguồn nước cho rễ."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn thu lại muối từ nước muối, cách nào phù hợp?",
+      "opts": [
+        "Để lắng như cát",
+        "Lọc bằng rây thô",
+        "Làm nước bay hơi"
+      ],
+      "correct": 2,
+      "explain": "Nước bay hơi, muối còn lại."
+    },
+    {
+      "type": "mc",
+      "q": "Đường tan trong nước, sau đó thu lại đường bằng cách thích hợp. Điều này cho thấy gì?",
+      "opts": [
+        "Đường đã cháy",
+        "Nước biến thành đường",
+        "Hòa tan không nhất thiết tạo chất mới"
+      ],
+      "correct": 2,
+      "explain": "Đường vẫn tồn tại trong dung dịch."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao không cắm quá nhiều thiết bị công suất lớn vào một ổ?",
+      "opts": [
+        "Làm điện tự sinh thêm",
+        "Giúp dây điện bền hơn",
+        "Có nguy cơ quá tải, nóng và cháy"
+      ],
+      "correct": 2,
+      "explain": "Quá tải có thể gây nóng."
+    },
+    {
+      "type": "mc",
+      "q": "Một mạch có công tắc mở và pin tốt. Muốn đèn sáng cần làm gì?",
+      "opts": [
+        "Bọc cả hai cực pin bằng giấy",
+        "Đóng công tắc để mạch kín",
+        "Tháo một dây"
+      ],
+      "correct": 1,
+      "explain": "Công tắc đóng nối mạch."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao vẫn cần tiết kiệm điện dù dùng nguồn tái tạo?",
+      "opts": [
+        "Thiết bị và nguồn cung vẫn có giới hạn",
+        "Điện tái tạo tự lưu mọi lúc",
+        "Điện tái tạo không bao giờ mất"
+      ],
+      "correct": 0,
+      "explain": "Tiết kiệm giúp sử dụng nguồn lực hiệu quả."
+    },
+    {
+      "type": "mc",
+      "q": "Hai nhóm hạt đậu giống nhau, một nhóm đủ ẩm và một nhóm khô. Nhóm nào có khả năng nảy mầm tốt hơn nếu các điều kiện khác phù hợp?",
+      "opts": [
+        "Nhóm đủ ẩm",
+        "Hai nhóm luôn giống nhau",
+        "Nhóm khô"
+      ],
+      "correct": 0,
+      "explain": "Hạt cần nước để nảy mầm."
+    },
+    {
+      "type": "mc",
+      "q": "Nòng nọc và ếch trưởng thành khác nhau rõ nhất ở điểm nào?",
+      "opts": [
+        "Hình dạng và cách sống thay đổi khi phát triển",
+        "Ếch trưởng thành không cần môi trường",
+        "Nòng nọc là loài hoàn toàn khác"
+      ],
+      "correct": 0,
+      "explain": "Nòng nọc phát triển thành ếch."
+    },
+    {
+      "type": "tl",
+      "q": "Sắt bị ăn mòn trong môi trường ẩm tạo lớp chất màu nâu đỏ thường gọi là gì?",
+      "answer": "Gỉ sắt",
+      "accepted": [
+        "Gỉ sắt",
+        "rỉ sắt"
+      ],
+      "explain": "Đây là sản phẩm của biến đổi hóa học."
+    },
+    {
+      "type": "tl",
+      "q": "Nguồn năng lượng làm thuyền buồm chạy là gì?",
+      "answer": "Gió",
+      "accepted": [
+        "Gió",
+        "năng lượng gió"
+      ],
+      "explain": "Gió tác dụng lên buồm."
+    }
+  ]
+}

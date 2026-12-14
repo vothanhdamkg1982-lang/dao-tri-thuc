@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-k5-16",
+  "bank": "K5",
+  "term": 1,
+  "title": "Bài 16: Vòng đời và sự phát triển của động vật",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trình tự vòng đời của bướm nào hợp lí?",
+      "opts": [
+        "Bướm, sâu, trứng, nhộng",
+        "Trứng, sâu, nhộng, bướm trưởng thành",
+        "Trứng, nhộng, sâu, bướm"
+      ],
+      "correct": 1,
+      "explain": "Bướm trải qua biến thái hoàn toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Nòng nọc và ếch trưởng thành khác nhau rõ nhất ở điểm nào?",
+      "opts": [
+        "Hình dạng và cách sống thay đổi khi phát triển",
+        "Ếch trưởng thành không cần môi trường",
+        "Nòng nọc là loài hoàn toàn khác"
+      ],
+      "correct": 0,
+      "explain": "Nòng nọc phát triển thành ếch."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn giảm muỗi sinh sản quanh nhà, cần làm gì?",
+      "opts": [
+        "Để nhiều nước đọng",
+        "Chỉ đóng cửa ban ngày",
+        "Loại bỏ nước đọng trong các vật chứa"
+      ],
+      "correct": 2,
+      "explain": "Muỗi thường đẻ trứng ở nơi có nước phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Con gà non và gà trưởng thành có dạng cơ thể tương đối giống nhau. Điều này cho thấy gì?",
+      "opts": [
+        "Gà không có vòng đời",
+        "Gà lớn lên không qua dạng sâu và nhộng",
+        "Gà trưởng thành nở trực tiếp từ trứng"
+      ],
+      "correct": 1,
+      "explain": "Gà phát triển qua các giai đoạn lớn lên."
+    },
+    {
+      "type": "mc",
+      "q": "Tại sao sâu ăn lá nhiều có thể ảnh hưởng cây trồng?",
+      "opts": [
+        "Sâu là giai đoạn cần thức ăn để sinh trưởng",
+        "Sâu luôn là nhộng",
+        "Sâu làm cây quang hợp mạnh hơn"
+      ],
+      "correct": 0,
+      "explain": "Một số sâu non ăn lá gây hại."
+    },
+    {
+      "type": "mc",
+      "q": "Giai đoạn nhộng của bướm có ý nghĩa gì?",
+      "opts": [
+        "Cơ thể biến đổi để thành bướm trưởng thành",
+        "Là trứng chưa thụ tinh",
+        "Là giai đoạn bướm đẻ trứng"
+      ],
+      "correct": 0,
+      "explain": "Nhộng là giai đoạn biến thái."
+    },
+    {
+      "type": "mc",
+      "q": "Điểm cuối của một vòng đời có thể mở đầu vòng đời mới khi nào?",
+      "opts": [
+        "Con trưởng thành sinh sản",
+        "Con non bắt đầu ăn",
+        "Trứng chưa được hình thành"
+      ],
+      "correct": 0,
+      "explain": "Sinh sản tạo thế hệ mới."
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao chăm sóc vật nuôi cần thay đổi theo độ tuổi?",
+      "opts": [
+        "Con non không cần chăm sóc",
+        "Mọi giai đoạn cần lượng thức ăn như nhau",
+        "Nhu cầu thức ăn và điều kiện sống có thể khác theo giai đoạn"
+      ],
+      "correct": 2,
+      "explain": "Cơ thể thay đổi trong quá trình phát triển."
+    },
+    {
+      "type": "tl",
+      "q": "Giai đoạn giữa sâu non và bướm trưởng thành gọi là gì?",
+      "answer": "Nhộng",
+      "accepted": [
+        "Nhộng",
+        "giai đoạn nhộng"
+      ],
+      "explain": "Nhộng phát triển thành bướm."
+    },
+    {
+      "type": "tl",
+      "q": "Ấu trùng sống trong nước của ếch gọi là gì?",
+      "answer": "Nòng nọc",
+      "accepted": [
+        "Nòng nọc",
+        "con nòng nọc"
+      ],
+      "explain": "Nòng nọc phát triển thành ếch."
+    }
+  ]
+}
