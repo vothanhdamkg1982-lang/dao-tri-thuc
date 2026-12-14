@@ -1,0 +1,53 @@
+/* V2.4.3 — presentation layer; no changes to scoring, timer or storage. */
+body.dtt-workspace:has(#app>.quiz){background:#e7eff5;color:#15344b}
+#app:has(>.quiz){max-width:1920px;gap:8px;padding:10px clamp(8px,1.5vw,28px) 12px}
+#app:has(>.quiz)>.meta{background:#fff;border:1px solid #cbdce6;border-radius:12px;padding:8px 10px;justify-content:flex-start;gap:7px}
+#app:has(>.quiz)>.meta .stage-mode{font-size:13px;font-weight:800;color:white;background:#103751;padding:6px 10px;border-radius:7px}
+#app:has(>.quiz)>.meta .pill{background:#eef4f8;color:#24495f;border-radius:7px;font-variant-numeric:tabular-nums}
+#app:has(>.quiz)>.meta .stage-score{background:#d8f3e6;color:#14593c}
+#app:has(>.quiz)>.meta .timer.low{background:#ffe0de;color:#9d2727}
+#app:has(>.quiz)>.meta #stageText{margin-left:auto}
+#app:has(>.quiz)>.meta #stageText[aria-pressed=true]{background:#086e79;color:#fff}
+#app:has(>.quiz)>.meta button{min-height:32px;border:1px solid #ccdce5;border-radius:8px;font-weight:700}
+#app:has(>.quiz)>.game-topic{background:transparent;color:#2a4a60;font-weight:700;padding:1px 8px}
+#app:has(>.quiz)>.race{border:1px solid #bfd6e0;background:#f6fbfd;box-shadow:none;border-radius:12px}
+#app:has(>.quiz)>.race .lane.active{outline:2px solid #086e79;outline-offset:-1px}
+#app:has(>.quiz)>.race .lane.active strong{color:#075e69}
+#app[data-game-mode="swim"]>.race .water{background:repeating-linear-gradient(0deg,#82c7f0 0 7px,#b4ddf5 7px 9px)}
+#app[data-game-mode="boat"]>.race .water{background:repeating-linear-gradient(0deg,#61c7d4 0 7px,#a4e5e8 7px 9px)}
+#app:has(>.quiz)>.progress{gap:3px}
+#app:has(>.quiz)>.progress i{min-width:0;height:7px;background:#c5d5e0}
+#app:has(>.quiz)>.progress i.ok{background:#168151}
+#app:has(>.quiz)>.progress i.no{background:#bb4c43}
+#app:has(>.quiz)>.progress i.now{background:#d3941a}
+#app[data-phase="question"]>.quiz,#app[data-phase="wheel"]>.wheel-stage{background:#fff;border:1px solid #c8d9e3;border-radius:15px;box-shadow:0 3px 12px #15334f0c;min-height:0}
+#app[data-phase="question"] .mcbar{border-radius:9px;background:#eef5f8;padding:8px 12px;gap:8px}
+#app[data-phase="question"] .mcbar button{border:1px solid #ccdce5;border-radius:8px;background:#fff}
+#app[data-phase="question"] #questionBody>.pill{color:#436276;background:#edf4f7;border-radius:6px}
+#app[data-phase="question"] .question{color:#142f45;font-weight:750;line-height:1.4}
+#app[data-phase="question"] .option{color:#17374c;background:#f5f9fb;border:2px solid #cbdce6;min-height:48px;border-radius:10px;opacity:1;overflow-wrap:anywhere}
+#app[data-phase="question"] .option>span:last-child{min-width:0}
+#app[data-phase="question"] .option .letter{background:#dbeaf1;color:#174761;border-radius:8px}
+#app[data-phase="question"] .option.correct{border-color:#19844d;background:#e3f7eb;color:#145b39}
+#app[data-phase="question"] .option.correct .letter{background:#19844d;color:white}
+#app[data-phase="question"] .option.wrong{border-color:#bc4a43;background:#ffebe9;color:#952b29}
+#app[data-phase="question"] .option.wrong .letter{background:#bc4a43;color:white}
+#app[data-phase="question"] .option.correct::after{content:"✓";margin-left:auto;font-weight:900}
+#app[data-phase="question"] .option.wrong::after{content:"✕";margin-left:auto;font-weight:900}
+#app[data-phase="question"] .feedback{border:1px solid #c6dbe7;border-left:5px solid #086e79;border-radius:9px}
+#app[data-phase="question"] .feedback.good{border-color:#96cdb1;border-left-color:#19844d}
+#app[data-phase="question"] .feedback.bad{border-color:#e6cba0;border-left-color:#b77b18}
+#app[data-phase="question"] :is(#next,#yes,#reveal){background:#086e79;border-radius:8px;min-height:44px}
+#app[data-phase="question"] #no{border-radius:8px;min-height:44px}
+#app[data-phase="wheel"] .wheelwrap #spin{background:#f5ce77;border:1px solid #d8ab52;border-radius:9px;min-height:44px}
+#app[data-phase="wheel"] .chosen{color:#075e69}
+#app[data-large-text="true"][data-phase="question"] .question{font-size:clamp(25px,3.3vw,46px)}
+#app[data-large-text="true"][data-phase="question"] .option{font-size:clamp(20px,2.5vw,34px);padding:11px 14px}
+#app[data-large-text="true"][data-phase="question"] .feedback{font-size:clamp(18px,2vw,27px)}
+#app[data-large-text="true"][data-phase="question"] #draft{font-size:clamp(20px,2vw,28px)}
+#app:has(>.quiz) :is(button,textarea):focus-visible{outline:3px solid #d3941a;outline-offset:2px}
+#app>.summary .stage-result-rate{font-size:clamp(15px,1.8vw,22px);font-weight:700;color:#176652;margin:4px 0 14px}
+#app>.summary .bigscore{font-variant-numeric:tabular-nums;color:#086e79}
+@media(max-width:700px){#app:has(>.quiz){gap:5px;padding:5px 8px}#app:has(>.quiz)>.meta{padding:5px;gap:4px}#app:has(>.quiz)>.meta .stage-mode{font-size:11px;padding:4px 6px}#app:has(>.quiz)>.meta button{min-height:30px}#app:has(>.quiz)>.meta #stageText{margin-left:0}#app[data-phase="question"] .option{min-height:44px}#app[data-large-text="true"][data-phase="question"] .question{font-size:26px}#app[data-large-text="true"][data-phase="question"] .option{font-size:20px}#app:has(>.quiz)>.game-topic{font-size:13px}}
+@media(max-height:540px){#app:has(>.quiz)>.meta{padding:3px 5px;gap:4px}#app:has(>.quiz)>.meta button{min-height:28px}#app:has(>.quiz)>.game-topic{font-size:12px}#app[data-phase="wheel"]>.wheel-stage{overflow:auto}}
+@media(prefers-reduced-motion:reduce){#app:has(>.quiz) .option{transition:none}#app:has(>.quiz) .option:hover{transform:none}}

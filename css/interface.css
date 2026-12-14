@@ -1,0 +1,64 @@
+/* V2.4.2 — shared interface system for teacher pages. Presentation stage excluded. */
+.dtt-workspace:not(:has(#app>.quiz)) #app{
+ --ui-ink:#19364b;--ui-sub:#52697b;--ui-line:#d9e3eb;--ui-surface:#f5f8fb;--ui-brand:#087482;
+ --ui-primary:#086e79;--ui-danger:#a1262c;--ui-radius:9px;--ui-focus:#b36b08;
+ color:var(--ui-ink);font-size:15px;line-height:1.55;
+}
+.dtt-workspace:not(:has(#app>.quiz)) #app>.panel{padding:24px;margin-top:16px;border-radius:12px;border:1px solid var(--ui-line);box-shadow:0 2px 8px #19364b08}
+#app[data-ui-page]:not([data-ui-page="home"]):not(:has(>.quiz))>.panel:first-child{border-top:3px solid var(--ui-brand)}
+.dtt-page-path{font-size:11px;letter-spacing:.045em;font-weight:700;color:#52697b;display:flex;align-items:center;gap:8px;margin-bottom:14px;text-transform:uppercase;overflow-wrap:anywhere}
+.dtt-page-path svg{width:17px;height:17px;flex:none;color:#087482}.dtt-page-path span{color:#087482}
+.dtt-workspace:not(:has(#app>.quiz)) #app h2{font-size:clamp(21px,2.3vw,27px);line-height:1.25;letter-spacing:-.025em;overflow-wrap:anywhere}
+.dtt-workspace:not(:has(#app>.quiz)) #app h3{font-size:18px;line-height:1.35;overflow-wrap:anywhere}
+.dtt-workspace:not(:has(#app>.quiz)) #app .muted{font-size:13px;color:var(--ui-sub);line-height:1.65;overflow-wrap:anywhere}
+.dtt-workspace:not(:has(#app>.quiz)) #app .panel>.muted,.dtt-workspace:not(:has(#app>.quiz)) #app .panel>.row>div>.muted{margin-top:7px}
+.dtt-workspace:not(:has(#app>.quiz)) #app .row{gap:8px;min-width:0}
+.dtt-workspace:not(:has(#app>.quiz)) #app .row.between>div{flex:1 1 260px;min-width:0}
+.dtt-workspace:not(:has(#app>.quiz)) #app .settings{gap:14px;margin:16px 0}
+.dtt-workspace:not(:has(#app>.quiz)) #app label{font-size:13px;font-weight:650;min-width:0;color:#29495e}
+.dtt-workspace:not(:has(#app>.quiz)) #app .panel>label,.dtt-workspace:not(:has(#app>.quiz)) #app #qmMc>label,.dtt-workspace:not(:has(#app>.quiz)) #app #qmTl>label{margin-top:14px}
+.dtt-workspace:not(:has(#app>.quiz)) #app :is(input:not([type=checkbox]):not([type=file]),textarea,select){background:#fff;border:1px solid #b9cad7;border-radius:8px;padding:10px 12px;min-height:44px;color:var(--ui-ink);font-size:14px;max-width:100%;min-width:0}
+.dtt-workspace:not(:has(#app>.quiz)) #app :is(input,textarea)[readonly]{background:#f2f6f9;color:#435c70}
+.dtt-workspace:not(:has(#app>.quiz)) #app :is(button,input,select,textarea,a):focus-visible{outline:3px solid var(--ui-focus);outline-offset:2px}
+.dtt-workspace:not(:has(#app>.quiz)) #app input[type=checkbox]{accent-color:var(--ui-brand)}
+.dtt-workspace:not(:has(#app>.quiz)) #app button:where(:not(.dtt-quick-link):not(#spin)){border:1px solid #d3dfe7;background:#f0f5f8;color:#25475c;border-radius:8px;font-size:13px;font-weight:650;padding:9px 13px;min-height:42px;white-space:normal;overflow-wrap:anywhere;max-width:100%;line-height:1.4;transition:background .15s,border-color .15s}
+.dtt-workspace:not(:has(#app>.quiz)) #app button:where(:not(.dtt-quick-link):not(#spin)):hover:not(:disabled){transform:none;filter:none;border-color:#8fb1bd;background:#e5f0f4}
+.dtt-workspace:not(:has(#app>.quiz)) #app button.primary,.dtt-workspace:not(:has(#app>.quiz)) #app .tabs button.active,.dtt-workspace:not(:has(#app>.quiz)) #app button[aria-pressed=true]{background:var(--ui-primary);border-color:var(--ui-primary);color:#fff}
+.dtt-workspace:not(:has(#app>.quiz)) #app button.primary:hover:not(:disabled),.dtt-workspace:not(:has(#app>.quiz)) #app .tabs button.active:hover{background:#075c66;color:white}
+.dtt-workspace:not(:has(#app>.quiz)) #app button.gold{background:#fff2d2;color:#74500c;border-color:#efd293}
+.dtt-workspace:not(:has(#app>.quiz)) #app button.danger{background:#fff0ef;color:var(--ui-danger);border-color:#efcccb}
+.dtt-workspace:not(:has(#app>.quiz)) #app button.ghost{background:#fff;border-color:#cbd9e3}
+.dtt-workspace:not(:has(#app>.quiz)) #app button:disabled{opacity:.55;cursor:not-allowed}
+.dtt-workspace:not(:has(#app>.quiz)) #app .notice{background:#fff8e8;border:1px solid #f0dfb6;border-left:3px solid #c58b2c;color:#694c1a;border-radius:8px;font-size:13px;line-height:1.65;padding:12px 14px;margin-top:14px;overflow-wrap:anywhere}
+.dtt-workspace:not(:has(#app>.quiz)) #app .pill{background:#e9f3f5;color:#195f69;font-size:12px;border:1px solid #d2e5e8;padding:5px 10px;white-space:normal}
+.dtt-workspace:not(:has(#app>.quiz)) #app .listrow{border:1px solid var(--ui-line);border-radius:9px;padding:14px 15px;margin-top:10px;gap:14px;align-items:flex-start;background:#fff}
+.dtt-workspace:not(:has(#app>.quiz)) #app .listrow>div:first-child{flex:1;min-width:0}
+.dtt-workspace:not(:has(#app>.quiz)) #app .listrow>.row{flex:0 1 auto;justify-content:flex-end;max-width:48%}
+.dtt-workspace:not(:has(#app>.quiz)) #app .listrow button{flex-shrink:1}
+.dtt-workspace:not(:has(#app>.quiz)) #app .listrow b{font-size:14px;color:#23475d;line-height:1.55}
+.dtt-workspace:not(:has(#app>.quiz)) #app .qm-text{margin-top:6px;white-space:pre-line;overflow-wrap:anywhere}
+.dtt-workspace:not(:has(#app>.quiz)) #app .qm-options{display:grid;gap:6px;padding-left:27px;margin:10px 0}
+.dtt-workspace:not(:has(#app>.quiz)) #app .qm-options li{padding:7px 10px;background:#f6f8fa;border-radius:6px;overflow-wrap:anywhere}
+.dtt-workspace:not(:has(#app>.quiz)) #app .qm-options li.qm-correct{background:#e9f6ed;color:#17613e;font-weight:700}
+.dtt-workspace:not(:has(#app>.quiz)) #app .dtt-action-group{background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:9px;padding:14px;margin-top:14px;min-width:0}
+.dtt-action-group h3{margin-bottom:9px}.dtt-action-group>p{margin-top:7px}
+.dtt-roster-editor{display:grid;grid-template-columns:minmax(180px, .65fr) minmax(0,1.35fr);gap:16px;margin-top:16px}
+.dtt-roster-editor>div{min-width:0}.dtt-roster-classes{background:#f5f8fb;border:1px solid #d9e3eb;border-radius:9px;padding:14px;align-self:start}.dtt-roster-classes .row{max-height:310px;overflow:auto;padding:3px;align-content:start}.dtt-roster-classes button{flex:1 1 95px;text-align:left}.dtt-roster-fields>label+label{margin-top:12px}
+.dtt-workspace:not(:has(#app>.quiz)) #app .roster-overview{border-radius:9px;background:#e9f3f5;border-color:#c9e2e6;padding:15px 18px;margin-top:16px}.dtt-workspace:not(:has(#app>.quiz)) #app .roster-download{display:inline-flex;align-items:center;border-radius:8px;min-height:42px;padding:9px 13px;border:1px solid #b9cad7;background:white;color:#17576b;font-size:13px;font-weight:650;text-decoration:none}
+.dtt-workspace:not(:has(#app>.quiz)) #app #qmSave,.dtt-workspace:not(:has(#app>.quiz)) #app #cloudLogin{margin-top:15px}
+.dtt-workspace:not(:has(#app>.quiz)) #app :is(#qmNotice,#rosterStatus,#cloudStatus,#lessonLinkStatus):not(:empty){padding:9px 12px;background:#edf5f8;border-left:3px solid #087482;border-radius:5px}
+.dtt-workspace:not(:has(#app>.quiz)) #app #lessonLink{font-family:ui-monospace,Consolas,monospace;font-size:12px;overflow-wrap:anywhere}
+.dtt-workspace:not(:has(#app>.quiz)) #app #lessonShort{font-family:ui-monospace,Consolas,monospace;font-size:12px}
+.dtt-workspace:not(:has(#app>.quiz)) #app .wheelwrap{background:#f5f9fb;border:1px solid var(--ui-line);border-radius:12px;margin-top:16px;padding:20px}
+.dtt-workspace:not(:has(#app>.quiz)) #app #spin{border-radius:9px}
+.dtt-workspace:not(:has(#app>.quiz)) #app[data-ui-page="cloud"] .panel>label{max-width:560px}
+@media(max-width:1150px){.dtt-workspace:not(:has(#app>.quiz)) #app>.panel{padding:18px}.dtt-workspace:not(:has(#app>.quiz)) #app .listrow>.row{max-width:46%}}
+@media(max-width:680px){.dtt-workspace:not(:has(#app>.quiz)) #app>.panel{padding:14px;margin-top:12px}.dtt-workspace:not(:has(#app>.quiz)) #app .settings{grid-template-columns:1fr;gap:10px}.dtt-roster-editor{grid-template-columns:1fr;gap:12px}.dtt-roster-classes .row{max-height:180px}.dtt-workspace:not(:has(#app>.quiz)) #app .listrow{flex-direction:column;align-items:stretch;padding:12px}.dtt-workspace:not(:has(#app>.quiz)) #app .listrow>.row{max-width:100%;justify-content:flex-start}.dtt-workspace:not(:has(#app>.quiz)) #app .wheelwrap{padding:12px}.dtt-workspace:not(:has(#app>.quiz)) #app .row.between>div{flex-basis:100%}.dtt-action-group{padding:12px}.dtt-workspace:not(:has(#app>.quiz)) #app button:where(:not(.dtt-quick-link):not(#spin)){min-height:44px}.dtt-page-path{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.dtt-workspace #app button{transition:none!important}}
+/* Preserve contrast while hovering a selected class or semantic action. */
+.dtt-workspace:not(:has(#app>.quiz)) #app button[aria-pressed=true]:hover:not(:disabled){background:#075c66;color:#fff;border-color:#075c66}
+.dtt-workspace:not(:has(#app>.quiz)) #app button.danger:hover:not(:disabled){background:#fce0df;color:#8f1d25;border-color:#dca5a7}
+.dtt-workspace:not(:has(#app>.quiz)) #app button.gold:hover:not(:disabled){background:#ffe8b6;color:#684408;border-color:#dfba66}
+.dtt-workspace:not(:has(#app>.quiz)) #app :is(input:not([type=checkbox]):not([type=file]),textarea,select){font-weight:500}
+#app[data-ui-page="manage"]>.panel:first-child .dtt-action-group{padding:10px 12px;margin-top:11px}
+#app[data-ui-page="manage"]>.panel:first-child .dtt-action-group h3{font-size:13px;margin-bottom:7px}

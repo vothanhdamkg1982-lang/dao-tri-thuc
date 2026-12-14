@@ -23,7 +23,7 @@ with sync_playwright() as p:
  def reload_teacher(t):
   mem=t.evaluate('window.__mem');t.close();return teacher(mem)
  page=teacher()
- assert 'V2.3' in page.title()
+ assert 'V2.4.4' in page.title()
  page.evaluate('cfg.voice=false;cfg.sound=false;home()')
  page.locator('#hk2').click();page.locator('#manage').click();assert page.locator('#qmTerm').input_value()=='2';assert page.locator('#qmBank option').count()==38
  rows=page.evaluate('''()=>Object.keys(DTTLesson.bankNames).flatMap(bank=>[1,2].map(term=>({bank,term,count:lessonList().filter(l=>l.bank===bank&&l.term===term).length,questions:lessonList().filter(l=>l.bank===bank&&l.term===term).reduce((n,l)=>n+l.questions.length,0)})))''')

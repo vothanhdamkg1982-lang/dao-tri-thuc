@@ -4,3 +4,6 @@
 
 /* Math illustrations */
 .math-figure{display:block;width:min(100%,510px);max-height:125px;margin:6px auto}.math-clock{width:110px;max-height:110px}@media(max-width:600px){.math-figure{max-height:100px}.math-clock{width:90px}}
+
+/* V2.4.2: consistent student branding, keep question stage rules. */
+.lesson-player header{background:#103751}.lesson-player .student-brand{display:flex;align-items:center;gap:10px}.lesson-player .student-brand img{border-radius:8px}.lesson-player .student-brand strong{letter-spacing:.035em;font-size:18px}.lesson-player .panel{border-color:#d9e3eb;box-shadow:0 2px 9px #15334f0c;border-radius:14px}.lesson-player button:focus-visible{outline:3px solid #b36b08;outline-offset:2px}
