@@ -25,7 +25,7 @@ with sync_playwright() as p:
         destination.evaluate('mem=>window.__mem=mem',source.evaluate('window.__mem'))
     def reopen(t,source):
         n=page(source.evaluate('window.__mem'));t.close();return n
-    a=page(); assert a.locator('.dtt-version').inner_text()=='V2.4.9';print('PASS boot V2.4.9 / inline source')
+    a=page(); assert a.locator('.dtt-version').inner_text()=='V2.4.10';print('PASS boot V2.4.10 / inline source')
     assert a.evaluate("localStorage.getItem('daoTriThucV2')===null");print('PASS boot performs no workspace write')
     assert a.evaluate('''()=>{data.rosters={'3A1':['Mẫu A','Mẫu B','Mẫu C']};return save()}''')
     c=page(a.evaluate("window.__mem"));assert c.evaluate('data.rosters["3A1"].length')==3;print('PASS existing workspace loaded in second tab')

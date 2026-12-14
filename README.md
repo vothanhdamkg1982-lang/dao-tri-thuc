@@ -1,8 +1,17 @@
-# ĐẢO TRI THỨC V2.4.9 – Gamification & Reward System
+# ĐẢO TRI THỨC V2.4.10 – Professional Progressive Web App
 
 Trường TH-THCS-THPT Lại Sơn · Tác giả: Võ Thanh Đậm · Năm học 2026–2027.
 
 Web App HTML/CSS/JavaScript thuần, chạy trên Live Server hoặc GitHub Pages. Không cần npm, tài khoản học sinh hoặc máy chủ dữ liệu. Supabase vẫn là tùy chọn chưa cấu hình.
+
+## Phiên bản V2.4.10 – PWA
+
+- Mở **Cài đặt & ngoại tuyến** ở menu hệ thống. HTTPS (GitHub Pages) hoặc localhost/127.0.0.1 mới hỗ trợ Service Worker; HTTP IP LAN thông thường không hỗ trợ.
+- Gói cơ bản 70 tài nguyên (~4,7 MB nội dung nguồn); gói bổ sung 1.560 tài nguyên (~9,8 MB), gồm 1.427 JSON bài luyện tập và 133 MP3 được sử dụng. Tải trước khi mất mạng; nếu gián đoạn, thử lại để tải phần còn thiếu.
+- Cài đặt trên Chrome/Edge Windows/Android hoặc Safari → Chia sẻ → Thêm vào màn hình chính trên iPhone/iPad (tùy trình duyệt và phiên bản hệ điều hành).
+- Cache chỉ dành cho tài nguyên tĩnh được liệt kê; không lưu dữ liệu cá nhân, token, kết quả API hay bản sao JSON. Không xóa localStorage khi cập nhật/xóa gói bổ sung.
+- Không tự kích hoạt bản mới giữa lượt chơi. Khi có cập nhật, lưu công việc, đóng mọi tab/cửa sổ Đảo Tri Thức cùng phạm vi rồi mở lại. Gói bổ sung cần tải lại khi chuyển phiên bản.
+- Xem `docs/V2_4_10_PWA.md` về kiểm thử, giới hạn và hoàn tác.
 
 ## Phiên bản V2.4.9 – Sao thưởng và huy hiệu
 
