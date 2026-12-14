@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-30",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 30: Ôn tập và kể chuyện",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Chọn cách viết đúng của tiếng chỉ đồ dùng để ghi bài: …ở.",
+      "opts": [
+        "vở",
+        "bở",
+        "xở"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: vở."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “pha”.",
+      "opts": [
+        "qua",
+        "quà",
+        "phà"
+      ],
+      "correct": 2,
+      "explain": "“phà” và “pha” đều có âm đầu ph."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “vé” có âm đầu nào sau đây?",
+      "opts": [
+        "x",
+        "v",
+        "b"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “vé” có âm đầu v."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết đúng tiếng “trê” trong cá trê.",
+      "opts": [
+        "tê",
+        "chê",
+        "trê"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: trê."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “phà” có âm đầu nào sau đây?",
+      "opts": [
+        "qu",
+        "ph",
+        "h"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “phà” có âm đầu ph."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng chữ ghi âm chính với “y”.",
+      "opts": [
+        "ba",
+        "ý",
+        "a"
+      ],
+      "correct": 1,
+      "explain": "“ý” và “y” đều có chữ ghi âm chính y."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “ỷ” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "y",
+        "a",
+        "e"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “ỷ” có chữ ghi âm chính y."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “vé”.",
+      "opts": [
+        "xé",
+        "xe",
+        "vũ"
+      ],
+      "correct": 2,
+      "explain": "“vũ” và “vé” đều có âm đầu v."
+    },
+    {
+      "type": "tl",
+      "q": "Viết âm đầu trong tiếng “xe” (không thêm dấu thanh).",
+      "answer": "x",
+      "accepted": [
+        "x"
+      ],
+      "explain": "Đáp án mẫu: x."
+    },
+    {
+      "type": "tl",
+      "q": "Viết âm đầu trong tiếng “pha” (không thêm dấu thanh).",
+      "answer": "ph",
+      "accepted": [
+        "ph"
+      ],
+      "explain": "Đáp án mẫu: ph."
+    }
+  ]
+}

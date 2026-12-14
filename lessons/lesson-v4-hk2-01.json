@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk2-01",
+  "bank": "V4",
+  "term": 2,
+  "title": "Bài 1: Hải Thượng Lãn Ông",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ một buổi sinh hoạt, lớp đọc tư liệu về danh y Hải Thượng Lãn Ông và thảo luận về y đức. Cô đưa ra tình huống một người bệnh gặp khó khăn khi đi khám. Các bạn đề xuất lắng nghe, hướng dẫn tận tình và không phân biệt hoàn cảnh. Nhóm hiểu rằng kiến thức chữa bệnh cần đi cùng lòng thương người.\nVì sao nhóm nhắc đến lòng thương người?",
+      "opts": [
+        "Y đức cần sự quan tâm đến người bệnh",
+        "Mọi người bệnh đều có hoàn cảnh giống nhau",
+        "Kiến thức y học không cần thiết"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Y đức cần sự quan tâm đến người bệnh."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ một buổi sinh hoạt, lớp đọc tư liệu về danh y Hải Thượng Lãn Ông và thảo luận về y đức. Cô đưa ra tình huống một người bệnh gặp khó khăn khi đi khám. Các bạn đề xuất lắng nghe, hướng dẫn tận tình và không phân biệt hoàn cảnh. Nhóm hiểu rằng kiến thức chữa bệnh cần đi cùng lòng thương người.\nĐề xuất nào phù hợp tinh thần y đức?",
+      "opts": [
+        "Lắng nghe và hướng dẫn người bệnh tận tình",
+        "Bỏ qua người gặp khó khăn",
+        "Chỉ giúp người quen"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Lắng nghe và hướng dẫn người bệnh tận tình."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ một buổi sinh hoạt, lớp đọc tư liệu về danh y Hải Thượng Lãn Ông và thảo luận về y đức. Cô đưa ra tình huống một người bệnh gặp khó khăn khi đi khám. Các bạn đề xuất lắng nghe, hướng dẫn tận tình và không phân biệt hoàn cảnh. Nhóm hiểu rằng kiến thức chữa bệnh cần đi cùng lòng thương người.\nNhan đề nào bao quát đoạn đọc?",
+      "opts": [
+        "Một trò chơi trong lớp",
+        "Kiến thức và lòng nhân ái",
+        "Những cuốn sách mới"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Kiến thức và lòng nhân ái."
+    },
+    {
+      "type": "mc",
+      "q": "Dòng nào là một câu hoàn chỉnh?",
+      "opts": [
+        "Trong buổi sinh hoạt",
+        "Những người bệnh gặp khó khăn",
+        "Các bạn thảo luận về y đức."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Các bạn thảo luận về y đức."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào diễn đạt trọn ý và có dấu kết thúc phù hợp?",
+      "opts": [
+        "Những cách giúp người bệnh.",
+        "Nhóm tìm cách giúp người bệnh.",
+        "Nhóm tìm cách giúp người bệnh,"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Nhóm tìm cách giúp người bệnh."
+    },
+    {
+      "type": "mc",
+      "q": "Dòng nào là câu hỏi hoàn chỉnh?",
+      "opts": [
+        "Những người cần lắng nghe?",
+        "Vì sao cần lắng nghe người bệnh.",
+        "Vì sao cần lắng nghe người bệnh?"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Vì sao cần lắng nghe người bệnh?."
+    },
+    {
+      "type": "mc",
+      "q": "Dòng nào diễn đạt trọn vẹn một ý?",
+      "opts": [
+        "Vào sáng thứ hai",
+        "Những bạn gặp khó khăn",
+        "Mọi người cùng giúp đỡ bạn gặp khó khăn."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Mọi người cùng giúp đỡ bạn gặp khó khăn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu tình cảm kèm lí do?",
+      "opts": [
+        "Em quý bà vì bà luôn kiên nhẫn lắng nghe em.",
+        "Hôm nay trời nhiều mây.",
+        "Bà có một chiếc giỏ."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Em quý bà vì bà luôn kiên nhẫn lắng nghe em."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ một buổi sinh hoạt, lớp đọc tư liệu về danh y Hải Thượng Lãn Ông và thảo luận về y đức. Cô đưa ra tình huống một người bệnh gặp khó khăn khi đi khám. Các bạn đề xuất lắng nghe, hướng dẫn tận tình và không phân biệt hoàn cảnh. Nhóm hiểu rằng kiến thức chữa bệnh cần đi cùng lòng thương người.\nLớp đọc tư liệu về danh y nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "Hải Thượng Lãn Ông",
+      "accepted": [
+        "Hải Thượng Lãn Ông"
+      ],
+      "explain": "Đáp án mẫu: Hải Thượng Lãn Ông."
+    },
+    {
+      "type": "tl",
+      "q": "Viết tên dấu kết thúc câu kể: “Các bạn biết quan tâm người bệnh…” (Trả lời ngắn gọn, có dấu.)",
+      "answer": "dấu chấm",
+      "accepted": [
+        "dấu chấm"
+      ],
+      "explain": "Đáp án mẫu: dấu chấm."
+    }
+  ]
+}

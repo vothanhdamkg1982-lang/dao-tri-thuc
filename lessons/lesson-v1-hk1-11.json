@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-11",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 11: I, i; K, k",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “bi” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "i",
+        "a",
+        "e"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “bi” có chữ ghi âm chính i."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “ke” có âm đầu nào sau đây?",
+      "opts": [
+        "k",
+        "b",
+        "c"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “ke” có âm đầu k."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “bì” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "a",
+        "e",
+        "i"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “bì” có chữ ghi âm chính i."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “kẻ” có âm đầu nào sau đây?",
+      "opts": [
+        "k",
+        "b",
+        "c"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “kẻ” có âm đầu k."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng chữ ghi âm chính với “bi”.",
+      "opts": [
+        "ke",
+        "bì",
+        "kẻ"
+      ],
+      "correct": 1,
+      "explain": "“bì” và “bi” đều có chữ ghi âm chính i."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “ke”.",
+      "opts": [
+        "bì",
+        "bi",
+        "kê"
+      ],
+      "correct": 2,
+      "explain": "“kê” và “ke” đều có âm đầu k."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng chữ ghi âm chính với “bì”.",
+      "opts": [
+        "đi",
+        "ke",
+        "kẻ"
+      ],
+      "correct": 0,
+      "explain": "“đi” và “bì” đều có chữ ghi âm chính i."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “kẻ”.",
+      "opts": [
+        "bì",
+        "ke",
+        "bi"
+      ],
+      "correct": 1,
+      "explain": "“ke” và “kẻ” đều có âm đầu k."
+    },
+    {
+      "type": "tl",
+      "q": "Viết chữ ghi âm chính trong tiếng “bi” (không thêm dấu thanh).",
+      "answer": "i",
+      "accepted": [
+        "i"
+      ],
+      "explain": "Đáp án mẫu: i."
+    },
+    {
+      "type": "tl",
+      "q": "Viết âm đầu trong tiếng “kẻ” (không thêm dấu thanh).",
+      "answer": "k",
+      "accepted": [
+        "k"
+      ],
+      "explain": "Đáp án mẫu: k."
+    }
+  ]
+}

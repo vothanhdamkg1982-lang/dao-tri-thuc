@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk2-27",
+  "bank": "V5",
+  "term": 2,
+  "title": "Bài 27: Một người hùng thầm lặng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMỗi chiều, bác bảo vệ trường kiểm tra cổng, nhắc học sinh đứng đúng nơi chờ người đón và giúp tìm đồ thất lạc. Ít khi bác được nhắc tên trong các buổi tuyên dương. Nhóm của Lộc quyết định viết lời cảm ơn, nêu rõ những việc bác làm để mọi người nhận ra giá trị của công việc thường ngày.\nVì sao bác được gọi là người hùng thầm lặng trong ngữ liệu?",
+      "opts": [
+        "Làm việc có ích đều đặn mà ít được chú ý",
+        "Vì bác muốn được nổi tiếng",
+        "Vì bác không bao giờ làm việc"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Làm việc có ích đều đặn mà ít được chú ý. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMỗi chiều, bác bảo vệ trường kiểm tra cổng, nhắc học sinh đứng đúng nơi chờ người đón và giúp tìm đồ thất lạc. Ít khi bác được nhắc tên trong các buổi tuyên dương. Nhóm của Lộc quyết định viết lời cảm ơn, nêu rõ những việc bác làm để mọi người nhận ra giá trị của công việc thường ngày.\nCách cảm ơn nào có ý nghĩa nhất?",
+      "opts": [
+        "Nêu cụ thể việc bác làm và sự trân trọng",
+        "Chỉ viết một danh hiệu không giải thích",
+        "Chỉ chụp ảnh cổng trường"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Nêu cụ thể việc bác làm và sự trân trọng. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMỗi chiều, bác bảo vệ trường kiểm tra cổng, nhắc học sinh đứng đúng nơi chờ người đón và giúp tìm đồ thất lạc. Ít khi bác được nhắc tên trong các buổi tuyên dương. Nhóm của Lộc quyết định viết lời cảm ơn, nêu rõ những việc bác làm để mọi người nhận ra giá trị của công việc thường ngày.\nBài học phù hợp là gì?",
+      "opts": [
+        "Chỉ khen người có giải thưởng",
+        "Biết ghi nhận cả những đóng góp ít được thấy",
+        "Coi việc thường ngày không có giá trị"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Biết ghi nhận cả những đóng góp ít được thấy. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMỗi chiều, bác bảo vệ trường kiểm tra cổng, nhắc học sinh đứng đúng nơi chờ người đón và giúp tìm đồ thất lạc. Ít khi bác được nhắc tên trong các buổi tuyên dương. Nhóm của Lộc quyết định viết lời cảm ơn, nêu rõ những việc bác làm để mọi người nhận ra giá trị của công việc thường ngày.\n“Thất lạc” nghĩa là gì?",
+      "opts": [
+        "Được mua mới",
+        "Được cất đúng chỗ",
+        "Bị mất, chưa tìm thấy"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Bị mất, chưa tìm thấy. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “Các em nhớ lời Bác dặn”, khi “Bác” dùng để chỉ Chủ tịch Hồ Chí Minh, vì sao viết hoa?",
+      "opts": [
+        "Vì mọi từ chỉ người thân đều bắt buộc viết hoa",
+        "Vì từ Bác đứng cuối câu",
+        "Thể hiện sự tôn kính đặc biệt khi dùng danh từ chung để chỉ Người"
+      ],
+      "correct": 2,
+      "explain": "Viết hoa trong ngữ cảnh đặc biệt biểu thị sự tôn kính."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào dùng viết hoa danh từ chung thể hiện sự tôn trọng đặc biệt đúng ngữ cảnh?",
+      "opts": [
+        "Một Người bảo vệ đang mở cửa.",
+        "Em đi chợ cùng Mẹ trong câu kể thông thường.",
+        "Nhân dân luôn ghi nhớ công ơn của Bác Hồ."
+      ],
+      "correct": 2,
+      "explain": "Bác Hồ là cách gọi kính trọng Chủ tịch Hồ Chí Minh; không viết hoa tùy tiện danh từ chung."
+    },
+    {
+      "type": "mc",
+      "q": "Lí lẽ nào phù hợp khi phản đối việc chế giễu bạn?",
+      "opts": [
+        "Bạn mặc áo màu khác.",
+        "Lời chế giễu có thể làm bạn tổn thương và ngại tham gia lớp học.",
+        "Lớp có nhiều bàn."
+      ],
+      "correct": 1,
+      "explain": "Lí lẽ liên quan trực tiếp hậu quả của hành vi."
+    },
+    {
+      "type": "mc",
+      "q": "Cách phản đối nào lịch sự và thuyết phục?",
+      "opts": [
+        "Nêu rõ hành vi không đồng tình, lí do và đề xuất cách làm khác",
+        "Chê bai người có ý kiến khác",
+        "Chỉ nói không thích rồi bỏ đi"
+      ],
+      "correct": 0,
+      "explain": "Phản đối tập trung vào sự việc và lí lẽ, không công kích người."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMỗi chiều, bác bảo vệ trường kiểm tra cổng, nhắc học sinh đứng đúng nơi chờ người đón và giúp tìm đồ thất lạc. Ít khi bác được nhắc tên trong các buổi tuyên dương. Nhóm của Lộc quyết định viết lời cảm ơn, nêu rõ những việc bác làm để mọi người nhận ra giá trị của công việc thường ngày.\nBác giúp tìm loại đồ nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "đồ thất lạc",
+      "accepted": [
+        "đồ thất lạc",
+        "đồ bị thất lạc"
+      ],
+      "explain": "Đáp án mẫu: đồ thất lạc."
+    },
+    {
+      "type": "tl",
+      "q": "Trong câu “Chúng em đời đời nhớ ơn Bác”, viết từ được viết hoa để thể hiện sự tôn kính đặc biệt. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "Bác",
+      "accepted": [
+        "Bác"
+      ],
+      "explain": "Đáp án mẫu: Bác."
+    }
+  ]
+}

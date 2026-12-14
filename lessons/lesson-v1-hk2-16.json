@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-16",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 3 – Bài 3: Hoa yêu thương",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCô giáo bảo mỗi bạn làm một bông hoa giấy để tặng người mình quý. My viết lời cảm ơn lên cánh hoa. Em tặng cô lao công vì cô giữ sân trường sạch.\nMy viết gì lên cánh hoa?",
+      "opts": [
+        "Lời cảm ơn",
+        "Bài toán",
+        "Số điện thoại"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Lời cảm ơn. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCô giáo bảo mỗi bạn làm một bông hoa giấy để tặng người mình quý. My viết lời cảm ơn lên cánh hoa. Em tặng cô lao công vì cô giữ sân trường sạch.\nVì sao My tặng cô lao công?",
+      "opts": [
+        "Cô bán hoa",
+        "Cô cho em tiền",
+        "Cô giữ sân trường sạch"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Cô giữ sân trường sạch. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCô giáo bảo mỗi bạn làm một bông hoa giấy để tặng người mình quý. My viết lời cảm ơn lên cánh hoa. Em tặng cô lao công vì cô giữ sân trường sạch.\nMón quà nói lên điều gì?",
+      "opts": [
+        "Sự giận dữ",
+        "Lòng biết ơn",
+        "Sự ganh đua"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Lòng biết ơn. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCô giáo bảo mỗi bạn làm một bông hoa giấy để tặng người mình quý. My viết lời cảm ơn lên cánh hoa. Em tặng cô lao công vì cô giữ sân trường sạch.\nNếu muốn cảm ơn người khác, em có thể làm gì?",
+      "opts": [
+        "Chê việc họ làm",
+        "Quay lưng đi",
+        "Nói lời cảm ơn"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Nói lời cảm ơn. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nCô giáo bảo mỗi bạn làm một bông hoa giấy để tặng người mình quý. My viết lời cảm ơn lên cánh hoa. Em tặng cô lao công vì cô giữ sân trường sạch.",
+      "opts": [
+        "Cô giáo bảo mỗi bạn làm một bông hoa giấy để tặng người mình quý.",
+        "cô giáo bảo mỗi bạn làm một bông hoa giấy để tặng người mình quý.",
+        "Cô giáo bảo mỗi bạn làm một bông hoa giấy để tặng người mình quý?"
+      ],
+      "correct": 0,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Cô giáo bảo mỗi bạn làm một bông hoa giấy để tặng người mình quý.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "Cô giáo",
+        "giáo Cô",
+        "mình quý"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Cô giáo."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Cô giáo bảo mỗi bạn làm một bông hoa giấy để tặng người mình quý.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "người",
+        "quý",
+        "bảo"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: quý."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Cô giáo bảo mỗi bạn làm một bông hoa giấy để tặng người mình quý”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu chấm (.)",
+        "Dấu phẩy (,)",
+        "Dấu hỏi (?)"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nCô giáo bảo mỗi bạn làm một bông hoa giấy để tặng người mình quý. My viết lời cảm ơn lên cánh hoa. Em tặng cô lao công vì cô giữ sân trường sạch.\nHoa được làm bằng gì? (Trả lời ngắn, có dấu.)",
+      "answer": "giấy",
+      "accepted": [
+        "giấy"
+      ],
+      "explain": "Đáp án mẫu: giấy."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Cô giáo bảo mỗi bạn làm một bông hoa giấy để tặng người mình quý.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Cô giáo",
+      "accepted": [
+        "Cô giáo"
+      ],
+      "explain": "Đáp án mẫu: Cô giáo."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-13",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 2 – Ôn tập: Mái ấm gia đình",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nNhà của Bình có cửa sổ nhìn ra vườn. Mỗi sáng, em mở cửa cho phòng sáng hơn. Trước khi đi học, Bình xếp sách vào kệ để nhà gọn gàng.\nBình làm gì để nhà gọn?",
+      "opts": [
+        "Đẩy bàn ra cửa",
+        "Xếp sách vào kệ",
+        "Để sách dưới sàn"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Xếp sách vào kệ. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nTối đến, mẹ dọn cơm. Hà đặt bát lên bàn, anh lấy đũa. Cả nhà ngồi ăn và kể chuyện trong ngày. Sau bữa ăn, Hà giúp thu bát.\nĐiều gì làm bữa cơm thêm vui?",
+      "opts": [
+        "Mỗi người ăn riêng",
+        "Cả nhà kể chuyện",
+        "Không ai nói gì"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Cả nhà kể chuyện. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Cả nhà Minh đi bộ lên núi.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "nhà Cả",
+        "Cả nhà",
+        "lên núi"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Cả nhà."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Nhà của Bình có cửa sổ nhìn ra vườn.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "ra vườn",
+        "của Nhà",
+        "Nhà của"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Nhà của."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Trước lúc vào lớp, mẹ nắm tay An và hôn nhẹ lên bàn tay em.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "em",
+        "lớp",
+        "An"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: em."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Bé Bo muốn lấy xe đồ chơi của anh”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu hỏi (?)",
+        "Dấu chấm (.)",
+        "Dấu phẩy (,)"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nTối đến, mẹ dọn cơm. Hà đặt bát lên bàn, anh lấy đũa. Cả nhà ngồi ăn và kể chuyện trong ngày. Sau bữa ăn, Hà giúp thu bát.\nHà giúp gì trước khi ăn?",
+      "opts": [
+        "Đặt bát lên bàn",
+        "Rửa nồi",
+        "Nấu canh"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Đặt bát lên bàn. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nBé Bo muốn lấy xe đồ chơi của anh. Anh đang chơi nhưng hẹn Bo chờ một lát. Chơi xong, anh đưa xe cho em. Hai anh em thay phiên nhau chơi.\nHai anh em tránh tranh giành bằng cách nào?",
+      "opts": [
+        "Thay phiên chơi",
+        "Chỉ một người chơi",
+        "Cất hết đồ chơi"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Thay phiên chơi. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nCả nhà Minh đi bộ lên núi. Thấy em nhỏ mệt, bố cho cả nhà nghỉ bên đường. Khi nghỉ đủ, mọi người cùng đi tiếp. Minh bỏ vỏ bánh vào túi đem về.\nMinh bỏ vỏ bánh vào đâu? (Trả lời ngắn, có dấu.)",
+      "answer": "túi",
+      "accepted": [
+        "túi"
+      ],
+      "explain": "Đáp án mẫu: túi."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Bé Bo muốn lấy xe đồ chơi của anh.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Bé Bo",
+      "accepted": [
+        "Bé Bo"
+      ],
+      "explain": "Đáp án mẫu: Bé Bo."
+    }
+  ]
+}

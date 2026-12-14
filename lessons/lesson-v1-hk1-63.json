@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-63",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 63: iêng, iêm, yên",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “riêng” có vần nào sau đây?",
+      "opts": [
+        "yên",
+        "iêng",
+        "iêm"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “riêng” có vần iêng."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “kiếm” có vần nào sau đây?",
+      "opts": [
+        "yên",
+        "iêm",
+        "iêng"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “kiếm” có vần iêm."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “yên” có vần nào sau đây?",
+      "opts": [
+        "yên",
+        "iêm",
+        "iêng"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “yên” có vần yên."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu t với vần iêng, thanh sắc. Tiếng nào đúng?",
+      "opts": [
+        "riêng",
+        "miệng",
+        "tiếng"
+      ],
+      "correct": 2,
+      "explain": "Ghép t với iêng, thêm thanh sắc, được tiếng tiếng."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “riêng”.",
+      "opts": [
+        "yến",
+        "tiếng",
+        "yên"
+      ],
+      "correct": 1,
+      "explain": "“tiếng” và “riêng” đều có vần iêng."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “kiếm”.",
+      "opts": [
+        "diêm",
+        "tiếng",
+        "riêng"
+      ],
+      "correct": 0,
+      "explain": "“diêm” và “kiếm” đều có vần iêm."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “yên”.",
+      "opts": [
+        "riêng",
+        "yến",
+        "tiếng"
+      ],
+      "correct": 1,
+      "explain": "“yến” và “yên” đều có vần yên."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “tiếng”.",
+      "opts": [
+        "yên",
+        "tiêm",
+        "riêng"
+      ],
+      "correct": 2,
+      "explain": "“riêng” và “tiếng” đều có vần iêng."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “riêng” (không thêm dấu thanh).",
+      "answer": "iêng",
+      "accepted": [
+        "iêng"
+      ],
+      "explain": "Đáp án mẫu: iêng."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “tiếng” (không thêm dấu thanh).",
+      "answer": "iêng",
+      "accepted": [
+        "iêng"
+      ],
+      "explain": "Đáp án mẫu: iêng."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk1-01",
+  "bank": "V4",
+  "term": 1,
+  "title": "Bài 1: Điều kì diệu",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi chuẩn bị hội sách, Ngân viết biển tên rất đẹp nhưng ngại đứng trước đám đông. Huy nói lưu loát lại thường viết sai chính tả. Hai bạn phân công Ngân sửa bảng, Huy giới thiệu sách. Gian hàng được nhiều bạn ghé thăm, cả hai nhận ra điểm mạnh của mình có thể bù đắp cho nhau.\nVì sao cách phân công có hiệu quả?",
+      "opts": [
+        "Hai bạn làm cùng một nhiệm vụ",
+        "Ngân không phải tham gia",
+        "Mỗi bạn phát huy sở trường"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Mỗi bạn phát huy sở trường."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi chuẩn bị hội sách, Ngân viết biển tên rất đẹp nhưng ngại đứng trước đám đông. Huy nói lưu loát lại thường viết sai chính tả. Hai bạn phân công Ngân sửa bảng, Huy giới thiệu sách. Gian hàng được nhiều bạn ghé thăm, cả hai nhận ra điểm mạnh của mình có thể bù đắp cho nhau.\nChi tiết nào cho thấy sự hợp tác?",
+      "opts": [
+        "Ngân ngại đám đông",
+        "Huy viết sai chính tả",
+        "Ngân sửa bảng, Huy giới thiệu sách"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Ngân sửa bảng, Huy giới thiệu sách."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi chuẩn bị hội sách, Ngân viết biển tên rất đẹp nhưng ngại đứng trước đám đông. Huy nói lưu loát lại thường viết sai chính tả. Hai bạn phân công Ngân sửa bảng, Huy giới thiệu sách. Gian hàng được nhiều bạn ghé thăm, cả hai nhận ra điểm mạnh của mình có thể bù đắp cho nhau.\nNếu một bạn ít nói nhưng vẽ đẹp, nhóm nên làm gì?",
+      "opts": [
+        "Chỉ giao việc thuyết trình",
+        "Không giao nhiệm vụ",
+        "Giao việc vẽ minh họa phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Giao việc vẽ minh họa phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Trong cụm “gian hàng được nhiều bạn ghé thăm”, danh từ chỉ địa điểm là gì?",
+      "opts": [
+        "ghé thăm",
+        "gian hàng",
+        "được nhiều"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: gian hàng."
+    },
+    {
+      "type": "mc",
+      "q": "Từ nào thay cho “sở trường” mà giữ ý gần nhất?",
+      "opts": [
+        "thế mạnh",
+        "sở thích",
+        "thói quen"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: thế mạnh."
+    },
+    {
+      "type": "mc",
+      "q": "Dòng nào gồm toàn danh từ?",
+      "opts": [
+        "biển tên, gian hàng, cuốn sách",
+        "đọc, sửa, giới thiệu",
+        "đẹp, rõ, nhanh"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: biển tên, gian hàng, cuốn sách."
+    },
+    {
+      "type": "mc",
+      "q": "Trong đoạn văn nêu ý kiến, câu nào thích hợp làm lí lẽ cho nhận xét “Mỗi người có một thế mạnh”?",
+      "opts": [
+        "Bạn vẽ giỏi có thể hỗ trợ bạn thuyết trình.",
+        "Tờ giấy có màu trắng.",
+        "Hôm nay là thứ hai."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Bạn vẽ giỏi có thể hỗ trợ bạn thuyết trình."
+    },
+    {
+      "type": "mc",
+      "q": "Dãy nào chỉ gồm danh từ?",
+      "opts": [
+        "hợp tác, hát, tập luyện",
+        "sự hợp tác, bài hát, sân khấu",
+        "khéo, hay, mạnh"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: sự hợp tác, bài hát, sân khấu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi chuẩn bị hội sách, Ngân viết biển tên rất đẹp nhưng ngại đứng trước đám đông. Huy nói lưu loát lại thường viết sai chính tả. Hai bạn phân công Ngân sửa bảng, Huy giới thiệu sách. Gian hàng được nhiều bạn ghé thăm, cả hai nhận ra điểm mạnh của mình có thể bù đắp cho nhau.\nNgân sửa vật gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bảng",
+      "accepted": [
+        "bảng",
+        "biển tên"
+      ],
+      "explain": "Đáp án mẫu: bảng."
+    },
+    {
+      "type": "tl",
+      "q": "Điền danh từ thích hợp: “Ngân giới thiệu một cuốn ….” (Trả lời ngắn gọn, có dấu.)",
+      "answer": "sách",
+      "accepted": [
+        "sách"
+      ],
+      "explain": "Đáp án mẫu: sách."
+    }
+  ]
+}

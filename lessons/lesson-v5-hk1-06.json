@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk1-06",
+  "bank": "V5",
+  "term": 1,
+  "title": "Bài 6: Ngôi sao sân cỏ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong trận đấu của trường, Duy có cơ hội sút bóng nhưng thấy bạn ở vị trí thuận lợi hơn. Em chuyền bóng, đội ghi bàn. Cuối trận, dù không ghi tên vào bảng bàn thắng, Duy được cả đội cảm ơn. Em hiểu một cầu thủ giỏi còn biết quan sát và tạo cơ hội cho đồng đội.\nVì sao Duy được cảm ơn?",
+      "opts": [
+        "Đã chơi một mình không cần đội",
+        "Đã góp phần tạo bàn thắng bằng đường chuyền",
+        "Đã ghi mọi bàn thắng"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Đã góp phần tạo bàn thắng bằng đường chuyền. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong trận đấu của trường, Duy có cơ hội sút bóng nhưng thấy bạn ở vị trí thuận lợi hơn. Em chuyền bóng, đội ghi bàn. Cuối trận, dù không ghi tên vào bảng bàn thắng, Duy được cả đội cảm ơn. Em hiểu một cầu thủ giỏi còn biết quan sát và tạo cơ hội cho đồng đội.\nĐiều nào thể hiện khả năng phán đoán của Duy?",
+      "opts": [
+        "Nghe cả đội cảm ơn",
+        "Nhìn bảng điểm sau trận",
+        "Nhận ra bạn có vị trí thuận lợi hơn"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Nhận ra bạn có vị trí thuận lợi hơn. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong trận đấu của trường, Duy có cơ hội sút bóng nhưng thấy bạn ở vị trí thuận lợi hơn. Em chuyền bóng, đội ghi bàn. Cuối trận, dù không ghi tên vào bảng bàn thắng, Duy được cả đội cảm ơn. Em hiểu một cầu thủ giỏi còn biết quan sát và tạo cơ hội cho đồng đội.\nThông điệp phù hợp nhất là gì?",
+      "opts": [
+        "Thành công tập thể cần sự hợp tác",
+        "Chỉ người ghi bàn mới đáng khen",
+        "Phải giữ bóng bằng mọi giá"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Thành công tập thể cần sự hợp tác. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong trận đấu của trường, Duy có cơ hội sút bóng nhưng thấy bạn ở vị trí thuận lợi hơn. Em chuyền bóng, đội ghi bàn. Cuối trận, dù không ghi tên vào bảng bàn thắng, Duy được cả đội cảm ơn. Em hiểu một cầu thủ giỏi còn biết quan sát và tạo cơ hội cho đồng đội.\n“Thuận lợi” trong đoạn nghĩa là gì?",
+      "opts": [
+        "Có điều kiện tốt để thực hiện",
+        "Không có cơ hội",
+        "Có nhiều trở ngại"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Có điều kiện tốt để thực hiện. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "“Mai và Linh hoàn thành tranh. Hai bạn mang ... đến lớp.” Điền từ thay cho bức tranh đã nêu.",
+      "opts": [
+        "nó",
+        "họ",
+        "ai"
+      ],
+      "correct": 0,
+      "explain": "Nó thay cho bức tranh trong ngữ cảnh này."
+    },
+    {
+      "type": "mc",
+      "q": "Trong cuộc họp nhóm, câu xưng hô nào phù hợp nhất?",
+      "opts": [
+        "Mày không được góp ý.",
+        "Bọn nó phải làm hết việc cho tớ.",
+        "Chúng mình cùng kiểm tra kết quả nhé."
+      ],
+      "correct": 2,
+      "explain": "Chúng mình tạo thái độ hợp tác, phù hợp bạn bè."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu kết quả cụ thể trong báo cáo công việc?",
+      "opts": [
+        "Mọi người đều vui.",
+        "Nhóm làm rất nhiều việc hay.",
+        "Nhóm đã hoàn thành 12 nhãn sách và còn 3 nhãn cần sửa."
+      ],
+      "correct": 2,
+      "explain": "Báo cáo cần kết quả rõ, có thể đối chiếu."
+    },
+    {
+      "type": "mc",
+      "q": "Khi chỉnh báo cáo có số liệu khác nhau ở hai đoạn, nên làm gì?",
+      "opts": [
+        "Giữ cả hai để báo cáo dài",
+        "Đối chiếu ghi chép và sửa theo số liệu đúng",
+        "Chọn số lớn hơn cho đẹp"
+      ],
+      "correct": 1,
+      "explain": "Số liệu phải nhất quán với kết quả thực tế."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong trận đấu của trường, Duy có cơ hội sút bóng nhưng thấy bạn ở vị trí thuận lợi hơn. Em chuyền bóng, đội ghi bàn. Cuối trận, dù không ghi tên vào bảng bàn thắng, Duy được cả đội cảm ơn. Em hiểu một cầu thủ giỏi còn biết quan sát và tạo cơ hội cho đồng đội.\nDuy thực hiện hành động gì thay vì sút? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "chuyền bóng",
+      "accepted": [
+        "chuyền bóng",
+        "chuyền"
+      ],
+      "explain": "Đáp án mẫu: chuyền bóng."
+    },
+    {
+      "type": "tl",
+      "q": "Trong “Chúng tôi đã kiểm tra sản phẩm”, đại từ nào chỉ nhóm người nói? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "chúng tôi",
+      "accepted": [
+        "chúng tôi"
+      ],
+      "explain": "Đáp án mẫu: chúng tôi."
+    }
+  ]
+}

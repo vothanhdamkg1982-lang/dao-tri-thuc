@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-12",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 2 – Bài 6: Ngôi nhà",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nNhà của Bình có cửa sổ nhìn ra vườn. Mỗi sáng, em mở cửa cho phòng sáng hơn. Trước khi đi học, Bình xếp sách vào kệ để nhà gọn gàng.\nCửa sổ nhìn ra đâu?",
+      "opts": [
+        "Biển",
+        "Vườn",
+        "Sân trường"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Vườn. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nNhà của Bình có cửa sổ nhìn ra vườn. Mỗi sáng, em mở cửa cho phòng sáng hơn. Trước khi đi học, Bình xếp sách vào kệ để nhà gọn gàng.\nVì sao Bình mở cửa sổ?",
+      "opts": [
+        "Cho phòng sáng hơn",
+        "Để sách rơi",
+        "Để phòng tối"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Cho phòng sáng hơn. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nNhà của Bình có cửa sổ nhìn ra vườn. Mỗi sáng, em mở cửa cho phòng sáng hơn. Trước khi đi học, Bình xếp sách vào kệ để nhà gọn gàng.\nBình làm gì để nhà gọn?",
+      "opts": [
+        "Đẩy bàn ra cửa",
+        "Xếp sách vào kệ",
+        "Để sách dưới sàn"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Xếp sách vào kệ. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nNhà của Bình có cửa sổ nhìn ra vườn. Mỗi sáng, em mở cửa cho phòng sáng hơn. Trước khi đi học, Bình xếp sách vào kệ để nhà gọn gàng.\nNếu đồ đạc bừa bộn, em nên làm gì?",
+      "opts": [
+        "Đổ thêm đồ ra",
+        "Cất vào đúng chỗ",
+        "Bỏ mặc"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Cất vào đúng chỗ. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nNhà của Bình có cửa sổ nhìn ra vườn. Mỗi sáng, em mở cửa cho phòng sáng hơn. Trước khi đi học, Bình xếp sách vào kệ để nhà gọn gàng.",
+      "opts": [
+        "Nhà của Bình có cửa sổ nhìn ra vườn?",
+        "nhà của Bình có cửa sổ nhìn ra vườn.",
+        "Nhà của Bình có cửa sổ nhìn ra vườn."
+      ],
+      "correct": 2,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Nhà của Bình có cửa sổ nhìn ra vườn.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "ra vườn",
+        "của Nhà",
+        "Nhà của"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Nhà của."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Nhà của Bình có cửa sổ nhìn ra vườn.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "của",
+        "Bình",
+        "vườn"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: vườn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Nhà của Bình có cửa sổ nhìn ra vườn”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu hỏi (?)",
+        "Dấu phẩy (,)",
+        "Dấu chấm (.)"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nNhà của Bình có cửa sổ nhìn ra vườn. Mỗi sáng, em mở cửa cho phòng sáng hơn. Trước khi đi học, Bình xếp sách vào kệ để nhà gọn gàng.\nBình xếp sách vào đâu? (Trả lời ngắn, có dấu.)",
+      "answer": "kệ",
+      "accepted": [
+        "kệ"
+      ],
+      "explain": "Đáp án mẫu: kệ."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Nhà của Bình có cửa sổ nhìn ra vườn.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Nhà của",
+      "accepted": [
+        "Nhà của"
+      ],
+      "explain": "Đáp án mẫu: Nhà của."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk1-04",
+  "bank": "V5",
+  "term": 1,
+  "title": "Bài 4: Bến sông tuổi thơ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSau nhiều năm, Hòa trở lại bến sông cũ. Cây cầu mới đã thay chiếc đò, bãi cỏ cũng được sửa thành đường đi bộ. Hòa nhận ra cây bần vẫn nghiêng bóng xuống nước, nhớ những buổi cùng bạn thả thuyền giấy. Em chụp ảnh cây bần để gửi người bạn đã chuyển trường.\nVì sao cây bần có ý nghĩa đặc biệt với Hòa?",
+      "opts": [
+        "Là vật mới nhất ở bến sông",
+        "Gợi lại những kỉ niệm tuổi thơ",
+        "Che mất cây cầu mới"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Gợi lại những kỉ niệm tuổi thơ. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSau nhiều năm, Hòa trở lại bến sông cũ. Cây cầu mới đã thay chiếc đò, bãi cỏ cũng được sửa thành đường đi bộ. Hòa nhận ra cây bần vẫn nghiêng bóng xuống nước, nhớ những buổi cùng bạn thả thuyền giấy. Em chụp ảnh cây bần để gửi người bạn đã chuyển trường.\nSự thay đổi và điều còn lại được đặt cạnh nhau nhằm làm nổi bật gì?",
+      "opts": [
+        "Cảnh vật đổi thay nhưng kỉ niệm vẫn còn",
+        "Cây cầu làm Hòa quên quá khứ",
+        "Mọi thứ ở bến vẫn nguyên vẹn"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Cảnh vật đổi thay nhưng kỉ niệm vẫn còn. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSau nhiều năm, Hòa trở lại bến sông cũ. Cây cầu mới đã thay chiếc đò, bãi cỏ cũng được sửa thành đường đi bộ. Hòa nhận ra cây bần vẫn nghiêng bóng xuống nước, nhớ những buổi cùng bạn thả thuyền giấy. Em chụp ảnh cây bần để gửi người bạn đã chuyển trường.\nHành động gửi ảnh thể hiện điều gì?",
+      "opts": [
+        "Muốn bán cây bần",
+        "Mong chia sẻ kí ức với bạn",
+        "Muốn bạn sửa cây cầu"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Mong chia sẻ kí ức với bạn. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSau nhiều năm, Hòa trở lại bến sông cũ. Cây cầu mới đã thay chiếc đò, bãi cỏ cũng được sửa thành đường đi bộ. Hòa nhận ra cây bần vẫn nghiêng bóng xuống nước, nhớ những buổi cùng bạn thả thuyền giấy. Em chụp ảnh cây bần để gửi người bạn đã chuyển trường.\n“Trở lại” gần nghĩa với từ nào?",
+      "opts": [
+        "Dừng lại",
+        "Quay về",
+        "Rời bỏ"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Quay về. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Trong đoạn “Lan nhặt chiếc ví. Bạn ấy đem nộp cho cô”, “bạn ấy” thay cho ai?",
+      "opts": [
+        "chiếc ví",
+        "cô",
+        "Lan"
+      ],
+      "correct": 2,
+      "explain": "Đại từ thay cho Lan, giúp tránh lặp tên."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách đáp lời người lớn phù hợp: “... đã hiểu ạ!”",
+      "opts": [
+        "Nó",
+        "Tao",
+        "Cháu"
+      ],
+      "correct": 2,
+      "explain": "Cháu là cách xưng hô phù hợp với người lớn trong tình huống này."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Ai đã đặt sách lên bàn?”, từ nào dùng để hỏi người thực hiện?",
+      "opts": [
+        "Ai",
+        "đã",
+        "bàn"
+      ],
+      "correct": 0,
+      "explain": "Ai là đại từ nghi vấn."
+    },
+    {
+      "type": "mc",
+      "q": "Một truyện kể về chuyến về quê có phần kết xảy ra trước khi nhân vật đến quê. Cần chỉnh gì trước?",
+      "opts": [
+        "Sắp xếp diễn biến hoặc báo hiệu rõ hồi tưởng",
+        "Bỏ hết phần mở đầu",
+        "Đổi mọi tên nhân vật"
+      ],
+      "correct": 0,
+      "explain": "Trình tự cần rõ ràng để người đọc theo dõi."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSau nhiều năm, Hòa trở lại bến sông cũ. Cây cầu mới đã thay chiếc đò, bãi cỏ cũng được sửa thành đường đi bộ. Hòa nhận ra cây bần vẫn nghiêng bóng xuống nước, nhớ những buổi cùng bạn thả thuyền giấy. Em chụp ảnh cây bần để gửi người bạn đã chuyển trường.\nHòa chụp ảnh cây gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "cây bần",
+      "accepted": [
+        "cây bần",
+        "bần"
+      ],
+      "explain": "Đáp án mẫu: cây bần."
+    },
+    {
+      "type": "tl",
+      "q": "Viết đại từ xưng hô trong lời An nói với bạn: “Tớ sẽ giúp cậu”, chỉ người nói. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "tớ",
+      "accepted": [
+        "tớ"
+      ],
+      "explain": "Đáp án mẫu: tớ."
+    }
+  ]
+}

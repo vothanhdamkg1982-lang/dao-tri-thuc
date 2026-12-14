@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-10",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 2 – Bài 4: Quạt cho bà ngủ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nBà vừa ngủ trưa thì trời nóng. Lan lấy quạt nan quạt nhẹ. Em nhắc các bạn nói nhỏ ngoài cửa. Khi bà thức dậy, Lan mỉm cười.\nLan lấy quạt vì sao?",
+      "opts": [
+        "Bà đang ăn",
+        "Cửa bị khóa",
+        "Trời nóng"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Trời nóng. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nBà vừa ngủ trưa thì trời nóng. Lan lấy quạt nan quạt nhẹ. Em nhắc các bạn nói nhỏ ngoài cửa. Khi bà thức dậy, Lan mỉm cười.\nVì sao Lan nhắc bạn nói nhỏ?",
+      "opts": [
+        "Để bà ngủ yên",
+        "Để giấu quạt",
+        "Để bạn đi về"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Để bà ngủ yên. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nBà vừa ngủ trưa thì trời nóng. Lan lấy quạt nan quạt nhẹ. Em nhắc các bạn nói nhỏ ngoài cửa. Khi bà thức dậy, Lan mỉm cười.\nLan đã chăm bà thế nào?",
+      "opts": [
+        "Quạt nhẹ và giữ yên lặng",
+        "Bật nhạc lớn",
+        "Gọi bà dậy"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Quạt nhẹ và giữ yên lặng. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nBà vừa ngủ trưa thì trời nóng. Lan lấy quạt nan quạt nhẹ. Em nhắc các bạn nói nhỏ ngoài cửa. Khi bà thức dậy, Lan mỉm cười.\nNếu người thân đang nghỉ, em nên làm gì?",
+      "opts": [
+        "Gõ cửa liên tục",
+        "Chạy nhảy cạnh giường",
+        "Giữ yên lặng"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Giữ yên lặng. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nBà vừa ngủ trưa thì trời nóng. Lan lấy quạt nan quạt nhẹ. Em nhắc các bạn nói nhỏ ngoài cửa. Khi bà thức dậy, Lan mỉm cười.",
+      "opts": [
+        "Bà vừa ngủ trưa thì trời nóng?",
+        "bà vừa ngủ trưa thì trời nóng.",
+        "Bà vừa ngủ trưa thì trời nóng."
+      ],
+      "correct": 2,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Bà vừa ngủ trưa thì trời nóng.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "trời nóng",
+        "Bà vừa",
+        "vừa Bà"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Bà vừa."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Bà vừa ngủ trưa thì trời nóng.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "vừa",
+        "thì",
+        "nóng"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: nóng."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Bà vừa ngủ trưa thì trời nóng”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu chấm (.)",
+        "Dấu hỏi (?)",
+        "Dấu phẩy (,)"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nBà vừa ngủ trưa thì trời nóng. Lan lấy quạt nan quạt nhẹ. Em nhắc các bạn nói nhỏ ngoài cửa. Khi bà thức dậy, Lan mỉm cười.\nLan dùng quạt gì? (Trả lời ngắn, có dấu.)",
+      "answer": "quạt nan",
+      "accepted": [
+        "quạt nan"
+      ],
+      "explain": "Đáp án mẫu: quạt nan."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Bà vừa ngủ trưa thì trời nóng.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Bà vừa",
+      "accepted": [
+        "Bà vừa"
+      ],
+      "explain": "Đáp án mẫu: Bà vừa."
+    }
+  ]
+}

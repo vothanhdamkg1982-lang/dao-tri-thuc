@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk2-25",
+  "bank": "V4",
+  "term": 2,
+  "title": "Bài 25: Khu bảo tồn động vật hoang dã Ngô-rông-gô-rô",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tìm hiểu khu bảo tồn, học sinh đọc đoạn thông tin về việc bảo vệ môi trường sống của động vật. Cô đưa ra tình huống du khách muốn đến thật gần để chụp ảnh một con thú. Nhóm đề xuất tuân thủ khoảng cách an toàn và không cho thú ăn. Các em hiểu quan sát thiên nhiên phải hạn chế gây xáo trộn.\nVì sao không nên đến quá gần động vật hoang dã?",
+      "opts": [
+        "Để ảnh luôn bị mờ",
+        "Để con vật không nhìn thấy cây",
+        "Để tránh gây căng thẳng và nguy hiểm"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Để tránh gây căng thẳng và nguy hiểm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tìm hiểu khu bảo tồn, học sinh đọc đoạn thông tin về việc bảo vệ môi trường sống của động vật. Cô đưa ra tình huống du khách muốn đến thật gần để chụp ảnh một con thú. Nhóm đề xuất tuân thủ khoảng cách an toàn và không cho thú ăn. Các em hiểu quan sát thiên nhiên phải hạn chế gây xáo trộn.\nĐề xuất nào thể hiện trách nhiệm?",
+      "opts": [
+        "Đuổi thú tới chỗ dễ chụp",
+        "Cho thú ăn để thu hút chúng",
+        "Quan sát từ khoảng cách an toàn theo hướng dẫn"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Quan sát từ khoảng cách an toàn theo hướng dẫn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tìm hiểu khu bảo tồn, học sinh đọc đoạn thông tin về việc bảo vệ môi trường sống của động vật. Cô đưa ra tình huống du khách muốn đến thật gần để chụp ảnh một con thú. Nhóm đề xuất tuân thủ khoảng cách an toàn và không cho thú ăn. Các em hiểu quan sát thiên nhiên phải hạn chế gây xáo trộn.\nMục đích bảo tồn phù hợp là gì?",
+      "opts": [
+        "Chỉ tạo chỗ chụp ảnh",
+        "Thay mọi loài bằng vật nuôi",
+        "Bảo vệ động vật và môi trường sống"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Bảo vệ động vật và môi trường sống."
+    },
+    {
+      "type": "mc",
+      "q": "Từ nào phù hợp nhất trong câu “Du khách cần … quy định của khu bảo tồn”?",
+      "opts": [
+        "trang trí",
+        "tuân thủ",
+        "sắp xếp"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: tuân thủ."
+    },
+    {
+      "type": "mc",
+      "q": "Từ nào phù hợp nhất: “Khu bảo tồn góp phần … môi trường sống của thú”?",
+      "opts": [
+        "thu hẹp",
+        "gìn giữ",
+        "xáo trộn"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: gìn giữ."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào diễn đạt chính xác, không khẳng định quá mức?",
+      "opts": [
+        "Mọi con vật đều sống giống nhau.",
+        "Nhiều loài động vật cần môi trường sống phù hợp.",
+        "Chỉ cần thức ăn là mọi loài sống tốt."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Nhiều loài động vật cần môi trường sống phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ phù hợp trong “Chúng ta cần … môi trường sống của các loài.”",
+      "opts": [
+        "xâm phạm",
+        "lãng phí",
+        "bảo vệ"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: bảo vệ."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào diễn đạt rõ và hợp tình huống?",
+      "opts": [
+        "Xin giữ khoảng cách để quan sát động vật an toàn.",
+        "Cần làm động vật sợ để nhìn rõ.",
+        "Cứ đến gần bằng mọi cách."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Xin giữ khoảng cách để quan sát động vật an toàn."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tìm hiểu khu bảo tồn, học sinh đọc đoạn thông tin về việc bảo vệ môi trường sống của động vật. Cô đưa ra tình huống du khách muốn đến thật gần để chụp ảnh một con thú. Nhóm đề xuất tuân thủ khoảng cách an toàn và không cho thú ăn. Các em hiểu quan sát thiên nhiên phải hạn chế gây xáo trộn.\nNhóm đề xuất không làm gì với thức ăn? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "không cho thú ăn",
+      "accepted": [
+        "không cho thú ăn",
+        "không cho động vật ăn"
+      ],
+      "explain": "Đáp án mẫu: không cho thú ăn."
+    },
+    {
+      "type": "tl",
+      "q": "Điền từ thích hợp: “Du khách cần tuân … nội quy.” (Trả lời ngắn gọn, có dấu.)",
+      "answer": "thủ",
+      "accepted": [
+        "thủ"
+      ],
+      "explain": "Đáp án mẫu: thủ."
+    }
+  ]
+}

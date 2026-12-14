@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk2-16",
+  "bank": "V4",
+  "term": 2,
+  "title": "Bài 16: Ngựa biên phòng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tìm hiểu công việc ở vùng biên, học sinh đọc một mẩu giới thiệu về những chuyến tuần tra trên địa hình khó. Ở một số nơi, phương tiện phù hợp có thể giúp người làm nhiệm vụ đi qua đường dốc và chở đồ cần thiết. Nhóm nhận xét rằng chuẩn bị cẩn thận và hiểu địa hình rất quan trọng đối với an toàn.\nĐiều gì quan trọng khi chuẩn bị chuyến đi?",
+      "opts": [
+        "Mang càng nhiều đồ càng tốt",
+        "Hiểu địa hình và chọn phương tiện phù hợp",
+        "Chỉ chọn phương tiện đẹp"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Hiểu địa hình và chọn phương tiện phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tìm hiểu công việc ở vùng biên, học sinh đọc một mẩu giới thiệu về những chuyến tuần tra trên địa hình khó. Ở một số nơi, phương tiện phù hợp có thể giúp người làm nhiệm vụ đi qua đường dốc và chở đồ cần thiết. Nhóm nhận xét rằng chuẩn bị cẩn thận và hiểu địa hình rất quan trọng đối với an toàn.\nVì sao phương tiện phải phù hợp?",
+      "opts": [
+        "Để chuyến đi có nhiều người xem",
+        "Để di chuyển và mang đồ an toàn",
+        "Để không cần tìm đường"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Để di chuyển và mang đồ an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tìm hiểu công việc ở vùng biên, học sinh đọc một mẩu giới thiệu về những chuyến tuần tra trên địa hình khó. Ở một số nơi, phương tiện phù hợp có thể giúp người làm nhiệm vụ đi qua đường dốc và chở đồ cần thiết. Nhóm nhận xét rằng chuẩn bị cẩn thận và hiểu địa hình rất quan trọng đối với an toàn.\nThông điệp chính là gì?",
+      "opts": [
+        "Mọi đường đi đều bằng phẳng",
+        "Chỉ cần đi nhanh là đủ",
+        "Trân trọng sự chuẩn bị và công sức của người làm nhiệm vụ"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Trân trọng sự chuẩn bị và công sức của người làm nhiệm vụ."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “Vì đường dốc, nhóm chuẩn bị phương tiện phù hợp”, trạng ngữ chỉ gì?",
+      "opts": [
+        "Nguyên nhân",
+        "Nơi chốn",
+        "Mục đích"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Nguyên nhân."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Để đi lại an toàn, nhóm tìm hiểu địa hình”, trạng ngữ nêu gì?",
+      "opts": [
+        "Mục đích",
+        "Thời gian",
+        "Nơi chốn"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Mục đích."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào giải thích nguyên nhân chuẩn bị đồ?",
+      "opts": [
+        "Vào buổi sáng, nhóm kiểm tra đồ.",
+        "Vì trời lạnh, nhóm mang áo ấm.",
+        "Để đến nơi sớm, nhóm xuất phát trước."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Vì trời lạnh, nhóm mang áo ấm."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu mục đích qua trạng ngữ?",
+      "opts": [
+        "Để tri ân thầy cô, lớp làm thiệp.",
+        "Vì trời mưa, lớp ở trong phòng.",
+        "Vào thứ sáu, lớp làm thiệp."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Để tri ân thầy cô, lớp làm thiệp."
+    },
+    {
+      "type": "mc",
+      "q": "Cụm nào chỉ nguyên nhân?",
+      "opts": [
+        "Để đến sớm,",
+        "Bằng xe đạp,",
+        "Vì đường trơn,"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Vì đường trơn,."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tìm hiểu công việc ở vùng biên, học sinh đọc một mẩu giới thiệu về những chuyến tuần tra trên địa hình khó. Ở một số nơi, phương tiện phù hợp có thể giúp người làm nhiệm vụ đi qua đường dốc và chở đồ cần thiết. Nhóm nhận xét rằng chuẩn bị cẩn thận và hiểu địa hình rất quan trọng đối với an toàn.\nHọc sinh tìm hiểu công việc ở đâu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "vùng biên",
+      "accepted": [
+        "vùng biên",
+        "vùng biên giới"
+      ],
+      "explain": "Đáp án mẫu: vùng biên."
+    },
+    {
+      "type": "tl",
+      "q": "Viết trạng ngữ chỉ mục đích trong “Để giữ an toàn, nhóm chuẩn bị kĩ”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "Để giữ an toàn",
+      "accepted": [
+        "Để giữ an toàn"
+      ],
+      "explain": "Đáp án mẫu: Để giữ an toàn."
+    }
+  ]
+}

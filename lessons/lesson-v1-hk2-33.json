@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-33",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 6 – Bài 1: Loài chim của biển cả",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nBên bờ biển, An nhìn thấy chim hải âu bay trên mặt nước. Chim sà xuống rồi lại bay lên. An quan sát từ xa để không làm chim sợ.\nAn thấy chim ở đâu?",
+      "opts": [
+        "Trong lớp",
+        "Bờ biển",
+        "Trong chuồng"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Bờ biển. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nBên bờ biển, An nhìn thấy chim hải âu bay trên mặt nước. Chim sà xuống rồi lại bay lên. An quan sát từ xa để không làm chim sợ.\nChim bay ở đâu?",
+      "opts": [
+        "Trên mặt nước",
+        "Trong đất",
+        "Dưới bàn"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Trên mặt nước. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nBên bờ biển, An nhìn thấy chim hải âu bay trên mặt nước. Chim sà xuống rồi lại bay lên. An quan sát từ xa để không làm chim sợ.\nVì sao An đứng xa?",
+      "opts": [
+        "Không làm chim sợ",
+        "Không muốn nhìn chim",
+        "Muốn bắt chim"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Không làm chim sợ. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nBên bờ biển, An nhìn thấy chim hải âu bay trên mặt nước. Chim sà xuống rồi lại bay lên. An quan sát từ xa để không làm chim sợ.\nKhi thấy chim hoang dã, nên làm gì?",
+      "opts": [
+        "Đuổi bắt",
+        "Ném đá",
+        "Quan sát từ xa"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Quan sát từ xa. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nBên bờ biển, An nhìn thấy chim hải âu bay trên mặt nước. Chim sà xuống rồi lại bay lên. An quan sát từ xa để không làm chim sợ.",
+      "opts": [
+        "Bên bờ biển, An nhìn thấy chim hải âu bay trên mặt nước?",
+        "Bên bờ biển, An nhìn thấy chim hải âu bay trên mặt nước.",
+        "bên bờ biển, An nhìn thấy chim hải âu bay trên mặt nước."
+      ],
+      "correct": 1,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Bên bờ biển, An nhìn thấy chim hải âu bay trên mặt nước.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "mặt nước",
+        "Bên bờ",
+        "bờ Bên"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Bên bờ."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Bên bờ biển, An nhìn thấy chim hải âu bay trên mặt nước.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "nước",
+        "nhìn",
+        "biển"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: nước."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Bên bờ biển, An nhìn thấy chim hải âu bay trên mặt nước”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu phẩy (,)",
+        "Dấu hỏi (?)",
+        "Dấu chấm (.)"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nBên bờ biển, An nhìn thấy chim hải âu bay trên mặt nước. Chim sà xuống rồi lại bay lên. An quan sát từ xa để không làm chim sợ.\nTên loài chim là gì? (Trả lời ngắn, có dấu.)",
+      "answer": "hải âu",
+      "accepted": [
+        "hải âu"
+      ],
+      "explain": "Đáp án mẫu: hải âu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Bên bờ biển, An nhìn thấy chim hải âu bay trên mặt nước.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Bên bờ",
+      "accepted": [
+        "Bên bờ"
+      ],
+      "explain": "Đáp án mẫu: Bên bờ."
+    }
+  ]
+}

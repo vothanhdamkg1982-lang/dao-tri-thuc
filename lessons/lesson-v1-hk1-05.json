@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-05",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 5: Ôn tập và kể chuyện",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Chọn chữ a in thường.",
+      "opts": [
+        "A",
+        "o",
+        "a"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: a."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp nào là cùng một chữ a, viết hoa và viết thường?",
+      "opts": [
+        "A – a",
+        "A – o",
+        "O – a"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: A – a."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cặp tiếng chỉ khác dấu thanh.",
+      "opts": [
+        "ca – cá",
+        "ba – ca",
+        "bà – cá"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: ca – cá."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “bê” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "a",
+        "ê",
+        "e"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “bê” có chữ ghi âm chính ê."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép c với a rồi thêm dấu sắc.",
+      "opts": [
+        "ca",
+        "cá",
+        "cà"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: cá."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn chữ A in hoa.",
+      "opts": [
+        "O",
+        "a",
+        "A"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: A."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng nào có chữ a nhưng không có b?",
+      "opts": [
+        "ba",
+        "bà",
+        "a"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: a."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn tiếng ghép từ b và a, không dấu.",
+      "opts": [
+        "a",
+        "ba",
+        "bà"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: ba."
+    },
+    {
+      "type": "tl",
+      "q": "Viết chữ ghi âm chính trong tiếng “bề” (không thêm dấu thanh).",
+      "answer": "ê",
+      "accepted": [
+        "ê"
+      ],
+      "explain": "Đáp án mẫu: ê."
+    },
+    {
+      "type": "tl",
+      "q": "Gõ chữ a hai lần, cách nhau một khoảng trắng.",
+      "answer": "a a",
+      "accepted": [
+        "a a"
+      ],
+      "explain": "Đáp án mẫu: a a."
+    }
+  ]
+}

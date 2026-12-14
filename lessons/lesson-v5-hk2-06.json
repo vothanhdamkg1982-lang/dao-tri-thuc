@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk2-06",
+  "bank": "V5",
+  "term": 2,
+  "title": "Bài 6: Thư của bố",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBố làm việc xa nhà, gửi thư dặn Linh chăm sóc em nhỏ nhưng cũng nhớ dành thời gian nghỉ ngơi. Linh đọc lại thư khi gặp việc khó, hiểu bố không đòi mình phải làm mọi thứ hoàn hảo. Em hồi âm kể điều đã làm được, điều còn vướng và hỏi thăm sức khỏe bố.\nVì sao Linh kể cả điều còn vướng?",
+      "opts": [
+        "Muốn chia sẻ chân thật và nhận lời khuyên",
+        "Muốn bố nghĩ em không quan tâm",
+        "Muốn giấu mọi khó khăn"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Muốn chia sẻ chân thật và nhận lời khuyên. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBố làm việc xa nhà, gửi thư dặn Linh chăm sóc em nhỏ nhưng cũng nhớ dành thời gian nghỉ ngơi. Linh đọc lại thư khi gặp việc khó, hiểu bố không đòi mình phải làm mọi thứ hoàn hảo. Em hồi âm kể điều đã làm được, điều còn vướng và hỏi thăm sức khỏe bố.\nLời dặn cho thấy bố quan tâm điều gì?",
+      "opts": [
+        "Chỉ thành tích học tập",
+        "Cả trách nhiệm và sức khỏe của con",
+        "Chỉ số việc nhà hoàn thành"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Cả trách nhiệm và sức khỏe của con. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBố làm việc xa nhà, gửi thư dặn Linh chăm sóc em nhỏ nhưng cũng nhớ dành thời gian nghỉ ngơi. Linh đọc lại thư khi gặp việc khó, hiểu bố không đòi mình phải làm mọi thứ hoàn hảo. Em hồi âm kể điều đã làm được, điều còn vướng và hỏi thăm sức khỏe bố.\nKhi viết hồi âm, chi tiết nào thể hiện tình cảm hai chiều?",
+      "opts": [
+        "Hỏi thăm sức khỏe bố và kể việc của mình",
+        "Chỉ ghi địa chỉ",
+        "Chỉ chép nguyên thư bố"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Hỏi thăm sức khỏe bố và kể việc của mình. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBố làm việc xa nhà, gửi thư dặn Linh chăm sóc em nhỏ nhưng cũng nhớ dành thời gian nghỉ ngơi. Linh đọc lại thư khi gặp việc khó, hiểu bố không đòi mình phải làm mọi thứ hoàn hảo. Em hồi âm kể điều đã làm được, điều còn vướng và hỏi thăm sức khỏe bố.\n“Hồi âm” nghĩa là gì?",
+      "opts": [
+        "Gửi thư lần đầu cho người lạ",
+        "Xóa thư cũ",
+        "Trả lời thư hoặc tin đã nhận"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Trả lời thư hoặc tin đã nhận. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Điền cặp kết từ: “... đường xa ... bố vẫn về thăm nhà.”",
+      "opts": [
+        "Vì – nên",
+        "Nếu – thì",
+        "Tuy – nhưng"
+      ],
+      "correct": 2,
+      "explain": "Tuy – nhưng thể hiện sự tương phản giữa trở ngại và kết quả."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào có cặp từ hô ứng biểu thị sự việc xảy ra tiếp nối nhanh?",
+      "opts": [
+        "Bố vừa về đến nhà, em đã chạy ra đón.",
+        "Bố về nhà vì công việc đã xong.",
+        "Bố về và nghỉ ngơi."
+      ],
+      "correct": 0,
+      "explain": "Vừa – đã cho thấy hai sự việc diễn ra gần nhau về thời gian."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Trời càng lạnh, mẹ càng kéo kín áo cho em”, cặp từ nào nối các vế?",
+      "opts": [
+        "trời – mẹ",
+        "lạnh – áo",
+        "càng – càng"
+      ],
+      "correct": 2,
+      "explain": "Cặp càng – càng biểu thị mức độ tăng tương ứng."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào làm rõ vẻ hiền hậu của người được tả?",
+      "opts": [
+        "Bà ngồi trên chiếc ghế gỗ.",
+        "Bà mỉm cười, nhẹ nhàng giải thích khi em làm sai.",
+        "Bà cao khoảng một mét rưỡi."
+      ],
+      "correct": 1,
+      "explain": "Cử chỉ và lời nói cho thấy tính cách hiền hậu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBố làm việc xa nhà, gửi thư dặn Linh chăm sóc em nhỏ nhưng cũng nhớ dành thời gian nghỉ ngơi. Linh đọc lại thư khi gặp việc khó, hiểu bố không đòi mình phải làm mọi thứ hoàn hảo. Em hồi âm kể điều đã làm được, điều còn vướng và hỏi thăm sức khỏe bố.\nBố dặn Linh dành thời gian làm gì ngoài chăm em? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "nghỉ ngơi",
+      "accepted": [
+        "nghỉ ngơi",
+        "nghỉ"
+      ],
+      "explain": "Đáp án mẫu: nghỉ ngơi."
+    },
+    {
+      "type": "tl",
+      "q": "Điền từ còn thiếu trong cặp kết từ “Nếu em chăm luyện tập ... em sẽ tiến bộ”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "thì",
+      "accepted": [
+        "thì"
+      ],
+      "explain": "Đáp án mẫu: thì."
+    }
+  ]
+}

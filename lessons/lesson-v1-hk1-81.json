@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-81",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 81: Ôn tập",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng nào ghép được với “con” để gọi tên con vật có vòi dài?",
+      "opts": [
+        "vôi",
+        "voi",
+        "vơi"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: voi."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn tiếng có vần ươu để ghép thành tên con vật.",
+      "opts": [
+        "hươu",
+        "hương",
+        "hươn"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: hươu."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “chuột” có vần nào?",
+      "opts": [
+        "uôc",
+        "uôt",
+        "uôn"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: uôt."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng nào có cùng vần với “cá mập” (tiếng mập)?",
+      "opts": [
+        "tập",
+        "tắp",
+        "táp"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: tập."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cặp hai tiếng cùng vần: “chim – …”.",
+      "opts": [
+        "tăm",
+        "tim",
+        "tôm"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: tim."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép “ch” với “uông”, thanh huyền.",
+      "opts": [
+        "chuông",
+        "chuồng",
+        "chuộng"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: chuồng."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng nào có vần ong trong tên một con vật?",
+      "opts": [
+        "ong",
+        "ưng",
+        "ông"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: ong."
+    },
+    {
+      "type": "mc",
+      "q": "Từ nào chỉ con vật sống dưới nước?",
+      "opts": [
+        "chó",
+        "gà",
+        "cá"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: cá."
+    },
+    {
+      "type": "tl",
+      "q": "Ghép vần ươu với âm đầu h, thanh ngang để viết tên con vật.",
+      "answer": "hươu",
+      "accepted": [
+        "hươu"
+      ],
+      "explain": "Đáp án mẫu: hươu."
+    },
+    {
+      "type": "tl",
+      "q": "Gõ tiếng “vịt”, đúng dấu thanh.",
+      "answer": "vịt",
+      "accepted": [
+        "vịt"
+      ],
+      "explain": "Đáp án mẫu: vịt."
+    }
+  ]
+}

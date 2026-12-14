@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-62",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 62: iêc, iên, iêp",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “việc” có vần nào sau đây?",
+      "opts": [
+        "iêc",
+        "iên",
+        "iêp"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “việc” có vần iêc."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “biển” có vần nào sau đây?",
+      "opts": [
+        "iêp",
+        "iên",
+        "iêc"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “biển” có vần iên."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu d với vần iêp, thanh nặng. Tiếng nào đúng?",
+      "opts": [
+        "hiệp",
+        "diệp",
+        "việc"
+      ],
+      "correct": 1,
+      "explain": "Ghép d với iêp, thêm thanh nặng, được tiếng diệp."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu t với vần iêc, thanh sắc. Tiếng nào đúng?",
+      "opts": [
+        "tiếp",
+        "tiếc",
+        "biếc"
+      ],
+      "correct": 1,
+      "explain": "Ghép t với iêc, thêm thanh sắc, được tiếng tiếc."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “việc”.",
+      "opts": [
+        "biển",
+        "tiếc",
+        "tiên"
+      ],
+      "correct": 1,
+      "explain": "“tiếc” và “việc” đều có vần iêc."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “biển”.",
+      "opts": [
+        "việc",
+        "biếc",
+        "tiền"
+      ],
+      "correct": 2,
+      "explain": "“tiền” và “biển” đều có vần iên."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “diệp”.",
+      "opts": [
+        "tiếc",
+        "hiệp",
+        "việc"
+      ],
+      "correct": 1,
+      "explain": "“hiệp” và “diệp” đều có vần iêp."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “tiếc”.",
+      "opts": [
+        "tiên",
+        "việc",
+        "tiền"
+      ],
+      "correct": 1,
+      "explain": "“việc” và “tiếc” đều có vần iêc."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “việc” (không thêm dấu thanh).",
+      "answer": "iêc",
+      "accepted": [
+        "iêc"
+      ],
+      "explain": "Đáp án mẫu: iêc."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “tiếc” (không thêm dấu thanh).",
+      "answer": "iêc",
+      "accepted": [
+        "iêc"
+      ],
+      "explain": "Đáp án mẫu: iêc."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk1-17",
+  "bank": "V5",
+  "term": 1,
+  "title": "Bài 17: Thư gửi các học sinh",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi sinh hoạt đầu năm, cô giáo đọc một đoạn tư liệu về trách nhiệm học tập của thế hệ trẻ. Nhóm của An bàn cách biến lời nhắc thành hành động: đặt mục tiêu đọc sách mỗi tuần, giúp bạn gặp khó và tự xem lại tiến bộ. Cuối tháng, nhóm so sánh kế hoạch với việc đã làm, rồi điều chỉnh mục tiêu cho phù hợp.\nVì sao nhóm xem lại tiến bộ cuối tháng?",
+      "opts": [
+        "Để bỏ kế hoạch học tập",
+        "Để chỉ chọn bạn có điểm cao",
+        "Để biết mục tiêu đã đạt đến đâu và điều chỉnh"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Để biết mục tiêu đã đạt đến đâu và điều chỉnh. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi sinh hoạt đầu năm, cô giáo đọc một đoạn tư liệu về trách nhiệm học tập của thế hệ trẻ. Nhóm của An bàn cách biến lời nhắc thành hành động: đặt mục tiêu đọc sách mỗi tuần, giúp bạn gặp khó và tự xem lại tiến bộ. Cuối tháng, nhóm so sánh kế hoạch với việc đã làm, rồi điều chỉnh mục tiêu cho phù hợp.\nĐiều nào thể hiện tinh thần trách nhiệm?",
+      "opts": [
+        "Thực hiện mục tiêu và giúp bạn cùng tiến bộ",
+        "Giao mọi việc cho cô",
+        "Chỉ viết mục tiêu rồi quên"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Thực hiện mục tiêu và giúp bạn cùng tiến bộ. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi sinh hoạt đầu năm, cô giáo đọc một đoạn tư liệu về trách nhiệm học tập của thế hệ trẻ. Nhóm của An bàn cách biến lời nhắc thành hành động: đặt mục tiêu đọc sách mỗi tuần, giúp bạn gặp khó và tự xem lại tiến bộ. Cuối tháng, nhóm so sánh kế hoạch với việc đã làm, rồi điều chỉnh mục tiêu cho phù hợp.\nThông điệp phù hợp với đoạn?",
+      "opts": [
+        "Mục tiêu càng dài càng tốt",
+        "Chỉ cần thuộc lòng lời nhắc",
+        "Lời nhắc có giá trị khi được thực hiện bằng việc làm"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Lời nhắc có giá trị khi được thực hiện bằng việc làm. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi sinh hoạt đầu năm, cô giáo đọc một đoạn tư liệu về trách nhiệm học tập của thế hệ trẻ. Nhóm của An bàn cách biến lời nhắc thành hành động: đặt mục tiêu đọc sách mỗi tuần, giúp bạn gặp khó và tự xem lại tiến bộ. Cuối tháng, nhóm so sánh kế hoạch với việc đã làm, rồi điều chỉnh mục tiêu cho phù hợp.\n“Tiến bộ” trong đoạn nghĩa gì?",
+      "opts": [
+        "Dừng mọi hoạt động",
+        "Lặp lại y nguyên",
+        "Tốt hơn so với trước"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Tốt hơn so với trước. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn tra từ “kiên trì”, cần tìm mục từ nào trước?",
+      "opts": [
+        "kiên trì",
+        "trì kiên",
+        "kiên trì học"
+      ],
+      "correct": 0,
+      "explain": "Tra từ theo mục từ được viết đúng thứ tự."
+    },
+    {
+      "type": "mc",
+      "q": "Một mục từ có nhiều nghĩa, cách chọn nghĩa đúng là gì?",
+      "opts": [
+        "Chọn nghĩa cuối mà không đọc câu",
+        "Đọc câu chứa từ rồi đối chiếu từng nghĩa",
+        "Chọn nghĩa dài nhất"
+      ],
+      "correct": 1,
+      "explain": "Ngữ cảnh quyết định nghĩa phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào giới thiệu nhân vật trong sách đầy đủ hơn?",
+      "opts": [
+        "Nhân vật ấy rất hay, em thích.",
+        "Trong truyện em đọc, nhân vật An nổi bật vì biết nhận lỗi và sửa sai.",
+        "Sách có 120 trang."
+      ],
+      "correct": 1,
+      "explain": "Câu giới thiệu nêu nhân vật và đặc điểm nổi bật."
+    },
+    {
+      "type": "mc",
+      "q": "Khi giới thiệu nhân vật, thông tin nào có thể làm dẫn chứng cho nhận xét “ham học”?",
+      "opts": [
+        "Nhân vật mặc áo xanh.",
+        "Nhân vật tự tìm hiểu điều chưa biết và hỏi người có kinh nghiệm.",
+        "Bìa sách có hình cây."
+      ],
+      "correct": 1,
+      "explain": "Dẫn chứng cần liên quan trực tiếp phẩm chất được nêu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi sinh hoạt đầu năm, cô giáo đọc một đoạn tư liệu về trách nhiệm học tập của thế hệ trẻ. Nhóm của An bàn cách biến lời nhắc thành hành động: đặt mục tiêu đọc sách mỗi tuần, giúp bạn gặp khó và tự xem lại tiến bộ. Cuối tháng, nhóm so sánh kế hoạch với việc đã làm, rồi điều chỉnh mục tiêu cho phù hợp.\nNhóm đặt mục tiêu đọc sách theo khoảng thời gian nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "mỗi tuần",
+      "accepted": [
+        "mỗi tuần",
+        "hằng tuần",
+        "hàng tuần"
+      ],
+      "explain": "Đáp án mẫu: mỗi tuần."
+    },
+    {
+      "type": "tl",
+      "q": "Viết tên công cụ tra cứu nghĩa, cách dùng và cách viết từ. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "từ điển",
+      "accepted": [
+        "từ điển"
+      ],
+      "explain": "Đáp án mẫu: từ điển."
+    }
+  ]
+}

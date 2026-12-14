@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-23",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 23: Th, th; ia",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “tha” có âm đầu nào sau đây?",
+      "opts": [
+        "th",
+        "h",
+        "t"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “tha” có âm đầu th."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “bia” có vần nào sau đây?",
+      "opts": [
+        "a",
+        "ia",
+        "i"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “bia” có vần ia."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “thỏ” có âm đầu nào sau đây?",
+      "opts": [
+        "t",
+        "h",
+        "th"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “thỏ” có âm đầu th."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “chia” có vần nào sau đây?",
+      "opts": [
+        "a",
+        "i",
+        "ia"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “chia” có vần ia."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “tha”.",
+      "opts": [
+        "thỏ",
+        "chia",
+        "tía"
+      ],
+      "correct": 0,
+      "explain": "“thỏ” và “tha” đều có âm đầu th."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “bia”.",
+      "opts": [
+        "tha",
+        "thỏ",
+        "mía"
+      ],
+      "correct": 2,
+      "explain": "“mía” và “bia” đều có vần ia."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “thỏ”.",
+      "opts": [
+        "thợ",
+        "tía",
+        "chia"
+      ],
+      "correct": 0,
+      "explain": "“thợ” và “thỏ” đều có âm đầu th."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “chia”.",
+      "opts": [
+        "tha",
+        "bia",
+        "thỏ"
+      ],
+      "correct": 1,
+      "explain": "“bia” và “chia” đều có vần ia."
+    },
+    {
+      "type": "tl",
+      "q": "Viết âm đầu trong tiếng “tha” (không thêm dấu thanh).",
+      "answer": "th",
+      "accepted": [
+        "th"
+      ],
+      "explain": "Đáp án mẫu: th."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “chia” (không thêm dấu thanh).",
+      "answer": "ia",
+      "accepted": [
+        "ia"
+      ],
+      "explain": "Đáp án mẫu: ia."
+    }
+  ]
+}

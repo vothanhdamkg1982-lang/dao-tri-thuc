@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-51",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 8 – Bài 5: Nhớ ơn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCả lớp đến thăm bác từng giúp xây trường. Các bạn tặng bác một tấm thiệp và nói lời cảm ơn. Bác vui vì các em biết quý công sức của người đi trước.\nCác bạn đến thăm ai?",
+      "opts": [
+        "Bác từng giúp xây trường",
+        "Người bán đồ chơi",
+        "Một bạn mới"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Bác từng giúp xây trường. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCả lớp đến thăm bác từng giúp xây trường. Các bạn tặng bác một tấm thiệp và nói lời cảm ơn. Bác vui vì các em biết quý công sức của người đi trước.\nCác bạn tặng gì?",
+      "opts": [
+        "Tấm thiệp",
+        "Một quyển vở trắng",
+        "Một chiếc xe"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Tấm thiệp. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCả lớp đến thăm bác từng giúp xây trường. Các bạn tặng bác một tấm thiệp và nói lời cảm ơn. Bác vui vì các em biết quý công sức của người đi trước.\nVì sao bác vui?",
+      "opts": [
+        "Các em biết quý công sức",
+        "Các em đến xin tiền",
+        "Các em không chào"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Các em biết quý công sức. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCả lớp đến thăm bác từng giúp xây trường. Các bạn tặng bác một tấm thiệp và nói lời cảm ơn. Bác vui vì các em biết quý công sức của người đi trước.\nĐể thể hiện lòng biết ơn, em nên làm gì?",
+      "opts": [
+        "Làm hỏng đồ chung",
+        "Quên người giúp",
+        "Nói lời cảm ơn và giữ gìn thành quả"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Nói lời cảm ơn và giữ gìn thành quả. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nCả lớp đến thăm bác từng giúp xây trường. Các bạn tặng bác một tấm thiệp và nói lời cảm ơn. Bác vui vì các em biết quý công sức của người đi trước.",
+      "opts": [
+        "cả lớp đến thăm bác từng giúp xây trường.",
+        "Cả lớp đến thăm bác từng giúp xây trường?",
+        "Cả lớp đến thăm bác từng giúp xây trường."
+      ],
+      "correct": 2,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Cả lớp đến thăm bác từng giúp xây trường.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "Cả lớp",
+        "xây trường",
+        "lớp Cả"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Cả lớp."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Cả lớp đến thăm bác từng giúp xây trường.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "trường",
+        "từng",
+        "lớp"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: trường."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Cả lớp đến thăm bác từng giúp xây trường”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu chấm (.)",
+        "Dấu phẩy (,)",
+        "Dấu hỏi (?)"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nCả lớp đến thăm bác từng giúp xây trường. Các bạn tặng bác một tấm thiệp và nói lời cảm ơn. Bác vui vì các em biết quý công sức của người đi trước.\nBác từng giúp xây gì? (Trả lời ngắn, có dấu.)",
+      "answer": "trường",
+      "accepted": [
+        "trường"
+      ],
+      "explain": "Đáp án mẫu: trường."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Cả lớp đến thăm bác từng giúp xây trường.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Cả lớp",
+      "accepted": [
+        "Cả lớp"
+      ],
+      "explain": "Đáp án mẫu: Cả lớp."
+    }
+  ]
+}

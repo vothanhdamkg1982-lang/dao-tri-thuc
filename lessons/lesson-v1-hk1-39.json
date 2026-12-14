@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-39",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 39: oi, ôi, ơi",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “voi” có vần nào sau đây?",
+      "opts": [
+        "oi",
+        "ơi",
+        "ôi"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “voi” có vần oi."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “nôi” có vần nào sau đây?",
+      "opts": [
+        "ôi",
+        "ơi",
+        "oi"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “nôi” có vần ôi."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu ch với vần ơi, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "phơi",
+        "chơi",
+        "còi"
+      ],
+      "correct": 1,
+      "explain": "Ghép ch với ơi, thêm thanh ngang, được tiếng chơi."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu c với vần oi, thanh huyền. Tiếng nào đúng?",
+      "opts": [
+        "còi",
+        "voi",
+        "chơi"
+      ],
+      "correct": 0,
+      "explain": "Ghép c với oi, thêm thanh huyền, được tiếng còi."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “voi”.",
+      "opts": [
+        "tôi",
+        "còi",
+        "nôi"
+      ],
+      "correct": 1,
+      "explain": "“còi” và “voi” đều có vần oi."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “nôi”.",
+      "opts": [
+        "đôi",
+        "còi",
+        "voi"
+      ],
+      "correct": 0,
+      "explain": "“đôi” và “nôi” đều có vần ôi."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “chơi”.",
+      "opts": [
+        "thổi",
+        "còi",
+        "rơi"
+      ],
+      "correct": 2,
+      "explain": "“rơi” và “chơi” đều có vần ơi."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “còi”.",
+      "opts": [
+        "voi",
+        "chơi",
+        "nôi"
+      ],
+      "correct": 0,
+      "explain": "“voi” và “còi” đều có vần oi."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “voi” (không thêm dấu thanh).",
+      "answer": "oi",
+      "accepted": [
+        "oi"
+      ],
+      "explain": "Đáp án mẫu: oi."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “còi” (không thêm dấu thanh).",
+      "answer": "oi",
+      "accepted": [
+        "oi"
+      ],
+      "explain": "Đáp án mẫu: oi."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-77",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 77: oai, uê, uy",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “khoai” có vần nào sau đây?",
+      "opts": [
+        "uê",
+        "uy",
+        "oai"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “khoai” có vần oai."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “thuê” có vần nào sau đây?",
+      "opts": [
+        "uê",
+        "uy",
+        "oai"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “thuê” có vần uê."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu h với vần uy, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "huệ",
+        "khuy",
+        "huy"
+      ],
+      "correct": 2,
+      "explain": "Ghép h với uy, thêm thanh ngang, được tiếng huy."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu ng với vần oai, thanh huyền. Tiếng nào đúng?",
+      "opts": [
+        "loài",
+        "ngoài",
+        "khoai"
+      ],
+      "correct": 1,
+      "explain": "Ghép ng với oai, thêm thanh huyền, được tiếng ngoài."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “khoai”.",
+      "opts": [
+        "ngoài",
+        "huệ",
+        "khuy"
+      ],
+      "correct": 0,
+      "explain": "“ngoài” và “khoai” đều có vần oai."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “thuê”.",
+      "opts": [
+        "thủy",
+        "huy",
+        "tuệ"
+      ],
+      "correct": 2,
+      "explain": "“tuệ” và “thuê” đều có vần uê."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “huy”.",
+      "opts": [
+        "khuy",
+        "huệ",
+        "thuê"
+      ],
+      "correct": 0,
+      "explain": "“khuy” và “huy” đều có vần uy."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “ngoài”.",
+      "opts": [
+        "khoai",
+        "nhuệ",
+        "thuê"
+      ],
+      "correct": 0,
+      "explain": "“khoai” và “ngoài” đều có vần oai."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “khoai” (không thêm dấu thanh).",
+      "answer": "oai",
+      "accepted": [
+        "oai"
+      ],
+      "explain": "Đáp án mẫu: oai."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “ngoài” (không thêm dấu thanh).",
+      "answer": "oai",
+      "accepted": [
+        "oai"
+      ],
+      "explain": "Đáp án mẫu: oai."
+    }
+  ]
+}

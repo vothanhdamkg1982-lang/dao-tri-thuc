@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-05",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 1 – Bài 5: Sinh nhật của voi con",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nVoi con mời các bạn đến chơi. Nhím không có quà mua ở cửa hàng nên làm một tấm thiệp. Voi vui vẻ nhận thiệp và cảm ơn Nhím.\nNhím tặng gì?",
+      "opts": [
+        "Tấm thiệp tự làm",
+        "Một bó bóng",
+        "Một chiếc bánh mua sẵn"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Tấm thiệp tự làm. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nVoi con mời các bạn đến chơi. Nhím không có quà mua ở cửa hàng nên làm một tấm thiệp. Voi vui vẻ nhận thiệp và cảm ơn Nhím.\nVì sao voi cảm ơn Nhím?",
+      "opts": [
+        "Nhím đến muộn",
+        "Nhím đã dành công làm quà",
+        "Nhím mua quà đắt"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Nhím đã dành công làm quà. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nVoi con mời các bạn đến chơi. Nhím không có quà mua ở cửa hàng nên làm một tấm thiệp. Voi vui vẻ nhận thiệp và cảm ơn Nhím.\nNhím làm thiệp vì sao?",
+      "opts": [
+        "Không có quà mua sẵn",
+        "Không thích voi",
+        "Không muốn tới chơi"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Không có quà mua sẵn. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nVoi con mời các bạn đến chơi. Nhím không có quà mua ở cửa hàng nên làm một tấm thiệp. Voi vui vẻ nhận thiệp và cảm ơn Nhím.\nĐiều nào quan trọng khi tặng quà?",
+      "opts": [
+        "Giá tiền thật cao",
+        "Tấm lòng",
+        "Hộp quà thật lớn"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Tấm lòng. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nVoi con mời các bạn đến chơi. Nhím không có quà mua ở cửa hàng nên làm một tấm thiệp. Voi vui vẻ nhận thiệp và cảm ơn Nhím.",
+      "opts": [
+        "Voi con mời các bạn đến chơi.",
+        "voi con mời các bạn đến chơi.",
+        "Voi con mời các bạn đến chơi?"
+      ],
+      "correct": 0,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Voi con mời các bạn đến chơi.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "Voi con",
+        "con Voi",
+        "đến chơi"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Voi con."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Voi con mời các bạn đến chơi.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "Voi",
+        "chơi",
+        "các"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: chơi."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Voi con mời các bạn đến chơi”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu phẩy (,)",
+        "Dấu chấm (.)",
+        "Dấu hỏi (?)"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nVoi con mời các bạn đến chơi. Nhím không có quà mua ở cửa hàng nên làm một tấm thiệp. Voi vui vẻ nhận thiệp và cảm ơn Nhím.\nAi được tặng thiệp? (Trả lời ngắn, có dấu.)",
+      "answer": "voi con",
+      "accepted": [
+        "voi con"
+      ],
+      "explain": "Đáp án mẫu: voi con."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Voi con mời các bạn đến chơi.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Voi con",
+      "accepted": [
+        "Voi con"
+      ],
+      "explain": "Đáp án mẫu: Voi con."
+    }
+  ]
+}

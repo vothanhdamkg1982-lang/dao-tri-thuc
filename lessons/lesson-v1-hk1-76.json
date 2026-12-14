@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-76",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 76: oan, oăn, oat, oăt",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “ngoan” có vần nào sau đây?",
+      "opts": [
+        "oăn",
+        "oan",
+        "oat"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “ngoan” có vần oan."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “xoăn” có vần nào sau đây?",
+      "opts": [
+        "oăn",
+        "oăt",
+        "oan"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “xoăn” có vần oăn."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu h với vần oat, thanh nặng. Tiếng nào đúng?",
+      "opts": [
+        "hoắt",
+        "loạt",
+        "hoạt"
+      ],
+      "correct": 2,
+      "explain": "Ghép h với oat, thêm thanh nặng, được tiếng hoạt."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu ng với vần oăt, thanh nặng. Tiếng nào đúng?",
+      "opts": [
+        "ngoặt",
+        "ngoằn",
+        "ngoan"
+      ],
+      "correct": 0,
+      "explain": "Ghép ng với oăt, thêm thanh nặng, được tiếng ngoặt."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “ngoan”.",
+      "opts": [
+        "ngoằn",
+        "ngoặt",
+        "khoan"
+      ],
+      "correct": 2,
+      "explain": "“khoan” và “ngoan” đều có vần oan."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “xoăn”.",
+      "opts": [
+        "ngoằn",
+        "hoàn",
+        "toán"
+      ],
+      "correct": 0,
+      "explain": "“ngoằn” và “xoăn” đều có vần oăn."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “hoạt”.",
+      "opts": [
+        "hoắt",
+        "hoàn",
+        "khoát"
+      ],
+      "correct": 2,
+      "explain": "“khoát” và “hoạt” đều có vần oat."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “ngoặt”.",
+      "opts": [
+        "ngoan",
+        "thoắt",
+        "ngoằn"
+      ],
+      "correct": 1,
+      "explain": "“thoắt” và “ngoặt” đều có vần oăt."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “ngoan” (không thêm dấu thanh).",
+      "answer": "oan",
+      "accepted": [
+        "oan"
+      ],
+      "explain": "Đáp án mẫu: oan."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “ngoặt” (không thêm dấu thanh).",
+      "answer": "oăt",
+      "accepted": [
+        "oăt"
+      ],
+      "explain": "Đáp án mẫu: oăt."
+    }
+  ]
+}

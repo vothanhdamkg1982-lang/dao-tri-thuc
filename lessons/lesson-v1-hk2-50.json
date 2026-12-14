@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-50",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 8 – Bài 4: Ruộng bậc thang ở Sa Pa",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nQua tranh, bé thấy ruộng ở Sa Pa xếp thành từng bậc trên sườn đồi. Người dân trồng lúa trên các bậc ruộng. Bé muốn tìm hiểu vì sao ruộng có hình như vậy.\nRuộng nằm ở đâu?",
+      "opts": [
+        "Sườn đồi",
+        "Giữa biển",
+        "Trong lớp"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Sườn đồi. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nQua tranh, bé thấy ruộng ở Sa Pa xếp thành từng bậc trên sườn đồi. Người dân trồng lúa trên các bậc ruộng. Bé muốn tìm hiểu vì sao ruộng có hình như vậy.\nRuộng có dạng thế nào?",
+      "opts": [
+        "Một hình tròn",
+        "Từng bậc",
+        "Một đường thẳng đứng"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Từng bậc. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nQua tranh, bé thấy ruộng ở Sa Pa xếp thành từng bậc trên sườn đồi. Người dân trồng lúa trên các bậc ruộng. Bé muốn tìm hiểu vì sao ruộng có hình như vậy.\nNgười dân trồng gì?",
+      "opts": [
+        "Cây nhựa",
+        "Hoa giấy",
+        "Lúa"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Lúa. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nQua tranh, bé thấy ruộng ở Sa Pa xếp thành từng bậc trên sườn đồi. Người dân trồng lúa trên các bậc ruộng. Bé muốn tìm hiểu vì sao ruộng có hình như vậy.\nBé làm gì khi thấy điều mới lạ?",
+      "opts": [
+        "Xé tranh",
+        "Muốn tìm hiểu",
+        "Khẳng định không có thật"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Muốn tìm hiểu. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nQua tranh, bé thấy ruộng ở Sa Pa xếp thành từng bậc trên sườn đồi. Người dân trồng lúa trên các bậc ruộng. Bé muốn tìm hiểu vì sao ruộng có hình như vậy.",
+      "opts": [
+        "Qua tranh, bé thấy ruộng ở Sa Pa xếp thành từng bậc trên sườn đồi.",
+        "Qua tranh, bé thấy ruộng ở Sa Pa xếp thành từng bậc trên sườn đồi?",
+        "qua tranh, bé thấy ruộng ở Sa Pa xếp thành từng bậc trên sườn đồi."
+      ],
+      "correct": 0,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Qua tranh, bé thấy ruộng ở Sa Pa xếp thành từng bậc trên sườn đồi.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "tranh, Qua",
+        "sườn đồi",
+        "Qua tranh,"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Qua tranh,."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Qua tranh, bé thấy ruộng ở Sa Pa xếp thành từng bậc trên sườn đồi.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "ở",
+        "từng",
+        "đồi"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: đồi."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Qua tranh, bé thấy ruộng ở Sa Pa xếp thành từng bậc trên sườn đồi”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu hỏi (?)",
+        "Dấu chấm (.)",
+        "Dấu phẩy (,)"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nQua tranh, bé thấy ruộng ở Sa Pa xếp thành từng bậc trên sườn đồi. Người dân trồng lúa trên các bậc ruộng. Bé muốn tìm hiểu vì sao ruộng có hình như vậy.\nĐịa danh được nhắc đến là gì? (Trả lời ngắn, có dấu.)",
+      "answer": "Sa Pa",
+      "accepted": [
+        "Sa Pa"
+      ],
+      "explain": "Đáp án mẫu: Sa Pa."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Qua tranh, bé thấy ruộng ở Sa Pa xếp thành từng bậc trên sườn đồi.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Qua tranh,",
+      "accepted": [
+        "Qua tranh,"
+      ],
+      "explain": "Đáp án mẫu: Qua tranh,."
+    }
+  ]
+}

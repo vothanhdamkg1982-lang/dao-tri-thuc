@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk1-25",
+  "bank": "V5",
+  "term": 1,
+  "title": "Bài 25: Tiếng đàn ba-la-lai-ca trên sông Đà",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi nghe nhạc ở trường, nhóm của An tưởng tượng tiếng đàn vang giữa một công trường đã yên vào buổi tối. Các bạn miêu tả âm thanh mềm, sáng và liên tưởng đến dòng sông. Khi trình bày, An giải thích đó là cảm nhận từ bản nhạc, không phải hình ảnh em trực tiếp nhìn thấy.\nVì sao An nói rõ đó là cảm nhận?",
+      "opts": [
+        "Để mọi người phải tưởng tượng giống em",
+        "Để phân biệt liên tưởng nghệ thuật với quan sát thực",
+        "Để phủ nhận bản nhạc có giá trị"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Để phân biệt liên tưởng nghệ thuật với quan sát thực. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi nghe nhạc ở trường, nhóm của An tưởng tượng tiếng đàn vang giữa một công trường đã yên vào buổi tối. Các bạn miêu tả âm thanh mềm, sáng và liên tưởng đến dòng sông. Khi trình bày, An giải thích đó là cảm nhận từ bản nhạc, không phải hình ảnh em trực tiếp nhìn thấy.\nTiếng đàn được đặt cạnh công trường yên tĩnh gợi điều gì?",
+      "opts": [
+        "Công trường đang có nhiều tiếng máy",
+        "Âm nhạc chỉ làm mất yên tĩnh",
+        "Vẻ đẹp của âm nhạc giữa không gian lao động"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Vẻ đẹp của âm nhạc giữa không gian lao động. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi nghe nhạc ở trường, nhóm của An tưởng tượng tiếng đàn vang giữa một công trường đã yên vào buổi tối. Các bạn miêu tả âm thanh mềm, sáng và liên tưởng đến dòng sông. Khi trình bày, An giải thích đó là cảm nhận từ bản nhạc, không phải hình ảnh em trực tiếp nhìn thấy.\nCâu nào phù hợp khi viết cảm xúc?",
+      "opts": [
+        "Giai điệu dịu dàng khiến em hình dung dòng sông lúc tối",
+        "Phòng học có nhiều bàn",
+        "Bản nhạc có một tên gọi"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Giai điệu dịu dàng khiến em hình dung dòng sông lúc tối. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi nghe nhạc ở trường, nhóm của An tưởng tượng tiếng đàn vang giữa một công trường đã yên vào buổi tối. Các bạn miêu tả âm thanh mềm, sáng và liên tưởng đến dòng sông. Khi trình bày, An giải thích đó là cảm nhận từ bản nhạc, không phải hình ảnh em trực tiếp nhìn thấy.\n“Liên tưởng” nghĩa là gì?",
+      "opts": [
+        "Từ điều đang cảm nhận nghĩ đến hình ảnh khác",
+        "Đếm số âm thanh",
+        "Ghi đúng từng nốt nhạc"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Từ điều đang cảm nhận nghĩ đến hình ảnh khác. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Em nhớ dòng sông, nhớ bến nước, nhớ mái nhà”, từ nào được lặp có chủ ý?",
+      "opts": [
+        "em",
+        "mái nhà",
+        "nhớ"
+      ],
+      "correct": 2,
+      "explain": "Lặp nhớ nhấn mạnh nỗi nhớ nhiều hình ảnh quê hương."
+    },
+    {
+      "type": "mc",
+      "q": "Tác dụng chính của điệp ngữ “Từng ngày” ở đầu nhiều câu tả sự trưởng thành là gì?",
+      "opts": [
+        "Đổi nghĩa của từ ngày thành địa danh",
+        "Nhấn mạnh quá trình diễn ra đều đặn",
+        "Làm các câu không liên quan"
+      ],
+      "correct": 1,
+      "explain": "Sự lặp có chủ ý tạo nhịp và nhấn mạnh thời gian."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào thể hiện cảm xúc về hình ảnh thơ cụ thể?",
+      "opts": [
+        "Hình ảnh tiếng đàn giữa đêm làm em thấy không gian dịu lại.",
+        "Bài thơ có chữ.",
+        "Bài thơ được in trên giấy."
+      ],
+      "correct": 0,
+      "explain": "Cảm xúc gắn với hình ảnh thơ đã chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi dùng điệp từ trong văn, điều nào hợp lí?",
+      "opts": [
+        "Xóa hết từ khác để chỉ còn từ lặp",
+        "Lặp có chủ ý để nhấn mạnh cảm xúc hoặc ý nghĩa",
+        "Lặp ngẫu nhiên mọi từ"
+      ],
+      "correct": 1,
+      "explain": "Điệp từ là thủ pháp có dụng ý, không phải lỗi lặp tùy tiện."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi nghe nhạc ở trường, nhóm của An tưởng tượng tiếng đàn vang giữa một công trường đã yên vào buổi tối. Các bạn miêu tả âm thanh mềm, sáng và liên tưởng đến dòng sông. Khi trình bày, An giải thích đó là cảm nhận từ bản nhạc, không phải hình ảnh em trực tiếp nhìn thấy.\nAn liên tưởng tới hình ảnh thiên nhiên nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "dòng sông",
+      "accepted": [
+        "dòng sông",
+        "sông"
+      ],
+      "explain": "Đáp án mẫu: dòng sông."
+    },
+    {
+      "type": "tl",
+      "q": "Trong “Mãi nhớ bạn, mãi nhớ trường, mãi nhớ mùa hè”, viết điệp ngữ. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "mãi nhớ",
+      "accepted": [
+        "mãi nhớ"
+      ],
+      "explain": "Đáp án mẫu: mãi nhớ."
+    }
+  ]
+}

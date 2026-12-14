@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-75",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 75: Ôn tập và kể chuyện",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “lươn”.",
+      "opts": [
+        "đường",
+        "gương",
+        "sườn"
+      ],
+      "correct": 2,
+      "explain": "“sườn” và “lươn” đều có vần ươn."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “gương”.",
+      "opts": [
+        "vườn",
+        "đường",
+        "lươn"
+      ],
+      "correct": 1,
+      "explain": "“đường” và “gương” đều có vần ương."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “mướt”.",
+      "opts": [
+        "lướt",
+        "bước",
+        "nước"
+      ],
+      "correct": 0,
+      "explain": "“lướt” và “mướt” đều có vần ươt."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “gươm”.",
+      "opts": [
+        "lượm",
+        "mướp",
+        "ướp"
+      ],
+      "correct": 0,
+      "explain": "“lượm” và “gươm” đều có vần ươm."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “ướt” có vần nào sau đây?",
+      "opts": [
+        "ơt",
+        "ươt",
+        "ươc"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “ướt” có vần ươt."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “bướm” có vần nào sau đây?",
+      "opts": [
+        "ươm",
+        "ơm",
+        "ươp"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “bướm” có vần ươm."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “mướp” có vần nào sau đây?",
+      "opts": [
+        "ơp",
+        "ươp",
+        "ươm"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “mướp” có vần ươp."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “khoe”.",
+      "opts": [
+        "hoe",
+        "hòa",
+        "hoa"
+      ],
+      "correct": 0,
+      "explain": "“hoe” và “khoe” đều có vần oe."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “ướt” (không thêm dấu thanh).",
+      "answer": "ươt",
+      "accepted": [
+        "ươt"
+      ],
+      "explain": "Đáp án mẫu: ươt."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “khoe” (không thêm dấu thanh).",
+      "answer": "oe",
+      "accepted": [
+        "oe"
+      ],
+      "explain": "Đáp án mẫu: oe."
+    }
+  ]
+}

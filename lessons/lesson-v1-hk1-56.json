@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-56",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 56: ep, êp, ip, up",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “đẹp” có vần nào sau đây?",
+      "opts": [
+        "êp",
+        "ep",
+        "ip"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “đẹp” có vần ep."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “bếp” có vần nào sau đây?",
+      "opts": [
+        "ep",
+        "ip",
+        "êp"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “bếp” có vần êp."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu nh với vần ip, thanh nặng. Tiếng nào đúng?",
+      "opts": [
+        "nếp",
+        "nhịp",
+        "hẹp"
+      ],
+      "correct": 1,
+      "explain": "Ghép nh với ip, thêm thanh nặng, được tiếng nhịp."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu c với vần up, thanh sắc. Tiếng nào đúng?",
+      "opts": [
+        "úp",
+        "búp",
+        "cúp"
+      ],
+      "correct": 2,
+      "explain": "Ghép c với up, thêm thanh sắc, được tiếng cúp."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “đẹp”.",
+      "opts": [
+        "bếp",
+        "kẹp",
+        "úp"
+      ],
+      "correct": 1,
+      "explain": "“kẹp” và “đẹp” đều có vần ep."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “bếp”.",
+      "opts": [
+        "xếp",
+        "úp",
+        "búp"
+      ],
+      "correct": 0,
+      "explain": "“xếp” và “bếp” đều có vần êp."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “nhịp”.",
+      "opts": [
+        "típ",
+        "hẹp",
+        "nếp"
+      ],
+      "correct": 0,
+      "explain": "“típ” và “nhịp” đều có vần ip."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “cúp”.",
+      "opts": [
+        "đẹp",
+        "kẹp",
+        "búp"
+      ],
+      "correct": 2,
+      "explain": "“búp” và “cúp” đều có vần up."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “đẹp” (không thêm dấu thanh).",
+      "answer": "ep",
+      "accepted": [
+        "ep"
+      ],
+      "explain": "Đáp án mẫu: ep."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “cúp” (không thêm dấu thanh).",
+      "answer": "up",
+      "accepted": [
+        "up"
+      ],
+      "explain": "Đáp án mẫu: up."
+    }
+  ]
+}

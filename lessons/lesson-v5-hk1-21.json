@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk1-21",
+  "bank": "V5",
+  "term": 1,
+  "title": "Bài 21: Thế giới trong trang sách",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi đọc một cuốn sách về đại dương, Yến gặp hình ảnh những sinh vật sống ở tầng nước sâu. Em ghi câu hỏi bên lề, tra thêm tài liệu và kể cho nhóm bạn điều vừa hiểu. Nhờ sách, em có thể khám phá nơi chưa từng đến, nhưng cũng học cách kiểm tra nguồn trước khi chia sẻ.\nVì sao sách mở rộng thế giới của Yến?",
+      "opts": [
+        "Giúp khám phá kiến thức vượt ngoài trải nghiệm trực tiếp",
+        "Chỉ giúp nhớ tên tác giả",
+        "Giúp em không cần hỏi thêm"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Giúp khám phá kiến thức vượt ngoài trải nghiệm trực tiếp. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi đọc một cuốn sách về đại dương, Yến gặp hình ảnh những sinh vật sống ở tầng nước sâu. Em ghi câu hỏi bên lề, tra thêm tài liệu và kể cho nhóm bạn điều vừa hiểu. Nhờ sách, em có thể khám phá nơi chưa từng đến, nhưng cũng học cách kiểm tra nguồn trước khi chia sẻ.\nThói quen nào làm việc chia sẻ đáng tin cậy hơn?",
+      "opts": [
+        "Tra cứu và kiểm tra nguồn",
+        "Chia sẻ ngay mọi điều chưa rõ",
+        "Chỉ nhìn bìa sách"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Tra cứu và kiểm tra nguồn. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi đọc một cuốn sách về đại dương, Yến gặp hình ảnh những sinh vật sống ở tầng nước sâu. Em ghi câu hỏi bên lề, tra thêm tài liệu và kể cho nhóm bạn điều vừa hiểu. Nhờ sách, em có thể khám phá nơi chưa từng đến, nhưng cũng học cách kiểm tra nguồn trước khi chia sẻ.\nĐiều nào thể hiện đọc chủ động?",
+      "opts": [
+        "Đọc hết mà không suy nghĩ",
+        "Đếm số trang đã lật",
+        "Đặt câu hỏi rồi tìm lời giải"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Đặt câu hỏi rồi tìm lời giải. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi đọc một cuốn sách về đại dương, Yến gặp hình ảnh những sinh vật sống ở tầng nước sâu. Em ghi câu hỏi bên lề, tra thêm tài liệu và kể cho nhóm bạn điều vừa hiểu. Nhờ sách, em có thể khám phá nơi chưa từng đến, nhưng cũng học cách kiểm tra nguồn trước khi chia sẻ.\n“Bên lề” trong đoạn chỉ vị trí nào?",
+      "opts": [
+        "Khoảng giữa hai cuốn sách",
+        "Trang bìa sách",
+        "Phần mép trang giấy"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Phần mép trang giấy. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Dấu gạch ngang đầu dòng trong đoạn hội thoại thường đánh dấu gì?",
+      "opts": [
+        "Lời nói trực tiếp của nhân vật",
+        "Hết một bài văn",
+        "Tên địa lí nước ngoài"
+      ],
+      "correct": 0,
+      "explain": "Dấu gạch ngang đầu dòng có thể đánh dấu lời thoại."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Tú – lớp trưởng – nhắc cả nhóm giữ trật tự”, hai dấu gạch ngang làm gì?",
+      "opts": [
+        "Tạo từ ghép chỉ người",
+        "Đánh dấu phần chú thích, giải thích",
+        "Chỉ hai người khác nhau"
+      ],
+      "correct": 1,
+      "explain": "Phần lớp trưởng giải thích thêm về Tú."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết cảm xúc về câu chuyện, câu nào thể hiện cảm xúc có lí do?",
+      "opts": [
+        "Nhân vật được viết bằng chữ đậm.",
+        "Câu chuyện có ba trang.",
+        "Em xúc động vì nhân vật dám nhận lỗi dù biết sẽ bị nhắc nhở."
+      ],
+      "correct": 2,
+      "explain": "Cảm xúc gắn với chi tiết cụ thể."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào chuyển từ nêu sự việc sang nêu cảm xúc hợp lí?",
+      "opts": [
+        "Bìa sách có màu vàng.",
+        "Chính việc làm ấy khiến em thêm quý sự trung thực của nhân vật.",
+        "Em sẽ kể một chuyện khác không liên quan."
+      ],
+      "correct": 1,
+      "explain": "Từ việc làm chuyển sang cảm xúc và lí do."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi đọc một cuốn sách về đại dương, Yến gặp hình ảnh những sinh vật sống ở tầng nước sâu. Em ghi câu hỏi bên lề, tra thêm tài liệu và kể cho nhóm bạn điều vừa hiểu. Nhờ sách, em có thể khám phá nơi chưa từng đến, nhưng cũng học cách kiểm tra nguồn trước khi chia sẻ.\nYến gặp hình ảnh sinh vật ở tầng nước nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "tầng nước sâu",
+      "accepted": [
+        "tầng nước sâu",
+        "nước sâu"
+      ],
+      "explain": "Đáp án mẫu: tầng nước sâu."
+    },
+    {
+      "type": "tl",
+      "q": "Viết tên dấu dùng đầu dòng để đánh dấu lời thoại trong đoạn hội thoại. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "dấu gạch ngang",
+      "accepted": [
+        "dấu gạch ngang",
+        "gạch ngang"
+      ],
+      "explain": "Đáp án mẫu: dấu gạch ngang."
+    }
+  ]
+}

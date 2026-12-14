@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk1-20",
+  "bank": "V5",
+  "term": 1,
+  "title": "Bài 20: Khổ luyện thành tài",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong nhóm nhạc, Thư hay đánh lệch nhịp ở đoạn nhanh. Em tách đoạn khó thành từng phần, tập chậm với tiếng gõ đều rồi tăng tốc dần. Mỗi lần sai, em ghi lại vị trí cần sửa. Đến buổi biểu diễn, Thư giữ được nhịp và biết lắng nghe các bạn.\nVì sao Thư tập chậm trước khi tăng tốc?",
+      "opts": [
+        "Để không cần nghe nhịp",
+        "Để biểu diễn chậm hơn mọi người",
+        "Để làm chủ đoạn khó rồi mới nâng tốc độ"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Để làm chủ đoạn khó rồi mới nâng tốc độ. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong nhóm nhạc, Thư hay đánh lệch nhịp ở đoạn nhanh. Em tách đoạn khó thành từng phần, tập chậm với tiếng gõ đều rồi tăng tốc dần. Mỗi lần sai, em ghi lại vị trí cần sửa. Đến buổi biểu diễn, Thư giữ được nhịp và biết lắng nghe các bạn.\nViệc ghi vị trí sai có ích gì?",
+      "opts": [
+        "Làm cho bản nhạc dài thêm",
+        "Tập trung sửa đúng chỗ còn yếu",
+        "Giúp bỏ qua đoạn khó"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Tập trung sửa đúng chỗ còn yếu. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong nhóm nhạc, Thư hay đánh lệch nhịp ở đoạn nhanh. Em tách đoạn khó thành từng phần, tập chậm với tiếng gõ đều rồi tăng tốc dần. Mỗi lần sai, em ghi lại vị trí cần sửa. Đến buổi biểu diễn, Thư giữ được nhịp và biết lắng nghe các bạn.\nĐiều gì góp phần làm Thư tiến bộ?",
+      "opts": [
+        "Luyện tập có phương pháp và kiên trì",
+        "Chỉ nghe bạn khen",
+        "Chỉ mua nhạc cụ mới"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Luyện tập có phương pháp và kiên trì. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong nhóm nhạc, Thư hay đánh lệch nhịp ở đoạn nhanh. Em tách đoạn khó thành từng phần, tập chậm với tiếng gõ đều rồi tăng tốc dần. Mỗi lần sai, em ghi lại vị trí cần sửa. Đến buổi biểu diễn, Thư giữ được nhịp và biết lắng nghe các bạn.\n“Khổ luyện” nghĩa là gì?",
+      "opts": [
+        "Luyện một lần rất nhanh",
+        "Luyện tập bền bỉ dù khó khăn",
+        "Tránh mọi việc khó"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Luyện tập bền bỉ dù khó khăn. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Tra từ “sáng tạo” thấy nghĩa “tạo ra cái mới”. Câu nào dùng phù hợp?",
+      "opts": [
+        "Mặt trời sáng tạo trên cao theo nghĩa chiếu sáng.",
+        "Nhóm sáng tạo cách xếp giấy chịu lực.",
+        "Bạn sáng tạo vì bật đèn."
+      ],
+      "correct": 1,
+      "explain": "Sáng tạo là tạo ra cái mới, không đơn thuần sáng về ánh sáng."
+    },
+    {
+      "type": "mc",
+      "q": "Khi không biết từ thuộc mục nào, bước nào hợp lí?",
+      "opts": [
+        "Kiểm tra cách viết và thứ tự chữ cái",
+        "Tra theo màu bìa",
+        "Chọn ngẫu nhiên một trang rồi kết luận"
+      ],
+      "correct": 0,
+      "explain": "Từ điển thường sắp theo chữ cái."
+    },
+    {
+      "type": "mc",
+      "q": "Đoạn giới thiệu nhân vật đã có nhận xét nhưng thiếu dẫn chứng. Nên bổ sung gì?",
+      "opts": [
+        "Số lượng dấu phẩy trong sách",
+        "Tên những sách không liên quan",
+        "Một hành động trong truyện làm rõ nhận xét"
+      ],
+      "correct": 2,
+      "explain": "Dẫn chứng làm nhận xét đáng tin cậy."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào kết đoạn giới thiệu nhân vật tốt?",
+      "opts": [
+        "Nhân vật có tên An.",
+        "Trang cuối sách có số trang.",
+        "Sự kiên trì của nhân vật khiến em muốn cố gắng hơn khi gặp bài khó."
+      ],
+      "correct": 2,
+      "explain": "Câu kết liên hệ cảm nghĩ từ phẩm chất đã nêu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong nhóm nhạc, Thư hay đánh lệch nhịp ở đoạn nhanh. Em tách đoạn khó thành từng phần, tập chậm với tiếng gõ đều rồi tăng tốc dần. Mỗi lần sai, em ghi lại vị trí cần sửa. Đến buổi biểu diễn, Thư giữ được nhịp và biết lắng nghe các bạn.\nThư ghi lại vị trí nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "vị trí cần sửa",
+      "accepted": [
+        "vị trí cần sửa",
+        "chỗ đánh sai",
+        "vị trí sai"
+      ],
+      "explain": "Đáp án mẫu: vị trí cần sửa."
+    },
+    {
+      "type": "tl",
+      "q": "Từ điển cho biết “bền bỉ” gần nghĩa “kiên trì”. Viết từ gần nghĩa còn lại trong cặp đó nếu từ đã cho là “kiên trì”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bền bỉ",
+      "accepted": [
+        "bền bỉ"
+      ],
+      "explain": "Đáp án mẫu: bền bỉ."
+    }
+  ]
+}

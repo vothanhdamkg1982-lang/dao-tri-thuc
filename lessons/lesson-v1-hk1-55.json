@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-55",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 55: Ôn tập và kể chuyện",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu th với vần ap, thanh sắc. Tiếng nào đúng?",
+      "opts": [
+        "nháp",
+        "tháp",
+        "thấp"
+      ],
+      "correct": 1,
+      "explain": "Ghép th với ap, thêm thanh sắc, được tiếng tháp."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “rút”.",
+      "opts": [
+        "lụt",
+        "nứt",
+        "mứt"
+      ],
+      "correct": 0,
+      "explain": "“lụt” và “rút” đều có vần ut."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “góp”.",
+      "opts": [
+        "lốp",
+        "hộp",
+        "họp"
+      ],
+      "correct": 2,
+      "explain": "“họp” và “góp” đều có vần op."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu t với vần âp, thanh nặng. Tiếng nào đúng?",
+      "opts": [
+        "tháp",
+        "đập",
+        "tập"
+      ],
+      "correct": 2,
+      "explain": "Ghép t với âp, thêm thanh nặng, được tiếng tập."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu v với vần it, thanh nặng. Tiếng nào đúng?",
+      "opts": [
+        "thịt",
+        "vịt",
+        "vét"
+      ],
+      "correct": 1,
+      "explain": "Ghép v với it, thêm thanh nặng, được tiếng vịt."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “vịt”.",
+      "opts": [
+        "tét",
+        "vét",
+        "thịt"
+      ],
+      "correct": 2,
+      "explain": "“thịt” và “vịt” đều có vần it."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “đáp”.",
+      "opts": [
+        "tháp",
+        "đập",
+        "đắp"
+      ],
+      "correct": 0,
+      "explain": "“tháp” và “đáp” đều có vần ap."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “tết”.",
+      "opts": [
+        "tét",
+        "thịt",
+        "kết"
+      ],
+      "correct": 2,
+      "explain": "“kết” và “tết” đều có vần êt."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “vét” (không thêm dấu thanh).",
+      "answer": "et",
+      "accepted": [
+        "et"
+      ],
+      "explain": "Đáp án mẫu: et."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “tháp” (không thêm dấu thanh).",
+      "answer": "ap",
+      "accepted": [
+        "ap"
+      ],
+      "explain": "Đáp án mẫu: ap."
+    }
+  ]
+}

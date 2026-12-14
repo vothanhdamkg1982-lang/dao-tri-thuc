@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk2-11",
+  "bank": "V5",
+  "term": 2,
+  "title": "Bài 11: Hương cốm mùa thu",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột buổi sớm, bà mở gói cốm, mùi thơm dịu lan trong bếp. Bà kể về người làm cốm phải chọn nguyên liệu và làm việc cẩn thận. Tuấn ghi lại hương thơm, màu sắc và lời kể, rồi quyết định bài viết không chỉ miêu tả món ăn mà còn bày tỏ sự trân trọng người làm ra nó.\nVì sao Tuấn ghi lại lời kể của bà?",
+      "opts": [
+        "Để hiểu công sức và ý nghĩa phía sau món ăn",
+        "Để không cần quan sát món ăn",
+        "Để thay mọi cảm nhận bằng số liệu"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Để hiểu công sức và ý nghĩa phía sau món ăn. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột buổi sớm, bà mở gói cốm, mùi thơm dịu lan trong bếp. Bà kể về người làm cốm phải chọn nguyên liệu và làm việc cẩn thận. Tuấn ghi lại hương thơm, màu sắc và lời kể, rồi quyết định bài viết không chỉ miêu tả món ăn mà còn bày tỏ sự trân trọng người làm ra nó.\nChi tiết nào thuộc cảm nhận bằng khứu giác?",
+      "opts": [
+        "Màu sắc của cốm",
+        "Mùi thơm dịu lan trong bếp",
+        "Gói cốm được mở"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Mùi thơm dịu lan trong bếp. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột buổi sớm, bà mở gói cốm, mùi thơm dịu lan trong bếp. Bà kể về người làm cốm phải chọn nguyên liệu và làm việc cẩn thận. Tuấn ghi lại hương thơm, màu sắc và lời kể, rồi quyết định bài viết không chỉ miêu tả món ăn mà còn bày tỏ sự trân trọng người làm ra nó.\nCâu kết nào phù hợp?",
+      "opts": [
+        "Gói cốm nằm trên bàn",
+        "Chiếc bàn có bốn chân",
+        "Hương cốm khiến em nhớ bà và biết quý công sức người làm"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Hương cốm khiến em nhớ bà và biết quý công sức người làm. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột buổi sớm, bà mở gói cốm, mùi thơm dịu lan trong bếp. Bà kể về người làm cốm phải chọn nguyên liệu và làm việc cẩn thận. Tuấn ghi lại hương thơm, màu sắc và lời kể, rồi quyết định bài viết không chỉ miêu tả món ăn mà còn bày tỏ sự trân trọng người làm ra nó.\n“Trân trọng” gần nghĩa với từ nào?",
+      "opts": [
+        "Bỏ quên",
+        "Quý trọng",
+        "Xem nhẹ"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Quý trọng. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "“Trời mưa to. ..., buổi trưng bày vẫn diễn ra trong nhà.” Chọn từ nối phù hợp.",
+      "opts": [
+        "Trước hết",
+        "Tuy nhiên",
+        "Vì thế"
+      ],
+      "correct": 1,
+      "explain": "Tuy nhiên biểu thị sự tương phản với trở ngại mưa to."
+    },
+    {
+      "type": "mc",
+      "q": "“Các bạn tìm hiểu nguồn gốc hoa văn. ..., các bạn ghi chú có căn cứ.” Điền từ nối thể hiện trình tự.",
+      "opts": [
+        "Trái lại",
+        "Tuy nhiên",
+        "Sau đó"
+      ],
+      "correct": 2,
+      "explain": "Sau đó nối hai sự việc theo thứ tự."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nối với “Bà kể về người làm cốm” để thể hiện kết quả của lời kể?",
+      "opts": [
+        "Đầu tiên, em chưa từng có bà.",
+        "Ngược lại, chiếc ghế rất cao.",
+        "Vì thế, em càng trân trọng món cốm."
+      ],
+      "correct": 2,
+      "explain": "Vì thế thể hiện quan hệ kết quả từ điều vừa nêu."
+    },
+    {
+      "type": "mc",
+      "q": "Khi chỉnh đoạn cảm xúc về chuyến đi, điều gì giúp tăng tính mạch lạc?",
+      "opts": [
+        "Sắp xếp chi tiết theo diễn biến và chọn từ nối phù hợp",
+        "Thêm từ nối ngẫu nhiên vào mỗi câu",
+        "Đổi chủ đề sau từng câu"
+      ],
+      "correct": 0,
+      "explain": "Từ nối phải phản ánh đúng quan hệ ý nghĩa giữa các câu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột buổi sớm, bà mở gói cốm, mùi thơm dịu lan trong bếp. Bà kể về người làm cốm phải chọn nguyên liệu và làm việc cẩn thận. Tuấn ghi lại hương thơm, màu sắc và lời kể, rồi quyết định bài viết không chỉ miêu tả món ăn mà còn bày tỏ sự trân trọng người làm ra nó.\nTuấn cảm nhận mùi thơm ở đâu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "trong bếp",
+      "accepted": [
+        "trong bếp",
+        "bếp"
+      ],
+      "explain": "Đáp án mẫu: trong bếp."
+    },
+    {
+      "type": "tl",
+      "q": "Trong “Nhóm đã chuẩn bị kĩ. Vì vậy, buổi biểu diễn diễn ra suôn sẻ”, viết cụm từ nối biểu thị kết quả. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "vì vậy",
+      "accepted": [
+        "vì vậy"
+      ],
+      "explain": "Đáp án mẫu: vì vậy."
+    }
+  ]
+}

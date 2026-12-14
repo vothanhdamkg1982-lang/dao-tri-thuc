@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk1-22",
+  "bank": "V5",
+  "term": 1,
+  "title": "Bài 22: Từ những câu chuyện ấu thơ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBà thường kể cho Khánh chuyện một người biết nhận lỗi sau khi làm hỏng đồ của bạn. Khi vô ý làm rách quyển sách mượn, Khánh nhớ câu chuyện, báo với người cho mượn và xin cùng sửa lại. Bạn đồng ý. Khánh hiểu bài học trong truyện trở nên hữu ích khi mình biết áp dụng đúng lúc.\nVì sao Khánh nhớ chuyện bà kể?",
+      "opts": [
+        "Tình huống của em liên quan đến việc nhận lỗi",
+        "Em muốn kể đúng từng chữ",
+        "Em không thích quyển sách"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Tình huống của em liên quan đến việc nhận lỗi. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBà thường kể cho Khánh chuyện một người biết nhận lỗi sau khi làm hỏng đồ của bạn. Khi vô ý làm rách quyển sách mượn, Khánh nhớ câu chuyện, báo với người cho mượn và xin cùng sửa lại. Bạn đồng ý. Khánh hiểu bài học trong truyện trở nên hữu ích khi mình biết áp dụng đúng lúc.\nCách xử lí nào thể hiện Khánh chịu trách nhiệm?",
+      "opts": [
+        "Đổ lỗi cho người khác",
+        "Giấu sách bị rách",
+        "Nói thật và đề nghị cùng sửa sách"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Nói thật và đề nghị cùng sửa sách. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBà thường kể cho Khánh chuyện một người biết nhận lỗi sau khi làm hỏng đồ của bạn. Khi vô ý làm rách quyển sách mượn, Khánh nhớ câu chuyện, báo với người cho mượn và xin cùng sửa lại. Bạn đồng ý. Khánh hiểu bài học trong truyện trở nên hữu ích khi mình biết áp dụng đúng lúc.\nQuan hệ giữa câu chuyện và hành động của Khánh là gì?",
+      "opts": [
+        "Câu chuyện gợi cách ứng xử thực tế",
+        "Hai sự việc không liên quan",
+        "Câu chuyện khiến Khánh làm rách sách"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Câu chuyện gợi cách ứng xử thực tế. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBà thường kể cho Khánh chuyện một người biết nhận lỗi sau khi làm hỏng đồ của bạn. Khi vô ý làm rách quyển sách mượn, Khánh nhớ câu chuyện, báo với người cho mượn và xin cùng sửa lại. Bạn đồng ý. Khánh hiểu bài học trong truyện trở nên hữu ích khi mình biết áp dụng đúng lúc.\n“Ấu thơ” nghĩa là gì?",
+      "opts": [
+        "Thời tuổi già",
+        "Thời thơ bé",
+        "Thời trưởng thành"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Thời thơ bé. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Dấu gạch ngang đầu dòng trong đoạn hội thoại thường đánh dấu gì?",
+      "opts": [
+        "Hết một bài văn",
+        "Lời nói trực tiếp của nhân vật",
+        "Tên địa lí nước ngoài"
+      ],
+      "correct": 1,
+      "explain": "Dấu gạch ngang đầu dòng có thể đánh dấu lời thoại."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Tú – lớp trưởng – nhắc cả nhóm giữ trật tự”, hai dấu gạch ngang làm gì?",
+      "opts": [
+        "Chỉ hai người khác nhau",
+        "Tạo từ ghép chỉ người",
+        "Đánh dấu phần chú thích, giải thích"
+      ],
+      "correct": 2,
+      "explain": "Phần lớp trưởng giải thích thêm về Tú."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết cảm xúc về câu chuyện, câu nào thể hiện cảm xúc có lí do?",
+      "opts": [
+        "Nhân vật được viết bằng chữ đậm.",
+        "Em xúc động vì nhân vật dám nhận lỗi dù biết sẽ bị nhắc nhở.",
+        "Câu chuyện có ba trang."
+      ],
+      "correct": 1,
+      "explain": "Cảm xúc gắn với chi tiết cụ thể."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào chuyển từ nêu sự việc sang nêu cảm xúc hợp lí?",
+      "opts": [
+        "Chính việc làm ấy khiến em thêm quý sự trung thực của nhân vật.",
+        "Em sẽ kể một chuyện khác không liên quan.",
+        "Bìa sách có màu vàng."
+      ],
+      "correct": 0,
+      "explain": "Từ việc làm chuyển sang cảm xúc và lí do."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBà thường kể cho Khánh chuyện một người biết nhận lỗi sau khi làm hỏng đồ của bạn. Khi vô ý làm rách quyển sách mượn, Khánh nhớ câu chuyện, báo với người cho mượn và xin cùng sửa lại. Bạn đồng ý. Khánh hiểu bài học trong truyện trở nên hữu ích khi mình biết áp dụng đúng lúc.\nKhánh làm rách vật gì đã mượn? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "quyển sách",
+      "accepted": [
+        "quyển sách",
+        "cuốn sách",
+        "sách"
+      ],
+      "explain": "Đáp án mẫu: quyển sách."
+    },
+    {
+      "type": "tl",
+      "q": "Viết tên dấu dùng đầu dòng để đánh dấu lời thoại trong đoạn hội thoại. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "dấu gạch ngang",
+      "accepted": [
+        "dấu gạch ngang",
+        "gạch ngang"
+      ],
+      "explain": "Đáp án mẫu: dấu gạch ngang."
+    }
+  ]
+}

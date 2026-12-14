@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk1-27",
+  "bank": "V5",
+  "term": 1,
+  "title": "Bài 27: Tranh làng Hồ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTại góc trưng bày tranh dân gian, Vy quan sát nét vẽ con vật và cách dùng những mảng màu rõ ràng. Người giới thiệu kể về việc giữ gìn nghề làm tranh qua các thế hệ. Vy chọn ghi lại một nét tạo hình và một điều về người làm tranh, để bài giới thiệu không chỉ nói đến vẻ đẹp của sản phẩm.\nVì sao Vy ghi thêm thông tin về người làm tranh?",
+      "opts": [
+        "Để giới thiệu cả giá trị nghề truyền thống",
+        "Để chỉ nói về giá bán",
+        "Để bỏ qua hình ảnh trong tranh"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Để giới thiệu cả giá trị nghề truyền thống. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTại góc trưng bày tranh dân gian, Vy quan sát nét vẽ con vật và cách dùng những mảng màu rõ ràng. Người giới thiệu kể về việc giữ gìn nghề làm tranh qua các thế hệ. Vy chọn ghi lại một nét tạo hình và một điều về người làm tranh, để bài giới thiệu không chỉ nói đến vẻ đẹp của sản phẩm.\nChi tiết nào thuộc đặc điểm tạo hình?",
+      "opts": [
+        "Mảng màu rõ ràng và nét vẽ con vật",
+        "Thời gian mở cửa phòng",
+        "Tên người đến tham quan"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Mảng màu rõ ràng và nét vẽ con vật. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTại góc trưng bày tranh dân gian, Vy quan sát nét vẽ con vật và cách dùng những mảng màu rõ ràng. Người giới thiệu kể về việc giữ gìn nghề làm tranh qua các thế hệ. Vy chọn ghi lại một nét tạo hình và một điều về người làm tranh, để bài giới thiệu không chỉ nói đến vẻ đẹp của sản phẩm.\nĐiều nào thể hiện cách giữ gìn di sản?",
+      "opts": [
+        "Chỉ xem tranh mà không tôn trọng người làm",
+        "Tìm hiểu nghề và giới thiệu đúng giá trị",
+        "Sao chép tranh rồi tự nhận tác giả"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Tìm hiểu nghề và giới thiệu đúng giá trị. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTại góc trưng bày tranh dân gian, Vy quan sát nét vẽ con vật và cách dùng những mảng màu rõ ràng. Người giới thiệu kể về việc giữ gìn nghề làm tranh qua các thế hệ. Vy chọn ghi lại một nét tạo hình và một điều về người làm tranh, để bài giới thiệu không chỉ nói đến vẻ đẹp của sản phẩm.\n“Trưng bày” nghĩa là gì?",
+      "opts": [
+        "Cất kín không cho xem",
+        "Làm hỏng sản phẩm",
+        "Sắp đặt để người khác xem"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Sắp đặt để người khác xem. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào sử dụng điệp ngữ có tác dụng nhấn mạnh?",
+      "opts": [
+        "Cái bàn bàn nằm trong lớp.",
+        "Em đi đến đến lớp rồi ngồi xuống.",
+        "Em yêu màu xanh của lá, em yêu màu xanh của biển."
+      ],
+      "correct": 2,
+      "explain": "Cụm em yêu được lặp có chủ ý để nhấn mạnh tình cảm."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Hãy đọc, hãy nghĩ, hãy hỏi”, từ lặp giúp tạo hiệu quả nào?",
+      "opts": [
+        "Nhịp thúc giục thực hiện từng việc",
+        "Làm lời khuyên thành lời kể quá khứ",
+        "Chỉ địa điểm diễn ra hành động"
+      ],
+      "correct": 0,
+      "explain": "Hãy lặp lại tạo nhịp lời khuyên."
+    },
+    {
+      "type": "mc",
+      "q": "Khi đoạn cảm xúc chỉ nói “bài thơ rất hay”, nên sửa thế nào?",
+      "opts": [
+        "Đếm số chữ của bài thơ",
+        "Lặp rất hay nhiều lần",
+        "Thêm hình ảnh hoặc từ ngữ làm em thích và lí do"
+      ],
+      "correct": 2,
+      "explain": "Nhận xét cụ thể giúp cảm xúc chân thực."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu cảm xúc và dẫn chứng phù hợp?",
+      "opts": [
+        "Bài thơ có nhan đề.",
+        "Em thích nhịp điệu lặp lại của lời gọi, vì nó gợi sự mong chờ.",
+        "Em đã mở sách."
+      ],
+      "correct": 1,
+      "explain": "Câu nêu được chi tiết nghệ thuật và tác động đến người đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTại góc trưng bày tranh dân gian, Vy quan sát nét vẽ con vật và cách dùng những mảng màu rõ ràng. Người giới thiệu kể về việc giữ gìn nghề làm tranh qua các thế hệ. Vy chọn ghi lại một nét tạo hình và một điều về người làm tranh, để bài giới thiệu không chỉ nói đến vẻ đẹp của sản phẩm.\nVy quan sát tranh thuộc loại nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "tranh dân gian",
+      "accepted": [
+        "tranh dân gian",
+        "tranh dân gian làng Hồ"
+      ],
+      "explain": "Đáp án mẫu: tranh dân gian."
+    },
+    {
+      "type": "tl",
+      "q": "Viết điệp ngữ trong “Hãy cùng học, hãy cùng làm, hãy cùng chia sẻ”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "hãy cùng",
+      "accepted": [
+        "hãy cùng"
+      ],
+      "explain": "Đáp án mẫu: hãy cùng."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-34",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 6 – Bài 2: Bảy sắc cầu vồng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nSau cơn mưa, trời hửng nắng. Bé thấy cầu vồng cong trên bầu trời. Bé nhìn các dải màu và kể lại cho bà nghe.\nBé thấy cầu vồng khi nào?",
+      "opts": [
+        "Sau mưa, trời hửng nắng",
+        "Trong phòng kín",
+        "Giữa đêm tối"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Sau mưa, trời hửng nắng. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nSau cơn mưa, trời hửng nắng. Bé thấy cầu vồng cong trên bầu trời. Bé nhìn các dải màu và kể lại cho bà nghe.\nCầu vồng có hình gì trong đoạn?",
+      "opts": [
+        "Cong",
+        "Thẳng đứng",
+        "Vuông"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Cong. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nSau cơn mưa, trời hửng nắng. Bé thấy cầu vồng cong trên bầu trời. Bé nhìn các dải màu và kể lại cho bà nghe.\nBé làm gì khi thấy cầu vồng?",
+      "opts": [
+        "Lấy tay chạm vào",
+        "Tìm cách trèo lên",
+        "Quan sát và kể cho bà"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Quan sát và kể cho bà. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nSau cơn mưa, trời hửng nắng. Bé thấy cầu vồng cong trên bầu trời. Bé nhìn các dải màu và kể lại cho bà nghe.\nNếu muốn kể cho bạn về cầu vồng, em nên nói gì?",
+      "opts": [
+        "Hình và màu em thấy",
+        "Chỉ tên của mình",
+        "Điều em chưa từng thấy"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Hình và màu em thấy. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nSau cơn mưa, trời hửng nắng. Bé thấy cầu vồng cong trên bầu trời. Bé nhìn các dải màu và kể lại cho bà nghe.",
+      "opts": [
+        "sau cơn mưa, trời hửng nắng.",
+        "Sau cơn mưa, trời hửng nắng?",
+        "Sau cơn mưa, trời hửng nắng."
+      ],
+      "correct": 2,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Sau cơn mưa, trời hửng nắng.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "Sau cơn",
+        "cơn Sau",
+        "hửng nắng"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Sau cơn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Sau cơn mưa, trời hửng nắng.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "nắng",
+        "mưa",
+        "hửng"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: nắng."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Sau cơn mưa, trời hửng nắng”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu phẩy (,)",
+        "Dấu hỏi (?)",
+        "Dấu chấm (.)"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nSau cơn mưa, trời hửng nắng. Bé thấy cầu vồng cong trên bầu trời. Bé nhìn các dải màu và kể lại cho bà nghe.\nBé kể cho ai nghe? (Trả lời ngắn, có dấu.)",
+      "answer": "bà",
+      "accepted": [
+        "bà"
+      ],
+      "explain": "Đáp án mẫu: bà."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Sau cơn mưa, trời hửng nắng.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Sau cơn",
+      "accepted": [
+        "Sau cơn"
+      ],
+      "explain": "Đáp án mẫu: Sau cơn."
+    }
+  ]
+}

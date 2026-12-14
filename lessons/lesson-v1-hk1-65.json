@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-65",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 65: Ôn tập và kể chuyện",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “riêng”.",
+      "opts": [
+        "yến",
+        "tiếng",
+        "yên"
+      ],
+      "correct": 1,
+      "explain": "“tiếng” và “riêng” đều có vần iêng."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “diệp”.",
+      "opts": [
+        "tiếc",
+        "hiệp",
+        "việc"
+      ],
+      "correct": 1,
+      "explain": "“hiệp” và “diệp” đều có vần iêp."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “sông” có vần nào sau đây?",
+      "opts": [
+        "ông",
+        "ung",
+        "ong"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “sông” có vần ông."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “ong”.",
+      "opts": [
+        "cong",
+        "sông",
+        "bông"
+      ],
+      "correct": 0,
+      "explain": "“cong” và “ong” đều có vần ong."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “biết”.",
+      "opts": [
+        "diều",
+        "tiêu",
+        "viết"
+      ],
+      "correct": 2,
+      "explain": "“viết” và “biết” đều có vần iêt."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “diều”.",
+      "opts": [
+        "yêu",
+        "yếu",
+        "chiều"
+      ],
+      "correct": 2,
+      "explain": "“chiều” và “diều” đều có vần iêu."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “yên”.",
+      "opts": [
+        "riêng",
+        "yến",
+        "tiếng"
+      ],
+      "correct": 1,
+      "explain": "“yến” và “yên” đều có vần yên."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “gừng”.",
+      "opts": [
+        "ong",
+        "cong",
+        "trứng"
+      ],
+      "correct": 2,
+      "explain": "“trứng” và “gừng” đều có vần ưng."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “việc” (không thêm dấu thanh).",
+      "answer": "iêc",
+      "accepted": [
+        "iêc"
+      ],
+      "explain": "Đáp án mẫu: iêc."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “gừng” (không thêm dấu thanh).",
+      "answer": "ưng",
+      "accepted": [
+        "ưng"
+      ],
+      "explain": "Đáp án mẫu: ưng."
+    }
+  ]
+}

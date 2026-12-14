@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-review-v4-hk1",
+  "bank": "V4",
+  "term": 1,
+  "title": "Ôn tập cuối học kỳ I",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi chuẩn bị hội sách, Ngân viết biển tên rất đẹp nhưng ngại đứng trước đám đông. Huy nói lưu loát lại thường viết sai chính tả. Hai bạn phân công Ngân sửa bảng, Huy giới thiệu sách. Gian hàng được nhiều bạn ghé thăm, cả hai nhận ra điểm mạnh của mình có thể bù đắp cho nhau.\nVì sao cách phân công có hiệu quả?",
+      "opts": [
+        "Hai bạn làm cùng một nhiệm vụ",
+        "Ngân không phải tham gia",
+        "Mỗi bạn phát huy sở trường"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Mỗi bạn phát huy sở trường."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào thích hợp làm câu chủ đề đoạn văn nêu ý kiến?",
+      "opts": [
+        "Mỗi vai diễn đều có giá trị riêng.",
+        "Sau đó Thu bước lên sân khấu.",
+        "Chiếc rèm màu đỏ được kéo ra."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Mỗi vai diễn đều có giá trị riêng."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột chiếc đò nhỏ đưa người dân qua con kênh mỗi sáng. Hôm nước chảy mạnh, bác lái đò kiên nhẫn chờ dòng nước dịu rồi mới rời bến. Một bạn sốt ruột nhưng sau khi nghe giải thích đã đồng ý chờ. Chuyến đò đến bờ bên kia an toàn.\nBạn nhỏ thay đổi thái độ nhờ điều gì?",
+      "opts": [
+        "Hiểu lí do phải chờ",
+        "Được xuống đò trước",
+        "Được tặng quà"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Hiểu lí do phải chờ."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào dùng động từ chỉ hoạt động tạo ra bài văn?",
+      "opts": [
+        "Nam rất vui.",
+        "Nam viết bài văn.",
+        "Nam có cuốn vở."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Nam viết bài văn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMùa mưa, con đường đến lớp ở bản thường lầy lội. Linh để sách trong túi chống ướt, đi cùng người lớn trên đoạn khó. Khi gặp từ chưa hiểu, em đánh dấu và hỏi thầy hoặc tra từ điển. Những trang vở dần đầy lên nhờ sự kiên trì của Linh.\nCách học nào phù hợp với Linh?",
+      "opts": [
+        "Chỉ học từ đã biết",
+        "Đoán nghĩa rồi không kiểm tra",
+        "Chủ động hỏi và tra cứu"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Chủ động hỏi và tra cứu."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào chỉ miêu tả, không nhân hóa?",
+      "opts": [
+        "Hoa thì thầm cùng gió.",
+        "Bãi cỏ có nhiều bông hoa vàng.",
+        "Cỏ vui vẻ đón mưa."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Bãi cỏ có nhiều bông hoa vàng."
+    },
+    {
+      "type": "mc",
+      "q": "Trong cụm “chiếc hộp vuông vắn”, từ chỉ đặc điểm là gì?",
+      "opts": [
+        "chiếc hộp",
+        "vuông vắn",
+        "chiếc"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: vuông vắn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi tả con vật, chi tiết nào thể hiện thói quen?",
+      "opts": [
+        "Chú chó có bốn chân.",
+        "Mỗi sáng chú chó chạy ra cổng đón người nhà.",
+        "Bộ lông chú chó có màu nâu."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Mỗi sáng chú chó chạy ra cổng đón người nhà."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong vở kịch tưởng tượng của lớp, các bạn vào vai những nhà sáng chế nhỏ. Linh giới thiệu chiếc thùng rác tự nhắc phân loại, Hòa nghĩ ra vòi nước báo khi quên khóa. Nhóm bàn xem thiết bị giúp ai và giải quyết vấn đề nào. Các bạn quyết định chỉ giữ những ý tưởng đem lại ích lợi rõ ràng.\nHòa nghĩ ra thiết bị gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "vòi nước báo khi quên khóa",
+      "accepted": [
+        "vòi nước báo khi quên khóa",
+        "vòi nước"
+      ],
+      "explain": "Đáp án mẫu: vòi nước báo khi quên khóa."
+    },
+    {
+      "type": "tl",
+      "q": "Viết động từ trong cụm “kể chuyện”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "kể",
+      "accepted": [
+        "kể"
+      ],
+      "explain": "Đáp án mẫu: kể."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk2-18",
+  "bank": "V4",
+  "term": 2,
+  "title": "Bài 18: Bước mùa xuân",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột sáng đầu năm, Thu thấy cây trước hiên xuất hiện chồi mới. Em quan sát màu lá non, những giọt nước còn đọng và tiếng chim trên cành. Thay vì chỉ viết cây rất đẹp, Thu chọn những chi tiết ấy để tả. Đoạn văn khiến bạn đọc cảm nhận rõ sự đổi thay của mùa.\nVì sao đoạn văn sinh động?",
+      "opts": [
+        "Lặp nhiều lần từ đẹp",
+        "Chỉ ghi tên mùa",
+        "Dùng chi tiết quan sát bằng nhiều giác quan"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Dùng chi tiết quan sát bằng nhiều giác quan."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột sáng đầu năm, Thu thấy cây trước hiên xuất hiện chồi mới. Em quan sát màu lá non, những giọt nước còn đọng và tiếng chim trên cành. Thay vì chỉ viết cây rất đẹp, Thu chọn những chi tiết ấy để tả. Đoạn văn khiến bạn đọc cảm nhận rõ sự đổi thay của mùa.\nChi tiết nào cho thấy cây đang đổi thay?",
+      "opts": [
+        "Chiếc hiên nhà",
+        "Chồi mới và lá non",
+        "Bạn đọc đoạn văn"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Chồi mới và lá non."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột sáng đầu năm, Thu thấy cây trước hiên xuất hiện chồi mới. Em quan sát màu lá non, những giọt nước còn đọng và tiếng chim trên cành. Thay vì chỉ viết cây rất đẹp, Thu chọn những chi tiết ấy để tả. Đoạn văn khiến bạn đọc cảm nhận rõ sự đổi thay của mùa.\nCâu nào miêu tả cụ thể nhất?",
+      "opts": [
+        "Chồi xanh nhú ở đầu cành, còn đọng giọt nước trong.",
+        "Em thích cây vì cây đẹp.",
+        "Cây rất đẹp và rất đẹp."
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Chồi xanh nhú ở đầu cành, còn đọng giọt nước trong."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “Bằng ống nhòm, Thu quan sát chim trên cành”, trạng ngữ chỉ phương tiện là gì?",
+      "opts": [
+        "Thu",
+        "trên cành",
+        "Bằng ống nhòm"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Bằng ống nhòm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cụm bổ sung phương tiện cho “Thu ghi lại hình ảnh chồi non”.",
+      "opts": [
+        "Bằng máy ảnh,",
+        "Trước hiên nhà,",
+        "Sáng nay,"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Bằng máy ảnh,."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào tả cây theo một đặc điểm quan sát được?",
+      "opts": [
+        "Cây có nhiều cái.",
+        "Cây rất đẹp vì đẹp.",
+        "Lá non xanh nhạt, mép lá còn cuộn."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Lá non xanh nhạt, mép lá còn cuộn."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Bằng chiếc thước, em đo thân cây”, trạng ngữ chỉ gì?",
+      "opts": [
+        "Mục đích",
+        "Phương tiện",
+        "Nguyên nhân"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Phương tiện."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào có chi tiết quan sát phù hợp bài tả cây?",
+      "opts": [
+        "Em viết một bài văn.",
+        "Cây rất hay và tốt.",
+        "Vỏ thân sần sùi, các cành vươn rộng."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Vỏ thân sần sùi, các cành vươn rộng."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột sáng đầu năm, Thu thấy cây trước hiên xuất hiện chồi mới. Em quan sát màu lá non, những giọt nước còn đọng và tiếng chim trên cành. Thay vì chỉ viết cây rất đẹp, Thu chọn những chi tiết ấy để tả. Đoạn văn khiến bạn đọc cảm nhận rõ sự đổi thay của mùa.\nThu thấy gì xuất hiện trên cây? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "chồi mới",
+      "accepted": [
+        "chồi mới",
+        "chồi"
+      ],
+      "explain": "Đáp án mẫu: chồi mới."
+    },
+    {
+      "type": "tl",
+      "q": "Viết trạng ngữ trong “Bằng bút chì, Thu vẽ chiếc lá”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "Bằng bút chì",
+      "accepted": [
+        "Bằng bút chì"
+      ],
+      "explain": "Đáp án mẫu: Bằng bút chì."
+    }
+  ]
+}

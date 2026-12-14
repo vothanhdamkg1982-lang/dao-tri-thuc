@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-review-v5-hk1",
+  "bank": "V5",
+  "term": 1,
+  "title": "Ôn tập cuối học kỳ I",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên đường về, An nghe tiếng lá bàng xào xạc, tiếng dây diều rung khe khẽ và tiếng sóng dồn vào ghềnh đá. Em ghi lại âm thanh bằng những từ khác nhau. Khi gió lặng, An vẫn nghe tiếng sóng nhưng lá bàng đã thôi rung. Em nhận ra không phải âm thanh nào cũng do gió trực tiếp tạo ra.\nVì sao An dùng nhiều từ để ghi lại âm thanh?",
+      "opts": [
+        "Mọi tiếng động đều giống nhau",
+        "Mỗi âm thanh có đặc điểm riêng",
+        "Em muốn kể tên các loài cây"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Mỗi âm thanh có đặc điểm riêng. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Trong cuộc họp nhóm, câu xưng hô nào phù hợp nhất?",
+      "opts": [
+        "Bọn nó phải làm hết việc cho tớ.",
+        "Chúng mình cùng kiểm tra kết quả nhé.",
+        "Mày không được góp ý."
+      ],
+      "correct": 1,
+      "explain": "Chúng mình tạo thái độ hợp tác, phù hợp bạn bè."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong chuyến tham quan có hướng dẫn, Bình nghe tiếng chim nhưng không nhìn thấy ngay. Bác hướng dẫn chỉ cho em dấu chân nhỏ trên đất ẩm và những vỏ quả còn sót lại. Bình biết rừng luôn có nhiều hoạt động dù con người không dễ quan sát. Em bước nhẹ trên đường mòn để không làm động vật hoảng sợ.\nNhận xét nào phù hợp với đoạn?",
+      "opts": [
+        "Khám phá thiên nhiên cần quan sát và tôn trọng môi trường",
+        "Muốn biết rừng cần bắt mọi con vật",
+        "Không thấy sinh vật nghĩa là rừng không có sự sống"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Khám phá thiên nhiên cần quan sát và tôn trọng môi trường. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Dàn ý tả phong cảnh theo thời gian nào hợp lí?",
+      "opts": [
+        "Kể tên người – ghi ngày sinh – kết luận",
+        "Chiều xuống – sáng – giữa buổi mà không báo hiệu",
+        "Bình minh – giữa buổi – lúc chiều xuống"
+      ],
+      "correct": 2,
+      "explain": "Trình tự thời gian nhất quán giúp người đọc hình dung cảnh thay đổi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm làm chiếc cầu giấy chịu lực. Mẫu đầu tiên bị võng dù dùng nhiều giấy. Sau khi quan sát nếp gấp của một chiếc hộp, nhóm thử gấp giấy thành các rãnh đều nhau rồi kiểm tra bằng cùng số đồng xu. Mẫu mới chịu được nhiều hơn. Nhóm ghi rõ cách thử để bạn khác có thể làm lại.\nĐiều gì dẫn tới ý tưởng cải tiến?",
+      "opts": [
+        "Quan sát nếp gấp và thử thay đổi cấu tạo",
+        "Dùng giấy có màu đẹp hơn",
+        "Đổi tên chiếc cầu"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Quan sát nếp gấp và thử thay đổi cấu tạo. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào dùng gạch ngang để chú thích đúng?",
+      "opts": [
+        "Hoa – người kể chuyện – bước lên sân khấu.",
+        "Hoa bước – lên – sân khấu.",
+        "Hoa người – kể chuyện bước lên sân khấu."
+      ],
+      "correct": 0,
+      "explain": "Phần người kể chuyện là chú thích chen giữa câu."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tập một làn điệu dân ca, hai nhóm phải nghe câu hát của nhau rồi đáp lại đúng nhịp. Ban đầu nhóm sau vào quá sớm. Người hướng dẫn yêu cầu các bạn nghe hết câu trước, chú ý chỗ lấy hơi. Khi hai nhóm phối hợp tốt, bài hát trở nên nhịp nhàng hơn.\nBài học có thể áp dụng vào hoạt động nào?",
+      "opts": [
+        "Thảo luận nhóm biết lắng nghe lượt nói của bạn",
+        "Nói chen để giành phần",
+        "Chỉ luyện tập riêng rồi bỏ nhóm"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Thảo luận nhóm biết lắng nghe lượt nói của bạn. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào dùng cặp kết từ biểu thị điều kiện – kết quả?",
+      "opts": [
+        "Nếu cả nhóm phối hợp tốt thì tiết mục sẽ mạch lạc.",
+        "Tuy khó nhưng em vẫn làm.",
+        "Vì trời mưa nên sân ướt."
+      ],
+      "correct": 0,
+      "explain": "Nếu – thì biểu thị điều kiện và hệ quả."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi sinh hoạt đầu năm, cô giáo đọc một đoạn tư liệu về trách nhiệm học tập của thế hệ trẻ. Nhóm của An bàn cách biến lời nhắc thành hành động: đặt mục tiêu đọc sách mỗi tuần, giúp bạn gặp khó và tự xem lại tiến bộ. Cuối tháng, nhóm so sánh kế hoạch với việc đã làm, rồi điều chỉnh mục tiêu cho phù hợp.\nNhóm đặt mục tiêu đọc sách theo khoảng thời gian nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "mỗi tuần",
+      "accepted": [
+        "mỗi tuần",
+        "hằng tuần",
+        "hàng tuần"
+      ],
+      "explain": "Đáp án mẫu: mỗi tuần."
+    },
+    {
+      "type": "tl",
+      "q": "Trong “Em thích nhân vật vì bạn ấy rất trung thực”, viết kết từ nêu nguyên nhân. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "vì",
+      "accepted": [
+        "vì"
+      ],
+      "explain": "Đáp án mẫu: vì."
+    }
+  ]
+}

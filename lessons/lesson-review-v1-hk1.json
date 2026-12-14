@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-review-v1-hk1",
+  "bank": "V1",
+  "term": 1,
+  "title": "Ôn tập cuối học kỳ I – Tiếng Việt lớp 1",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “hạt” có vần nào sau đây?",
+      "opts": [
+        "ăt",
+        "at",
+        "ât"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “hạt” có vần at."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết đúng của tiếng chỉ đồ dùng để ghi bài: …ở.",
+      "opts": [
+        "vở",
+        "bở",
+        "xở"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: vở."
+    },
+    {
+      "type": "mc",
+      "q": "Số 5 viết bằng tiếng nào?",
+      "opts": [
+        "năm",
+        "nâm",
+        "nam"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: năm."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “đẹp” có vần nào sau đây?",
+      "opts": [
+        "êp",
+        "ep",
+        "ip"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “đẹp” có vần ep."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng chữ ghi âm chính với “bù”.",
+      "opts": [
+        "cừ",
+        "du",
+        "cư"
+      ],
+      "correct": 1,
+      "explain": "“du” và “bù” đều có chữ ghi âm chính u."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “ý” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "e",
+        "a",
+        "y"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “ý” có chữ ghi âm chính y."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “đường” có vần nào sau đây?",
+      "opts": [
+        "ương",
+        "ươn",
+        "ưng"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “đường” có vần ương."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “va”.",
+      "opts": [
+        "xe",
+        "xa",
+        "vé"
+      ],
+      "correct": 2,
+      "explain": "“vé” và “va” đều có âm đầu v."
+    },
+    {
+      "type": "tl",
+      "q": "Viết âm đầu trong tiếng “đò” (không thêm dấu thanh).",
+      "answer": "đ",
+      "accepted": [
+        "đ"
+      ],
+      "explain": "Đáp án mẫu: đ."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “bàng” (không thêm dấu thanh).",
+      "answer": "ang",
+      "accepted": [
+        "ang"
+      ],
+      "explain": "Đáp án mẫu: ang."
+    }
+  ]
+}

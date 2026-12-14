@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-52",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 8 – Bài 6: Du lịch biển Việt Nam",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nGia đình An đi thăm biển. An cùng bố mẹ ngắm sóng và nhặt rác trên bãi cát. Khi muốn xuống nước, em mặc áo phao và nghe người lớn hướng dẫn.\nAn đi đâu cùng gia đình?",
+      "opts": [
+        "Thăm núi tuyết",
+        "Thăm lớp",
+        "Thăm biển"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Thăm biển. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nGia đình An đi thăm biển. An cùng bố mẹ ngắm sóng và nhặt rác trên bãi cát. Khi muốn xuống nước, em mặc áo phao và nghe người lớn hướng dẫn.\nAn làm gì để giữ sạch bãi biển?",
+      "opts": [
+        "Chôn túi nhựa",
+        "Nhặt rác",
+        "Vứt vỏ chai"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Nhặt rác. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nGia đình An đi thăm biển. An cùng bố mẹ ngắm sóng và nhặt rác trên bãi cát. Khi muốn xuống nước, em mặc áo phao và nghe người lớn hướng dẫn.\nKhi xuống nước, An làm gì?",
+      "opts": [
+        "Mặc áo phao và nghe hướng dẫn",
+        "Bơi một mình ra xa",
+        "Bỏ áo phao"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Mặc áo phao và nghe hướng dẫn. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nGia đình An đi thăm biển. An cùng bố mẹ ngắm sóng và nhặt rác trên bãi cát. Khi muốn xuống nước, em mặc áo phao và nghe người lớn hướng dẫn.\nDu lịch biển nên làm gì?",
+      "opts": [
+        "Giữ môi trường sạch và an toàn",
+        "Mang san hô sống về",
+        "Xả rác xuống biển"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Giữ môi trường sạch và an toàn. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nGia đình An đi thăm biển. An cùng bố mẹ ngắm sóng và nhặt rác trên bãi cát. Khi muốn xuống nước, em mặc áo phao và nghe người lớn hướng dẫn.",
+      "opts": [
+        "gia đình An đi thăm biển.",
+        "Gia đình An đi thăm biển.",
+        "Gia đình An đi thăm biển?"
+      ],
+      "correct": 1,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Gia đình An đi thăm biển.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "đình Gia",
+        "thăm biển",
+        "Gia đình"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Gia đình."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Gia đình An đi thăm biển.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "đình",
+        "Gia",
+        "biển"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: biển."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Gia đình An đi thăm biển”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu hỏi (?)",
+        "Dấu chấm (.)",
+        "Dấu phẩy (,)"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nGia đình An đi thăm biển. An cùng bố mẹ ngắm sóng và nhặt rác trên bãi cát. Khi muốn xuống nước, em mặc áo phao và nghe người lớn hướng dẫn.\nAn mặc gì khi xuống nước? (Trả lời ngắn, có dấu.)",
+      "answer": "áo phao",
+      "accepted": [
+        "áo phao"
+      ],
+      "explain": "Đáp án mẫu: áo phao."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Gia đình An đi thăm biển.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Gia đình",
+      "accepted": [
+        "Gia đình"
+      ],
+      "explain": "Đáp án mẫu: Gia đình."
+    }
+  ]
+}

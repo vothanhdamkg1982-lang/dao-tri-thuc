@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-31",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 31: an, ăn, ân",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “lan” có vần nào sau đây?",
+      "opts": [
+        "ân",
+        "ăn",
+        "an"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “lan” có vần an."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “chăn” có vần nào sau đây?",
+      "opts": [
+        "ân",
+        "ăn",
+        "an"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “chăn” có vần ăn."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu s với vần ân, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "chân",
+        "cân",
+        "sân"
+      ],
+      "correct": 2,
+      "explain": "Ghép s với ân, thêm thanh ngang, được tiếng sân."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu b với vần an, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "tan",
+        "lan",
+        "ban"
+      ],
+      "correct": 2,
+      "explain": "Ghép b với an, thêm thanh ngang, được tiếng ban."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “lan”.",
+      "opts": [
+        "rắn",
+        "lăn",
+        "ban"
+      ],
+      "correct": 2,
+      "explain": "“ban” và “lan” đều có vần an."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “chăn”.",
+      "opts": [
+        "lăn",
+        "chân",
+        "cân"
+      ],
+      "correct": 0,
+      "explain": "“lăn” và “chăn” đều có vần ăn."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “sân”.",
+      "opts": [
+        "gần",
+        "ban",
+        "lan"
+      ],
+      "correct": 0,
+      "explain": "“gần” và “sân” đều có vần ân."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “ban”.",
+      "opts": [
+        "rắn",
+        "lăn",
+        "lan"
+      ],
+      "correct": 2,
+      "explain": "“lan” và “ban” đều có vần an."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “lan” (không thêm dấu thanh).",
+      "answer": "an",
+      "accepted": [
+        "an"
+      ],
+      "explain": "Đáp án mẫu: an."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “ban” (không thêm dấu thanh).",
+      "answer": "an",
+      "accepted": [
+        "an"
+      ],
+      "explain": "Đáp án mẫu: an."
+    }
+  ]
+}

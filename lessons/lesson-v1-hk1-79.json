@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-79",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 79: uyên, uyêt",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “chuyên” có vần nào sau đây?",
+      "opts": [
+        "yên",
+        "uyên",
+        "uyêt"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “chuyên” có vần uyên."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “tuyết” có vần nào sau đây?",
+      "opts": [
+        "uyêt",
+        "êt",
+        "uyên"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “tuyết” có vần uyêt."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu th với vần uyên, thanh huyền. Tiếng nào đúng?",
+      "opts": [
+        "truyện",
+        "chuyên",
+        "thuyền"
+      ],
+      "correct": 2,
+      "explain": "Ghép th với uyên, thêm thanh huyền, được tiếng thuyền."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu ng với vần uyêt, thanh nặng. Tiếng nào đúng?",
+      "opts": [
+        "nguyệt",
+        "duyệt",
+        "tuyết"
+      ],
+      "correct": 0,
+      "explain": "Ghép ng với uyêt, thêm thanh nặng, được tiếng nguyệt."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “chuyên”.",
+      "opts": [
+        "huyết",
+        "thuyền",
+        "tuyết"
+      ],
+      "correct": 1,
+      "explain": "“thuyền” và “chuyên” đều có vần uyên."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “tuyết”.",
+      "opts": [
+        "thuyền",
+        "huyết",
+        "truyện"
+      ],
+      "correct": 1,
+      "explain": "“huyết” và “tuyết” đều có vần uyêt."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “thuyền”.",
+      "opts": [
+        "huyết",
+        "khuyên",
+        "tuyết"
+      ],
+      "correct": 1,
+      "explain": "“khuyên” và “thuyền” đều có vần uyên."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “nguyệt”.",
+      "opts": [
+        "thuyền",
+        "tuyết",
+        "chuyên"
+      ],
+      "correct": 1,
+      "explain": "“tuyết” và “nguyệt” đều có vần uyêt."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “chuyên” (không thêm dấu thanh).",
+      "answer": "uyên",
+      "accepted": [
+        "uyên"
+      ],
+      "explain": "Đáp án mẫu: uyên."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “nguyệt” (không thêm dấu thanh).",
+      "answer": "uyêt",
+      "accepted": [
+        "uyêt"
+      ],
+      "explain": "Đáp án mẫu: uyêt."
+    }
+  ]
+}

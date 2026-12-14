@@ -1,0 +1,276 @@
+#1 Họ hàng và những ngày kỉ niệm của gia đình
+Mẹ của mẹ em là ai?|Bà ngoại|Bà nội|Cô ruột
+Anh trai của bố thuộc bên họ hàng nào của em?|Họ nội|Họ ngoại|Không thuộc họ hàng
+Con của chị gái mẹ và em thuộc quan hệ nào?|Anh chị em họ|Ông cháu|Bố con
+Vì sao sơ đồ họ hàng cần nối theo quan hệ gia đình?|Để hiểu mối liên hệ giữa các thành viên|Để xếp theo tuổi tùy ý|Để phân biệt giàu nghèo
+Khi dự ngày giỗ gia đình, việc phù hợp là gì?|Lễ phép, tìm hiểu và nhớ về người đã mất|Trêu chọc người khác|Đòi quà
+Nếu một người họ hàng sống xa, em có thể làm gì?|Hỏi thăm bằng cách phù hợp cùng người thân|Không cần quan tâm|Công khai thông tin cá nhân của họ
+Muốn ghi lại một ngày kỉ niệm, nên ghi gì?|Ngày, sự kiện và ý nghĩa|Thông tin bịa đặt|Chỉ số người ăn
+Vì sao ngày sinh nhật của mỗi người đáng nhớ?|Gắn với ngày người đó ra đời|Mọi người sinh cùng ngày|Chỉ để nhận quà
+!Cha của bố em được gọi là gì?|ông nội
+!Cha của mẹ em được gọi là gì?|ông ngoại
+#2 Phòng tránh hỏa hoạn khi ở nhà
+Ngửi thấy mùi gas bất thường, em nên?|Rời vùng nguy hiểm, báo người lớn, không bật tắt điện|Bật đèn để kiểm tra|Châm lửa thử
+Thấy ổ cắm nóng, có mùi khét, em làm gì?|Tránh xa và báo người lớn|Cắm thêm thiết bị|Dùng tay chạm thử
+Khi phát hiện nhà có cháy, ưu tiên nào đúng?|Thoát ra an toàn, hô báo và gọi cứu hỏa|Thu gom hết đồ chơi|Trốn trong phòng kín
+Khi lối thoát có khói, em nên làm gì?|Tìm lối thoát an toàn khác, không lao vào khói dày|Đứng hít sâu|Dùng thang máy
+Khi đã ra khỏi nơi cháy, em nên?|Ở nơi an toàn, không quay lại|Quay lại tìm đồ|Tự vào dập lửa
+Vì sao không dùng nước dập cháy thiết bị điện đang có điện?|Có nguy cơ điện giật|Nước luôn làm điện tắt|Nước biến thành cát
+Việc nào giúp phòng cháy?|Không để vật dễ cháy sát nguồn nhiệt|Phơi giấy sát bếp|Chơi bật lửa
+Khi gọi cứu hỏa từ nơi an toàn, thông tin gì quan trọng?|Địa chỉ và tình trạng cháy|Chỉ tên trò chơi|Mật khẩu tài khoản
+!Số điện thoại báo cháy tại Việt Nam là gì?|114
+!Thiết bị cảnh báo khi phát hiện khói gọi là gì?|đầu báo khói|chuông báo khói|thiết bị báo khói|máy báo khói
+#3 Vệ sinh xung quanh nhà
+Vỏ chai đọng nước sau mưa có thể gây gì?|Tạo nơi muỗi đẻ trứng|Giúp muỗi biến mất|Làm nước tự sạch
+Vì sao cần khơi thông cống rãnh theo cách an toàn?|Hạn chế nước tù và ô nhiễm|Để rác chảy ra biển|Để nước đọng lâu
+Khi dọn sân có vật sắc nhọn, học sinh nên?|Báo người lớn xử lí|Nhặt bằng tay trần|Chơi với vật đó
+Rác hữu cơ và rác tái chế nên làm gì?|Phân loại theo quy định địa phương|Trộn hết|Đổ xuống biển
+Nếu hàng xóm cùng giữ sạch lối đi, ích lợi là gì?|Cả cộng đồng có môi trường sạch và an toàn|Chỉ nhà em có lợi|Không ai có lợi
+Thấy người đốt rác làm nhiều khói, em nên?|Tránh khói và báo người lớn tìm cách xử lí phù hợp|Đứng hít khói|Đốt thêm rác
+Muốn đánh giá việc dọn vệ sinh có hiệu quả, nhóm ghi gì?|Tình trạng trước và sau khi dọn|Chỉ số chổi|Tên người đi ngang
+Sau khi dọn vệ sinh, việc cần làm?|Rửa tay và cất dụng cụ|Ăn ngay bằng tay bẩn|Vứt găng tay tùy ý
+!Loài côn trùng thường sinh sản trong vật chứa nước đọng là gì?|muỗi
+!Điền từ: Bỏ rác đúng nơi giúp giảm … môi trường.|ô nhiễm
+#4 Ôn tập chủ đề Gia đình
+@1-3
+#5 Hoạt động kết nối với cộng đồng
+Lớp muốn giúp thư viện cộng đồng, việc nào phù hợp?|Tặng sách còn tốt theo nhu cầu đã hỏi|Đem sách hỏng bỏ đó|Chỉ đăng ảnh
+Khi tham gia dọn bãi biển cùng người lớn, cần?|Phân công nơi an toàn, có dụng cụ phù hợp|Lội ra xa nhặt rác|Nhặt kim bằng tay
+Vì sao hỏi nhu cầu trước khi quyên góp?|Để hỗ trợ đúng điều người nhận cần|Để nhận nhiều lời khen|Để cho bất cứ đồ gì
+Nhóm muốn mời người dân kể chuyện nghề truyền thống. Cần?|Xin phép và chuẩn bị câu hỏi lịch sự|Ghi âm bí mật|Hỏi thông tin riêng không cần thiết
+Kết quả hoạt động cộng đồng nên đánh giá dựa vào gì?|Việc thực hiện và ích lợi thực tế|Chỉ số ảnh chụp|Số người khen
+Bạn không thể tham gia lao động ngoài trời vì sức khỏe, nên?|Phân công việc khác phù hợp|Ép bạn|Loại bạn khỏi nhóm
+Vì sao cần hợp tác với người phụ trách địa phương?|Để hoạt động đúng nhu cầu và an toàn|Để tự làm mọi việc nguy hiểm|Để khỏi cần kế hoạch
+Khi phát hiện rác nguy hiểm trong hoạt động, nên?|Báo người phụ trách|Đem về lớp|Chạm thử
+!Điền từ: Cùng làm việc vì mục tiêu chung gọi là …|hợp tác|phối hợp
+!Trước khi ghi hình người tham gia, cần làm gì? (Hai tiếng)|xin phép|hỏi ý kiến
+#6 Truyền thống trường em
+Muốn tìm hiểu ngày thành lập trường, nên xem gì?|Hồ sơ trường hoặc hỏi người có trách nhiệm|Tin đồn|Đoán từ màu áo
+Truyền thống hiếu học thể hiện ở việc nào?|Chăm học và giúp nhau tiến bộ|Giấu bài bạn|Chép bài để lấy điểm
+Khi nghe cựu học sinh kể chuyện, em nên?|Lắng nghe và hỏi rõ điều chưa hiểu|Cắt lời|Bịa thêm chi tiết
+Vì sao cần ghi nguồn khi giới thiệu lịch sử trường?|Giúp người đọc kiểm chứng|Để bài dài hơn|Để khỏi cần chính xác
+Tôn trọng truyền thống trường có nghĩa gì?|Giữ điều tốt và góp phần phát triển|Chỉ nhắc tên trường|Không được đổi mới
+Nếu hai tài liệu ghi khác ngày, em nên?|Hỏi nhà trường để đối chiếu|Chọn ngày đẹp|Đăng cả hai như sự thật
+Việc nào thể hiện tự hào về trường?|Giữ gìn tài sản và học tập có trách nhiệm|Chê trường khác|Vẽ bậy lên tường
+Nhóm làm bảng truyền thống, nên chọn gì?|Thông tin có nguồn và hình ảnh được phép dùng|Ảnh riêng tư không xin phép|Chuyện bịa
+!Điền từ: Những giá trị tốt đẹp được lưu truyền qua thời gian gọi là …|truyền thống
+!Người từng học ở trường, nay đã rời trường gọi là gì?|cựu học sinh
+#7 Giữ an toàn và vệ sinh ở trường
+Trong khảo sát an toàn, thấy nắp cống vỡ, cần?|Đánh dấu cảnh báo từ nơi an toàn và báo nhà trường|Nhảy qua thử|Đậy bằng giấy
+Lối thoát hiểm bị chất bàn ghế, vì sao nguy hiểm?|Cản trở di chuyển khi khẩn cấp|Làm đường rộng hơn|Giúp sơ tán nhanh
+Nhóm muốn giảm rác lớp, nên đo gì?|Lượng rác trước và sau hoạt động|Chỉ số học sinh|Màu thùng rác
+Khi phát hiện hóa chất không rõ ở phòng thực hành, nên?|Không chạm, báo giáo viên|Nếm thử|Đổ vào cốc nước
+Bạn bị đau sau ngã, cách giúp phù hợp?|Gọi giáo viên, tránh di chuyển bạn khi nghi chấn thương|Nắn mạnh|Bắt bạn đứng dậy
+Vì sao lập sơ đồ nơi có nguy cơ tai nạn?|Giúp nhận diện và đề xuất biện pháp|Để rủ bạn đến chơi|Để giấu nguy hiểm
+Thùng rác có nắp và được thu gom đều giúp gì?|Giảm mùi, côn trùng và mất vệ sinh|Tạo thêm rác|Giữ rác mãi
+Khi thấy nước đổ gần ổ điện, em nên?|Giữ khoảng cách và báo người lớn|Lau ngay bằng tay ướt|Chạm thiết bị
+!Điền từ: Lối ra dùng khi khẩn cấp gọi là lối …|thoát hiểm|thoát nạn
+!Khi phát hiện nguy cơ ở trường, em báo ai? |giáo viên|thầy cô|thầy giáo|cô giáo|người phụ trách
+#8 Ôn tập chủ đề Trường học
+@5-7
+#9 Hoạt động sản xuất nông nghiệp
+Nuôi tôm cung cấp sản phẩm thuộc nhóm nào?|Thủy sản|Đồ điện|Vật liệu xây dựng
+Trồng lúa thuộc hoạt động nào?|Trồng trọt|Chăn nuôi|Công nghiệp chế tạo
+Nuôi gà lấy trứng thuộc nhóm nào?|Chăn nuôi|Trồng trọt|Khai khoáng
+Vì sao nông dân chọn giống phù hợp địa phương?|Để thích nghi điều kiện đất và khí hậu|Vì mọi giống đều giống nhau|Để không cần chăm sóc
+Sản phẩm nào là nguyên liệu làm bột gạo?|Lúa gạo|Cá biển|Gỗ
+Khi sử dụng thuốc bảo vệ thực vật, điều nào đúng?|Người có chuyên môn dùng đúng hướng dẫn, trẻ không tự dùng|Trẻ pha thử|Dùng càng nhiều càng tốt
+Vì sao cần tiết kiệm nước tưới?|Giảm lãng phí và bảo vệ nguồn nước|Để cây thiếu nước|Để tăng ô nhiễm
+Khi tìm hiểu nghề nuôi trồng ở đảo, em nên làm gì?|Hỏi người làm nghề về quy trình và sản phẩm|Chỉ đoán theo hình|Tự vào khu vực nguy hiểm
+!Hoạt động trồng lúa, rau, cây ăn quả gọi chung là gì?|trồng trọt
+!Hoạt động nuôi gà, lợn, bò gọi chung là gì?|chăn nuôi
+#10 Hoạt động sản xuất thủ công và công nghiệp
+Đan giỏ bằng tay từ tre thường thuộc sản xuất gì?|Thủ công|Trồng trọt|Giao thông
+Nhà máy sản xuất hàng loạt quần áo bằng máy thường thuộc gì?|Công nghiệp|Chăn nuôi|Đánh bắt
+Vì sao sản xuất công nghiệp thường có nhiều sản phẩm giống nhau?|Máy móc và quy trình được tổ chức đồng bộ|Mọi sản phẩm làm ngẫu nhiên|Không dùng nguyên liệu
+Nguyên liệu chính thường dùng làm đồ gốm là gì?|Đất sét|Muối ăn|Bông vải
+Một sản phẩm thủ công khác nhau đôi chút giữa từng chiếc cho thấy gì?|Có dấu ấn thao tác của người làm|Chắc chắn tất cả hỏng|Không phải sản phẩm
+Khi tham quan nơi sản xuất, em cần?|Đi theo hướng dẫn, không chạm máy|Tự thử máy|Chạy vào khu vực cấm
+Vì sao cần xử lí nước thải sản xuất?|Giảm ô nhiễm môi trường|Tạo nước bẩn hơn|Để thải tùy ý
+Muốn giữ nghề truyền thống, việc nào phù hợp?|Tìm hiểu và trân trọng sản phẩm, học hỏi an toàn|Chê sản phẩm làm tay|Sao chép tên người làm
+!Vật liệu thường dùng làm gốm là gì?|đất sét
+!Sản xuất dựa chủ yếu vào thao tác khéo léo bằng tay gọi là gì?|thủ công|sản xuất thủ công
+#11 Di tích lịch sử - văn hóa và cảnh quan thiên nhiên
+Khi đến di tích có biển không chạm hiện vật, em nên?|Quan sát theo quy định|Sờ thử|Lấy vật nhỏ làm kỉ niệm
+Đâu là cảnh quan thiên nhiên?|Hang động tự nhiên|Nhà máy|Cầu bê tông mới
+Di tích lịch sử có giá trị gì?|Lưu giữ dấu tích và câu chuyện quá khứ|Chỉ dùng làm sân chơi|Không cần bảo vệ
+Muốn giới thiệu di tích, thông tin nào cần kiểm chứng?|Tên, sự kiện và ý nghĩa lịch sử|Màu giày khách|Lời đồn
+Vì sao không khắc tên lên đá ở điểm tham quan?|Làm hư hại cảnh quan hoặc di tích|Giúp bảo tồn đá|Làm đá tự phục hồi
+Khi tham quan nơi thờ tự, cách nào phù hợp?|Giữ trật tự, ăn mặc theo quy định|La hét|Leo lên hiện vật
+Việc nào giúp cảnh quan biển sạch?|Thu gom rác đúng nơi, không lấy san hô|Bẻ san hô|Đổ rác xuống biển
+Nếu thấy hành vi làm hỏng di tích, em nên?|Báo người phụ trách an toàn|Tham gia|Tự đối đầu nguy hiểm
+!Nơi lưu giữ hiện vật để trưng bày, tìm hiểu thường gọi là gì?|bảo tàng
+!Điền từ: Giữ gìn di tích cho thế hệ sau là góp phần … di sản.|bảo tồn|bảo vệ
+#12 Ôn tập chủ đề Cộng đồng địa phương
+@9-11
+#13 Một số bộ phận của thực vật
+Củ cà rốt chủ yếu là bộ phận nào biến đổi?|Rễ|Hoa|Quả
+Củ khoai tây hình thành từ bộ phận nào?|Thân|Lá|Hoa
+Lá lúa thường khác lá sen ở điểm nào?|Hình dạng và kích thước|Đều không phải lá|Đều mọc dưới đất
+Cây đậu có hoa rồi tạo quả chứa hạt. Hạt nằm ở đâu?|Trong quả|Trong rễ|Trong lá
+Rễ cọc và rễ chùm khác nhau chủ yếu thế nào?|Cách phân bố và kích thước các rễ|Màu chậu|Số hoa
+Cây xương rồng có gai, bộ phận lá thường biến đổi thành gì?|Gai|Rễ|Quả
+Muốn so sánh thân cây, cần quan sát gì?|Thân mềm hay cứng, dạng thân|Chỉ nơi mua chậu|Chỉ số người trồng
+Cây rau cải và cây xoài có điểm chung nào?|Đều có các bộ phận như rễ, thân, lá|Đều thân gỗ lớn|Đều sống dưới nước
+!Bộ phận của cây thường có hạt bên trong là gì?|quả|trái
+!Loại rễ có một rễ chính lớn và các rễ nhỏ gọi là gì?|rễ cọc
+#14 Chức năng một số bộ phận của thực vật
+Rễ cây bị hư có thể ảnh hưởng gì?|Khả năng hút nước và chất khoáng|Chỉ màu hoa|Không ảnh hưởng
+Thân cây có chức năng gì?|Nâng đỡ, vận chuyển nước và chất trong cây|Chỉ tạo hạt|Chỉ hút nước từ không khí
+Lá xanh nhận ánh sáng giúp cây làm gì?|Tạo chất dinh dưỡng nhờ quang hợp|Bơm máu|Tiêu hóa như người
+Hoa có vai trò gì ở cây có hoa?|Tham gia sinh sản, tạo quả và hạt|Chỉ hút nước từ đất|Thay thế rễ
+Quả thường giúp gì cho hạt?|Bảo vệ và có thể hỗ trợ phát tán hạt|Làm hạt luôn chết|Thay thế lá tạo mọi chất
+Cây bị cắt hầu hết lá, điều nào có thể xảy ra?|Khả năng tạo chất dinh dưỡng giảm|Cây luôn lớn nhanh hơn|Rễ lập tức thành hoa
+Thí nghiệm cho thân cần tây vào nước màu thấy màu lên lá cho thấy gì?|Nước được vận chuyển qua thân|Lá tạo nước màu từ không khí|Rễ biến mất
+Vì sao không bứt rễ khi chuyển cây?|Rễ cần cho hút nước và giúp cây đứng vững|Rễ không có tác dụng|Để cây mất nước
+!Bộ phận thường hấp thụ nước từ đất là gì?|rễ|rễ cây
+!Quá trình cây xanh dùng ánh sáng tạo chất hữu cơ gọi là gì?|quang hợp
+#15 Một số bộ phận của động vật và chức năng của chúng
+Vây cá giúp cá thực hiện hoạt động nào?|Bơi và giữ thăng bằng|Bay trên trời|Nhai cỏ
+Mang cá có chức năng gì?|Trao đổi khí trong nước|Tiêu hóa thức ăn|Đẻ trứng
+Lông vũ của chim có thể giúp gì?|Giữ ấm và hỗ trợ bay ở loài biết bay|Thở dưới nước|Thay cho mỏ
+Chân vịt có màng giúp gì?|Bơi và đạp nước hiệu quả hơn|Leo dây như khỉ|Đào hang sâu luôn tốt
+Vỏ cứng của cua giúp gì?|Bảo vệ cơ thể|Tạo ánh sáng|Thay cho mắt
+Mỏ chim khác nhau giữa các loài thường liên quan đến gì?|Cách kiếm và sử dụng thức ăn|Màu bầu trời|Tên người quan sát
+Con mèo dùng chân có móng vuốt để làm gì?|Bám, giữ hoặc bắt mồi|Hít thở dưới nước|Tạo thức ăn từ ánh sáng
+Khi so sánh bộ phận động vật, nhận xét nào đúng?|Cấu tạo thường phù hợp chức năng và môi trường|Mọi con vật có cấu tạo giống hệt|Bộ phận không có chức năng
+!Bộ phận giúp cá trao đổi khí trong nước gọi là gì?|mang|mang cá
+!Lớp phủ cơ thể chim thường gọi là gì?|lông vũ|lông chim
+#16 Sử dụng hợp lí thực vật và động vật
+Khai thác cây quá mức mà không trồng lại có thể gây gì?|Suy giảm nguồn cây và nơi sống|Rừng tự tăng mãi|Không ảnh hưởng
+Đánh bắt cá con quá nhiều có thể gây gì?|Giảm khả năng tái tạo nguồn cá|Cá lớn nhiều hơn chắc chắn|Không ảnh hưởng nguồn cá
+Khi mua sản phẩm từ động vật hoang dã không rõ nguồn gốc, nên?|Không mua, hỏi người có trách nhiệm|Mua để sưu tầm|Giấu nguồn gốc
+Vì sao dùng giấy hai mặt?|Tiết kiệm giấy và nguyên liệu|Để lãng phí nhiều hơn|Để giấy thành nhựa
+Thu hoạch rau vừa đủ dùng giúp gì?|Giảm lãng phí thực phẩm|Tăng lượng bỏ đi|Không có lợi
+Trồng cây bản địa phù hợp có thể giúp gì?|Tạo nơi sống và bảo vệ môi trường|Loại bỏ mọi sinh vật khác|Không cần chăm sóc
+Khi chăm vật nuôi, điều nào cần tôn trọng?|Nhu cầu thức ăn, nước và sức khỏe|Chỉ lợi ích của người|Không cho nghỉ
+Vì sao bảo vệ loài có nguy cơ tuyệt chủng?|Giữ đa dạng sinh vật|Để khai thác hết|Để mất nơi sống
+!Điền từ: Dùng tài nguyên vừa đủ, không lãng phí gọi là sử dụng …|hợp lí|hợp lý|tiết kiệm
+!Trồng cây thay thế cây đã khai thác góp phần phục hồi gì?|rừng|thảm thực vật|nguồn cây
+#17 Ôn tập chủ đề Thực vật và động vật
+@13-16
+#18 Cơ quan tiêu hóa
+Nhai kĩ ở miệng có tác dụng gì?|Làm nhỏ thức ăn và trộn với nước bọt|Bơm máu|Lọc nước tiểu
+Thức ăn từ miệng xuống dạ dày qua đâu?|Thực quản|Khí quản|Mạch máu
+Dạ dày có vai trò gì?|Co bóp và tiêu hóa một phần thức ăn|Bơm máu|Trao đổi khí
+Nơi hấp thụ phần lớn chất dinh dưỡng là đâu?|Ruột non|Miệng|Thực quản
+Ruột già có chức năng nào?|Hấp thụ thêm nước và tạo phân|Trao đổi khí|Bơm máu
+Trình tự đường đi thức ăn đúng là gì?|Miệng → thực quản → dạ dày → ruột non → ruột già|Miệng → tim → phổi → thận|Dạ dày → miệng → phổi
+Vì sao cơ thể cần tiêu hóa thức ăn?|Biến đổi thức ăn thành chất cơ thể hấp thụ được|Để thức ăn giữ nguyên mãi|Để không cần ăn
+Gan và tụy có vai trò gì trong tiêu hóa?|Tạo chất hỗ trợ tiêu hóa|Chỉ tạo xương|Chỉ giúp nhìn
+!Ống đưa thức ăn từ họng xuống dạ dày gọi là gì?|thực quản
+!Nơi hấp thụ phần lớn chất dinh dưỡng là gì?|ruột non
+#19 Chăm sóc và bảo vệ cơ quan tiêu hóa
+Thói quen nào giúp tiêu hóa tốt hơn?|Ăn đúng bữa, nhai kĩ|Nuốt vội|Bỏ bữa thường xuyên
+Vì sao cần ăn thực phẩm được chế biến vệ sinh?|Giảm nguy cơ nhiễm mầm bệnh|Để không cần nhai|Để không cần nước
+Ăn rau quả, uống đủ nước có thể hỗ trợ gì?|Hoạt động tiêu hóa và đi tiêu đều|Làm ruột ngừng hoạt động|Làm mất mọi dưỡng chất
+Khi đau bụng kéo dài hoặc nôn nhiều, em nên?|Báo người lớn để được chăm sóc y tế|Giấu triệu chứng|Tự dùng thuốc lạ
+Vì sao không nên vừa chạy vừa ăn?|Tăng nguy cơ sặc và khó ăn chậm|Giúp tiêu hóa ngay lập tức|Làm thức ăn sạch
+Thức ăn đã ôi nhưng chưa hết hạn, nên?|Không ăn, báo người lớn|Ăn vì hạn còn|Nếm cho chắc
+Sau khi đi vệ sinh, rửa tay giúp gì?|Giảm lây mầm bệnh qua đường tiêu hóa|Làm dạ dày co ngay|Thay thế việc ăn chín
+Bữa ăn nào phù hợp hơn?|Đủ các nhóm thực phẩm, lượng vừa phải|Chỉ bánh ngọt|Chỉ một món mãi
+!Điền từ: Ăn chậm, … kĩ giúp thức ăn nhỏ hơn.|nhai|nhai kĩ
+!Thức ăn có dấu hiệu ôi thiu thì nên ăn hay không? |không|không ăn
+#20 Cơ quan tuần hoàn
+Tim có chức năng chính gì?|Co bóp bơm máu|Tiêu hóa thức ăn|Lọc nước tiểu
+Mạch máu có vai trò gì?|Dẫn máu đi trong cơ thể|Dẫn thức ăn xuống dạ dày|Dẫn không khí vào phổi
+Máu vận chuyển gì đến nhiều tế bào?|Ô-xi và chất dinh dưỡng|Chỉ thức ăn nguyên miếng|Chỉ không khí nguyên vẹn
+Khi vận động vừa sức, nhịp tim thường thế nào?|Tăng so với lúc nghỉ|Ngừng đập|Luôn giảm
+Vì sao có thể cảm nhận mạch ở cổ tay?|Do sóng mạch khi tim bơm máu|Do xương tự co|Do da tiêu hóa
+Cơ quan tuần hoàn gồm chủ yếu gì?|Tim và các mạch máu|Miệng và dạ dày|Mũi và phổi
+Máu trở về tim theo hệ mạch, điều này cho thấy gì?|Máu lưu thông trong hệ tuần hoàn|Máu chỉ nằm ở tay|Máu không chuyển động
+Muốn so sánh nhịp tim trước và sau vận động, cần?|Đo cùng khoảng thời gian và ghi kết quả|Đo một lần rồi đoán|Đổi cách đo tùy ý
+!Cơ quan bơm máu gọi là gì?|tim|quả tim
+!Đường dẫn máu trong cơ thể gọi chung là gì?|mạch máu|hệ mạch máu
+#21 Chăm sóc và bảo vệ cơ quan tuần hoàn
+Hoạt động nào thường tốt cho tim mạch ở trẻ khỏe mạnh?|Vận động đều đặn vừa sức|Ngồi liên tục cả ngày|Tập quá sức khi đau
+Khi chạy thấy đau ngực hoặc khó thở bất thường, em nên?|Dừng và báo người lớn để được hỗ trợ|Cố chạy|Giấu
+Vì sao cần ngủ đủ giấc?|Hỗ trợ cơ thể nghỉ ngơi, bao gồm tim mạch|Để tim ngừng đập|Để khỏi cần ăn
+Chế độ ăn nào phù hợp hơn?|Đa dạng, hạn chế quá nhiều muối và đồ ngọt|Ăn rất mặn mỗi bữa|Chỉ nước ngọt
+Khói thuốc ảnh hưởng thế nào?|Có hại cho tim mạch và sức khỏe|Giúp tim khỏe|Không ảnh hưởng trẻ
+Sau chạy, em nên làm gì?|Giảm dần cường độ, nghỉ và uống nước phù hợp|Chạy tiếp dù mệt lả|Nhịn uống cả ngày
+Vì sao không tự dùng thuốc khi có triệu chứng tim mạch?|Cần được người có chuyên môn đánh giá|Mọi thuốc đều giống nhau|Thuốc nào cũng an toàn
+Nhóm đo nhịp tim sau vận động thấy khác nhau. Nhận xét đúng?|Nhịp tim có thể khác nhau giữa người và mức vận động|Ai khác số đều bị bệnh|Tất cả phải giống hệt
+!Điền từ: Tập thể dục cần phù hợp với … của cơ thể.|sức khỏe|sức khoẻ|khả năng|thể trạng
+!Khi thấy dấu hiệu đau ngực lúc tập, việc đầu tiên là gì?|dừng tập|ngừng tập|dừng vận động|ngừng vận động
+#22 Cơ quan thần kinh
+Não có chức năng gì?|Điều khiển và phối hợp nhiều hoạt động cơ thể|Bơm máu|Tạo nước tiểu
+Tủy sống cùng dây thần kinh giúp gì?|Truyền thông tin giữa các phần cơ thể|Tiêu hóa cơm|Tạo khí ô-xi
+Chạm vật nóng bất ngờ, tay rụt lại nhanh. Đây là gì?|Phản xạ bảo vệ cơ thể|Tiêu hóa|Bài tiết
+Khi nhìn thấy bóng tới, em đưa tay đỡ. Các cơ quan phối hợp thế nào?|Mắt nhận thông tin, hệ thần kinh điều khiển vận động|Chỉ tay tự quyết định|Dạ dày điều khiển mắt
+Cơ quan thần kinh gồm những phần chính nào?|Não, tủy sống và các dây thần kinh|Tim, mạch và phổi|Thận, bàng quang, ruột
+Hộp sọ có ích gì với não?|Bảo vệ não|Tạo thức ăn|Dẫn nước tiểu
+Vì sao có thể cảm nhận vật chạm da?|Thông tin cảm giác truyền qua hệ thần kinh|Da không liên hệ với não|Chỉ do tóc
+Khi nghe cô hướng dẫn rồi viết, hệ thần kinh làm gì?|Tiếp nhận và xử lí thông tin, điều khiển tay|Chỉ tạo mồ hôi|Không tham gia
+!Cơ quan nằm trong hộp sọ điều khiển nhiều hoạt động cơ thể là gì?|não|não bộ
+!Bộ phận thần kinh nằm trong ống sống gọi là gì?|tủy sống|tuỷ sống
+#23 Chăm sóc và bảo vệ cơ quan thần kinh
+Học đến khuya nhiều ngày có thể gây gì?|Mệt mỏi và giảm tập trung|Luôn nhớ tốt hơn|Không ảnh hưởng
+Khi đi xe máy, mũ bảo hiểm đúng cách giúp gì?|Giảm nguy cơ chấn thương đầu|Thay cho mọi quy tắc giao thông|Giúp xe nhanh hơn
+Khi căng thẳng vì bài khó, nên?|Nghỉ ngắn, chia nhỏ việc và nhờ hỗ trợ|Tự trách mãi|Bỏ ngủ
+Vì sao cần xen kẽ học và nghỉ?|Giúp não và cơ thể giảm mệt|Để không cần học|Để thức suốt đêm
+Chất nào trẻ em cần tránh?|Rượu bia và chất gây nghiện|Nước sạch|Cơm rau
+Khi bị va đập đầu rồi đau nhiều hoặc nôn, em nên?|Báo người lớn để được đánh giá y tế ngay|Giấu|Chơi tiếp
+Thói quen sử dụng màn hình nào tốt hơn?|Nghỉ đều và không dùng quá khuya|Dùng suốt đêm|Chỉ nghỉ khi mắt đau nặng
+Nếu gặp chuyện làm lo sợ, em có thể?|Nói với người lớn tin cậy|Giữ kín mãi|Tự dùng thuốc an thần
+!Điền từ: Ban đêm cần … đủ giấc để cơ thể phục hồi.|ngủ
+!Đồ bảo vệ đầu khi đi xe máy gọi là gì?|mũ bảo hiểm|nón bảo hiểm
+#24 Thu thập thông tin về các chất và hoạt động có hại cho sức khỏe
+Muốn biết tác hại của thuốc lá, nguồn nào đáng tin hơn?|Tài liệu y tế và giáo viên|Quảng cáo thuốc lá|Lời đồn
+Nhóm hỏi ý kiến về thói quen ngủ. Cần ghi gì?|Câu trả lời tự nguyện, không thu thông tin riêng không cần|Mật khẩu|Địa chỉ đầy đủ của mọi bạn
+Thấy thông tin hai nguồn khác nhau, nên?|Đối chiếu nguồn đáng tin và hỏi giáo viên|Chọn câu giật gân|Sửa số liệu cho đẹp
+Quảng cáo nói nước tăng lực thay được bữa ăn. Cần làm gì?|Kiểm chứng, không tin chỉ vì quảng cáo|Thử thay mọi bữa|Tin ngay
+Vì sao không thử chất lạ để biết tác hại?|Có thể gây ngộ độc hoặc tổn thương|Để khỏi cần hỏi|Chất lạ luôn vô hại
+Khi trình bày kết quả khảo sát, nên?|Nêu nguồn và kết luận phù hợp số liệu|Bịa thêm|Nêu tên riêng để chế giễu
+Bạn rủ thử thuốc lá điện tử, em nên?|Từ chối và báo người lớn tin cậy khi cần|Thử một lần|Giữ bí mật
+Nhóm thấy 6 trong 10 bạn ngủ muộn. Kết luận nào đúng?|Trong nhóm khảo sát có 6 bạn ngủ muộn|Mọi trẻ em đều ngủ muộn|Ngủ muộn chắc chắn có lợi
+!Điền một tiếng: Thông tin cần được kiểm tra từ nguồn … cậy.|tin
+!Chất có trong rượu bia mà trẻ em cần tránh gọi là gì?|cồn|ethanol|alcohol|etanol
+#25 Ôn tập chủ đề Con người và sức khỏe
+@18-24
+#26 Xác định các phương trong không gian
+Mặt Trời thường mọc gần phương nào?|Đông|Tây|Bắc
+Khi mặt hướng Bắc, dang hai tay ngang, tay phải chỉ phương nào?|Đông|Tây|Nam
+Khi mặt hướng Đông, sau lưng là phương nào?|Tây|Bắc|Nam
+Khi mặt hướng Nam, dang hai tay ngang, tay trái chỉ phương nào?|Đông|Tây|Bắc
+Dụng cụ hỗ trợ xác định phương hướng gọi là gì?|La bàn|Nhiệt kế|Cân
+Vì sao không đặt la bàn sát nam châm mạnh?|Có thể làm kim chỉ lệch|Làm kim luôn đúng|Không ảnh hưởng
+Trên sơ đồ có mũi tên Bắc chỉ lên, bên trái là phương nào?|Tây|Đông|Nam
+Nếu Mặt Trời lặn về phía trước mặt gần phương Tây, phía sau gần phương nào?|Đông|Bắc|Nam
+!Phương đối diện phương Bắc là gì?|nam|phương nam
+!Phương đối diện phương Đông là gì?|tây|phương tây
+#27 Trái Đất và các đới khí hậu
+Quả địa cầu mô phỏng hình dạng của gì?|Trái Đất|Mặt Trăng duy nhất|Một ngôi sao
+Trục tưởng tượng nối hai cực của Trái Đất gọi là gì?|Trục Trái Đất|Đường xích đạo|Đường bờ biển
+Đường xích đạo chia Trái Đất thành gì?|Bán cầu Bắc và bán cầu Nam|Bán cầu Đông và Tây duy nhất|Hai châu lục
+Khu vực gần xích đạo thường thuộc đới nào?|Đới nóng|Đới lạnh|Đới ôn hòa
+Khu vực gần hai cực thường lạnh vì sao?|Nhận ít năng lượng Mặt Trời trên một đơn vị diện tích hơn|Ở sát Mặt Trời hơn|Không có khí quyển
+Đới ôn hòa nằm ở đâu so với đới nóng và lạnh?|Giữa đới nóng và đới lạnh ở mỗi bán cầu|Chỉ ở xích đạo|Chỉ ở hai cực
+Việt Nam nằm chủ yếu trong đới khí hậu nào?|Đới nóng|Đới lạnh|Đới ôn hòa
+Vì sao không thể nói mọi nơi trong một đới có thời tiết giống hệt?|Địa hình và điều kiện địa phương cũng ảnh hưởng|Khí hậu không liên quan vị trí|Mọi ngày đều giống nhau
+!Đường vòng quanh quả địa cầu chia hai bán cầu Bắc và Nam là gì?|xích đạo|đường xích đạo
+!Hai điểm ở hai đầu trục Trái Đất gọi chung là gì?|hai cực|cực bắc và cực nam|các cực
+#28 Bề mặt Trái Đất
+Phần lớn bề mặt Trái Đất được bao phủ bởi gì?|Nước|Đất liền|Băng ở mọi nơi
+Vùng đất thấp tương đối bằng phẳng thường gọi là gì?|Đồng bằng|Núi cao|Đại dương
+Dòng nước tự nhiên chảy theo lòng dẫn thường gọi là gì?|Sông|Đồi|Cao nguyên
+Đảo khác bán đảo ở điểm nào?|Đảo được nước bao quanh mọi phía|Đảo luôn nối liền đất lớn|Đảo không có nước xung quanh
+Đâu là dạng địa hình cao, tương đối bằng phẳng?|Cao nguyên|Đồng bằng thấp ven sông|Đáy đại dương
+Khu vực đất nhô cao rõ so với xung quanh, sườn thường dốc là gì?|Núi|Hồ|Biển
+Trên quả địa cầu, màu xanh lam thường biểu thị gì?|Biển và đại dương|Rừng ở mọi nơi|Núi cao
+Vì sao cần xem chú giải bản đồ?|Để hiểu màu và kí hiệu đúng|Để đổi địa hình|Để không cần quan sát
+!Vùng nước mặn rộng lớn giữa các châu lục gọi là gì?|đại dương
+!Vùng đất có nước bao quanh mọi phía gọi là gì?|đảo|hòn đảo
+#29 Mặt Trời, Trái Đất, Mặt Trăng
+Vì sao một nửa Trái Đất có ban ngày?|Phần đó được Mặt Trời chiếu sáng|Phần đó tự phát sáng|Mặt Trăng che hết
+Trái Đất tự quay quanh trục gây hiện tượng gì?|Ngày và đêm luân phiên|Mặt Trời tắt mỗi đêm|Mọi nơi cùng một giờ nắng
+Mặt Trăng chuyển động quanh thiên thể nào?|Trái Đất|Sao Hỏa|Sao Mộc
+Trái Đất chuyển động quanh thiên thể nào?|Mặt Trời|Mặt Trăng|Sao Bắc Cực
+Mặt Trăng sáng chủ yếu vì sao?|Phản xạ ánh sáng Mặt Trời|Tự phát sáng như sao|Đèn trên Mặt Trăng
+Một vòng tự quay của Trái Đất mất khoảng bao lâu?|24 giờ|24 tháng|1 phút
+Một vòng Trái Đất quanh Mặt Trời mất khoảng bao lâu?|Một năm|Một ngày|Một giờ
+Khi dùng đèn và quả bóng mô phỏng ngày đêm, đèn đại diện gì?|Mặt Trời|Mặt Trăng|Đường xích đạo
+!Thiên thể là vệ tinh tự nhiên của Trái Đất là gì?|Mặt Trăng|mặt trăng
+!Trái Đất tự quay quanh trục mất khoảng bao nhiêu giờ? (Gõ số)|24|24 giờ
+#30 Ôn tập chủ đề Trái Đất và bầu trời
+@26-29

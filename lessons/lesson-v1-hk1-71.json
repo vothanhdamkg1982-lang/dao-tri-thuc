@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-71",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 71: ươc, ươt",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “nước” có vần nào sau đây?",
+      "opts": [
+        "ươc",
+        "ưc",
+        "ươt"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “nước” có vần ươc."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “mướt” có vần nào sau đây?",
+      "opts": [
+        "ơt",
+        "ươc",
+        "ươt"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “mướt” có vần ươt."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu b với vần ươc, thanh sắc. Tiếng nào đúng?",
+      "opts": [
+        "thước",
+        "bước",
+        "nước"
+      ],
+      "correct": 1,
+      "explain": "Ghép b với ươc, thêm thanh sắc, được tiếng bước."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “ướt” có vần nào sau đây?",
+      "opts": [
+        "ơt",
+        "ươt",
+        "ươc"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “ướt” có vần ươt."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “nước”.",
+      "opts": [
+        "ướt",
+        "bước",
+        "mướt"
+      ],
+      "correct": 1,
+      "explain": "“bước” và “nước” đều có vần ươc."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “mướt”.",
+      "opts": [
+        "lướt",
+        "bước",
+        "nước"
+      ],
+      "correct": 0,
+      "explain": "“lướt” và “mướt” đều có vần ươt."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “bước”.",
+      "opts": [
+        "lược",
+        "mướt",
+        "ướt"
+      ],
+      "correct": 0,
+      "explain": "“lược” và “bước” đều có vần ươc."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “ướt”.",
+      "opts": [
+        "nước",
+        "mướt",
+        "bước"
+      ],
+      "correct": 1,
+      "explain": "“mướt” và “ướt” đều có vần ươt."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “nước” (không thêm dấu thanh).",
+      "answer": "ươc",
+      "accepted": [
+        "ươc"
+      ],
+      "explain": "Đáp án mẫu: ươc."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “ướt” (không thêm dấu thanh).",
+      "answer": "ươt",
+      "accepted": [
+        "ươt"
+      ],
+      "explain": "Đáp án mẫu: ươt."
+    }
+  ]
+}

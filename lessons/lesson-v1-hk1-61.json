@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-61",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 61: ong, ông, ung, ưng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “ong” có vần nào sau đây?",
+      "opts": [
+        "ông",
+        "ung",
+        "ong"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “ong” có vần ong."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “sông” có vần nào sau đây?",
+      "opts": [
+        "ông",
+        "ung",
+        "ong"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “sông” có vần ông."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu ch với vần ung, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "công",
+        "cong",
+        "chung"
+      ],
+      "correct": 2,
+      "explain": "Ghép ch với ung, thêm thanh ngang, được tiếng chung."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu g với vần ưng, thanh huyền. Tiếng nào đúng?",
+      "opts": [
+        "ong",
+        "gừng",
+        "rừng"
+      ],
+      "correct": 1,
+      "explain": "Ghép g với ưng, thêm thanh huyền, được tiếng gừng."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “ong”.",
+      "opts": [
+        "cong",
+        "sông",
+        "bông"
+      ],
+      "correct": 0,
+      "explain": "“cong” và “ong” đều có vần ong."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “sông”.",
+      "opts": [
+        "sóng",
+        "ong",
+        "công"
+      ],
+      "correct": 2,
+      "explain": "“công” và “sông” đều có vần ông."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “chung”.",
+      "opts": [
+        "công",
+        "cong",
+        "đúng"
+      ],
+      "correct": 2,
+      "explain": "“đúng” và “chung” đều có vần ung."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “gừng”.",
+      "opts": [
+        "ong",
+        "cong",
+        "trứng"
+      ],
+      "correct": 2,
+      "explain": "“trứng” và “gừng” đều có vần ưng."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “ong” (không thêm dấu thanh).",
+      "answer": "ong",
+      "accepted": [
+        "ong"
+      ],
+      "explain": "Đáp án mẫu: ong."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “gừng” (không thêm dấu thanh).",
+      "answer": "ưng",
+      "accepted": [
+        "ưng"
+      ],
+      "explain": "Đáp án mẫu: ưng."
+    }
+  ]
+}

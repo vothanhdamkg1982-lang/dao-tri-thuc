@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk1-14",
+  "bank": "V5",
+  "term": 1,
+  "title": "Bài 14: Những ngọn núi nóng rẫy",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi đọc sách về núi lửa, Đức xem tranh minh họa đá nóng chảy trào ra và ảnh một vùng núi đã nguội từ lâu. Em không nhầm hai hình với nhau vì đọc kĩ chú thích. Nhóm của Đức làm một bảng so sánh hiện tượng đang diễn ra với dấu tích còn lại, đồng thời ghi lời nhắc không đến vùng nguy hiểm khi có cảnh báo.\nVì sao cần đọc chú thích dưới hình?",
+      "opts": [
+        "Để chọn hình đẹp nhất",
+        "Để biết hình nói về hiện tượng hay dấu tích ở thời điểm khác nhau",
+        "Để đo nhiệt độ núi chỉ bằng mắt"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Để biết hình nói về hiện tượng hay dấu tích ở thời điểm khác nhau. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi đọc sách về núi lửa, Đức xem tranh minh họa đá nóng chảy trào ra và ảnh một vùng núi đã nguội từ lâu. Em không nhầm hai hình với nhau vì đọc kĩ chú thích. Nhóm của Đức làm một bảng so sánh hiện tượng đang diễn ra với dấu tích còn lại, đồng thời ghi lời nhắc không đến vùng nguy hiểm khi có cảnh báo.\nBảng so sánh giúp tránh nhầm lẫn gì?",
+      "opts": [
+        "Nhầm màu giấy với màu bút",
+        "Nhầm tên các bạn trong nhóm",
+        "Nhầm hiện tượng phun trào với dấu tích đã nguội"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Nhầm hiện tượng phun trào với dấu tích đã nguội. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi đọc sách về núi lửa, Đức xem tranh minh họa đá nóng chảy trào ra và ảnh một vùng núi đã nguội từ lâu. Em không nhầm hai hình với nhau vì đọc kĩ chú thích. Nhóm của Đức làm một bảng so sánh hiện tượng đang diễn ra với dấu tích còn lại, đồng thời ghi lời nhắc không đến vùng nguy hiểm khi có cảnh báo.\nLời nhắc an toàn nào hợp lí?",
+      "opts": [
+        "Tuân theo cảnh báo và hướng dẫn của cơ quan chức năng",
+        "Đến gần để nhìn dung nham",
+        "Chạm đá nóng để thử nhiệt độ"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Tuân theo cảnh báo và hướng dẫn của cơ quan chức năng. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi đọc sách về núi lửa, Đức xem tranh minh họa đá nóng chảy trào ra và ảnh một vùng núi đã nguội từ lâu. Em không nhầm hai hình với nhau vì đọc kĩ chú thích. Nhóm của Đức làm một bảng so sánh hiện tượng đang diễn ra với dấu tích còn lại, đồng thời ghi lời nhắc không đến vùng nguy hiểm khi có cảnh báo.\n“Dấu tích” nghĩa là gì?",
+      "opts": [
+        "Sự việc chưa từng xảy ra",
+        "Dấu vết còn lại của một sự việc",
+        "Một dự định trong tương lai"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Dấu vết còn lại của một sự việc. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “chân bàn” và “chân núi”, từ “chân” cùng gợi nét nghĩa nào?",
+      "opts": [
+        "Phần dưới, có vai trò làm nền hoặc đỡ",
+        "Bộ phận dùng để nghe",
+        "Vật phát ánh sáng"
+      ],
+      "correct": 0,
+      "explain": "Hai nghĩa chuyển cùng liên quan vị trí bên dưới."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào dùng từ “mắt” theo nghĩa chuyển?",
+      "opts": [
+        "Em nhắm mắt khi ngủ.",
+        "Bạn bị đau mắt.",
+        "Mắt lưới thưa để cá nhỏ thoát ra."
+      ],
+      "correct": 2,
+      "explain": "Mắt lưới là lỗ của lưới, không phải cơ quan thị giác."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “lá thư”, từ “lá” có nghĩa gì?",
+      "opts": [
+        "Lá cây để quang hợp",
+        "Từ dùng để chỉ một bức thư",
+        "Màu xanh của cây"
+      ],
+      "correct": 1,
+      "explain": "Lá thư dùng lá theo nghĩa chuyển liên quan vật mỏng."
+    },
+    {
+      "type": "mc",
+      "q": "Dàn ý tả phong cảnh theo thời gian nào hợp lí?",
+      "opts": [
+        "Kể tên người – ghi ngày sinh – kết luận",
+        "Chiều xuống – sáng – giữa buổi mà không báo hiệu",
+        "Bình minh – giữa buổi – lúc chiều xuống"
+      ],
+      "correct": 2,
+      "explain": "Trình tự thời gian nhất quán giúp người đọc hình dung cảnh thay đổi."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi đọc sách về núi lửa, Đức xem tranh minh họa đá nóng chảy trào ra và ảnh một vùng núi đã nguội từ lâu. Em không nhầm hai hình với nhau vì đọc kĩ chú thích. Nhóm của Đức làm một bảng so sánh hiện tượng đang diễn ra với dấu tích còn lại, đồng thời ghi lời nhắc không đến vùng nguy hiểm khi có cảnh báo.\nĐức đọc kĩ phần nào của hình? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "chú thích",
+      "accepted": [
+        "chú thích",
+        "chú thích dưới hình"
+      ],
+      "explain": "Đáp án mẫu: chú thích."
+    },
+    {
+      "type": "tl",
+      "q": "Trong “miệng hang” và “miệng người”, viết từ được dùng với nhiều nghĩa. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "miệng",
+      "accepted": [
+        "miệng"
+      ],
+      "explain": "Đáp án mẫu: miệng."
+    }
+  ]
+}

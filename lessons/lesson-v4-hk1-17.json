@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk1-17",
+  "bank": "V4",
+  "term": 1,
+  "title": "Bài 17: Vẽ màu",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMy vẽ bức tranh sân trường sau mưa. Em chọn màu xám nhạt cho mây, màu vàng cho vệt nắng vừa ló ra. Một bạn góp ý thêm màu xanh phản chiếu trong vũng nước. My thử phối màu và thấy bức tranh có chiều sâu hơn.\nVì sao My thử màu xanh?",
+      "opts": [
+        "Muốn thể hiện ánh phản chiếu chân thực hơn",
+        "Muốn dùng hết hộp màu",
+        "Muốn xóa hết hình mây"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Muốn thể hiện ánh phản chiếu chân thực hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMy vẽ bức tranh sân trường sau mưa. Em chọn màu xám nhạt cho mây, màu vàng cho vệt nắng vừa ló ra. Một bạn góp ý thêm màu xanh phản chiếu trong vũng nước. My thử phối màu và thấy bức tranh có chiều sâu hơn.\nChi tiết nào thể hiện sự sáng tạo?",
+      "opts": [
+        "Chọn giấy trắng",
+        "Thử phối màu theo góp ý rồi quan sát kết quả",
+        "Đóng hộp màu"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Thử phối màu theo góp ý rồi quan sát kết quả."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMy vẽ bức tranh sân trường sau mưa. Em chọn màu xám nhạt cho mây, màu vàng cho vệt nắng vừa ló ra. Một bạn góp ý thêm màu xanh phản chiếu trong vũng nước. My thử phối màu và thấy bức tranh có chiều sâu hơn.\nNếu tưởng tượng vệt nắng thành nhân vật, câu nào phù hợp?",
+      "opts": [
+        "Vệt nắng dài khoảng một mét.",
+        "Vệt nắng có màu vàng.",
+        "Vệt nắng khẽ bước vào sân trường."
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Vệt nắng khẽ bước vào sân trường."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào sử dụng nhân hóa?",
+      "opts": [
+        "Mây có màu xám nhạt.",
+        "Mây xám lặng lẽ nhường chỗ cho nắng.",
+        "Mây nằm ở phía chân trời."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Mây xám lặng lẽ nhường chỗ cho nắng."
+    },
+    {
+      "type": "mc",
+      "q": "Cách nhân hóa nào gọi mây bằng từ vốn dùng gọi người?",
+      "opts": [
+        "mây trắng",
+        "chị mây",
+        "đám mây"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: chị mây."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào sử dụng nhân hóa để làm cảnh vật gần gũi?",
+      "opts": [
+        "Vũng nước nằm cạnh sân.",
+        "Vũng nước ôm bóng trời trong lòng.",
+        "Vũng nước rộng một mét."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Vũng nước ôm bóng trời trong lòng."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào sử dụng biện pháp nhân hóa?",
+      "opts": [
+        "Những giọt mưa tíu tít trò chuyện trên mái hiên.",
+        "Mái hiên rộng hai mét.",
+        "Những giọt mưa rơi trên mái hiên."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Những giọt mưa tíu tít trò chuyện trên mái hiên."
+    },
+    {
+      "type": "mc",
+      "q": "Đoạn văn tưởng tượng dựa trên cảnh thật nên có đặc điểm nào?",
+      "opts": [
+        "Chỉ chép nguyên đoạn đọc.",
+        "Các câu không liên quan nhau.",
+        "Chi tiết sáng tạo nhưng liên kết hợp lí với tình huống."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Chi tiết sáng tạo nhưng liên kết hợp lí với tình huống."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMy vẽ bức tranh sân trường sau mưa. Em chọn màu xám nhạt cho mây, màu vàng cho vệt nắng vừa ló ra. Một bạn góp ý thêm màu xanh phản chiếu trong vũng nước. My thử phối màu và thấy bức tranh có chiều sâu hơn.\nMy vẽ sân trường vào lúc nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "sau mưa",
+      "accepted": [
+        "sau mưa",
+        "sau cơn mưa"
+      ],
+      "explain": "Đáp án mẫu: sau mưa."
+    },
+    {
+      "type": "tl",
+      "q": "Điền từ chỉ hoạt động của người để nhân hóa: “Vệt nắng … vào sân” (di chuyển bằng chân). (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bước",
+      "accepted": [
+        "bước"
+      ],
+      "explain": "Đáp án mẫu: bước."
+    }
+  ]
+}

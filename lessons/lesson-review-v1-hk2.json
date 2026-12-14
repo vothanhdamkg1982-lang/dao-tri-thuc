@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-review-v1-hk2",
+  "bank": "V1",
+  "term": 2,
+  "title": "Ôn tập cuối học kỳ II – Tiếng Việt lớp 1",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nMai chuẩn bị cặp từ tối. Sáng ra, em tự lấy sách và chào mẹ rồi đến lớp. Thấy bạn mới chưa biết chỗ ngồi, Mai chỉ giúp bạn.\nEm nên làm gì khi gặp bạn mới?",
+      "opts": [
+        "Bỏ đi",
+        "Chào và giúp bạn",
+        "Giấu đồ của bạn"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Chào và giúp bạn. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Gặp bác bảo vệ ở cổng, Tâm khoanh tay chào bác.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "bác",
+        "Tâm",
+        "chào"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: bác."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Mai chuẩn bị cặp từ tối.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "từ",
+        "tối",
+        "Mai"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: tối."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Thỏ Nâu buồn vì một tai hơi cụp.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "tai",
+        "cụp",
+        "Nâu"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: cụp."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nTrước lúc vào lớp, mẹ nắm tay An và hôn nhẹ lên bàn tay em. Khi nhớ mẹ, An nhìn bàn tay rồi bình tĩnh đọc bài cùng các bạn.\nKhi nhớ mẹ, An làm gì?",
+      "opts": [
+        "Chạy ra cổng",
+        "Bỏ đọc bài",
+        "Nhìn bàn tay"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Nhìn bàn tay. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Mẹ đi chợ và dặn Sơn ở nhà với bà”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu chấm (.)",
+        "Dấu hỏi (?)",
+        "Dấu phẩy (,)"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Qua tranh, bé thấy ruộng ở Sa Pa xếp thành từng bậc trên sườn đồi.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "tranh, Qua",
+        "sườn đồi",
+        "Qua tranh,"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Qua tranh,."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Tối đến, mẹ dọn cơm.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "cơm",
+        "dọn",
+        "đến"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: cơm."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nHổ có thân lớn và bước chân khỏe. Trong khu bảo tồn, cô hướng dẫn dặn khách đứng ở nơi quy định. Các bạn quan sát hổ từ xa và không cho hổ ăn.\nHổ có bước chân thế nào? (Trả lời ngắn, có dấu.)",
+      "answer": "khỏe",
+      "accepted": [
+        "khỏe"
+      ],
+      "explain": "Đáp án mẫu: khỏe."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Bé kể với bạn rằng quả bóng bị mất dù bóng vẫn trong cặp.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Bé kể",
+      "accepted": [
+        "Bé kể"
+      ],
+      "explain": "Đáp án mẫu: Bé kể."
+    }
+  ]
+}

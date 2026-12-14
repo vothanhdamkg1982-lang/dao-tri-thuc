@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-14",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 14: Ch, ch; Kh, kh",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “cha” có âm đầu nào sau đây?",
+      "opts": [
+        "kh",
+        "c",
+        "ch"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “cha” có âm đầu ch."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “khe” có âm đầu nào sau đây?",
+      "opts": [
+        "k",
+        "kh",
+        "ch"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “khe” có âm đầu kh."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “che” có âm đầu nào sau đây?",
+      "opts": [
+        "c",
+        "kh",
+        "ch"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “che” có âm đầu ch."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “khô” có âm đầu nào sau đây?",
+      "opts": [
+        "ch",
+        "kh",
+        "k"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “khô” có âm đầu kh."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “cha”.",
+      "opts": [
+        "che",
+        "khe",
+        "khô"
+      ],
+      "correct": 0,
+      "explain": "“che” và “cha” đều có âm đầu ch."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “khe”.",
+      "opts": [
+        "che",
+        "khó",
+        "cha"
+      ],
+      "correct": 1,
+      "explain": "“khó” và “khe” đều có âm đầu kh."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “che”.",
+      "opts": [
+        "khe",
+        "khô",
+        "chú"
+      ],
+      "correct": 2,
+      "explain": "“chú” và “che” đều có âm đầu ch."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “khô”.",
+      "opts": [
+        "cha",
+        "khe",
+        "che"
+      ],
+      "correct": 1,
+      "explain": "“khe” và “khô” đều có âm đầu kh."
+    },
+    {
+      "type": "tl",
+      "q": "Viết âm đầu trong tiếng “cha” (không thêm dấu thanh).",
+      "answer": "ch",
+      "accepted": [
+        "ch"
+      ],
+      "explain": "Đáp án mẫu: ch."
+    },
+    {
+      "type": "tl",
+      "q": "Viết âm đầu trong tiếng “khô” (không thêm dấu thanh).",
+      "answer": "kh",
+      "accepted": [
+        "kh"
+      ],
+      "explain": "Đáp án mẫu: kh."
+    }
+  ]
+}

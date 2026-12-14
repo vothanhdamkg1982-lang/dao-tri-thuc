@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-66",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 66: uôi, uôm",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “chuối” có vần nào sau đây?",
+      "opts": [
+        "uôi",
+        "uôm",
+        "ôi"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “chuối” có vần uôi."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “buồm” có vần nào sau đây?",
+      "opts": [
+        "uôm",
+        "ôm",
+        "uôi"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “buồm” có vần uôm."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu đ với vần uôi, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "tuổi",
+        "muối",
+        "đuôi"
+      ],
+      "correct": 2,
+      "explain": "Ghép đ với uôi, thêm thanh ngang, được tiếng đuôi."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu m với vần uôm, thanh ngã. Tiếng nào đúng?",
+      "opts": [
+        "muỗm",
+        "muối",
+        "đuôi"
+      ],
+      "correct": 0,
+      "explain": "Ghép m với uôm, thêm thanh ngã, được tiếng muỗm."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “chuối”.",
+      "opts": [
+        "nhuộm",
+        "nhuốm",
+        "đuôi"
+      ],
+      "correct": 2,
+      "explain": "“đuôi” và “chuối” đều có vần uôi."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “buồm”.",
+      "opts": [
+        "muối",
+        "đuôi",
+        "nhuộm"
+      ],
+      "correct": 2,
+      "explain": "“nhuộm” và “buồm” đều có vần uôm."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “đuôi”.",
+      "opts": [
+        "muỗm",
+        "tuổi",
+        "buồm"
+      ],
+      "correct": 1,
+      "explain": "“tuổi” và “đuôi” đều có vần uôi."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “muỗm”.",
+      "opts": [
+        "đuôi",
+        "buồm",
+        "muối"
+      ],
+      "correct": 1,
+      "explain": "“buồm” và “muỗm” đều có vần uôm."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “chuối” (không thêm dấu thanh).",
+      "answer": "uôi",
+      "accepted": [
+        "uôi"
+      ],
+      "explain": "Đáp án mẫu: uôi."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “muỗm” (không thêm dấu thanh).",
+      "answer": "uôm",
+      "accepted": [
+        "uôm"
+      ],
+      "explain": "Đáp án mẫu: uôm."
+    }
+  ]
+}

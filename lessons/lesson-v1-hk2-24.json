@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-24",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 4 – Bài 4: Nếu không may bị lạc",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nỞ hội chợ, Hoa không thấy mẹ. Em đứng gần quầy thông tin và nhờ cô nhân viên gọi mẹ. Hoa không đi theo người lạ ra khỏi hội chợ.\nHoa bị lạc ở đâu?",
+      "opts": [
+        "Hội chợ",
+        "Ở nhà",
+        "Trong lớp"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Hội chợ. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nỞ hội chợ, Hoa không thấy mẹ. Em đứng gần quầy thông tin và nhờ cô nhân viên gọi mẹ. Hoa không đi theo người lạ ra khỏi hội chợ.\nHoa nhờ ai giúp?",
+      "opts": [
+        "Người rủ ra ngoài",
+        "Cô nhân viên quầy thông tin",
+        "Một em bé khác"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Cô nhân viên quầy thông tin. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nỞ hội chợ, Hoa không thấy mẹ. Em đứng gần quầy thông tin và nhờ cô nhân viên gọi mẹ. Hoa không đi theo người lạ ra khỏi hội chợ.\nHoa không đi theo người lạ vì sao?",
+      "opts": [
+        "Vì muốn chơi tiếp",
+        "Vì không muốn gặp mẹ",
+        "Để giữ an toàn"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Để giữ an toàn. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nỞ hội chợ, Hoa không thấy mẹ. Em đứng gần quầy thông tin và nhờ cô nhân viên gọi mẹ. Hoa không đi theo người lạ ra khỏi hội chợ.\nNếu bị lạc, cách nào phù hợp?",
+      "opts": [
+        "Tự đi xa hơn",
+        "Nhờ người có nhiệm vụ hỗ trợ",
+        "Theo người lạ bất kỳ"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Nhờ người có nhiệm vụ hỗ trợ. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nỞ hội chợ, Hoa không thấy mẹ. Em đứng gần quầy thông tin và nhờ cô nhân viên gọi mẹ. Hoa không đi theo người lạ ra khỏi hội chợ.",
+      "opts": [
+        "Ở hội chợ, Hoa không thấy mẹ?",
+        "Ở hội chợ, Hoa không thấy mẹ.",
+        "ở hội chợ, Hoa không thấy mẹ."
+      ],
+      "correct": 1,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Ở hội chợ, Hoa không thấy mẹ.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "hội Ở",
+        "thấy mẹ",
+        "Ở hội"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Ở hội."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Ở hội chợ, Hoa không thấy mẹ.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "mẹ",
+        "chợ",
+        "hội"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: mẹ."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Ở hội chợ, Hoa không thấy mẹ”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu phẩy (,)",
+        "Dấu chấm (.)",
+        "Dấu hỏi (?)"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nỞ hội chợ, Hoa không thấy mẹ. Em đứng gần quầy thông tin và nhờ cô nhân viên gọi mẹ. Hoa không đi theo người lạ ra khỏi hội chợ.\nHoa đứng gần quầy gì? (Trả lời ngắn, có dấu.)",
+      "answer": "quầy thông tin",
+      "accepted": [
+        "quầy thông tin"
+      ],
+      "explain": "Đáp án mẫu: quầy thông tin."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Ở hội chợ, Hoa không thấy mẹ.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Ở hội",
+      "accepted": [
+        "Ở hội"
+      ],
+      "explain": "Đáp án mẫu: Ở hội."
+    }
+  ]
+}

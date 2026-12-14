@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk1-15",
+  "bank": "V4",
+  "term": 1,
+  "title": "Bài 15: Gặt chữ trên non",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMùa mưa, con đường đến lớp ở bản thường lầy lội. Linh để sách trong túi chống ướt, đi cùng người lớn trên đoạn khó. Khi gặp từ chưa hiểu, em đánh dấu và hỏi thầy hoặc tra từ điển. Những trang vở dần đầy lên nhờ sự kiên trì của Linh.\nHình ảnh trang vở đầy lên gợi điều gì?",
+      "opts": [
+        "Kiến thức tích lũy qua nỗ lực",
+        "Sách bị thấm nước",
+        "Linh viết chữ quá lớn"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Kiến thức tích lũy qua nỗ lực."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMùa mưa, con đường đến lớp ở bản thường lầy lội. Linh để sách trong túi chống ướt, đi cùng người lớn trên đoạn khó. Khi gặp từ chưa hiểu, em đánh dấu và hỏi thầy hoặc tra từ điển. Những trang vở dần đầy lên nhờ sự kiên trì của Linh.\nVì sao Linh đánh dấu từ chưa hiểu?",
+      "opts": [
+        "Để bỏ qua vĩnh viễn",
+        "Để thay bằng từ bất kì",
+        "Để tìm hiểu nghĩa sau đó"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Để tìm hiểu nghĩa sau đó."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMùa mưa, con đường đến lớp ở bản thường lầy lội. Linh để sách trong túi chống ướt, đi cùng người lớn trên đoạn khó. Khi gặp từ chưa hiểu, em đánh dấu và hỏi thầy hoặc tra từ điển. Những trang vở dần đầy lên nhờ sự kiên trì của Linh.\nCách học nào phù hợp với Linh?",
+      "opts": [
+        "Chỉ học từ đã biết",
+        "Đoán nghĩa rồi không kiểm tra",
+        "Chủ động hỏi và tra cứu"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Chủ động hỏi và tra cứu."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn biết nghĩa của từ “kiên trì”, em nên dùng công cụ nào?",
+      "opts": [
+        "Bản đồ giao thông",
+        "Từ điển tiếng Việt",
+        "Bảng thời khóa biểu"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Từ điển tiếng Việt."
+    },
+    {
+      "type": "mc",
+      "q": "Theo thứ tự chữ cái, từ nào đứng trước?",
+      "opts": [
+        "đường",
+        "bản",
+        "chữ"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: bản."
+    },
+    {
+      "type": "mc",
+      "q": "Khi một từ có nhiều nghĩa, nên chọn nghĩa theo điều gì?",
+      "opts": [
+        "Hình minh họa lớn nhất",
+        "Mục từ dài nhất",
+        "Ngữ cảnh của câu"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Ngữ cảnh của câu."
+    },
+    {
+      "type": "mc",
+      "q": "Khi tra từ điển, chữ cái đầu của từ “quê” là gì?",
+      "opts": [
+        "ê",
+        "u",
+        "q"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: q."
+    },
+    {
+      "type": "mc",
+      "q": "Một từ có hai nghĩa. Em chọn nghĩa nào để giải thích câu văn?",
+      "opts": [
+        "Nghĩa có số thứ tự lớn nhất.",
+        "Nghĩa phù hợp với những từ và ý xung quanh.",
+        "Nghĩa dài nhất trong mọi trường hợp."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Nghĩa phù hợp với những từ và ý xung quanh."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMùa mưa, con đường đến lớp ở bản thường lầy lội. Linh để sách trong túi chống ướt, đi cùng người lớn trên đoạn khó. Khi gặp từ chưa hiểu, em đánh dấu và hỏi thầy hoặc tra từ điển. Những trang vở dần đầy lên nhờ sự kiên trì của Linh.\nLinh dùng gì để bảo vệ sách? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "túi chống ướt",
+      "accepted": [
+        "túi chống ướt",
+        "túi chống nước"
+      ],
+      "explain": "Đáp án mẫu: túi chống ướt."
+    },
+    {
+      "type": "tl",
+      "q": "Điền từ thích hợp: “Tra … để tìm nghĩa của từ.” (Trả lời ngắn gọn, có dấu.)",
+      "answer": "từ điển",
+      "accepted": [
+        "từ điển"
+      ],
+      "explain": "Đáp án mẫu: từ điển."
+    }
+  ]
+}

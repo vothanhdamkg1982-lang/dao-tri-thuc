@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-70",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 70: Ôn tập và kể chuyện",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “chuông” có vần nào sau đây?",
+      "opts": [
+        "uông",
+        "ông",
+        "uôn"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “chuông” có vần uông."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “cuốn”.",
+      "opts": [
+        "luôn",
+        "uống",
+        "chuông"
+      ],
+      "correct": 0,
+      "explain": "“luôn” và “cuốn” đều có vần uôn."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “chuông”.",
+      "opts": [
+        "buồn",
+        "ruộng",
+        "cuốn"
+      ],
+      "correct": 1,
+      "explain": "“ruộng” và “chuông” đều có vần uông."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “buồng”.",
+      "opts": [
+        "cuốn",
+        "chuông",
+        "buồn"
+      ],
+      "correct": 1,
+      "explain": "“chuông” và “buồng” đều có vần uông."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu r với vần uôt, thanh nặng. Tiếng nào đúng?",
+      "opts": [
+        "luộc",
+        "chuột",
+        "ruột"
+      ],
+      "correct": 2,
+      "explain": "Ghép r với uôt, thêm thanh nặng, được tiếng ruột."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “hươu” có vần nào sau đây?",
+      "opts": [
+        "ươi",
+        "ưu",
+        "ươu"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “hươu” có vần ươu."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu m với vần uôm, thanh ngã. Tiếng nào đúng?",
+      "opts": [
+        "muỗm",
+        "muối",
+        "đuôi"
+      ],
+      "correct": 0,
+      "explain": "Ghép m với uôm, thêm thanh ngã, được tiếng muỗm."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “tươi” có vần nào sau đây?",
+      "opts": [
+        "ươu",
+        "ươi",
+        "ơi"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “tươi” có vần ươi."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “muỗm” (không thêm dấu thanh).",
+      "answer": "uôm",
+      "accepted": [
+        "uôm"
+      ],
+      "explain": "Đáp án mẫu: uôm."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “tươi” (không thêm dấu thanh).",
+      "answer": "ươi",
+      "accepted": [
+        "ươi"
+      ],
+      "explain": "Đáp án mẫu: ươi."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-39",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 7 – Bài 1: Tia nắng đi đâu?",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nSáng sớm, nắng chiếu vào bàn học của An. Đến trưa, vệt nắng chuyển sang nền nhà. An nhìn bóng cửa sổ và thấy ánh nắng chiếu ở chỗ khác.\nBuổi sáng nắng chiếu vào đâu?",
+      "opts": [
+        "Nền nhà",
+        "Ngoài cổng",
+        "Bàn học"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Bàn học. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nSáng sớm, nắng chiếu vào bàn học của An. Đến trưa, vệt nắng chuyển sang nền nhà. An nhìn bóng cửa sổ và thấy ánh nắng chiếu ở chỗ khác.\nĐến trưa vệt nắng ở đâu?",
+      "opts": [
+        "Trên sách luôn",
+        "Trong cặp",
+        "Nền nhà"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Nền nhà. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nSáng sớm, nắng chiếu vào bàn học của An. Đến trưa, vệt nắng chuyển sang nền nhà. An nhìn bóng cửa sổ và thấy ánh nắng chiếu ở chỗ khác.\nAn phát hiện gì?",
+      "opts": [
+        "Chỗ nắng chiếu thay đổi",
+        "Nắng do bàn tạo ra",
+        "Nắng ở mãi một chỗ"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Chỗ nắng chiếu thay đổi. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nSáng sớm, nắng chiếu vào bàn học của An. Đến trưa, vệt nắng chuyển sang nền nhà. An nhìn bóng cửa sổ và thấy ánh nắng chiếu ở chỗ khác.\nMuốn biết vệt nắng có đổi chỗ, nên làm gì?",
+      "opts": [
+        "Quan sát ở hai lúc",
+        "Nhắm mắt",
+        "Chỉ nhìn một lần"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Quan sát ở hai lúc. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nSáng sớm, nắng chiếu vào bàn học của An. Đến trưa, vệt nắng chuyển sang nền nhà. An nhìn bóng cửa sổ và thấy ánh nắng chiếu ở chỗ khác.",
+      "opts": [
+        "sáng sớm, nắng chiếu vào bàn học của An.",
+        "Sáng sớm, nắng chiếu vào bàn học của An?",
+        "Sáng sớm, nắng chiếu vào bàn học của An."
+      ],
+      "correct": 2,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Sáng sớm, nắng chiếu vào bàn học của An.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "của An",
+        "Sáng sớm,",
+        "sớm, Sáng"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Sáng sớm,."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Sáng sớm, nắng chiếu vào bàn học của An.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "chiếu",
+        "vào",
+        "An"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: An."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Sáng sớm, nắng chiếu vào bàn học của An”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu chấm (.)",
+        "Dấu hỏi (?)",
+        "Dấu phẩy (,)"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nSáng sớm, nắng chiếu vào bàn học của An. Đến trưa, vệt nắng chuyển sang nền nhà. An nhìn bóng cửa sổ và thấy ánh nắng chiếu ở chỗ khác.\nAn nhìn bóng của gì? (Trả lời ngắn, có dấu.)",
+      "answer": "cửa sổ",
+      "accepted": [
+        "cửa sổ"
+      ],
+      "explain": "Đáp án mẫu: cửa sổ."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Sáng sớm, nắng chiếu vào bàn học của An.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Sáng sớm,",
+      "accepted": [
+        "Sáng sớm,"
+      ],
+      "explain": "Đáp án mẫu: Sáng sớm,."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk1-27",
+  "bank": "V4",
+  "term": 1,
+  "title": "Bài 27: Nếu em có một khu vườn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhi mơ có một khu vườn nhỏ với cây ăn quả, hoa và một góc cho chim uống nước. Em vẽ sơ đồ, để lối đi đủ rộng và chừa chỗ nhận ánh sáng. Khi thấy góc trồng hoa quá chật, Nhi sửa lại bản vẽ. Ước mơ của em dần trở thành một kế hoạch có thể thực hiện.\nĐiều nào cho thấy Nhi biến ước mơ thành kế hoạch?",
+      "opts": [
+        "Chỉ tưởng tượng khi đi ngủ",
+        "Chỉ kể tên các loài hoa",
+        "Vẽ sơ đồ và điều chỉnh bố trí"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Vẽ sơ đồ và điều chỉnh bố trí."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhi mơ có một khu vườn nhỏ với cây ăn quả, hoa và một góc cho chim uống nước. Em vẽ sơ đồ, để lối đi đủ rộng và chừa chỗ nhận ánh sáng. Khi thấy góc trồng hoa quá chật, Nhi sửa lại bản vẽ. Ước mơ của em dần trở thành một kế hoạch có thể thực hiện.\nVì sao Nhi sửa góc trồng hoa?",
+      "opts": [
+        "Để làm lối đi hẹp hơn",
+        "Để không còn chỗ cho hoa",
+        "Để không gian phù hợp hơn"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Để không gian phù hợp hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhi mơ có một khu vườn nhỏ với cây ăn quả, hoa và một góc cho chim uống nước. Em vẽ sơ đồ, để lối đi đủ rộng và chừa chỗ nhận ánh sáng. Khi thấy góc trồng hoa quá chật, Nhi sửa lại bản vẽ. Ước mơ của em dần trở thành một kế hoạch có thể thực hiện.\nNếu muốn thêm nơi cho bướm, cách nào hợp lí?",
+      "opts": [
+        "Đặt mọi cây vào góc kín",
+        "Chọn cây hoa phù hợp và bố trí chỗ sáng",
+        "Bỏ toàn bộ lối đi"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Chọn cây hoa phù hợp và bố trí chỗ sáng."
+    },
+    {
+      "type": "mc",
+      "q": "Dấu gạch ngang đầu dòng trong “– Mình sẽ trồng thêm hoa!” dùng làm gì?",
+      "opts": [
+        "Đánh dấu từ viết sai",
+        "Đánh dấu lời nói trực tiếp",
+        "Kết thúc một đoạn văn"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Đánh dấu lời nói trực tiếp."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “– Em sẽ chừa lối đi rộng.”, dấu đầu dòng có tác dụng gì?",
+      "opts": [
+        "Giải thích tên cây",
+        "Đánh dấu lời nói trực tiếp",
+        "Liên kết các tiếng"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Đánh dấu lời nói trực tiếp."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào dùng tính từ phù hợp tả khu vườn?",
+      "opts": [
+        "Lối đi rộng, luống hoa gọn gàng.",
+        "Lối đi xẻng, luống hoa cuốc.",
+        "Lối đi tưới, luống hoa trồng."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Lối đi rộng, luống hoa gọn gàng."
+    },
+    {
+      "type": "mc",
+      "q": "Dấu gạch ngang dùng để đánh dấu ý liệt kê trong trường hợp nào?",
+      "opts": [
+        "Em nói – em muốn trồng cây.",
+        "Cây – xanh.",
+        "– Chuẩn bị hạt giống."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: – Chuẩn bị hạt giống."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào tả hoạt động và đặc điểm cùng lúc?",
+      "opts": [
+        "Em có một cuốn sách tả thỏ.",
+        "Chú thỏ là một con vật.",
+        "Chú thỏ nhảy nhanh, đôi tai dài rung nhẹ."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Chú thỏ nhảy nhanh, đôi tai dài rung nhẹ."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhi mơ có một khu vườn nhỏ với cây ăn quả, hoa và một góc cho chim uống nước. Em vẽ sơ đồ, để lối đi đủ rộng và chừa chỗ nhận ánh sáng. Khi thấy góc trồng hoa quá chật, Nhi sửa lại bản vẽ. Ước mơ của em dần trở thành một kế hoạch có thể thực hiện.\nNhi chừa một góc cho chim làm gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "uống nước",
+      "accepted": [
+        "uống nước"
+      ],
+      "explain": "Đáp án mẫu: uống nước."
+    },
+    {
+      "type": "tl",
+      "q": "Viết tên dấu ở đầu lời thoại: “–”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "dấu gạch ngang",
+      "accepted": [
+        "dấu gạch ngang",
+        "gạch ngang"
+      ],
+      "explain": "Đáp án mẫu: dấu gạch ngang."
+    }
+  ]
+}

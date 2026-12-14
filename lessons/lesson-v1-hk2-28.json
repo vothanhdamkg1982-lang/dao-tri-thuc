@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-28",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 5 – Bài 2: Câu chuyện của rễ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCây đậu trong chậu có lá xanh. Mai nhẹ nhàng tưới nước vào đất. Rễ hút nước cho cây. Mai hiểu rằng phần rễ dưới đất cũng rất quan trọng.\nMai tưới nước vào đâu?",
+      "opts": [
+        "Đất",
+        "Mặt bàn",
+        "Cửa sổ"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Đất. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCây đậu trong chậu có lá xanh. Mai nhẹ nhàng tưới nước vào đất. Rễ hút nước cho cây. Mai hiểu rằng phần rễ dưới đất cũng rất quan trọng.\nRễ có tác dụng gì trong đoạn?",
+      "opts": [
+        "Hút nước cho cây",
+        "Làm mây bay",
+        "Tạo ánh sáng"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Hút nước cho cây. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCây đậu trong chậu có lá xanh. Mai nhẹ nhàng tưới nước vào đất. Rễ hút nước cho cây. Mai hiểu rằng phần rễ dưới đất cũng rất quan trọng.\nVì sao rễ quan trọng?",
+      "opts": [
+        "Giúp cây có nước",
+        "Che mặt trời",
+        "Làm chậu đổi màu"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Giúp cây có nước. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCây đậu trong chậu có lá xanh. Mai nhẹ nhàng tưới nước vào đất. Rễ hút nước cho cây. Mai hiểu rằng phần rễ dưới đất cũng rất quan trọng.\nKhi chăm cây, nên làm gì?",
+      "opts": [
+        "Bẻ thân cây",
+        "Tưới vừa đủ",
+        "Nhổ rễ lên"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Tưới vừa đủ. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nCây đậu trong chậu có lá xanh. Mai nhẹ nhàng tưới nước vào đất. Rễ hút nước cho cây. Mai hiểu rằng phần rễ dưới đất cũng rất quan trọng.",
+      "opts": [
+        "Cây đậu trong chậu có lá xanh?",
+        "Cây đậu trong chậu có lá xanh.",
+        "cây đậu trong chậu có lá xanh."
+      ],
+      "correct": 1,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Cây đậu trong chậu có lá xanh.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "đậu Cây",
+        "lá xanh",
+        "Cây đậu"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Cây đậu."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Cây đậu trong chậu có lá xanh.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "lá",
+        "đậu",
+        "xanh"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: xanh."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Cây đậu trong chậu có lá xanh”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu chấm (.)",
+        "Dấu hỏi (?)",
+        "Dấu phẩy (,)"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nCây đậu trong chậu có lá xanh. Mai nhẹ nhàng tưới nước vào đất. Rễ hút nước cho cây. Mai hiểu rằng phần rễ dưới đất cũng rất quan trọng.\nCây gì được trồng trong chậu? (Trả lời ngắn, có dấu.)",
+      "answer": "cây đậu",
+      "accepted": [
+        "cây đậu"
+      ],
+      "explain": "Đáp án mẫu: cây đậu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Cây đậu trong chậu có lá xanh.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Cây đậu",
+      "accepted": [
+        "Cây đậu"
+      ],
+      "explain": "Đáp án mẫu: Cây đậu."
+    }
+  ]
+}

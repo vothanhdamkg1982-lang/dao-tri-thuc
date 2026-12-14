@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk1-30",
+  "bank": "V5",
+  "term": 1,
+  "title": "Bài 30: Nghệ thuật múa ba lê",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong tiết tìm hiểu ba lê, lớp xem một đoạn biểu diễn không có lời thoại. Hoa nhận ra chuyển động chậm và nét mặt có thể gợi tâm trạng nhân vật. Bạn khác cảm nhận hơi khác; cả hai cùng chỉ ra động tác làm căn cứ cho nhận xét. Cô khuyến khích các bạn tôn trọng cách cảm thụ có lí lẽ.\nVì sao hai bạn đều chỉ ra động tác?",
+      "opts": [
+        "Để chứng minh chỉ có một ý kiến đúng",
+        "Để không cần xem buổi diễn",
+        "Để giải thích cảm nhận bằng chi tiết quan sát"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Để giải thích cảm nhận bằng chi tiết quan sát. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong tiết tìm hiểu ba lê, lớp xem một đoạn biểu diễn không có lời thoại. Hoa nhận ra chuyển động chậm và nét mặt có thể gợi tâm trạng nhân vật. Bạn khác cảm nhận hơi khác; cả hai cùng chỉ ra động tác làm căn cứ cho nhận xét. Cô khuyến khích các bạn tôn trọng cách cảm thụ có lí lẽ.\nĐiều nào thể hiện đặc trưng nghệ thuật trong đoạn?",
+      "opts": [
+        "Khán giả đọc đáp án trên bảng",
+        "Chuyển động và nét mặt truyền tải cảm xúc",
+        "Lời thoại kể hết câu chuyện"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Chuyển động và nét mặt truyền tải cảm xúc. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong tiết tìm hiểu ba lê, lớp xem một đoạn biểu diễn không có lời thoại. Hoa nhận ra chuyển động chậm và nét mặt có thể gợi tâm trạng nhân vật. Bạn khác cảm nhận hơi khác; cả hai cùng chỉ ra động tác làm căn cứ cho nhận xét. Cô khuyến khích các bạn tôn trọng cách cảm thụ có lí lẽ.\nThái độ nào phù hợp khi có cảm nhận khác nhau?",
+      "opts": [
+        "Buộc mọi người đồng ý",
+        "Lắng nghe và trao đổi bằng lí lẽ",
+        "Bỏ qua mọi chi tiết biểu diễn"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Lắng nghe và trao đổi bằng lí lẽ. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong tiết tìm hiểu ba lê, lớp xem một đoạn biểu diễn không có lời thoại. Hoa nhận ra chuyển động chậm và nét mặt có thể gợi tâm trạng nhân vật. Bạn khác cảm nhận hơi khác; cả hai cùng chỉ ra động tác làm căn cứ cho nhận xét. Cô khuyến khích các bạn tôn trọng cách cảm thụ có lí lẽ.\n“Cảm thụ” nghĩa gì?",
+      "opts": [
+        "Tiếp nhận và cảm nhận vẻ đẹp tác phẩm",
+        "Đo chiều dài sân khấu",
+        "Học thuộc tên mọi động tác"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Tiếp nhận và cảm nhận vẻ đẹp tác phẩm. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Điền kết từ phù hợp: “Chú ốc sửa cánh ... vẫn chưa bay được.”",
+      "opts": [
+        "vì",
+        "để",
+        "nhưng"
+      ],
+      "correct": 2,
+      "explain": "Nhưng biểu thị sự đối lập với kết quả mong đợi."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào dùng kết từ biểu thị mục đích?",
+      "opts": [
+        "Trời mưa nhưng lớp vẫn học.",
+        "Mai và Hòa cùng hát.",
+        "Nhóm tập luyện để biểu diễn tốt hơn."
+      ],
+      "correct": 2,
+      "explain": "Để biểu thị mục đích của việc tập luyện."
+    },
+    {
+      "type": "mc",
+      "q": "Khi giới thiệu nhân vật phim, nên dùng chi tiết nào để chứng minh nhân vật tốt bụng?",
+      "opts": [
+        "Hành động giúp bạn lúc khó khăn",
+        "Màu của màn hình",
+        "Số phút phim chạy"
+      ],
+      "correct": 0,
+      "explain": "Hành động làm rõ tính cách."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu nhận xét nhân vật kèm lí do?",
+      "opts": [
+        "Em quý nhân vật vì bạn ấy biết sửa lỗi sau mỗi lần thử.",
+        "Nhân vật xuất hiện trong phim.",
+        "Phim có tên gọi riêng."
+      ],
+      "correct": 0,
+      "explain": "Vì nối nhận xét với lí do cụ thể."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong tiết tìm hiểu ba lê, lớp xem một đoạn biểu diễn không có lời thoại. Hoa nhận ra chuyển động chậm và nét mặt có thể gợi tâm trạng nhân vật. Bạn khác cảm nhận hơi khác; cả hai cùng chỉ ra động tác làm căn cứ cho nhận xét. Cô khuyến khích các bạn tôn trọng cách cảm thụ có lí lẽ.\nĐoạn biểu diễn không có phần nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "lời thoại",
+      "accepted": [
+        "lời thoại",
+        "lời nói của nhân vật"
+      ],
+      "explain": "Đáp án mẫu: lời thoại."
+    },
+    {
+      "type": "tl",
+      "q": "Viết kết từ chỉ quan hệ đối lập trong “Trời lạnh nhưng mọi người vẫn đến xem”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "nhưng",
+      "accepted": [
+        "nhưng"
+      ],
+      "explain": "Đáp án mẫu: nhưng."
+    }
+  ]
+}

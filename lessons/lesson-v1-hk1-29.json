@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-29",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 29: Luyện tập chính tả",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền chữ để được tiếng “bé”: …é.",
+      "opts": [
+        "đ",
+        "b",
+        "d"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: b."
+    },
+    {
+      "type": "mc",
+      "q": "Điền âm đầu vào …ế để được tên đồ dùng để ngồi.",
+      "opts": [
+        "g",
+        "ngh",
+        "gh"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: gh."
+    },
+    {
+      "type": "mc",
+      "q": "Điền âm đầu vào …ỉ (con vật hay leo cây: khỉ).",
+      "opts": [
+        "kh",
+        "nh",
+        "ch"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: kh."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn âm đầu viết đúng trong tiếng “nghe”.",
+      "opts": [
+        "ng",
+        "g",
+        "ngh"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: ngh."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết đúng tên con vật: con gà.",
+      "opts": [
+        "gà",
+        "ghà",
+        "ngà"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: gà."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết đúng tiếng “trê” trong cá trê.",
+      "opts": [
+        "tê",
+        "chê",
+        "trê"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: trê."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn chữ đứng đầu tiếng “kê”.",
+      "opts": [
+        "c",
+        "q",
+        "k"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: k."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết đúng của tiếng chỉ đồ dùng để ghi bài: …ở.",
+      "opts": [
+        "vở",
+        "bở",
+        "xở"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: vở."
+    },
+    {
+      "type": "tl",
+      "q": "Viết tiếng chỉ đồ dùng để ngồi (ghế).",
+      "answer": "ghế",
+      "accepted": [
+        "ghế"
+      ],
+      "explain": "Đáp án mẫu: ghế."
+    },
+    {
+      "type": "tl",
+      "q": "Ghép ngh với ê, thêm dấu nặng.",
+      "answer": "nghệ",
+      "accepted": [
+        "nghệ"
+      ],
+      "explain": "Đáp án mẫu: nghệ."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-01",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 1: A, a",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Chữ a thường nằm ở đâu trong dãy A – a – A?",
+      "opts": [
+        "Cuối",
+        "Đầu",
+        "Giữa"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Giữa."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn chữ a in thường.",
+      "opts": [
+        "A",
+        "o",
+        "a"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: a."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn chữ A in hoa.",
+      "opts": [
+        "O",
+        "a",
+        "A"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: A."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp nào là cùng một chữ a, viết hoa và viết thường?",
+      "opts": [
+        "A – a",
+        "A – o",
+        "O – a"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: A – a."
+    },
+    {
+      "type": "mc",
+      "q": "Dãy nào có hai chữ a thường?",
+      "opts": [
+        "A A a",
+        "a a A",
+        "A a A"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: a a A."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ nào giống chữ ở giữa dãy A – a – A?",
+      "opts": [
+        "o",
+        "a",
+        "A"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: a."
+    },
+    {
+      "type": "mc",
+      "q": "Dãy nào chỉ có chữ a viết hoa?",
+      "opts": [
+        "A a A",
+        "A A A",
+        "a a a"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: A A A."
+    },
+    {
+      "type": "mc",
+      "q": "Điền chữ a thường: A – … – A.",
+      "opts": [
+        "a",
+        "o",
+        "A"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: a."
+    },
+    {
+      "type": "tl",
+      "q": "Gõ chữ a.",
+      "answer": "a",
+      "accepted": [
+        "a"
+      ],
+      "explain": "Đáp án mẫu: a."
+    },
+    {
+      "type": "tl",
+      "q": "Gõ chữ a hai lần, cách nhau một khoảng trắng.",
+      "answer": "a a",
+      "accepted": [
+        "a a"
+      ],
+      "explain": "Đáp án mẫu: a a."
+    }
+  ]
+}

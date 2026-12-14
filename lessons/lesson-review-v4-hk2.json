@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-review-v4-hk2",
+  "bank": "V4",
+  "term": 2,
+  "title": "Ôn tập cuối học kỳ II",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ một buổi sinh hoạt, lớp đọc tư liệu về danh y Hải Thượng Lãn Ông và thảo luận về y đức. Cô đưa ra tình huống một người bệnh gặp khó khăn khi đi khám. Các bạn đề xuất lắng nghe, hướng dẫn tận tình và không phân biệt hoàn cảnh. Nhóm hiểu rằng kiến thức chữa bệnh cần đi cùng lòng thương người.\nVì sao nhóm nhắc đến lòng thương người?",
+      "opts": [
+        "Y đức cần sự quan tâm đến người bệnh",
+        "Mọi người bệnh đều có hoàn cảnh giống nhau",
+        "Kiến thức y học không cần thiết"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Y đức cần sự quan tâm đến người bệnh."
+    },
+    {
+      "type": "mc",
+      "q": "Vị ngữ trong câu “Mai gọi điện cảm ơn ông” là gì?",
+      "opts": [
+        "ông",
+        "gọi điện cảm ơn ông",
+        "Mai"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: gọi điện cảm ơn ông."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBên cửa sổ lớp có cây nhỏ tỏa bóng lên bàn đọc sách. Vy thấy những bạn chờ bố mẹ thường ngồi dưới bóng ấy. Em viết một đoạn tưởng tượng mình là cây, mong che nắng cho bạn và giữ sân trường mát. Hôm sau, Vy đăng kí cùng nhóm chăm cây.\nViệc nào biến ý tưởng thành hành động?",
+      "opts": [
+        "Chờ cây tự mọc thêm",
+        "Chỉ đọc tên cây",
+        "Đăng kí cùng nhóm chăm cây"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Đăng kí cùng nhóm chăm cây."
+    },
+    {
+      "type": "mc",
+      "q": "Thêm cụm nào để cho biết thời điểm của câu “Lớp đến phòng truyền thống”?",
+      "opts": [
+        "Bằng chiếc bút,",
+        "Sáng nay,",
+        "Vì mưa lớn,"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Sáng nay,."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMẹ thường hát một giai điệu quê nhà khi chuẩn bị bữa cơm. Có lần con hỏi về những hình ảnh cánh đồng trong lời hát, mẹ kể thời nhỏ đi học qua bờ ruộng. Con hình dung tuổi thơ của mẹ và hiểu thêm vì sao mẹ quý từng hạt gạo. Bài hát trở thành sợi dây nối hai thế hệ.\nKhi thuật lại cuộc trò chuyện, nên tập trung vào gì?",
+      "opts": [
+        "Chỉ thời lượng bài hát",
+        "Câu hỏi, lời kể của mẹ và điều con hiểu ra",
+        "Chỉ tên các món ăn"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Câu hỏi, lời kể của mẹ và điều con hiểu ra."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào có trạng ngữ chỉ phương tiện?",
+      "opts": [
+        "Trong vườn, em vẽ sơ đồ cây.",
+        "Bằng bút màu, em vẽ sơ đồ cây.",
+        "Để nhớ bài, em vẽ sơ đồ cây."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Bằng bút màu, em vẽ sơ đồ cây."
+    },
+    {
+      "type": "mc",
+      "q": "Dấu ngoặc kép trong câu Bạn gọi dòng sông là “dải lụa xanh” đánh dấu gì?",
+      "opts": [
+        "Cách gọi có ý nghĩa đặc biệt",
+        "Tên chính thức của cơ quan",
+        "Thời gian diễn ra sự việc"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Cách gọi có ý nghĩa đặc biệt."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào phù hợp kết bài mở rộng tả cây?",
+      "opts": [
+        "Thân cây có nhiều vết sần.",
+        "Em mong cây mãi xanh để các thế hệ sau còn có bóng mát.",
+        "Lá cây màu xanh đậm."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Em mong cây mãi xanh để các thế hệ sau còn có bóng mát."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong tiết đọc về khí hậu, lớp quan sát hai hình ảnh băng ở hai thời điểm và đọc chú thích đi kèm. Các bạn nhận ra diện tích băng trong hình sau nhỏ hơn. Cô nhắc rằng một cặp ảnh chưa đủ giải thích mọi nguyên nhân, cần xem thêm dữ liệu dài hạn. Nhóm thảo luận những việc có thể làm để tiết kiệm năng lượng.\nNhóm muốn tiết kiệm gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "năng lượng",
+      "accepted": [
+        "năng lượng"
+      ],
+      "explain": "Đáp án mẫu: năng lượng."
+    },
+    {
+      "type": "tl",
+      "q": "Viết tên dấu dùng ngăn cách các mục trong “sách, nhãn, bút”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "dấu phẩy",
+      "accepted": [
+        "dấu phẩy",
+        "phẩy"
+      ],
+      "explain": "Đáp án mẫu: dấu phẩy."
+    }
+  ]
+}

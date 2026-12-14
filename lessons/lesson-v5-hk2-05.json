@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk2-05",
+  "bank": "V5",
+  "term": 2,
+  "title": "Bài 5: Giỏ hoa tháng Năm",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhân dịp thăm một người có nhiều đóng góp cho khu phố, lớp tự làm giỏ hoa và chuẩn bị những lời cảm ơn cụ thể. Mỗi bạn tìm hiểu một việc tốt người ấy từng làm. Trong buổi gặp, các em không đọc một lời chúc chung chung mà kể điều mình biết ơn và hứa tiếp nối việc tốt bằng hành động nhỏ.\nVì sao lời cảm ơn trở nên ý nghĩa?",
+      "opts": [
+        "Tất cả lời nói đều giống nhau",
+        "Gắn với việc làm cụ thể và sự tiếp nối",
+        "Được viết bằng chữ thật to"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Gắn với việc làm cụ thể và sự tiếp nối. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhân dịp thăm một người có nhiều đóng góp cho khu phố, lớp tự làm giỏ hoa và chuẩn bị những lời cảm ơn cụ thể. Mỗi bạn tìm hiểu một việc tốt người ấy từng làm. Trong buổi gặp, các em không đọc một lời chúc chung chung mà kể điều mình biết ơn và hứa tiếp nối việc tốt bằng hành động nhỏ.\nChi tiết nào thể hiện lòng biết ơn bằng hành động?",
+      "opts": [
+        "Chỉ chọn hoa đẹp",
+        "Chỉ mang giỏ hoa đến",
+        "Hứa tiếp nối việc tốt bằng hành động nhỏ"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Hứa tiếp nối việc tốt bằng hành động nhỏ. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhân dịp thăm một người có nhiều đóng góp cho khu phố, lớp tự làm giỏ hoa và chuẩn bị những lời cảm ơn cụ thể. Mỗi bạn tìm hiểu một việc tốt người ấy từng làm. Trong buổi gặp, các em không đọc một lời chúc chung chung mà kể điều mình biết ơn và hứa tiếp nối việc tốt bằng hành động nhỏ.\nNếu viết đoạn tả người ấy, nên chọn chi tiết nào?",
+      "opts": [
+        "Số ghế của lớp",
+        "Số bông hoa trong giỏ",
+        "Cử chỉ và việc làm thể hiện sự tận tụy"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Cử chỉ và việc làm thể hiện sự tận tụy. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhân dịp thăm một người có nhiều đóng góp cho khu phố, lớp tự làm giỏ hoa và chuẩn bị những lời cảm ơn cụ thể. Mỗi bạn tìm hiểu một việc tốt người ấy từng làm. Trong buổi gặp, các em không đọc một lời chúc chung chung mà kể điều mình biết ơn và hứa tiếp nối việc tốt bằng hành động nhỏ.\n“Tiếp nối” có nghĩa gì?",
+      "opts": [
+        "Làm tiếp và phát huy điều đã có",
+        "Chấm dứt ngay",
+        "Lặp lại lời nói mà không làm"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Làm tiếp và phát huy điều đã có. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Điền cặp kết từ: “... đường xa ... bố vẫn về thăm nhà.”",
+      "opts": [
+        "Tuy – nhưng",
+        "Vì – nên",
+        "Nếu – thì"
+      ],
+      "correct": 0,
+      "explain": "Tuy – nhưng thể hiện sự tương phản giữa trở ngại và kết quả."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào có cặp từ hô ứng biểu thị sự việc xảy ra tiếp nối nhanh?",
+      "opts": [
+        "Bố về nhà vì công việc đã xong.",
+        "Bố vừa về đến nhà, em đã chạy ra đón.",
+        "Bố về và nghỉ ngơi."
+      ],
+      "correct": 1,
+      "explain": "Vừa – đã cho thấy hai sự việc diễn ra gần nhau về thời gian."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Trời càng lạnh, mẹ càng kéo kín áo cho em”, cặp từ nào nối các vế?",
+      "opts": [
+        "trời – mẹ",
+        "lạnh – áo",
+        "càng – càng"
+      ],
+      "correct": 2,
+      "explain": "Cặp càng – càng biểu thị mức độ tăng tương ứng."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào làm rõ vẻ hiền hậu của người được tả?",
+      "opts": [
+        "Bà cao khoảng một mét rưỡi.",
+        "Bà mỉm cười, nhẹ nhàng giải thích khi em làm sai.",
+        "Bà ngồi trên chiếc ghế gỗ."
+      ],
+      "correct": 1,
+      "explain": "Cử chỉ và lời nói cho thấy tính cách hiền hậu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhân dịp thăm một người có nhiều đóng góp cho khu phố, lớp tự làm giỏ hoa và chuẩn bị những lời cảm ơn cụ thể. Mỗi bạn tìm hiểu một việc tốt người ấy từng làm. Trong buổi gặp, các em không đọc một lời chúc chung chung mà kể điều mình biết ơn và hứa tiếp nối việc tốt bằng hành động nhỏ.\nLớp tự làm vật gì để tặng? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "giỏ hoa",
+      "accepted": [
+        "giỏ hoa",
+        "một giỏ hoa"
+      ],
+      "explain": "Đáp án mẫu: giỏ hoa."
+    },
+    {
+      "type": "tl",
+      "q": "Điền từ còn thiếu trong cặp kết từ “Nếu em chăm luyện tập ... em sẽ tiến bộ”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "thì",
+      "accepted": [
+        "thì"
+      ],
+      "explain": "Đáp án mẫu: thì."
+    }
+  ]
+}

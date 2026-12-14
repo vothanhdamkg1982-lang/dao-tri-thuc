@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk1-05",
+  "bank": "V5",
+  "term": 1,
+  "title": "Bài 5: Tiếng hạt nảy mầm",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTại buổi giao lưu với một bạn khiếm thính, nhóm của Phương muốn giới thiệu quá trình hạt đậu nảy mầm. Thay vì chỉ thuyết trình, các bạn dùng hình vẽ theo từng ngày và cho bạn quan sát chậu đậu thật. Bạn chăm chú chỉ vào chiếc lá đầu tiên rồi ghi câu hỏi vào giấy. Nhóm hiểu rằng kiến thức có thể được chia sẻ qua nhiều cách.\nVì sao nhóm thay đổi cách giới thiệu?",
+      "opts": [
+        "Để bỏ phần giải thích quá trình nảy mầm",
+        "Để mọi người không cần đặt câu hỏi",
+        "Để bạn dễ tiếp nhận thông tin bằng quan sát"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Để bạn dễ tiếp nhận thông tin bằng quan sát. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTại buổi giao lưu với một bạn khiếm thính, nhóm của Phương muốn giới thiệu quá trình hạt đậu nảy mầm. Thay vì chỉ thuyết trình, các bạn dùng hình vẽ theo từng ngày và cho bạn quan sát chậu đậu thật. Bạn chăm chú chỉ vào chiếc lá đầu tiên rồi ghi câu hỏi vào giấy. Nhóm hiểu rằng kiến thức có thể được chia sẻ qua nhiều cách.\nChi tiết nào cho thấy bạn tích cực tham gia?",
+      "opts": [
+        "Bạn chỉ vào lá và ghi câu hỏi",
+        "Chậu đậu được đặt trên bàn",
+        "Nhóm có hình vẽ"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Bạn chỉ vào lá và ghi câu hỏi. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTại buổi giao lưu với một bạn khiếm thính, nhóm của Phương muốn giới thiệu quá trình hạt đậu nảy mầm. Thay vì chỉ thuyết trình, các bạn dùng hình vẽ theo từng ngày và cho bạn quan sát chậu đậu thật. Bạn chăm chú chỉ vào chiếc lá đầu tiên rồi ghi câu hỏi vào giấy. Nhóm hiểu rằng kiến thức có thể được chia sẻ qua nhiều cách.\nBài học phù hợp nhất là gì?",
+      "opts": [
+        "Ai cũng phải học bằng cách nghe",
+        "Chỉ dùng tranh mà không giải thích",
+        "Tôn trọng nhu cầu giao tiếp khác nhau"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Tôn trọng nhu cầu giao tiếp khác nhau. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTại buổi giao lưu với một bạn khiếm thính, nhóm của Phương muốn giới thiệu quá trình hạt đậu nảy mầm. Thay vì chỉ thuyết trình, các bạn dùng hình vẽ theo từng ngày và cho bạn quan sát chậu đậu thật. Bạn chăm chú chỉ vào chiếc lá đầu tiên rồi ghi câu hỏi vào giấy. Nhóm hiểu rằng kiến thức có thể được chia sẻ qua nhiều cách.\n“Chăm chú” trong đoạn chỉ thái độ nào?",
+      "opts": [
+        "Vội vàng",
+        "Thờ ơ",
+        "Tập trung"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Tập trung. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "“Mai và Linh hoàn thành tranh. Hai bạn mang ... đến lớp.” Điền từ thay cho bức tranh đã nêu.",
+      "opts": [
+        "nó",
+        "ai",
+        "họ"
+      ],
+      "correct": 0,
+      "explain": "Nó thay cho bức tranh trong ngữ cảnh này."
+    },
+    {
+      "type": "mc",
+      "q": "Trong cuộc họp nhóm, câu xưng hô nào phù hợp nhất?",
+      "opts": [
+        "Bọn nó phải làm hết việc cho tớ.",
+        "Chúng mình cùng kiểm tra kết quả nhé.",
+        "Mày không được góp ý."
+      ],
+      "correct": 1,
+      "explain": "Chúng mình tạo thái độ hợp tác, phù hợp bạn bè."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu kết quả cụ thể trong báo cáo công việc?",
+      "opts": [
+        "Mọi người đều vui.",
+        "Nhóm đã hoàn thành 12 nhãn sách và còn 3 nhãn cần sửa.",
+        "Nhóm làm rất nhiều việc hay."
+      ],
+      "correct": 1,
+      "explain": "Báo cáo cần kết quả rõ, có thể đối chiếu."
+    },
+    {
+      "type": "mc",
+      "q": "Khi chỉnh báo cáo có số liệu khác nhau ở hai đoạn, nên làm gì?",
+      "opts": [
+        "Chọn số lớn hơn cho đẹp",
+        "Đối chiếu ghi chép và sửa theo số liệu đúng",
+        "Giữ cả hai để báo cáo dài"
+      ],
+      "correct": 1,
+      "explain": "Số liệu phải nhất quán với kết quả thực tế."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTại buổi giao lưu với một bạn khiếm thính, nhóm của Phương muốn giới thiệu quá trình hạt đậu nảy mầm. Thay vì chỉ thuyết trình, các bạn dùng hình vẽ theo từng ngày và cho bạn quan sát chậu đậu thật. Bạn chăm chú chỉ vào chiếc lá đầu tiên rồi ghi câu hỏi vào giấy. Nhóm hiểu rằng kiến thức có thể được chia sẻ qua nhiều cách.\nBạn ghi câu hỏi vào vật gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "giấy",
+      "accepted": [
+        "giấy",
+        "tờ giấy"
+      ],
+      "explain": "Đáp án mẫu: giấy."
+    },
+    {
+      "type": "tl",
+      "q": "Trong “Chúng tôi đã kiểm tra sản phẩm”, đại từ nào chỉ nhóm người nói? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "chúng tôi",
+      "accepted": [
+        "chúng tôi"
+      ],
+      "explain": "Đáp án mẫu: chúng tôi."
+    }
+  ]
+}

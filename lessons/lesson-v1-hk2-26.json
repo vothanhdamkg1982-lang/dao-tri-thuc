@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-26",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 4 – Ôn tập: Điều em cần biết",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nBố đưa Hải đến ngã tư. Đèn dành cho người đi bộ màu đỏ, hai bố con đứng chờ. Khi đèn chuyển xanh, bố quan sát xe rồi dắt Hải qua đường.\nEm qua đường cùng người lớn nên làm gì?",
+      "opts": [
+        "Nghe hướng dẫn và quan sát",
+        "Chạy trước",
+        "Tự tách ra"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Nghe hướng dẫn và quan sát. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nGặp bác bảo vệ ở cổng, Tâm khoanh tay chào bác. Vào lớp, em chào cô và các bạn. Ai cũng mỉm cười đáp lại.\nTâm gặp ai ở cổng?",
+      "opts": [
+        "Bác bảo vệ",
+        "Em nhỏ",
+        "Bà của bạn"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Bác bảo vệ. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Mẹ đi chợ và dặn Sơn ở nhà với bà.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "nhà",
+        "bà",
+        "chợ"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: bà."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nGặp bác bảo vệ ở cổng, Tâm khoanh tay chào bác. Vào lớp, em chào cô và các bạn. Ai cũng mỉm cười đáp lại.\nTâm làm gì khi gặp bác?",
+      "opts": [
+        "Chạy qua không nói",
+        "Đòi bác mở cặp",
+        "Khoanh tay chào"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Khoanh tay chào. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Gặp bác bảo vệ ở cổng, Tâm khoanh tay chào bác.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "bác",
+        "Tâm",
+        "chào"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: bác."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nBố đưa Hải đến ngã tư. Đèn dành cho người đi bộ màu đỏ, hai bố con đứng chờ. Khi đèn chuyển xanh, bố quan sát xe rồi dắt Hải qua đường.\nVì sao cần chờ đèn phù hợp?",
+      "opts": [
+        "Để đếm xe cho vui",
+        "Để đi chơi lâu hơn",
+        "Để qua đường an toàn"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Để qua đường an toàn. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nTrước bữa trưa, Vy thấy tay dính đất. Em làm ướt tay, xoa xà phòng rồi rửa sạch dưới vòi nước. Vy lau khô tay trước khi ngồi vào bàn.\nVì sao Vy cần rửa tay?",
+      "opts": [
+        "Tay dính đất và sắp ăn",
+        "Tay vừa lau khô",
+        "Để làm ướt bàn"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Tay dính đất và sắp ăn. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nGặp bác bảo vệ ở cổng, Tâm khoanh tay chào bác. Vào lớp, em chào cô và các bạn. Ai cũng mỉm cười đáp lại.\nKhi gặp người quen, em nên làm gì?",
+      "opts": [
+        "Chào hỏi phù hợp",
+        "Giả vờ không thấy",
+        "Chen ngang"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Chào hỏi phù hợp. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nBố đưa Hải đến ngã tư. Đèn dành cho người đi bộ màu đỏ, hai bố con đứng chờ. Khi đèn chuyển xanh, bố quan sát xe rồi dắt Hải qua đường.\nĐèn dành cho ai? (Trả lời ngắn, có dấu.)",
+      "answer": "người đi bộ",
+      "accepted": [
+        "người đi bộ"
+      ],
+      "explain": "Đáp án mẫu: người đi bộ."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nỞ hội chợ, Hoa không thấy mẹ. Em đứng gần quầy thông tin và nhờ cô nhân viên gọi mẹ. Hoa không đi theo người lạ ra khỏi hội chợ.\nHoa đứng gần quầy gì? (Trả lời ngắn, có dấu.)",
+      "answer": "quầy thông tin",
+      "accepted": [
+        "quầy thông tin"
+      ],
+      "explain": "Đáp án mẫu: quầy thông tin."
+    }
+  ]
+}

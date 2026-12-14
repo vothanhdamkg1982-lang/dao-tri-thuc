@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-59",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 59: ang, ăng, âng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “bàng” có vần nào sau đây?",
+      "opts": [
+        "ăng",
+        "âng",
+        "ang"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “bàng” có vần ang."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “măng” có vần nào sau đây?",
+      "opts": [
+        "ăng",
+        "ang",
+        "âng"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “măng” có vần ăng."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu t với vần âng, thanh huyền. Tiếng nào đúng?",
+      "opts": [
+        "trăng",
+        "bàng",
+        "tầng"
+      ],
+      "correct": 2,
+      "explain": "Ghép t với âng, thêm thanh huyền, được tiếng tầng."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu s với vần ang, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "bàng",
+        "hang",
+        "sang"
+      ],
+      "correct": 2,
+      "explain": "Ghép s với ang, thêm thanh ngang, được tiếng sang."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “bàng”.",
+      "opts": [
+        "sang",
+        "răng",
+        "măng"
+      ],
+      "correct": 0,
+      "explain": "“sang” và “bàng” đều có vần ang."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “măng”.",
+      "opts": [
+        "răng",
+        "bàng",
+        "sang"
+      ],
+      "correct": 0,
+      "explain": "“răng” và “măng” đều có vần ăng."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “tầng”.",
+      "opts": [
+        "bàng",
+        "dâng",
+        "trăng"
+      ],
+      "correct": 1,
+      "explain": "“dâng” và “tầng” đều có vần âng."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “sang”.",
+      "opts": [
+        "bàng",
+        "măng",
+        "răng"
+      ],
+      "correct": 0,
+      "explain": "“bàng” và “sang” đều có vần ang."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “bàng” (không thêm dấu thanh).",
+      "answer": "ang",
+      "accepted": [
+        "ang"
+      ],
+      "explain": "Đáp án mẫu: ang."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “sang” (không thêm dấu thanh).",
+      "answer": "ang",
+      "accepted": [
+        "ang"
+      ],
+      "explain": "Đáp án mẫu: ang."
+    }
+  ]
+}

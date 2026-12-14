@@ -29,3 +29,19 @@ backups/
 .env
 .env.*
 node_modules/
+# V2.3 — giữ tệp riêng ngoài kho công khai
+*.csv
+*.tsv
+*.xlsm
+*.xlsb
+*.7z
+*.rar
+*.db
+*.sqlite*
+*.pem
+*.key
+*.log
+*.tmp
+*SAO_LUU*
+# Chỉ mẫu Excel trống được phân phối cùng app.
+!templates/MAU_DANH_SACH_HOC_SINH.xlsx

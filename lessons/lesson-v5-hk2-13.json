@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk2-13",
+  "bank": "V5",
+  "term": 2,
+  "title": "Bài 13: Đàn t'rưng – tiếng ca đại ngàn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi xem người biểu diễn đàn t'rưng, Hùng nhận ra các ống tre hoặc nứa có kích thước khác nhau. Người giới thiệu cho lớp nghe âm thanh từng ống rồi nghe cả giai điệu. Hùng ghi lại sự khác biệt giữa âm đơn và bản nhạc, hiểu rằng cách phối hợp nhiều âm tạo nên vẻ đẹp của nhạc cụ.\nVì sao người giới thiệu cho nghe từng ống trước?",
+      "opts": [
+        "Giúp nhận ra các âm khác nhau trước khi nghe phối hợp",
+        "Để lớp không được nghe bản nhạc",
+        "Để mọi ống phải phát âm giống nhau"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Giúp nhận ra các âm khác nhau trước khi nghe phối hợp. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi xem người biểu diễn đàn t'rưng, Hùng nhận ra các ống tre hoặc nứa có kích thước khác nhau. Người giới thiệu cho lớp nghe âm thanh từng ống rồi nghe cả giai điệu. Hùng ghi lại sự khác biệt giữa âm đơn và bản nhạc, hiểu rằng cách phối hợp nhiều âm tạo nên vẻ đẹp của nhạc cụ.\nĐiều gì tạo nên vẻ đẹp giai điệu trong đoạn?",
+      "opts": [
+        "Sự phối hợp nhiều âm thanh",
+        "Chỉ một tiếng gõ lặp mãi",
+        "Chỉ kích thước của sân khấu"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Sự phối hợp nhiều âm thanh. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi xem người biểu diễn đàn t'rưng, Hùng nhận ra các ống tre hoặc nứa có kích thước khác nhau. Người giới thiệu cho lớp nghe âm thanh từng ống rồi nghe cả giai điệu. Hùng ghi lại sự khác biệt giữa âm đơn và bản nhạc, hiểu rằng cách phối hợp nhiều âm tạo nên vẻ đẹp của nhạc cụ.\nKhi giới thiệu nhạc cụ, nên kết hợp thông tin nào?",
+      "opts": [
+        "Chỉ tên người nghe",
+        "Cấu tạo và cách tạo, phối hợp âm thanh",
+        "Chỉ màu áo người biểu diễn"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Cấu tạo và cách tạo, phối hợp âm thanh. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi xem người biểu diễn đàn t'rưng, Hùng nhận ra các ống tre hoặc nứa có kích thước khác nhau. Người giới thiệu cho lớp nghe âm thanh từng ống rồi nghe cả giai điệu. Hùng ghi lại sự khác biệt giữa âm đơn và bản nhạc, hiểu rằng cách phối hợp nhiều âm tạo nên vẻ đẹp của nhạc cụ.\n“Giai điệu” chỉ điều gì?",
+      "opts": [
+        "Chuỗi âm thanh được tổ chức thành nét nhạc",
+        "Một bức ảnh nhạc cụ",
+        "Một chiếc ống riêng lẻ"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Chuỗi âm thanh được tổ chức thành nét nhạc. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "“Bác nghệ nhân giới thiệu đàn. Người ấy chơi một bản nhạc.” Từ ngữ thay thế cho bác nghệ nhân là gì?",
+      "opts": [
+        "đàn",
+        "một bản nhạc",
+        "người ấy"
+      ],
+      "correct": 2,
+      "explain": "Người ấy chỉ lại bác nghệ nhân ở câu trước."
+    },
+    {
+      "type": "mc",
+      "q": "“Chiếc xuồng được kéo vào bến. Phương tiện nhỏ ấy cần được sửa.” Cách liên kết là gì?",
+      "opts": [
+        "Lặp nguyên văn toàn câu",
+        "Dùng từ ngữ thay thế cho chiếc xuồng",
+        "Dùng từ nối biểu thị thời gian"
+      ],
+      "correct": 1,
+      "explain": "Phương tiện nhỏ ấy thay cho chiếc xuồng."
+    },
+    {
+      "type": "mc",
+      "q": "Mục nào quan trọng để chương trình tham quan có thể thực hiện?",
+      "opts": [
+        "Chỉ ảnh đẹp của nơi đến",
+        "Chỉ tên người viết",
+        "Thời gian, địa điểm, nhiệm vụ và người phụ trách"
+      ],
+      "correct": 2,
+      "explain": "Chương trình cần các thông tin tổ chức cụ thể."
+    },
+    {
+      "type": "mc",
+      "q": "Kế hoạch có hai hoạt động cùng giờ, cùng một người phụ trách. Cần làm gì?",
+      "opts": [
+        "Xóa thời gian của tất cả hoạt động",
+        "Điều chỉnh thời gian hoặc phân công để không chồng chéo",
+        "Giữ nguyên vì ghi đủ hai hoạt động"
+      ],
+      "correct": 1,
+      "explain": "Chương trình phải có tính khả thi."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi xem người biểu diễn đàn t'rưng, Hùng nhận ra các ống tre hoặc nứa có kích thước khác nhau. Người giới thiệu cho lớp nghe âm thanh từng ống rồi nghe cả giai điệu. Hùng ghi lại sự khác biệt giữa âm đơn và bản nhạc, hiểu rằng cách phối hợp nhiều âm tạo nên vẻ đẹp của nhạc cụ.\nCác ống của đàn được làm từ vật liệu nào theo đoạn? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "tre hoặc nứa",
+      "accepted": [
+        "tre hoặc nứa",
+        "tre, nứa",
+        "tre hay nứa"
+      ],
+      "explain": "Đáp án mẫu: tre hoặc nứa."
+    },
+    {
+      "type": "tl",
+      "q": "Trong “Cô giáo hướng dẫn lớp. Cô nhắc cả nhóm đi theo hàng”, viết từ ngữ thay thế cho “cô giáo”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "cô",
+      "accepted": [
+        "cô"
+      ],
+      "explain": "Đáp án mẫu: cô."
+    }
+  ]
+}

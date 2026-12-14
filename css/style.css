@@ -201,3 +201,16 @@ body:has(#app > .quiz)>footer{display:none}
 
 /* Đọc hiểu: giữ xuống dòng giữa ngữ liệu và câu hỏi. */
 .question,.lesson-question{white-space:pre-line;overflow-wrap:anywhere}
+
+/* V2.3 search and accessibility */
+[data-search-title][hidden],#playSearchWrap[hidden]{display:none!important}
+#lessonSearch,#playSearch{margin-top:6px;width:100%}
+
+/* V2.3 — unified question library */
+.qm-question>div:first-child{min-width:0;flex:1}
+.qm-question .qm-text{white-space:pre-wrap;overflow-wrap:anywhere}
+.qm-options{padding-left:26px;margin:8px 0;overflow-wrap:anywhere}
+.qm-options li{margin:4px 0}
+.qm-correct{font-weight:700;color:var(--green,#16744c)}
+#qmMc[hidden],#qmTl[hidden]{display:none!important}
+#qmSearch,#qmLesson{width:100%;margin-top:6px}

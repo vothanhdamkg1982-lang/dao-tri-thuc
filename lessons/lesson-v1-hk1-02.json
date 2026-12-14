@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-02",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 2: B, b; dấu huyền",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Chọn tiếng ghép từ b và a, không dấu.",
+      "opts": [
+        "a",
+        "ba",
+        "bà"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: ba."
+    },
+    {
+      "type": "mc",
+      "q": "Thêm dấu huyền vào ba, được tiếng nào?",
+      "opts": [
+        "ba",
+        "a",
+        "bà"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: bà."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ đầu của tiếng bà là gì?",
+      "opts": [
+        "b",
+        "Bà",
+        "a"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: b."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng nào mang dấu huyền?",
+      "opts": [
+        "bà",
+        "ba",
+        "a"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: bà."
+    },
+    {
+      "type": "mc",
+      "q": "Bỏ dấu huyền ở bà, còn tiếng nào?",
+      "opts": [
+        "a",
+        "b",
+        "ba"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: ba."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cặp chữ b hoa và b thường.",
+      "opts": [
+        "B – b",
+        "A – b",
+        "B – a"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: B – b."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép b với a rồi thêm dấu huyền.",
+      "opts": [
+        "bà",
+        "ba",
+        "à"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: bà."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng nào có chữ a nhưng không có b?",
+      "opts": [
+        "ba",
+        "bà",
+        "a"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: a."
+    },
+    {
+      "type": "tl",
+      "q": "Gõ tiếng ghép b + a, không dấu.",
+      "answer": "ba",
+      "accepted": [
+        "ba"
+      ],
+      "explain": "Đáp án mẫu: ba."
+    },
+    {
+      "type": "tl",
+      "q": "Gõ tiếng ba có dấu huyền.",
+      "answer": "bà",
+      "accepted": [
+        "bà"
+      ],
+      "explain": "Đáp án mẫu: bà."
+    }
+  ]
+}

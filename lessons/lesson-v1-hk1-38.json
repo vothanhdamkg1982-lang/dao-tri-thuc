@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-38",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 38: ai, ay, ây",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “mai” có vần nào sau đây?",
+      "opts": [
+        "ai",
+        "ây",
+        "ay"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “mai” có vần ai."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “tay” có vần nào sau đây?",
+      "opts": [
+        "ay",
+        "ai",
+        "ây"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “tay” có vần ay."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu c với vần ây, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "cay",
+        "mây",
+        "cây"
+      ],
+      "correct": 2,
+      "explain": "Ghép c với ây, thêm thanh ngang, được tiếng cây."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu t với vần ai, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "mai",
+        "hai",
+        "tai"
+      ],
+      "correct": 2,
+      "explain": "Ghép t với ai, thêm thanh ngang, được tiếng tai."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “mai”.",
+      "opts": [
+        "tai",
+        "may",
+        "tay"
+      ],
+      "correct": 0,
+      "explain": "“tai” và “mai” đều có vần ai."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “tay”.",
+      "opts": [
+        "tai",
+        "thầy",
+        "may"
+      ],
+      "correct": 2,
+      "explain": "“may” và “tay” đều có vần ay."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “cây”.",
+      "opts": [
+        "cay",
+        "tay",
+        "thầy"
+      ],
+      "correct": 2,
+      "explain": "“thầy” và “cây” đều có vần ây."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “tai”.",
+      "opts": [
+        "bay",
+        "tay",
+        "mai"
+      ],
+      "correct": 2,
+      "explain": "“mai” và “tai” đều có vần ai."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “mai” (không thêm dấu thanh).",
+      "answer": "ai",
+      "accepted": [
+        "ai"
+      ],
+      "explain": "Đáp án mẫu: ai."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “tai” (không thêm dấu thanh).",
+      "answer": "ai",
+      "accepted": [
+        "ai"
+      ],
+      "explain": "Đáp án mẫu: ai."
+    }
+  ]
+}

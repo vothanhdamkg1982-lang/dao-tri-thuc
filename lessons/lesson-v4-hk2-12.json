@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk2-12",
+  "bank": "V4",
+  "term": 2,
+  "title": "Bài 12: Chàng trai làng Phù Ủng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSau tiết đọc về một nhân vật lịch sử, cô đưa cho nhóm một đoạn tư liệu và một lời kể truyền miệng. Phúc phát hiện hai tài liệu có chi tiết khác nhau. Em đề nghị kiểm tra nguồn trước khi trình bày, đồng thời phân biệt điều chắc chắn với điều còn chưa rõ. Nhóm chọn cách kể cẩn trọng thay vì thêm chi tiết cho hấp dẫn.\nVì sao Phúc đề nghị kiểm tra nguồn?",
+      "opts": [
+        "Để thay toàn bộ sự kiện",
+        "Để kéo dài bài kể",
+        "Để tránh khẳng định chi tiết chưa chắc chắn"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Để tránh khẳng định chi tiết chưa chắc chắn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSau tiết đọc về một nhân vật lịch sử, cô đưa cho nhóm một đoạn tư liệu và một lời kể truyền miệng. Phúc phát hiện hai tài liệu có chi tiết khác nhau. Em đề nghị kiểm tra nguồn trước khi trình bày, đồng thời phân biệt điều chắc chắn với điều còn chưa rõ. Nhóm chọn cách kể cẩn trọng thay vì thêm chi tiết cho hấp dẫn.\nCách kể nào thể hiện sự cẩn trọng?",
+      "opts": [
+        "Nêu rõ điều có căn cứ và điều còn chưa rõ",
+        "Thêm chi tiết không có nguồn",
+        "Chọn lời kể hấp dẫn nhất bất kể đúng sai"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Nêu rõ điều có căn cứ và điều còn chưa rõ."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSau tiết đọc về một nhân vật lịch sử, cô đưa cho nhóm một đoạn tư liệu và một lời kể truyền miệng. Phúc phát hiện hai tài liệu có chi tiết khác nhau. Em đề nghị kiểm tra nguồn trước khi trình bày, đồng thời phân biệt điều chắc chắn với điều còn chưa rõ. Nhóm chọn cách kể cẩn trọng thay vì thêm chi tiết cho hấp dẫn.\nÝ kiến nào có lí lẽ hợp lí?",
+      "opts": [
+        "Cần kiểm tra nguồn vì kể chuyện lịch sử phải tôn trọng sự thật.",
+        "Cần thêm chuyện lạ vì dễ gây chú ý.",
+        "Cần bỏ mọi tư liệu vì khó đọc."
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Cần kiểm tra nguồn vì kể chuyện lịch sử phải tôn trọng sự thật."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “Sau tiết đọc, Phúc kiểm tra nguồn”, trạng ngữ là gì?",
+      "opts": [
+        "Phúc",
+        "Sau tiết đọc",
+        "kiểm tra nguồn"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Sau tiết đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Sau buổi học, nhóm đối chiếu tài liệu”, trạng ngữ bổ sung điều gì?",
+      "opts": [
+        "Nội dung tài liệu",
+        "Người làm việc",
+        "Thời điểm"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Thời điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào thêm được hoàn cảnh diễn ra sự việc?",
+      "opts": [
+        "Phúc đọc tư liệu.",
+        "Phúc và các bạn đọc tư liệu.",
+        "Trong thư viện, Phúc đọc tư liệu."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Trong thư viện, Phúc đọc tư liệu."
+    },
+    {
+      "type": "mc",
+      "q": "Trạng ngữ trong “Sáng chủ nhật, lớp đi tham quan” bổ sung thông tin gì?",
+      "opts": [
+        "Hoạt động chính",
+        "Người tham gia",
+        "Thời gian diễn ra sự việc"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Thời gian diễn ra sự việc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào thêm được thông tin về nơi diễn ra hoạt động?",
+      "opts": [
+        "Nhóm tìm tư liệu.",
+        "Nhóm và cô giáo tìm tư liệu.",
+        "Tại phòng đọc, nhóm tìm tư liệu."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Tại phòng đọc, nhóm tìm tư liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSau tiết đọc về một nhân vật lịch sử, cô đưa cho nhóm một đoạn tư liệu và một lời kể truyền miệng. Phúc phát hiện hai tài liệu có chi tiết khác nhau. Em đề nghị kiểm tra nguồn trước khi trình bày, đồng thời phân biệt điều chắc chắn với điều còn chưa rõ. Nhóm chọn cách kể cẩn trọng thay vì thêm chi tiết cho hấp dẫn.\nNhóm nhận thấy hai tài liệu có gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "chi tiết khác nhau",
+      "accepted": [
+        "chi tiết khác nhau",
+        "khác nhau"
+      ],
+      "explain": "Đáp án mẫu: chi tiết khác nhau."
+    },
+    {
+      "type": "tl",
+      "q": "Viết trạng ngữ của câu “Trong thư viện, Phúc đọc sách”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "Trong thư viện",
+      "accepted": [
+        "Trong thư viện"
+      ],
+      "explain": "Đáp án mẫu: Trong thư viện."
+    }
+  ]
+}

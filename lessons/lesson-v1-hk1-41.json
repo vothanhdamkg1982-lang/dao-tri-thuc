@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-41",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 41: ui, ưi",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “vui” có vần nào sau đây?",
+      "opts": [
+        "ưi",
+        "i",
+        "ui"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “vui” có vần ui."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “gửi” có vần nào sau đây?",
+      "opts": [
+        "i",
+        "ưi",
+        "ui"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “gửi” có vần ưi."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu n với vần ui, thanh sắc. Tiếng nào đúng?",
+      "opts": [
+        "túi",
+        "ngửi",
+        "núi"
+      ],
+      "correct": 2,
+      "explain": "Ghép n với ui, thêm thanh sắc, được tiếng núi."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu ng với vần ưi, thanh hỏi. Tiếng nào đúng?",
+      "opts": [
+        "núi",
+        "ngửi",
+        "gửi"
+      ],
+      "correct": 1,
+      "explain": "Ghép ng với ưi, thêm thanh hỏi, được tiếng ngửi."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “vui”.",
+      "opts": [
+        "cửi",
+        "gửi",
+        "núi"
+      ],
+      "correct": 2,
+      "explain": "“núi” và “vui” đều có vần ui."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “gửi”.",
+      "opts": [
+        "núi",
+        "vui",
+        "cửi"
+      ],
+      "correct": 2,
+      "explain": "“cửi” và “gửi” đều có vần ưi."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “núi”.",
+      "opts": [
+        "gửi",
+        "ngửi",
+        "cùi"
+      ],
+      "correct": 2,
+      "explain": "“cùi” và “núi” đều có vần ui."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “ngửi”.",
+      "opts": [
+        "gửi",
+        "vui",
+        "núi"
+      ],
+      "correct": 0,
+      "explain": "“gửi” và “ngửi” đều có vần ưi."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “vui” (không thêm dấu thanh).",
+      "answer": "ui",
+      "accepted": [
+        "ui"
+      ],
+      "explain": "Đáp án mẫu: ui."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “ngửi” (không thêm dấu thanh).",
+      "answer": "ưi",
+      "accepted": [
+        "ưi"
+      ],
+      "explain": "Đáp án mẫu: ưi."
+    }
+  ]
+}

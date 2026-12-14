@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-17",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 3 – Bài 4: Cây bàng và lớp học",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCây bàng ở cạnh lớp tỏa bóng mát. Mỗi giờ ra chơi, các bạn ngồi đọc sách dưới gốc. Thấy đất khô, tổ của Tú tưới nước cho cây.\nVì sao các bạn ngồi dưới gốc bàng?",
+      "opts": [
+        "Có nhiều xe",
+        "Có bóng mát",
+        "Có nước ngập"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Có bóng mát. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCây bàng ở cạnh lớp tỏa bóng mát. Mỗi giờ ra chơi, các bạn ngồi đọc sách dưới gốc. Thấy đất khô, tổ của Tú tưới nước cho cây.\nTổ Tú tưới cây khi nào?",
+      "opts": [
+        "Khi trời mưa to",
+        "Khi thấy đất khô",
+        "Khi đất đang ngập"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Khi thấy đất khô. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCây bàng ở cạnh lớp tỏa bóng mát. Mỗi giờ ra chơi, các bạn ngồi đọc sách dưới gốc. Thấy đất khô, tổ của Tú tưới nước cho cây.\nTú và các bạn đã làm gì tốt?",
+      "opts": [
+        "Khắc lên thân cây",
+        "Bẻ cành",
+        "Chăm sóc cây"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Chăm sóc cây. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCây bàng ở cạnh lớp tỏa bóng mát. Mỗi giờ ra chơi, các bạn ngồi đọc sách dưới gốc. Thấy đất khô, tổ của Tú tưới nước cho cây.\nMuốn giữ bóng mát cho sân trường, nên làm gì?",
+      "opts": [
+        "Bảo vệ cây",
+        "Giẫm lên rễ",
+        "Chặt cành non"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Bảo vệ cây. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nCây bàng ở cạnh lớp tỏa bóng mát. Mỗi giờ ra chơi, các bạn ngồi đọc sách dưới gốc. Thấy đất khô, tổ của Tú tưới nước cho cây.",
+      "opts": [
+        "Cây bàng ở cạnh lớp tỏa bóng mát.",
+        "cây bàng ở cạnh lớp tỏa bóng mát.",
+        "Cây bàng ở cạnh lớp tỏa bóng mát?"
+      ],
+      "correct": 0,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Cây bàng ở cạnh lớp tỏa bóng mát.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "bóng mát",
+        "Cây bàng",
+        "bàng Cây"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Cây bàng."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Cây bàng ở cạnh lớp tỏa bóng mát.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "lớp",
+        "mát",
+        "cạnh"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: mát."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Cây bàng ở cạnh lớp tỏa bóng mát”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu hỏi (?)",
+        "Dấu chấm (.)",
+        "Dấu phẩy (,)"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nCây bàng ở cạnh lớp tỏa bóng mát. Mỗi giờ ra chơi, các bạn ngồi đọc sách dưới gốc. Thấy đất khô, tổ của Tú tưới nước cho cây.\nCây gì ở cạnh lớp? (Trả lời ngắn, có dấu.)",
+      "answer": "cây bàng",
+      "accepted": [
+        "cây bàng"
+      ],
+      "explain": "Đáp án mẫu: cây bàng."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Cây bàng ở cạnh lớp tỏa bóng mát.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Cây bàng",
+      "accepted": [
+        "Cây bàng"
+      ],
+      "explain": "Đáp án mẫu: Cây bàng."
+    }
+  ]
+}

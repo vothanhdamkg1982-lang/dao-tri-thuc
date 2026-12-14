@@ -1,0 +1,92 @@
+Lớp 1 | HK 1 | Unit 01 | In the school playground | lesson-e1-01
+Lớp 1 | HK 1 | Unit 02 | In the dining room | lesson-e1-02
+Lớp 1 | HK 1 | Unit 03 | At the street market | lesson-e1-03
+Lớp 1 | HK 1 | Unit 04 | In the bedroom | lesson-e1-04
+Lớp 1 | HK 1 | Unit 05 | At the fish and chip shop | lesson-e1-05
+Lớp 1 | HK 1 | Unit 06 | In the classroom | lesson-e1-06
+Lớp 1 | HK 1 | Unit 07 | In the garden | lesson-e1-07
+Lớp 1 | HK 1 | Unit 08 | In the park | lesson-e1-08
+Lớp 1 | HK 2 | Unit 09 | In the shop | lesson-e1-09
+Lớp 1 | HK 2 | Unit 10 | At the zoo | lesson-e1-10
+Lớp 1 | HK 2 | Unit 11 | At the bus stop | lesson-e1-11
+Lớp 1 | HK 2 | Unit 12 | At the lake | lesson-e1-12
+Lớp 1 | HK 2 | Unit 13 | In the school canteen | lesson-e1-13
+Lớp 1 | HK 2 | Unit 14 | In the toy shop | lesson-e1-14
+Lớp 1 | HK 2 | Unit 15 | At the football match | lesson-e1-15
+Lớp 1 | HK 2 | Unit 16 | At home | lesson-e1-16
+Lớp 2 | HK 1 | Unit 01 | At my birthday party | lesson-e2-01
+Lớp 2 | HK 1 | Unit 02 | In the backyard | lesson-e2-02
+Lớp 2 | HK 1 | Unit 03 | At the seaside | lesson-e2-03
+Lớp 2 | HK 1 | Unit 04 | In the countryside | lesson-e2-04
+Lớp 2 | HK 1 | Unit 05 | In the classroom | lesson-e2-05
+Lớp 2 | HK 1 | Unit 06 | On the farm | lesson-e2-06
+Lớp 2 | HK 1 | Unit 07 | In the kitchen | lesson-e2-07
+Lớp 2 | HK 1 | Unit 08 | In the village | lesson-e2-08
+Lớp 2 | HK 2 | Unit 09 | In the grocery store | lesson-e2-09
+Lớp 2 | HK 2 | Unit 10 | At the zoo | lesson-e2-10
+Lớp 2 | HK 2 | Unit 11 | In the playground | lesson-e2-11
+Lớp 2 | HK 2 | Unit 12 | At the café | lesson-e2-12
+Lớp 2 | HK 2 | Unit 13 | In the maths class | lesson-e2-13
+Lớp 2 | HK 2 | Unit 14 | At home | lesson-e2-14
+Lớp 2 | HK 2 | Unit 15 | In the clothes shop | lesson-e2-15
+Lớp 2 | HK 2 | Unit 16 | At the campsite | lesson-e2-16
+Lớp 3 | HK 1 | Unit 01 | Hello | lesson-e3-01
+Lớp 3 | HK 1 | Unit 02 | Our names | lesson-e3-02
+Lớp 3 | HK 1 | Unit 03 | Our friends | lesson-e3-03
+Lớp 3 | HK 1 | Unit 04 | Our bodies | lesson-e3-04
+Lớp 3 | HK 1 | Unit 05 | My hobbies | lesson-e3-05
+Lớp 3 | HK 1 | Unit 06 | Our school | lesson-e3-06
+Lớp 3 | HK 1 | Unit 07 | Classroom instructions | lesson-e3-07
+Lớp 3 | HK 1 | Unit 08 | My school things | lesson-e3-08
+Lớp 3 | HK 1 | Unit 09 | Colours | lesson-e3-09
+Lớp 3 | HK 1 | Unit 10 | Break time activities | lesson-e3-10
+Lớp 3 | HK 2 | Unit 11 | My family | lesson-e3-11
+Lớp 3 | HK 2 | Unit 12 | Jobs | lesson-e3-12
+Lớp 3 | HK 2 | Unit 13 | My house | lesson-e3-13
+Lớp 3 | HK 2 | Unit 14 | My bedroom | lesson-e3-14
+Lớp 3 | HK 2 | Unit 15 | At the dining table | lesson-e3-15
+Lớp 3 | HK 2 | Unit 16 | My pets | lesson-e3-16
+Lớp 3 | HK 2 | Unit 17 | Our toys | lesson-e3-17
+Lớp 3 | HK 2 | Unit 18 | Playing and doing | lesson-e3-18
+Lớp 3 | HK 2 | Unit 19 | Outdoor activities | lesson-e3-19
+Lớp 3 | HK 2 | Unit 20 | At the zoo | lesson-e3-20
+Lớp 4 | HK 1 | Unit 01 | My friends | lesson-e4-01
+Lớp 4 | HK 1 | Unit 02 | Time and daily routines | lesson-e4-02
+Lớp 4 | HK 1 | Unit 03 | My week | lesson-e4-03
+Lớp 4 | HK 1 | Unit 04 | My birthday party | lesson-e4-04
+Lớp 4 | HK 1 | Unit 05 | Things we can do | lesson-e4-05
+Lớp 4 | HK 1 | Unit 06 | Our school facilities | lesson-e4-06
+Lớp 4 | HK 1 | Unit 07 | Our timetables | lesson-e4-07
+Lớp 4 | HK 1 | Unit 08 | My favourite subjects | lesson-e4-08
+Lớp 4 | HK 1 | Unit 09 | Our sports day | lesson-e4-09
+Lớp 4 | HK 1 | Unit 10 | Our summer holiday | lesson-e4-10
+Lớp 4 | HK 2 | Unit 11 | My home | lesson-e4-11
+Lớp 4 | HK 2 | Unit 12 | Jobs | lesson-e4-12
+Lớp 4 | HK 2 | Unit 13 | Appearance | lesson-e4-13
+Lớp 4 | HK 2 | Unit 14 | Daily activities | lesson-e4-14
+Lớp 4 | HK 2 | Unit 15 | My family's weekends | lesson-e4-15
+Lớp 4 | HK 2 | Unit 16 | Weather | lesson-e4-16
+Lớp 4 | HK 2 | Unit 17 | In the city | lesson-e4-17
+Lớp 4 | HK 2 | Unit 18 | At the shopping centre | lesson-e4-18
+Lớp 4 | HK 2 | Unit 19 | The animal world | lesson-e4-19
+Lớp 4 | HK 2 | Unit 20 | At summer camp | lesson-e4-20
+Lớp 5 | HK 1 | Unit 01 | All about me | lesson-e5-01
+Lớp 5 | HK 1 | Unit 02 | Our homes | lesson-e5-02
+Lớp 5 | HK 1 | Unit 03 | My foreign friends | lesson-e5-03
+Lớp 5 | HK 1 | Unit 04 | Our free-time activities | lesson-e5-04
+Lớp 5 | HK 1 | Unit 05 | My future job | lesson-e5-05
+Lớp 5 | HK 1 | Unit 06 | Our school rooms | lesson-e5-06
+Lớp 5 | HK 1 | Unit 07 | Our favourite school activities | lesson-e5-07
+Lớp 5 | HK 1 | Unit 08 | In our classroom | lesson-e5-08
+Lớp 5 | HK 1 | Unit 09 | Our outdoor activities | lesson-e5-09
+Lớp 5 | HK 1 | Unit 10 | Our school trip | lesson-e5-10
+Lớp 5 | HK 2 | Unit 11 | Family time | lesson-e5-11
+Lớp 5 | HK 2 | Unit 12 | Our Tet holiday | lesson-e5-12
+Lớp 5 | HK 2 | Unit 13 | Our special days | lesson-e5-13
+Lớp 5 | HK 2 | Unit 14 | Staying healthy | lesson-e5-14
+Lớp 5 | HK 2 | Unit 15 | Our health | lesson-e5-15
+Lớp 5 | HK 2 | Unit 16 | Seasons and the weather | lesson-e5-16
+Lớp 5 | HK 2 | Unit 17 | Stories for children | lesson-e5-17
+Lớp 5 | HK 2 | Unit 18 | Means of transport | lesson-e5-18
+Lớp 5 | HK 2 | Unit 19 | Places of interest | lesson-e5-19
+Lớp 5 | HK 2 | Unit 20 | Our summer holidays | lesson-e5-20

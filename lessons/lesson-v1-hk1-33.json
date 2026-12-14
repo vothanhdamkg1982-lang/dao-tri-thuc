@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-33",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 33: en, ên, in, un",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “sen” có vần nào sau đây?",
+      "opts": [
+        "ên",
+        "en",
+        "in"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “sen” có vần en."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “bên” có vần nào sau đây?",
+      "opts": [
+        "en",
+        "in",
+        "ên"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “bên” có vần ên."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu t với vần in, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "pin",
+        "tin",
+        "tên"
+      ],
+      "correct": 1,
+      "explain": "Ghép t với in, thêm thanh ngang, được tiếng tin."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu r với vần un, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "run",
+        "đun",
+        "giun"
+      ],
+      "correct": 0,
+      "explain": "Ghép r với un, thêm thanh ngang, được tiếng run."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “sen”.",
+      "opts": [
+        "bên",
+        "tên",
+        "đen"
+      ],
+      "correct": 2,
+      "explain": "“đen” và “sen” đều có vần en."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “bên”.",
+      "opts": [
+        "lên",
+        "sen",
+        "đen"
+      ],
+      "correct": 0,
+      "explain": "“lên” và “bên” đều có vần ên."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “tin”.",
+      "opts": [
+        "tên",
+        "chín",
+        "giun"
+      ],
+      "correct": 1,
+      "explain": "“chín” và “tin” đều có vần in."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “run”.",
+      "opts": [
+        "sen",
+        "giun",
+        "đen"
+      ],
+      "correct": 1,
+      "explain": "“giun” và “run” đều có vần un."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “sen” (không thêm dấu thanh).",
+      "answer": "en",
+      "accepted": [
+        "en"
+      ],
+      "explain": "Đáp án mẫu: en."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “run” (không thêm dấu thanh).",
+      "answer": "un",
+      "accepted": [
+        "un"
+      ],
+      "explain": "Đáp án mẫu: un."
+    }
+  ]
+}

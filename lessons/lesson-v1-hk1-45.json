@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-45",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 45: Ôn tập và kể chuyện",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “rau”.",
+      "opts": [
+        "rêu",
+        "cau",
+        "trâu"
+      ],
+      "correct": 1,
+      "explain": "“cau” và “rau” đều có vần au."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “vui” có vần nào sau đây?",
+      "opts": [
+        "ưi",
+        "i",
+        "ui"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “vui” có vần ui."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu ch với vần iu, thanh nặng. Tiếng nào đúng?",
+      "opts": [
+        "chịu",
+        "địu",
+        "dịu"
+      ],
+      "correct": 0,
+      "explain": "Ghép ch với iu, thêm thanh nặng, được tiếng chịu."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu l với vần ưu, thanh nặng. Tiếng nào đúng?",
+      "opts": [
+        "níu",
+        "lựu",
+        "dịu"
+      ],
+      "correct": 1,
+      "explain": "Ghép l với ưu, thêm thanh nặng, được tiếng lựu."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu ng với vần ưi, thanh hỏi. Tiếng nào đúng?",
+      "opts": [
+        "núi",
+        "ngửi",
+        "gửi"
+      ],
+      "correct": 1,
+      "explain": "Ghép ng với ưi, thêm thanh hỏi, được tiếng ngửi."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “dịu” có vần nào sau đây?",
+      "opts": [
+        "i",
+        "iu",
+        "ưu"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “dịu” có vần iu."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “dao”.",
+      "opts": [
+        "keo",
+        "heo",
+        "sao"
+      ],
+      "correct": 2,
+      "explain": "“sao” và “dao” đều có vần ao."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “cừu”.",
+      "opts": [
+        "chịu",
+        "dịu",
+        "cứu"
+      ],
+      "correct": 2,
+      "explain": "“cứu” và “cừu” đều có vần ưu."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “keo” (không thêm dấu thanh).",
+      "answer": "eo",
+      "accepted": [
+        "eo"
+      ],
+      "explain": "Đáp án mẫu: eo."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “lựu” (không thêm dấu thanh).",
+      "answer": "ưu",
+      "accepted": [
+        "ưu"
+      ],
+      "explain": "Đáp án mẫu: ưu."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-01",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 1 – Bài 1: Tôi là học sinh lớp 1",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nMai chuẩn bị cặp từ tối. Sáng ra, em tự lấy sách và chào mẹ rồi đến lớp. Thấy bạn mới chưa biết chỗ ngồi, Mai chỉ giúp bạn.\nMai chuẩn bị cặp khi nào?",
+      "opts": [
+        "Giữa giờ học",
+        "Từ tối",
+        "Sau khi tan học"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Từ tối. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nMai chuẩn bị cặp từ tối. Sáng ra, em tự lấy sách và chào mẹ rồi đến lớp. Thấy bạn mới chưa biết chỗ ngồi, Mai chỉ giúp bạn.\nVì sao Mai chỉ chỗ ngồi?",
+      "opts": [
+        "Bạn đã ngồi đúng chỗ",
+        "Bạn mới chưa biết chỗ",
+        "Mai muốn đổi chỗ"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Bạn mới chưa biết chỗ. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nMai chuẩn bị cặp từ tối. Sáng ra, em tự lấy sách và chào mẹ rồi đến lớp. Thấy bạn mới chưa biết chỗ ngồi, Mai chỉ giúp bạn.\nViệc nào cho thấy Mai biết tự chuẩn bị?",
+      "opts": [
+        "Để sách ở nhà",
+        "Chờ bạn lấy sách",
+        "Tự lấy sách"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Tự lấy sách. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nMai chuẩn bị cặp từ tối. Sáng ra, em tự lấy sách và chào mẹ rồi đến lớp. Thấy bạn mới chưa biết chỗ ngồi, Mai chỉ giúp bạn.\nEm nên làm gì khi gặp bạn mới?",
+      "opts": [
+        "Bỏ đi",
+        "Chào và giúp bạn",
+        "Giấu đồ của bạn"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Chào và giúp bạn. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nMai chuẩn bị cặp từ tối. Sáng ra, em tự lấy sách và chào mẹ rồi đến lớp. Thấy bạn mới chưa biết chỗ ngồi, Mai chỉ giúp bạn.",
+      "opts": [
+        "Mai chuẩn bị cặp từ tối.",
+        "Mai chuẩn bị cặp từ tối?",
+        "mai chuẩn bị cặp từ tối."
+      ],
+      "correct": 0,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Mai chuẩn bị cặp từ tối.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "Mai chuẩn",
+        "từ tối",
+        "chuẩn Mai"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Mai chuẩn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Mai chuẩn bị cặp từ tối.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "từ",
+        "tối",
+        "Mai"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: tối."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Mai chuẩn bị cặp từ tối”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu phẩy (,)",
+        "Dấu chấm (.)",
+        "Dấu hỏi (?)"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nMai chuẩn bị cặp từ tối. Sáng ra, em tự lấy sách và chào mẹ rồi đến lớp. Thấy bạn mới chưa biết chỗ ngồi, Mai chỉ giúp bạn.\nMai chào ai trước khi đi học? (Trả lời ngắn, có dấu.)",
+      "answer": "mẹ",
+      "accepted": [
+        "mẹ"
+      ],
+      "explain": "Đáp án mẫu: mẹ."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Mai chuẩn bị cặp từ tối.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Mai chuẩn",
+      "accepted": [
+        "Mai chuẩn"
+      ],
+      "explain": "Đáp án mẫu: Mai chuẩn."
+    }
+  ]
+}

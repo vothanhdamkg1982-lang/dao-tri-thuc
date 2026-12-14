@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk1-19",
+  "bank": "V4",
+  "term": 1,
+  "title": "Bài 19: Thanh âm của núi",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên đường lên đồi, Duy nghe tiếng gió luồn qua khe đá, tiếng suối reo và tiếng lá chạm nhau. Em dừng lại, nhắm mắt để phân biệt từng âm thanh. Khi về lớp, Duy dùng các từ gợi âm thanh để kể chuyến đi. Bạn nghe như đang đứng giữa núi rừng.\nVì sao Duy nhắm mắt?",
+      "opts": [
+        "Để không phải kể chuyện",
+        "Để tập trung cảm nhận âm thanh",
+        "Để ngủ giữa đường"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Để tập trung cảm nhận âm thanh."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên đường lên đồi, Duy nghe tiếng gió luồn qua khe đá, tiếng suối reo và tiếng lá chạm nhau. Em dừng lại, nhắm mắt để phân biệt từng âm thanh. Khi về lớp, Duy dùng các từ gợi âm thanh để kể chuyến đi. Bạn nghe như đang đứng giữa núi rừng.\nĐiều gì làm lời kể sinh động?",
+      "opts": [
+        "Chỉ liệt kê số bước",
+        "Chỉ ghi tên con đường",
+        "Từ gợi âm thanh cụ thể"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Từ gợi âm thanh cụ thể."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên đường lên đồi, Duy nghe tiếng gió luồn qua khe đá, tiếng suối reo và tiếng lá chạm nhau. Em dừng lại, nhắm mắt để phân biệt từng âm thanh. Khi về lớp, Duy dùng các từ gợi âm thanh để kể chuyến đi. Bạn nghe như đang đứng giữa núi rừng.\nCâu nào phù hợp với cảm nhận thiên nhiên?",
+      "opts": [
+        "Núi rừng có nhiều thanh âm đáng khám phá",
+        "Mọi âm thanh đều giống nhau",
+        "Chỉ có tiếng xe mới đáng nghe"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Núi rừng có nhiều thanh âm đáng khám phá."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “Suối reo vui dưới chân đồi”, từ ngữ nào tạo nhân hóa?",
+      "opts": [
+        "reo vui",
+        "dưới",
+        "chân đồi"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: reo vui."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nhân hóa ngọn núi bằng hoạt động của người?",
+      "opts": [
+        "Ngọn núi lặng nghe tiếng gió.",
+        "Ngọn núi cao hơn đồi.",
+        "Ngọn núi có nhiều đá."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Ngọn núi lặng nghe tiếng gió."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Suối reo vui”, tác dụng của nhân hóa là gì?",
+      "opts": [
+        "Làm dòng suối có vẻ sống động, gần gũi",
+        "Cho biết chính xác độ sâu của suối",
+        "Xác định tên địa phương"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Làm dòng suối có vẻ sống động, gần gũi."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nhân hóa bằng cách xưng hô với vật?",
+      "opts": [
+        "Gió mang hương hoa đi xa.",
+        "Gió ơi, hãy mang hương hoa đi xa!",
+        "Gió thổi từ phía biển."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Gió ơi, hãy mang hương hoa đi xa!."
+    },
+    {
+      "type": "mc",
+      "q": "Tác dụng nổi bật của câu “Mặt trời mỉm cười sau đám mây” là gì?",
+      "opts": [
+        "Cho biết chính xác nhiệt độ.",
+        "Giải thích hiện tượng nhật thực.",
+        "Gợi hình ảnh mặt trời gần gũi như con người."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Gợi hình ảnh mặt trời gần gũi như con người."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên đường lên đồi, Duy nghe tiếng gió luồn qua khe đá, tiếng suối reo và tiếng lá chạm nhau. Em dừng lại, nhắm mắt để phân biệt từng âm thanh. Khi về lớp, Duy dùng các từ gợi âm thanh để kể chuyến đi. Bạn nghe như đang đứng giữa núi rừng.\nTiếng nước nào Duy nghe thấy? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "tiếng suối",
+      "accepted": [
+        "tiếng suối",
+        "suối reo"
+      ],
+      "explain": "Đáp án mẫu: tiếng suối."
+    },
+    {
+      "type": "tl",
+      "q": "Viết từ tạo nhân hóa trong “Lá thì thầm”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "thì thầm",
+      "accepted": [
+        "thì thầm"
+      ],
+      "explain": "Đáp án mẫu: thì thầm."
+    }
+  ]
+}

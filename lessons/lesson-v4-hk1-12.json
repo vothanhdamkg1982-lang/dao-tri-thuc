@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk1-12",
+  "bank": "V4",
+  "term": 1,
+  "title": "Bài 12: Nhà phát minh 6 tuổi",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBé Quân thấy những chiếc bút lăn khỏi bàn nghiêng. Em dùng một mảnh bìa gấp thành rãnh, thử đặt bút vào rồi chỉnh độ rộng. Khi bút không còn lăn xuống, Quân đưa sản phẩm cho chị dùng thử. Chị góp ý làm thêm một gờ để bút ngắn cũng không rơi.\nĐiều gì khởi đầu phát minh?",
+      "opts": [
+        "Muốn mua bút mới",
+        "Thấy chị gấp giấy trang trí",
+        "Quan sát vấn đề bút lăn khỏi bàn"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Quan sát vấn đề bút lăn khỏi bàn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBé Quân thấy những chiếc bút lăn khỏi bàn nghiêng. Em dùng một mảnh bìa gấp thành rãnh, thử đặt bút vào rồi chỉnh độ rộng. Khi bút không còn lăn xuống, Quân đưa sản phẩm cho chị dùng thử. Chị góp ý làm thêm một gờ để bút ngắn cũng không rơi.\nVì sao cần dùng thử sản phẩm?",
+      "opts": [
+        "Để sản phẩm trông đắt tiền",
+        "Để khỏi phải chỉnh rãnh",
+        "Để phát hiện điểm còn cần sửa"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Để phát hiện điểm còn cần sửa."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBé Quân thấy những chiếc bút lăn khỏi bàn nghiêng. Em dùng một mảnh bìa gấp thành rãnh, thử đặt bút vào rồi chỉnh độ rộng. Khi bút không còn lăn xuống, Quân đưa sản phẩm cho chị dùng thử. Chị góp ý làm thêm một gờ để bút ngắn cũng không rơi.\nChi tiết nào thể hiện sáng tạo có kiểm chứng?",
+      "opts": [
+        "Quân chọn một mảnh bìa",
+        "Chị nhìn thấy chiếc bàn",
+        "Quân thử và chỉnh độ rộng rãnh"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Quân thử và chỉnh độ rộng rãnh."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào thích hợp làm kết bài kể chuyện?",
+      "opts": [
+        "Hôm ấy Quân đang ngồi ở bàn.",
+        "Từ đó Quân hiểu ý tưởng tốt cần được thử và cải tiến.",
+        "Trước mặt em có ba chiếc bút."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Từ đó Quân hiểu ý tưởng tốt cần được thử và cải tiến."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu mở bài giới thiệu rõ nhân vật và tình huống.",
+      "opts": [
+        "Cuối cùng, sản phẩm đã hoàn thành.",
+        "Một hôm, Quân thấy bút thường lăn khỏi bàn nghiêng.",
+        "Em rút ra một bài học quý."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Một hôm, Quân thấy bút thường lăn khỏi bàn nghiêng."
+    },
+    {
+      "type": "mc",
+      "q": "Từ nào là động từ chỉ việc tìm cách làm tốt hơn?",
+      "opts": [
+        "vuông vắn",
+        "chiếc rãnh",
+        "cải tiến"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: cải tiến."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Các bạn mong chuyến đi thành công”, động từ chỉ trạng thái tâm lí là gì?",
+      "opts": [
+        "các bạn",
+        "chuyến đi",
+        "mong"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: mong."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào phù hợp mở bài kể lại chuyện đã đọc?",
+      "opts": [
+        "Em từng đọc một câu chuyện về người bạn kiên trì làm thí nghiệm.",
+        "Em chúc bạn luôn mạnh khỏe.",
+        "Cuối cùng nhân vật rút ra bài học."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Em từng đọc một câu chuyện về người bạn kiên trì làm thí nghiệm."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBé Quân thấy những chiếc bút lăn khỏi bàn nghiêng. Em dùng một mảnh bìa gấp thành rãnh, thử đặt bút vào rồi chỉnh độ rộng. Khi bút không còn lăn xuống, Quân đưa sản phẩm cho chị dùng thử. Chị góp ý làm thêm một gờ để bút ngắn cũng không rơi.\nQuân gấp vật liệu gì thành rãnh? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bìa",
+      "accepted": [
+        "bìa",
+        "mảnh bìa"
+      ],
+      "explain": "Đáp án mẫu: bìa."
+    },
+    {
+      "type": "tl",
+      "q": "Viết động từ trong cụm “gấp mảnh bìa”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "gấp",
+      "accepted": [
+        "gấp"
+      ],
+      "explain": "Đáp án mẫu: gấp."
+    }
+  ]
+}

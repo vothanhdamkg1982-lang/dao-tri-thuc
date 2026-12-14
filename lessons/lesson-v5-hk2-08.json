@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk2-08",
+  "bank": "V5",
+  "term": 2,
+  "title": "Bài 8: Khu rừng của Mát",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong câu chuyện tưởng tượng, Mát muốn biến một khu đất trống thành rừng nhỏ. Bạn chọn cây phù hợp đất và khí hậu, cùng người lớn chăm sóc. Mát không trồng toàn một loại vì muốn tạo nơi sống cho nhiều sinh vật. Sau một thời gian, nhóm quan sát chim và côn trùng xuất hiện, ghi chép để biết khu vực thay đổi ra sao.\nVì sao Mát chọn nhiều loại cây phù hợp?",
+      "opts": [
+        "Để mọi cây phải giống nhau",
+        "Tạo môi trường đa dạng cho sinh vật",
+        "Để không cần chăm cây"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Tạo môi trường đa dạng cho sinh vật. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong câu chuyện tưởng tượng, Mát muốn biến một khu đất trống thành rừng nhỏ. Bạn chọn cây phù hợp đất và khí hậu, cùng người lớn chăm sóc. Mát không trồng toàn một loại vì muốn tạo nơi sống cho nhiều sinh vật. Sau một thời gian, nhóm quan sát chim và côn trùng xuất hiện, ghi chép để biết khu vực thay đổi ra sao.\nGhi chép chim và côn trùng nhằm mục đích gì?",
+      "opts": [
+        "Theo dõi sự thay đổi của khu vực",
+        "Thay thế việc chăm cây",
+        "Đếm để bắt hết chúng"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Theo dõi sự thay đổi của khu vực. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong câu chuyện tưởng tượng, Mát muốn biến một khu đất trống thành rừng nhỏ. Bạn chọn cây phù hợp đất và khí hậu, cùng người lớn chăm sóc. Mát không trồng toàn một loại vì muốn tạo nơi sống cho nhiều sinh vật. Sau một thời gian, nhóm quan sát chim và côn trùng xuất hiện, ghi chép để biết khu vực thay đổi ra sao.\nĐiều nào giúp kế hoạch lâu dài hơn?",
+      "opts": [
+        "Chọn cây thích hợp và chăm sóc theo dõi",
+        "Trồng rồi bỏ mặc",
+        "Chọn cây chỉ dựa vào màu lá"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Chọn cây thích hợp và chăm sóc theo dõi. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong câu chuyện tưởng tượng, Mát muốn biến một khu đất trống thành rừng nhỏ. Bạn chọn cây phù hợp đất và khí hậu, cùng người lớn chăm sóc. Mát không trồng toàn một loại vì muốn tạo nơi sống cho nhiều sinh vật. Sau một thời gian, nhóm quan sát chim và côn trùng xuất hiện, ghi chép để biết khu vực thay đổi ra sao.\n“Đa dạng” gần nghĩa với từ nào?",
+      "opts": [
+        "Đồng nhất",
+        "Ít ỏi",
+        "Phong phú"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Phong phú. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nối hai vế để biểu thị điều kiện – kết quả?",
+      "opts": [
+        "Vì thời tiết thuận lợi nên thuyền đã ra khơi.",
+        "Nếu thời tiết thuận lợi thì đoàn thuyền sẽ ra khơi.",
+        "Tuy thời tiết xấu nhưng mọi người vẫn chuẩn bị."
+      ],
+      "correct": 1,
+      "explain": "Nếu – thì nêu điều kiện và kết quả có thể xảy ra."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào là câu ghép có hai vế nối trực tiếp?",
+      "opts": [
+        "Mát chăm sóc cây mỗi ngày.",
+        "Mát trồng và tưới cây.",
+        "Mát trồng cây, các bạn tưới nước."
+      ],
+      "correct": 2,
+      "explain": "Hai vế có hai cụm chủ ngữ – vị ngữ riêng."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn nối “Trời đã tối” và “Bác vẫn kiểm tra áo phao” để thể hiện tương phản, chọn cách nào?",
+      "opts": [
+        "Trời đã tối nên bác vẫn kiểm tra áo phao.",
+        "Trời đã tối để bác vẫn kiểm tra áo phao.",
+        "Trời đã tối nhưng bác vẫn kiểm tra áo phao."
+      ],
+      "correct": 2,
+      "explain": "Nhưng nối hai vế có ý đối lập với điều thường dự đoán."
+    },
+    {
+      "type": "mc",
+      "q": "Khi bài tả người lặp lại “rất tốt bụng” nhiều lần, nên sửa ra sao?",
+      "opts": [
+        "Tăng số lần lặp",
+        "Thay một số nhận xét bằng hành động cụ thể thể hiện phẩm chất",
+        "Bỏ mọi chi tiết về hoạt động"
+      ],
+      "correct": 1,
+      "explain": "Dẫn chứng giúp miêu tả sinh động và giảm lặp không cần thiết."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong câu chuyện tưởng tượng, Mát muốn biến một khu đất trống thành rừng nhỏ. Bạn chọn cây phù hợp đất và khí hậu, cùng người lớn chăm sóc. Mát không trồng toàn một loại vì muốn tạo nơi sống cho nhiều sinh vật. Sau một thời gian, nhóm quan sát chim và côn trùng xuất hiện, ghi chép để biết khu vực thay đổi ra sao.\nNhóm quan sát hai nhóm sinh vật nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "chim và côn trùng",
+      "accepted": [
+        "chim và côn trùng",
+        "côn trùng và chim"
+      ],
+      "explain": "Đáp án mẫu: chim và côn trùng."
+    },
+    {
+      "type": "tl",
+      "q": "Trong câu “Cô hướng dẫn, nhóm ghi chép”, viết vị ngữ của vế thứ hai. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "ghi chép",
+      "accepted": [
+        "ghi chép"
+      ],
+      "explain": "Đáp án mẫu: ghi chép."
+    }
+  ]
+}

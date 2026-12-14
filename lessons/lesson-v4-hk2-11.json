@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk2-11",
+  "bank": "V4",
+  "term": 2,
+  "title": "Bài 11: Sáng tháng năm",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong chuyến tham quan phòng truyền thống, lớp nhìn thấy những bức ảnh về Bác Hồ cùng thiếu nhi. Cô hướng dẫn các em quan sát chi tiết và đọc chú thích để hiểu bối cảnh. Huy ghi lại điều em ấn tượng nhất là sự gần gũi. Về lớp, em kể lại chuyến đi theo trình tự đã diễn ra.\nVì sao cô yêu cầu đọc chú thích?",
+      "opts": [
+        "Để nhớ màu khung ảnh",
+        "Để hiểu đúng bối cảnh bức ảnh",
+        "Để bỏ qua nội dung ảnh"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Để hiểu đúng bối cảnh bức ảnh."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong chuyến tham quan phòng truyền thống, lớp nhìn thấy những bức ảnh về Bác Hồ cùng thiếu nhi. Cô hướng dẫn các em quan sát chi tiết và đọc chú thích để hiểu bối cảnh. Huy ghi lại điều em ấn tượng nhất là sự gần gũi. Về lớp, em kể lại chuyến đi theo trình tự đã diễn ra.\nHuy ấn tượng điều gì?",
+      "opts": [
+        "Sự gần gũi",
+        "Kích thước căn phòng",
+        "Số lượng cửa"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Sự gần gũi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong chuyến tham quan phòng truyền thống, lớp nhìn thấy những bức ảnh về Bác Hồ cùng thiếu nhi. Cô hướng dẫn các em quan sát chi tiết và đọc chú thích để hiểu bối cảnh. Huy ghi lại điều em ấn tượng nhất là sự gần gũi. Về lớp, em kể lại chuyến đi theo trình tự đã diễn ra.\nKhi kể chuyến đi, trình tự nào hợp lí?",
+      "opts": [
+        "Kể lại, đến phòng, ghi chép, quan sát",
+        "Đến phòng, quan sát, ghi chép, kể lại",
+        "Ghi chép, kể lại, đến phòng, quan sát"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Đến phòng, quan sát, ghi chép, kể lại."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “Trong chuyến tham quan, Huy ghi lại cảm nhận”, trạng ngữ là gì?",
+      "opts": [
+        "Trong chuyến tham quan",
+        "ghi lại cảm nhận",
+        "Huy"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Trong chuyến tham quan."
+    },
+    {
+      "type": "mc",
+      "q": "Thêm cụm nào để cho biết thời điểm của câu “Lớp đến phòng truyền thống”?",
+      "opts": [
+        "Bằng chiếc bút,",
+        "Sáng nay,",
+        "Vì mưa lớn,"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Sáng nay,."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “Ở phòng truyền thống, các em quan sát ảnh”, phần đầu câu bổ sung thông tin gì?",
+      "opts": [
+        "Hoạt động chính",
+        "Người thực hiện",
+        "Nơi diễn ra hoạt động"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Nơi diễn ra hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Trạng ngữ trong “Sáng chủ nhật, lớp đi tham quan” bổ sung thông tin gì?",
+      "opts": [
+        "Người tham gia",
+        "Thời gian diễn ra sự việc",
+        "Hoạt động chính"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Thời gian diễn ra sự việc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào thêm được thông tin về nơi diễn ra hoạt động?",
+      "opts": [
+        "Nhóm và cô giáo tìm tư liệu.",
+        "Nhóm tìm tư liệu.",
+        "Tại phòng đọc, nhóm tìm tư liệu."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Tại phòng đọc, nhóm tìm tư liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong chuyến tham quan phòng truyền thống, lớp nhìn thấy những bức ảnh về Bác Hồ cùng thiếu nhi. Cô hướng dẫn các em quan sát chi tiết và đọc chú thích để hiểu bối cảnh. Huy ghi lại điều em ấn tượng nhất là sự gần gũi. Về lớp, em kể lại chuyến đi theo trình tự đã diễn ra.\nLớp tham quan nơi nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "phòng truyền thống",
+      "accepted": [
+        "phòng truyền thống"
+      ],
+      "explain": "Đáp án mẫu: phòng truyền thống."
+    },
+    {
+      "type": "tl",
+      "q": "Viết trạng ngữ của câu “Sáng nay, Huy ghi chép”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "Sáng nay",
+      "accepted": [
+        "Sáng nay"
+      ],
+      "explain": "Đáp án mẫu: Sáng nay."
+    }
+  ]
+}

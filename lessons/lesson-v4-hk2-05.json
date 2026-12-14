@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk2-05",
+  "bank": "V4",
+  "term": 2,
+  "title": "Bài 5: Tờ báo tường của tôi",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm của Khôi làm báo tường về những việc tử tế. Khôi viết bài dài nhưng bạn góp ý nên thêm một câu chuyện ngắn và tiêu đề rõ. Em cắt bớt phần lặp, phỏng vấn cô lao công rồi sửa bản thảo. Tờ báo nhận được nhiều lời khen vì gần gũi và dễ đọc.\nVì sao Khôi cắt bớt phần lặp?",
+      "opts": [
+        "Để bài mất nội dung chính",
+        "Để không cần tiêu đề",
+        "Để bài viết rõ và dễ đọc hơn"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Để bài viết rõ và dễ đọc hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm của Khôi làm báo tường về những việc tử tế. Khôi viết bài dài nhưng bạn góp ý nên thêm một câu chuyện ngắn và tiêu đề rõ. Em cắt bớt phần lặp, phỏng vấn cô lao công rồi sửa bản thảo. Tờ báo nhận được nhiều lời khen vì gần gũi và dễ đọc.\nChi tiết nào cho thấy bài có căn cứ thực tế?",
+      "opts": [
+        "Nhóm dùng giấy lớn",
+        "Khôi phỏng vấn cô lao công",
+        "Bài dài nhiều dòng"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Khôi phỏng vấn cô lao công."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm của Khôi làm báo tường về những việc tử tế. Khôi viết bài dài nhưng bạn góp ý nên thêm một câu chuyện ngắn và tiêu đề rõ. Em cắt bớt phần lặp, phỏng vấn cô lao công rồi sửa bản thảo. Tờ báo nhận được nhiều lời khen vì gần gũi và dễ đọc.\nKhi nhận góp ý, cách nào phù hợp?",
+      "opts": [
+        "Xóa toàn bộ bài ngay",
+        "Xem xét góp ý rồi sửa có chọn lọc",
+        "Từ chối nghe mọi ý kiến"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Xem xét góp ý rồi sửa có chọn lọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chủ ngữ trong câu “Tờ báo của nhóm nhận được nhiều lời khen” là gì?",
+      "opts": [
+        "nhiều lời khen",
+        "nhận được",
+        "Tờ báo của nhóm"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Tờ báo của nhóm."
+    },
+    {
+      "type": "mc",
+      "q": "Chủ ngữ nào phù hợp nhất với vị ngữ “được treo ở hành lang”?",
+      "opts": [
+        "Thật đẹp",
+        "Viết bài báo",
+        "Tờ báo tường"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Tờ báo tường."
+    },
+    {
+      "type": "mc",
+      "q": "Chủ ngữ trong “Những bài viết ngắn thu hút bạn đọc” là gì?",
+      "opts": [
+        "bạn đọc",
+        "thu hút bạn đọc",
+        "Những bài viết ngắn"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Những bài viết ngắn."
+    },
+    {
+      "type": "mc",
+      "q": "Chủ ngữ nào thích hợp với “đang đọc báo ở thư viện”?",
+      "opts": [
+        "Cuốn báo tường",
+        "Hai bạn học sinh",
+        "Buổi chiều"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Hai bạn học sinh."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Bài viết của Lan được đăng trên bảng tin”, chủ ngữ gồm những từ nào?",
+      "opts": [
+        "Bài viết của Lan được đăng",
+        "Bài viết của Lan",
+        "trên bảng tin"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Bài viết của Lan."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm của Khôi làm báo tường về những việc tử tế. Khôi viết bài dài nhưng bạn góp ý nên thêm một câu chuyện ngắn và tiêu đề rõ. Em cắt bớt phần lặp, phỏng vấn cô lao công rồi sửa bản thảo. Tờ báo nhận được nhiều lời khen vì gần gũi và dễ đọc.\nKhôi phỏng vấn ai? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "cô lao công",
+      "accepted": [
+        "cô lao công"
+      ],
+      "explain": "Đáp án mẫu: cô lao công."
+    },
+    {
+      "type": "tl",
+      "q": "Viết chủ ngữ của câu “Khôi sửa bản thảo”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "Khôi",
+      "accepted": [
+        "Khôi"
+      ],
+      "explain": "Đáp án mẫu: Khôi."
+    }
+  ]
+}

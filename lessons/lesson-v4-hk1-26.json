@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk1-26",
+  "bank": "V4",
+  "term": 1,
+  "title": "Bài 26: Con trai người làm vườn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBố trồng rau, còn Sơn thích quan sát những chú chim trong vườn. Em ghi đặc điểm bộ lông, tiếng kêu và cách chim tìm thức ăn. Bố không buộc Sơn chọn nghề giống mình mà khuyến khích em tìm hiểu điều em yêu thích. Sơn thấy ước mơ của mình được tôn trọng.\nVì sao Sơn thấy được tôn trọng?",
+      "opts": [
+        "Bố yêu cầu em trồng rau giống bố",
+        "Bố khuyến khích sở thích riêng của em",
+        "Bố chọn sẵn nghề cho Sơn"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Bố khuyến khích sở thích riêng của em."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBố trồng rau, còn Sơn thích quan sát những chú chim trong vườn. Em ghi đặc điểm bộ lông, tiếng kêu và cách chim tìm thức ăn. Bố không buộc Sơn chọn nghề giống mình mà khuyến khích em tìm hiểu điều em yêu thích. Sơn thấy ước mơ của mình được tôn trọng.\nChi tiết nào hữu ích khi tả chim?",
+      "opts": [
+        "Số trang sách của bạn",
+        "Giá chiếc cuốc của bố",
+        "Bộ lông, tiếng kêu, cách tìm thức ăn"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Bộ lông, tiếng kêu, cách tìm thức ăn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBố trồng rau, còn Sơn thích quan sát những chú chim trong vườn. Em ghi đặc điểm bộ lông, tiếng kêu và cách chim tìm thức ăn. Bố không buộc Sơn chọn nghề giống mình mà khuyến khích em tìm hiểu điều em yêu thích. Sơn thấy ước mơ của mình được tôn trọng.\nKhi quan sát con vật, nên làm gì?",
+      "opts": [
+        "Chỉ đoán theo hình vẽ",
+        "Dùng cùng một câu tả cho mọi con",
+        "Ghi đặc điểm thật và hành vi của nó"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Ghi đặc điểm thật và hành vi của nó."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào miêu tả hoạt động của chim?",
+      "opts": [
+        "Chim nghiêng đầu rồi mổ từng hạt nhỏ.",
+        "Chim có đôi mắt tròn.",
+        "Chim có bộ lông nâu nhạt."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Chim nghiêng đầu rồi mổ từng hạt nhỏ."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào tả cụ thể màu sắc bộ lông?",
+      "opts": [
+        "Chim làm em vui.",
+        "Chim rất đẹp.",
+        "Lông lưng nâu nhạt, lông bụng trắng."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Lông lưng nâu nhạt, lông bụng trắng."
+    },
+    {
+      "type": "mc",
+      "q": "Tính từ nào phù hợp tả tiếng chim nhỏ và rõ?",
+      "opts": [
+        "nặng nề",
+        "trong trẻo",
+        "vuông vức"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: trong trẻo."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào dùng tính từ để tả hình dáng con vật?",
+      "opts": [
+        "Chú mèo nhảy lên ghế.",
+        "Chú mèo ăn vào buổi tối.",
+        "Chú mèo có thân hình thon dài."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Chú mèo có thân hình thon dài."
+    },
+    {
+      "type": "mc",
+      "q": "Khi tả con vật, chi tiết nào thể hiện thói quen?",
+      "opts": [
+        "Mỗi sáng chú chó chạy ra cổng đón người nhà.",
+        "Bộ lông chú chó có màu nâu.",
+        "Chú chó có bốn chân."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Mỗi sáng chú chó chạy ra cổng đón người nhà."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBố trồng rau, còn Sơn thích quan sát những chú chim trong vườn. Em ghi đặc điểm bộ lông, tiếng kêu và cách chim tìm thức ăn. Bố không buộc Sơn chọn nghề giống mình mà khuyến khích em tìm hiểu điều em yêu thích. Sơn thấy ước mơ của mình được tôn trọng.\nSơn thích quan sát con gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "chim",
+      "accepted": [
+        "chim",
+        "những chú chim"
+      ],
+      "explain": "Đáp án mẫu: chim."
+    },
+    {
+      "type": "tl",
+      "q": "Viết tính từ trong cụm “đôi mắt tròn”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "tròn",
+      "accepted": [
+        "tròn"
+      ],
+      "explain": "Đáp án mẫu: tròn."
+    }
+  ]
+}

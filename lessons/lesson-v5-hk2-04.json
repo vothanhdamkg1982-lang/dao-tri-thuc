@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk2-04",
+  "bank": "V5",
+  "term": 2,
+  "title": "Bài 4: Hộp quà màu thiên thanh",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLớp chuẩn bị một hộp quà tặng bạn vừa trở lại sau thời gian nghỉ bệnh. Thay vì mua đồ đắt tiền, các bạn đặt vào hộp những tấm thiệp có lời hỏi thăm và bản ghi các bài đã học. Khi nhận quà, bạn nói vui nhất là cảm giác không bị bỏ lại phía sau. Nhóm hiểu món quà có ý nghĩa vì đáp ứng điều bạn thực sự cần.\nĐiểm đáng quý nhất của món quà là gì?",
+      "opts": [
+        "Thể hiện sự quan tâm và hỗ trợ đúng nhu cầu",
+        "Có hộp màu đẹp hơn mọi hộp khác",
+        "Có giá tiền cao"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Thể hiện sự quan tâm và hỗ trợ đúng nhu cầu. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLớp chuẩn bị một hộp quà tặng bạn vừa trở lại sau thời gian nghỉ bệnh. Thay vì mua đồ đắt tiền, các bạn đặt vào hộp những tấm thiệp có lời hỏi thăm và bản ghi các bài đã học. Khi nhận quà, bạn nói vui nhất là cảm giác không bị bỏ lại phía sau. Nhóm hiểu món quà có ý nghĩa vì đáp ứng điều bạn thực sự cần.\nChi tiết nào giúp bạn bắt kịp việc học?",
+      "opts": [
+        "Thời điểm đóng hộp",
+        "Bản ghi các bài đã học",
+        "Màu vỏ hộp"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Bản ghi các bài đã học. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLớp chuẩn bị một hộp quà tặng bạn vừa trở lại sau thời gian nghỉ bệnh. Thay vì mua đồ đắt tiền, các bạn đặt vào hộp những tấm thiệp có lời hỏi thăm và bản ghi các bài đã học. Khi nhận quà, bạn nói vui nhất là cảm giác không bị bỏ lại phía sau. Nhóm hiểu món quà có ý nghĩa vì đáp ứng điều bạn thực sự cần.\nNếu tặng quà cho bạn gặp khó, cách nào phù hợp?",
+      "opts": [
+        "Chỉ hỏi người bán hàng",
+        "Tìm hiểu điều bạn cần rồi lựa chọn cách giúp",
+        "Chọn đồ theo giá đắt nhất"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Tìm hiểu điều bạn cần rồi lựa chọn cách giúp. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLớp chuẩn bị một hộp quà tặng bạn vừa trở lại sau thời gian nghỉ bệnh. Thay vì mua đồ đắt tiền, các bạn đặt vào hộp những tấm thiệp có lời hỏi thăm và bản ghi các bài đã học. Khi nhận quà, bạn nói vui nhất là cảm giác không bị bỏ lại phía sau. Nhóm hiểu món quà có ý nghĩa vì đáp ứng điều bạn thực sự cần.\n“Bỏ lại phía sau” trong đoạn gợi điều gì?",
+      "opts": [
+        "Đứng ở cuối hàng theo nghĩa đen",
+        "Bị giữ lại đồ dùng",
+        "Cảm thấy không theo kịp hoặc không được quan tâm"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Cảm thấy không theo kịp hoặc không được quan tâm. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Hai vế của câu “Bác kiểm tra ruộng, chúng em ghi chép” được nối trực tiếp bằng gì?",
+      "opts": [
+        "dấu chấm hỏi",
+        "dấu phẩy",
+        "kết từ và"
+      ],
+      "correct": 1,
+      "explain": "Hai vế được nối bằng dấu phẩy, không dùng kết từ."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu ghép có quan hệ nguyên nhân – kết quả rõ ràng.",
+      "opts": [
+        "Vì bác chăm lúa cẩn thận nên ruộng phát triển tốt.",
+        "Bác chăm lúa và nhổ cỏ.",
+        "Bác đứng trên bờ ruộng."
+      ],
+      "correct": 0,
+      "explain": "Vì – nên nối hai vế có quan hệ nguyên nhân và kết quả."
+    },
+    {
+      "type": "mc",
+      "q": "Để tả bác nông dân đang làm việc, chi tiết quan sát nào có giá trị nhất?",
+      "opts": [
+        "Số trang trong sách Toán",
+        "Màu tường lớp học",
+        "Cử chỉ, thao tác và nét mặt khi chăm lúa"
+      ],
+      "correct": 2,
+      "explain": "Chi tiết trực tiếp thể hiện dáng vẻ và hoạt động của người được tả."
+    },
+    {
+      "type": "mc",
+      "q": "Dàn ý tả người có trình tự hợp lí nào?",
+      "opts": [
+        "Giới thiệu người – tả ngoại hình và hoạt động – nêu tình cảm",
+        "Chỉ liệt kê tính từ không gắn người",
+        "Kết thúc – kể việc không liên quan – giới thiệu người"
+      ],
+      "correct": 0,
+      "explain": "Dàn ý đầy đủ có mở bài, thân bài và kết bài."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLớp chuẩn bị một hộp quà tặng bạn vừa trở lại sau thời gian nghỉ bệnh. Thay vì mua đồ đắt tiền, các bạn đặt vào hộp những tấm thiệp có lời hỏi thăm và bản ghi các bài đã học. Khi nhận quà, bạn nói vui nhất là cảm giác không bị bỏ lại phía sau. Nhóm hiểu món quà có ý nghĩa vì đáp ứng điều bạn thực sự cần.\nCác bạn đặt vật gì có lời hỏi thăm vào hộp? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "tấm thiệp",
+      "accepted": [
+        "tấm thiệp",
+        "những tấm thiệp",
+        "thiệp"
+      ],
+      "explain": "Đáp án mẫu: tấm thiệp."
+    },
+    {
+      "type": "tl",
+      "q": "Trong “Mưa lớn nên đường ngập”, viết kết từ nối hai vế. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "nên",
+      "accepted": [
+        "nên"
+      ],
+      "explain": "Đáp án mẫu: nên."
+    }
+  ]
+}

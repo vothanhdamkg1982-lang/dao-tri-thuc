@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk1-24",
+  "bank": "V5",
+  "term": 1,
+  "title": "Bài 24: Tinh thần học tập của nhà Phi-lít",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nGia đình của một bạn nhỏ lập giờ đọc chung vào cuối tuần. Mỗi người chọn một bài viết, ghi điều mới biết và nêu một câu hỏi cho cả nhà. Người lớn cũng thừa nhận khi chưa biết đáp án. Cả nhà tìm hiểu thêm thay vì tranh xem ai biết nhiều hơn. Bạn nhỏ dần coi học tập là việc thú vị của mọi lứa tuổi.\nChi tiết nào cho thấy mọi thành viên cùng học?",
+      "opts": [
+        "Người lớn cũng đặt câu hỏi và tìm hiểu",
+        "Chỉ bạn nhỏ được đọc",
+        "Mỗi người phải biết hết đáp án"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Người lớn cũng đặt câu hỏi và tìm hiểu. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nGia đình của một bạn nhỏ lập giờ đọc chung vào cuối tuần. Mỗi người chọn một bài viết, ghi điều mới biết và nêu một câu hỏi cho cả nhà. Người lớn cũng thừa nhận khi chưa biết đáp án. Cả nhà tìm hiểu thêm thay vì tranh xem ai biết nhiều hơn. Bạn nhỏ dần coi học tập là việc thú vị của mọi lứa tuổi.\nVì sao thừa nhận chưa biết là điều tích cực?",
+      "opts": [
+        "Làm cho câu hỏi không cần trả lời",
+        "Chứng tỏ không nên đọc sách",
+        "Mở cơ hội tìm hiểu và học thêm"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Mở cơ hội tìm hiểu và học thêm. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nGia đình của một bạn nhỏ lập giờ đọc chung vào cuối tuần. Mỗi người chọn một bài viết, ghi điều mới biết và nêu một câu hỏi cho cả nhà. Người lớn cũng thừa nhận khi chưa biết đáp án. Cả nhà tìm hiểu thêm thay vì tranh xem ai biết nhiều hơn. Bạn nhỏ dần coi học tập là việc thú vị của mọi lứa tuổi.\nThông điệp chính là gì?",
+      "opts": [
+        "Chỉ học trong giờ ở trường",
+        "Đọc sách nhằm thắng mọi tranh luận",
+        "Học tập có thể diễn ra suốt đời và cùng nhau"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Học tập có thể diễn ra suốt đời và cùng nhau. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nGia đình của một bạn nhỏ lập giờ đọc chung vào cuối tuần. Mỗi người chọn một bài viết, ghi điều mới biết và nêu một câu hỏi cho cả nhà. Người lớn cũng thừa nhận khi chưa biết đáp án. Cả nhà tìm hiểu thêm thay vì tranh xem ai biết nhiều hơn. Bạn nhỏ dần coi học tập là việc thú vị của mọi lứa tuổi.\n“Thừa nhận” trong đoạn nghĩa gì?",
+      "opts": [
+        "Giấu điều chưa biết",
+        "Công nhận đúng tình trạng của mình",
+        "Bắt người khác đồng ý"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Công nhận đúng tình trạng của mình. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “tuyến Hà Nội – Hải Phòng”, dấu gạch ngang biểu thị gì?",
+      "opts": [
+        "Đánh dấu lời thoại trực tiếp",
+        "Chỉ kết thúc câu hỏi",
+        "Nối hai địa danh trong một tuyến"
+      ],
+      "correct": 2,
+      "explain": "Dấu nối hai đầu của tuyến đường."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào dùng gạch ngang để chú thích đúng?",
+      "opts": [
+        "Hoa – người kể chuyện – bước lên sân khấu.",
+        "Hoa bước – lên – sân khấu.",
+        "Hoa người – kể chuyện bước lên sân khấu."
+      ],
+      "correct": 0,
+      "explain": "Phần người kể chuyện là chú thích chen giữa câu."
+    },
+    {
+      "type": "mc",
+      "q": "Để tránh kể lại toàn bộ truyện khi viết cảm xúc, nên làm gì?",
+      "opts": [
+        "Chọn một chi tiết tiêu biểu rồi giải thích cảm xúc",
+        "Chỉ nêu tên truyện và số trang",
+        "Chép từng sự kiện từ đầu đến cuối"
+      ],
+      "correct": 0,
+      "explain": "Đoạn cảm xúc cần chọn lọc chi tiết làm căn cứ."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào phù hợp làm kết đoạn cảm xúc về chuyện tự học?",
+      "opts": [
+        "Bàn học có bốn chân.",
+        "Câu chuyện nhắc em biết chủ động tìm lời giải thay vì chờ người khác.",
+        "Nhân vật xuất hiện ở trang đầu."
+      ],
+      "correct": 1,
+      "explain": "Câu kết liên hệ bài học với bản thân."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nGia đình của một bạn nhỏ lập giờ đọc chung vào cuối tuần. Mỗi người chọn một bài viết, ghi điều mới biết và nêu một câu hỏi cho cả nhà. Người lớn cũng thừa nhận khi chưa biết đáp án. Cả nhà tìm hiểu thêm thay vì tranh xem ai biết nhiều hơn. Bạn nhỏ dần coi học tập là việc thú vị của mọi lứa tuổi.\nGia đình lập giờ đọc chung vào lúc nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "cuối tuần",
+      "accepted": [
+        "cuối tuần",
+        "vào cuối tuần"
+      ],
+      "explain": "Đáp án mẫu: cuối tuần."
+    },
+    {
+      "type": "tl",
+      "q": "Trong “Lan – bạn cùng bàn của tôi – rất chăm chỉ”, viết phần được chú thích. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bạn cùng bàn của tôi",
+      "accepted": [
+        "bạn cùng bàn của tôi"
+      ],
+      "explain": "Đáp án mẫu: bạn cùng bàn của tôi."
+    }
+  ]
+}

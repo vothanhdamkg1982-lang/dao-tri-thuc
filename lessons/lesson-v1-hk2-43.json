@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-43",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 7 – Bài 5: Những cánh cò",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nTrên cánh đồng, cò trắng bay thành đàn. Một vài con đáp xuống tìm thức ăn. Bình đứng ở bờ ruộng nhìn chúng rồi vẽ lại cảnh ấy.\nCò bay thế nào?",
+      "opts": [
+        "Thành đàn",
+        "Một mình tất cả",
+        "Trong nhà"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Thành đàn. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nTrên cánh đồng, cò trắng bay thành đàn. Một vài con đáp xuống tìm thức ăn. Bình đứng ở bờ ruộng nhìn chúng rồi vẽ lại cảnh ấy.\nMột vài con đáp xuống làm gì?",
+      "opts": [
+        "Tìm sách",
+        "Tìm thức ăn",
+        "Trốn mưa trong lớp"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Tìm thức ăn. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nTrên cánh đồng, cò trắng bay thành đàn. Một vài con đáp xuống tìm thức ăn. Bình đứng ở bờ ruộng nhìn chúng rồi vẽ lại cảnh ấy.\nBình làm gì sau khi quan sát?",
+      "opts": [
+        "Bắt cò",
+        "Đuổi cò",
+        "Vẽ lại cảnh ấy"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Vẽ lại cảnh ấy. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nTrên cánh đồng, cò trắng bay thành đàn. Một vài con đáp xuống tìm thức ăn. Bình đứng ở bờ ruộng nhìn chúng rồi vẽ lại cảnh ấy.\nKhi muốn vẽ cảnh thật, nên làm gì?",
+      "opts": [
+        "Quan sát các chi tiết",
+        "Chỉ nhắm mắt",
+        "Vứt giấy đi"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Quan sát các chi tiết. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nTrên cánh đồng, cò trắng bay thành đàn. Một vài con đáp xuống tìm thức ăn. Bình đứng ở bờ ruộng nhìn chúng rồi vẽ lại cảnh ấy.",
+      "opts": [
+        "Trên cánh đồng, cò trắng bay thành đàn.",
+        "trên cánh đồng, cò trắng bay thành đàn.",
+        "Trên cánh đồng, cò trắng bay thành đàn?"
+      ],
+      "correct": 0,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Trên cánh đồng, cò trắng bay thành đàn.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "Trên cánh",
+        "thành đàn",
+        "cánh Trên"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Trên cánh."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Trên cánh đồng, cò trắng bay thành đàn.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "cánh",
+        "đàn",
+        "đồng"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: đàn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Trên cánh đồng, cò trắng bay thành đàn”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu phẩy (,)",
+        "Dấu hỏi (?)",
+        "Dấu chấm (.)"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nTrên cánh đồng, cò trắng bay thành đàn. Một vài con đáp xuống tìm thức ăn. Bình đứng ở bờ ruộng nhìn chúng rồi vẽ lại cảnh ấy.\nBình đứng ở đâu? (Trả lời ngắn, có dấu.)",
+      "answer": "bờ ruộng",
+      "accepted": [
+        "bờ ruộng"
+      ],
+      "explain": "Đáp án mẫu: bờ ruộng."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Trên cánh đồng, cò trắng bay thành đàn.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Trên cánh",
+      "accepted": [
+        "Trên cánh"
+      ],
+      "explain": "Đáp án mẫu: Trên cánh."
+    }
+  ]
+}

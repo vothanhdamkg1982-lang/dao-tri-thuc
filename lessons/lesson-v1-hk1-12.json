@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-12",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 12: H, h; L, l",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “ha” có âm đầu nào sau đây?",
+      "opts": [
+        "b",
+        "l",
+        "h"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “ha” có âm đầu h."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “la” có âm đầu nào sau đây?",
+      "opts": [
+        "h",
+        "l",
+        "b"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “la” có âm đầu l."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “hè” có âm đầu nào sau đây?",
+      "opts": [
+        "l",
+        "b",
+        "h"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “hè” có âm đầu h."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “lá” có âm đầu nào sau đây?",
+      "opts": [
+        "l",
+        "b",
+        "h"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “lá” có âm đầu l."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “ha”.",
+      "opts": [
+        "la",
+        "lá",
+        "hè"
+      ],
+      "correct": 2,
+      "explain": "“hè” và “ha” đều có âm đầu h."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “la”.",
+      "opts": [
+        "ha",
+        "hè",
+        "lê"
+      ],
+      "correct": 2,
+      "explain": "“lê” và “la” đều có âm đầu l."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “hè”.",
+      "opts": [
+        "lá",
+        "la",
+        "hổ"
+      ],
+      "correct": 2,
+      "explain": "“hổ” và “hè” đều có âm đầu h."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “lá”.",
+      "opts": [
+        "hè",
+        "la",
+        "ha"
+      ],
+      "correct": 1,
+      "explain": "“la” và “lá” đều có âm đầu l."
+    },
+    {
+      "type": "tl",
+      "q": "Viết âm đầu trong tiếng “ha” (không thêm dấu thanh).",
+      "answer": "h",
+      "accepted": [
+        "h"
+      ],
+      "explain": "Đáp án mẫu: h."
+    },
+    {
+      "type": "tl",
+      "q": "Viết âm đầu trong tiếng “lá” (không thêm dấu thanh).",
+      "answer": "l",
+      "accepted": [
+        "l"
+      ],
+      "explain": "Đáp án mẫu: l."
+    }
+  ]
+}

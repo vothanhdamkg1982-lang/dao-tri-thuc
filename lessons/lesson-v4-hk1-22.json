@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk1-22",
+  "bank": "V4",
+  "term": 1,
+  "title": "Bài 22: Bức tường có nhiều phép lạ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBức tường cuối lớp có vài vệt màu cũ. Cô đề nghị học sinh biến chúng thành tranh bằng cách vẽ thêm những hình phù hợp. Một vệt cong thành cầu vồng, một chấm tròn thành mặt trời. Cả nhóm nhận ra tưởng tượng có thể biến điều bình thường thành điều thú vị.\nĐiều gì tạo nên sự thay đổi của bức tường?",
+      "opts": [
+        "Bức tường tự đổi màu",
+        "Các bạn che kín mọi vệt cũ",
+        "Cách nhìn sáng tạo và việc vẽ thêm"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Cách nhìn sáng tạo và việc vẽ thêm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBức tường cuối lớp có vài vệt màu cũ. Cô đề nghị học sinh biến chúng thành tranh bằng cách vẽ thêm những hình phù hợp. Một vệt cong thành cầu vồng, một chấm tròn thành mặt trời. Cả nhóm nhận ra tưởng tượng có thể biến điều bình thường thành điều thú vị.\nVì sao nhóm giữ lại vệt màu cũ?",
+      "opts": [
+        "Vì chỉ có một màu duy nhất",
+        "Vì không được phép vẽ",
+        "Để tận dụng chúng làm phần của hình mới"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Để tận dụng chúng làm phần của hình mới."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBức tường cuối lớp có vài vệt màu cũ. Cô đề nghị học sinh biến chúng thành tranh bằng cách vẽ thêm những hình phù hợp. Một vệt cong thành cầu vồng, một chấm tròn thành mặt trời. Cả nhóm nhận ra tưởng tượng có thể biến điều bình thường thành điều thú vị.\nHướng dẫn làm tranh nên bắt đầu bằng bước nào?",
+      "opts": [
+        "Quan sát vệt có sẵn và chọn hình phù hợp",
+        "Treo tranh khi chưa vẽ",
+        "Nhận xét trước khi chọn hình"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Quan sát vệt có sẵn và chọn hình phù hợp."
+    },
+    {
+      "type": "mc",
+      "q": "Từ nào miêu tả đặc điểm hình dạng?",
+      "opts": [
+        "vẽ",
+        "cong",
+        "bức tường"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: cong."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào dùng tính từ để mô tả hình dạng?",
+      "opts": [
+        "Vệt màu cong như cánh cung.",
+        "Nhóm vẽ thêm hình.",
+        "Cô trao bút cho nhóm."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Vệt màu cong như cánh cung."
+    },
+    {
+      "type": "mc",
+      "q": "Câu hướng dẫn nào rõ thao tác?",
+      "opts": [
+        "Dùng bút chì phác nét, sau đó tô màu.",
+        "Hãy làm thật hay.",
+        "Màu đẹp và tranh vui."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Dùng bút chì phác nét, sau đó tô màu."
+    },
+    {
+      "type": "mc",
+      "q": "Trong cụm “chiếc hộp vuông vắn”, từ chỉ đặc điểm là gì?",
+      "opts": [
+        "chiếc hộp",
+        "vuông vắn",
+        "chiếc"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: vuông vắn."
+    },
+    {
+      "type": "mc",
+      "q": "Hướng dẫn nào dễ thực hiện nhất?",
+      "opts": [
+        "Chuẩn bị giấy; gấp đôi; miết nếp; mở giấy để kiểm tra.",
+        "Hãy chuẩn bị và làm theo cách nào cũng được.",
+        "Làm cho đẹp rồi xem thử."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Chuẩn bị giấy; gấp đôi; miết nếp; mở giấy để kiểm tra."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBức tường cuối lớp có vài vệt màu cũ. Cô đề nghị học sinh biến chúng thành tranh bằng cách vẽ thêm những hình phù hợp. Một vệt cong thành cầu vồng, một chấm tròn thành mặt trời. Cả nhóm nhận ra tưởng tượng có thể biến điều bình thường thành điều thú vị.\nVệt cong được biến thành hình gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "cầu vồng",
+      "accepted": [
+        "cầu vồng"
+      ],
+      "explain": "Đáp án mẫu: cầu vồng."
+    },
+    {
+      "type": "tl",
+      "q": "Viết tính từ trong cụm “vệt màu cong”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "cong",
+      "accepted": [
+        "cong"
+      ],
+      "explain": "Đáp án mẫu: cong."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk1-28",
+  "bank": "V5",
+  "term": 1,
+  "title": "Bài 28: Tập hát quan họ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tập một làn điệu dân ca, hai nhóm phải nghe câu hát của nhau rồi đáp lại đúng nhịp. Ban đầu nhóm sau vào quá sớm. Người hướng dẫn yêu cầu các bạn nghe hết câu trước, chú ý chỗ lấy hơi. Khi hai nhóm phối hợp tốt, bài hát trở nên nhịp nhàng hơn.\nVì sao nhóm sau phải nghe hết câu trước?",
+      "opts": [
+        "Để đáp lại đúng nhịp và phối hợp hài hòa",
+        "Để quên lời của mình",
+        "Để hát to hơn nhóm trước"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Để đáp lại đúng nhịp và phối hợp hài hòa. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tập một làn điệu dân ca, hai nhóm phải nghe câu hát của nhau rồi đáp lại đúng nhịp. Ban đầu nhóm sau vào quá sớm. Người hướng dẫn yêu cầu các bạn nghe hết câu trước, chú ý chỗ lấy hơi. Khi hai nhóm phối hợp tốt, bài hát trở nên nhịp nhàng hơn.\nChi tiết nào cho thấy việc tập luyện có sửa lỗi?",
+      "opts": [
+        "Có người hướng dẫn",
+        "Nghe hết câu và chú ý chỗ lấy hơi",
+        "Hai nhóm đứng trong phòng"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Nghe hết câu và chú ý chỗ lấy hơi. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tập một làn điệu dân ca, hai nhóm phải nghe câu hát của nhau rồi đáp lại đúng nhịp. Ban đầu nhóm sau vào quá sớm. Người hướng dẫn yêu cầu các bạn nghe hết câu trước, chú ý chỗ lấy hơi. Khi hai nhóm phối hợp tốt, bài hát trở nên nhịp nhàng hơn.\nBài học có thể áp dụng vào hoạt động nào?",
+      "opts": [
+        "Thảo luận nhóm biết lắng nghe lượt nói của bạn",
+        "Nói chen để giành phần",
+        "Chỉ luyện tập riêng rồi bỏ nhóm"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Thảo luận nhóm biết lắng nghe lượt nói của bạn. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tập một làn điệu dân ca, hai nhóm phải nghe câu hát của nhau rồi đáp lại đúng nhịp. Ban đầu nhóm sau vào quá sớm. Người hướng dẫn yêu cầu các bạn nghe hết câu trước, chú ý chỗ lấy hơi. Khi hai nhóm phối hợp tốt, bài hát trở nên nhịp nhàng hơn.\n“Nhịp nhàng” gần nghĩa với từ nào?",
+      "opts": [
+        "Rối loạn",
+        "Hài hòa",
+        "Ngắt quãng tùy tiện"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Hài hòa. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào sử dụng điệp ngữ có tác dụng nhấn mạnh?",
+      "opts": [
+        "Em yêu màu xanh của lá, em yêu màu xanh của biển.",
+        "Cái bàn bàn nằm trong lớp.",
+        "Em đi đến đến lớp rồi ngồi xuống."
+      ],
+      "correct": 0,
+      "explain": "Cụm em yêu được lặp có chủ ý để nhấn mạnh tình cảm."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Hãy đọc, hãy nghĩ, hãy hỏi”, từ lặp giúp tạo hiệu quả nào?",
+      "opts": [
+        "Làm lời khuyên thành lời kể quá khứ",
+        "Nhịp thúc giục thực hiện từng việc",
+        "Chỉ địa điểm diễn ra hành động"
+      ],
+      "correct": 1,
+      "explain": "Hãy lặp lại tạo nhịp lời khuyên."
+    },
+    {
+      "type": "mc",
+      "q": "Khi đoạn cảm xúc chỉ nói “bài thơ rất hay”, nên sửa thế nào?",
+      "opts": [
+        "Lặp rất hay nhiều lần",
+        "Đếm số chữ của bài thơ",
+        "Thêm hình ảnh hoặc từ ngữ làm em thích và lí do"
+      ],
+      "correct": 2,
+      "explain": "Nhận xét cụ thể giúp cảm xúc chân thực."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu cảm xúc và dẫn chứng phù hợp?",
+      "opts": [
+        "Em đã mở sách.",
+        "Bài thơ có nhan đề.",
+        "Em thích nhịp điệu lặp lại của lời gọi, vì nó gợi sự mong chờ."
+      ],
+      "correct": 2,
+      "explain": "Câu nêu được chi tiết nghệ thuật và tác động đến người đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tập một làn điệu dân ca, hai nhóm phải nghe câu hát của nhau rồi đáp lại đúng nhịp. Ban đầu nhóm sau vào quá sớm. Người hướng dẫn yêu cầu các bạn nghe hết câu trước, chú ý chỗ lấy hơi. Khi hai nhóm phối hợp tốt, bài hát trở nên nhịp nhàng hơn.\nNhóm sau mắc lỗi gì lúc đầu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "vào quá sớm",
+      "accepted": [
+        "vào quá sớm",
+        "hát vào quá sớm"
+      ],
+      "explain": "Đáp án mẫu: vào quá sớm."
+    },
+    {
+      "type": "tl",
+      "q": "Viết điệp ngữ trong “Hãy cùng học, hãy cùng làm, hãy cùng chia sẻ”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "hãy cùng",
+      "accepted": [
+        "hãy cùng"
+      ],
+      "explain": "Đáp án mẫu: hãy cùng."
+    }
+  ]
+}

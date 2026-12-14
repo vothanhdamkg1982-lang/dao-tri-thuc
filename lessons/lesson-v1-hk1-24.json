@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-24",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 24: ua, ưa",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “cua” có vần nào sau đây?",
+      "opts": [
+        "ua",
+        "ưa",
+        "a"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “cua” có vần ua."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “mưa” có vần nào sau đây?",
+      "opts": [
+        "ua",
+        "ưa",
+        "a"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “mưa” có vần ưa."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “mua” có vần nào sau đây?",
+      "opts": [
+        "ua",
+        "a",
+        "ưa"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “mua” có vần ua."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “dừa” có vần nào sau đây?",
+      "opts": [
+        "ưa",
+        "a",
+        "ua"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “dừa” có vần ưa."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “cua”.",
+      "opts": [
+        "mua",
+        "chưa",
+        "cưa"
+      ],
+      "correct": 0,
+      "explain": "“mua” và “cua” đều có vần ua."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “mưa”.",
+      "opts": [
+        "cưa",
+        "mua",
+        "mùa"
+      ],
+      "correct": 0,
+      "explain": "“cưa” và “mưa” đều có vần ưa."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “mua”.",
+      "opts": [
+        "mưa",
+        "dừa",
+        "đùa"
+      ],
+      "correct": 2,
+      "explain": "“đùa” và “mua” đều có vần ua."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “dừa”.",
+      "opts": [
+        "mua",
+        "cua",
+        "mưa"
+      ],
+      "correct": 2,
+      "explain": "“mưa” và “dừa” đều có vần ưa."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “cua” (không thêm dấu thanh).",
+      "answer": "ua",
+      "accepted": [
+        "ua"
+      ],
+      "explain": "Đáp án mẫu: ua."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “dừa” (không thêm dấu thanh).",
+      "answer": "ưa",
+      "accepted": [
+        "ưa"
+      ],
+      "explain": "Đáp án mẫu: ưa."
+    }
+  ]
+}

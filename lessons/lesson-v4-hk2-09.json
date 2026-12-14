@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk2-09",
+  "bank": "V4",
+  "term": 2,
+  "title": "Bài 9: Sự tích con Rồng cháu Tiên",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSau khi nghe truyện về nguồn gốc dân tộc, lớp của Ngọc thảo luận ý nghĩa của hai tiếng đồng bào. Các bạn đến từ nhiều vùng, có cách nói và món ăn quen thuộc khác nhau. Ngọc đề xuất làm tấm bản đồ ghi quê của từng bạn để giới thiệu sự đa dạng. Cả lớp thống nhất khác biệt không ngăn mọi người đoàn kết.\nVì sao lớp làm bản đồ quê hương?",
+      "opts": [
+        "Để xếp hạng nơi ở của các bạn",
+        "Để chọn duy nhất một quê",
+        "Để hiểu và trân trọng sự đa dạng"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Để hiểu và trân trọng sự đa dạng."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSau khi nghe truyện về nguồn gốc dân tộc, lớp của Ngọc thảo luận ý nghĩa của hai tiếng đồng bào. Các bạn đến từ nhiều vùng, có cách nói và món ăn quen thuộc khác nhau. Ngọc đề xuất làm tấm bản đồ ghi quê của từng bạn để giới thiệu sự đa dạng. Cả lớp thống nhất khác biệt không ngăn mọi người đoàn kết.\nÝ nghĩa nào phù hợp với tinh thần đồng bào?",
+      "opts": [
+        "Chỉ chơi với người cùng quê",
+        "Mọi người phải nói giống nhau",
+        "Cùng gắn bó dù có khác biệt"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Cùng gắn bó dù có khác biệt."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSau khi nghe truyện về nguồn gốc dân tộc, lớp của Ngọc thảo luận ý nghĩa của hai tiếng đồng bào. Các bạn đến từ nhiều vùng, có cách nói và món ăn quen thuộc khác nhau. Ngọc đề xuất làm tấm bản đồ ghi quê của từng bạn để giới thiệu sự đa dạng. Cả lớp thống nhất khác biệt không ngăn mọi người đoàn kết.\nKhi kể lại buổi thảo luận, chi tiết nào là kết quả?",
+      "opts": [
+        "Cô giới thiệu truyện",
+        "Cả lớp thống nhất cần đoàn kết",
+        "Ngọc mang giấy"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Cả lớp thống nhất cần đoàn kết."
+    },
+    {
+      "type": "mc",
+      "q": "Chủ ngữ và vị ngữ của “Cả lớp thống nhất ý kiến” lần lượt là gì?",
+      "opts": [
+        "Cả lớp thống nhất / ý kiến",
+        "thống nhất / cả lớp",
+        "Cả lớp / thống nhất ý kiến"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Cả lớp / thống nhất ý kiến."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Các bạn từ nhiều vùng cùng làm bản đồ”, chủ ngữ là gì?",
+      "opts": [
+        "Các bạn từ nhiều vùng",
+        "cùng làm bản đồ",
+        "bản đồ"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Các bạn từ nhiều vùng."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào có vị ngữ nêu đặc điểm?",
+      "opts": [
+        "Cả lớp đọc truyện.",
+        "Ngọc vẽ tấm bản đồ.",
+        "Tấm bản đồ rất sinh động."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Tấm bản đồ rất sinh động."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào có vị ngữ chỉ đặc điểm?",
+      "opts": [
+        "Các bạn viết thư.",
+        "Ngọc tìm bản đồ.",
+        "Biển hôm nay rất yên ả."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Biển hôm nay rất yên ả."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp chủ ngữ – vị ngữ nào hợp nghĩa?",
+      "opts": [
+        "Mang theo / những lá thư.",
+        "Những lá thư / mang theo lời thăm hỏi.",
+        "Những lá thư / ở nơi xa mà."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Những lá thư / mang theo lời thăm hỏi."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSau khi nghe truyện về nguồn gốc dân tộc, lớp của Ngọc thảo luận ý nghĩa của hai tiếng đồng bào. Các bạn đến từ nhiều vùng, có cách nói và món ăn quen thuộc khác nhau. Ngọc đề xuất làm tấm bản đồ ghi quê của từng bạn để giới thiệu sự đa dạng. Cả lớp thống nhất khác biệt không ngăn mọi người đoàn kết.\nNgọc đề xuất làm gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bản đồ",
+      "accepted": [
+        "bản đồ",
+        "tấm bản đồ"
+      ],
+      "explain": "Đáp án mẫu: bản đồ."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vị ngữ câu “Ngọc vẽ bản đồ”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "vẽ bản đồ",
+      "accepted": [
+        "vẽ bản đồ"
+      ],
+      "explain": "Đáp án mẫu: vẽ bản đồ."
+    }
+  ]
+}

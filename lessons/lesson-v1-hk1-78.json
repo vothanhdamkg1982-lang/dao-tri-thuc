@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-78",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 78: uân, uât",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “xuân” có vần nào sau đây?",
+      "opts": [
+        "uân",
+        "ân",
+        "uât"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “xuân” có vần uân."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “luật” có vần nào sau đây?",
+      "opts": [
+        "uân",
+        "uât",
+        "ât"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “luật” có vần uât."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu t với vần uân, thanh huyền. Tiếng nào đúng?",
+      "opts": [
+        "xuân",
+        "tuần",
+        "huấn"
+      ],
+      "correct": 1,
+      "explain": "Ghép t với uân, thêm thanh huyền, được tiếng tuần."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu th với vần uât, thanh nặng. Tiếng nào đúng?",
+      "opts": [
+        "luật",
+        "tuần",
+        "thuật"
+      ],
+      "correct": 2,
+      "explain": "Ghép th với uât, thêm thanh nặng, được tiếng thuật."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “xuân”.",
+      "opts": [
+        "tuần",
+        "xuất",
+        "luật"
+      ],
+      "correct": 0,
+      "explain": "“tuần” và “xuân” đều có vần uân."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “luật”.",
+      "opts": [
+        "xuất",
+        "xuân",
+        "luân"
+      ],
+      "correct": 0,
+      "explain": "“xuất” và “luật” đều có vần uât."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “tuần”.",
+      "opts": [
+        "luật",
+        "luân",
+        "thuật"
+      ],
+      "correct": 1,
+      "explain": "“luân” và “tuần” đều có vần uân."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “thuật”.",
+      "opts": [
+        "tuần",
+        "huấn",
+        "luật"
+      ],
+      "correct": 2,
+      "explain": "“luật” và “thuật” đều có vần uât."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “xuân” (không thêm dấu thanh).",
+      "answer": "uân",
+      "accepted": [
+        "uân"
+      ],
+      "explain": "Đáp án mẫu: uân."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “thuật” (không thêm dấu thanh).",
+      "answer": "uât",
+      "accepted": [
+        "uât"
+      ],
+      "explain": "Đáp án mẫu: uât."
+    }
+  ]
+}

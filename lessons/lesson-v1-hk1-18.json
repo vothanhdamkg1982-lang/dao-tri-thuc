@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-18",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 18: Gh, gh; Nh, nh",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “ghe” có âm đầu nào sau đây?",
+      "opts": [
+        "h",
+        "nh",
+        "gh"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “ghe” có âm đầu gh."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “nha” có âm đầu nào sau đây?",
+      "opts": [
+        "h",
+        "nh",
+        "gh"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “nha” có âm đầu nh."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “ghé” có âm đầu nào sau đây?",
+      "opts": [
+        "nh",
+        "h",
+        "gh"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “ghé” có âm đầu gh."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “nhà” có âm đầu nào sau đây?",
+      "opts": [
+        "gh",
+        "nh",
+        "h"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “nhà” có âm đầu nh."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “ghe”.",
+      "opts": [
+        "nha",
+        "nhà",
+        "ghé"
+      ],
+      "correct": 2,
+      "explain": "“ghé” và “ghe” đều có âm đầu gh."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “nha”.",
+      "opts": [
+        "ghe",
+        "ghé",
+        "nhỏ"
+      ],
+      "correct": 2,
+      "explain": "“nhỏ” và “nha” đều có âm đầu nh."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “ghé”.",
+      "opts": [
+        "nhà",
+        "nha",
+        "ghi"
+      ],
+      "correct": 2,
+      "explain": "“ghi” và “ghé” đều có âm đầu gh."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “nhà”.",
+      "opts": [
+        "ghé",
+        "nha",
+        "ghe"
+      ],
+      "correct": 1,
+      "explain": "“nha” và “nhà” đều có âm đầu nh."
+    },
+    {
+      "type": "tl",
+      "q": "Viết âm đầu trong tiếng “ghe” (không thêm dấu thanh).",
+      "answer": "gh",
+      "accepted": [
+        "gh"
+      ],
+      "explain": "Đáp án mẫu: gh."
+    },
+    {
+      "type": "tl",
+      "q": "Viết âm đầu trong tiếng “nhà” (không thêm dấu thanh).",
+      "answer": "nh",
+      "accepted": [
+        "nh"
+      ],
+      "explain": "Đáp án mẫu: nh."
+    }
+  ]
+}

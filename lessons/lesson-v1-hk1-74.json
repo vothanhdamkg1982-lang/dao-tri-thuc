@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-74",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 74: oa, oe",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “hoa” có vần nào sau đây?",
+      "opts": [
+        "oa",
+        "a",
+        "oe"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “hoa” có vần oa."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “hoe” có vần nào sau đây?",
+      "opts": [
+        "oe",
+        "e",
+        "oa"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “hoe” có vần oe."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu l với vần oa, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "hoa",
+        "xoa",
+        "loa"
+      ],
+      "correct": 2,
+      "explain": "Ghép l với oa, thêm thanh ngang, được tiếng loa."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu kh với vần oe, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "hoe",
+        "khoe",
+        "hoa"
+      ],
+      "correct": 1,
+      "explain": "Ghép kh với oe, thêm thanh ngang, được tiếng khoe."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “hoa”.",
+      "opts": [
+        "khoe",
+        "loa",
+        "hoe"
+      ],
+      "correct": 1,
+      "explain": "“loa” và “hoa” đều có vần oa."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “hoe”.",
+      "opts": [
+        "hoa",
+        "hòa",
+        "loe"
+      ],
+      "correct": 2,
+      "explain": "“loe” và “hoe” đều có vần oe."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “loa”.",
+      "opts": [
+        "hòa",
+        "hoe",
+        "loe"
+      ],
+      "correct": 0,
+      "explain": "“hòa” và “loa” đều có vần oa."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “khoe”.",
+      "opts": [
+        "hoe",
+        "hòa",
+        "hoa"
+      ],
+      "correct": 0,
+      "explain": "“hoe” và “khoe” đều có vần oe."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “hoa” (không thêm dấu thanh).",
+      "answer": "oa",
+      "accepted": [
+        "oa"
+      ],
+      "explain": "Đáp án mẫu: oa."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “khoe” (không thêm dấu thanh).",
+      "answer": "oe",
+      "accepted": [
+        "oe"
+      ],
+      "explain": "Đáp án mẫu: oe."
+    }
+  ]
+}

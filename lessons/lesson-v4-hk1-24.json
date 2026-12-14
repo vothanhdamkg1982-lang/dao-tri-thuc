@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk1-24",
+  "bank": "V4",
+  "term": 1,
+  "title": "Bài 24: Người tìm đường lên các vì sao",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhật thích quan sát bầu trời đêm. Em ghi vị trí một ngôi sao sáng vào cùng một khung giờ nhiều tối liền rồi đối chiếu với bản đồ sao. Khi thấy nhận xét ban đầu chưa chính xác, Nhật sửa lại ghi chép. Em muốn tham gia câu lạc bộ khoa học để học thêm cách quan sát.\nPhẩm chất nào nổi bật ở Nhật?",
+      "opts": [
+        "Chỉ tin vào suy đoán ban đầu",
+        "Ham tìm hiểu và sẵn sàng sửa sai",
+        "Ngại thử nghiệm nhiều lần"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Ham tìm hiểu và sẵn sàng sửa sai."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhật thích quan sát bầu trời đêm. Em ghi vị trí một ngôi sao sáng vào cùng một khung giờ nhiều tối liền rồi đối chiếu với bản đồ sao. Khi thấy nhận xét ban đầu chưa chính xác, Nhật sửa lại ghi chép. Em muốn tham gia câu lạc bộ khoa học để học thêm cách quan sát.\nVì sao Nhật đối chiếu bản đồ sao?",
+      "opts": [
+        "Để khỏi nhìn bầu trời",
+        "Để trang trí sổ",
+        "Để kiểm tra nhận xét của mình"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Để kiểm tra nhận xét của mình."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhật thích quan sát bầu trời đêm. Em ghi vị trí một ngôi sao sáng vào cùng một khung giờ nhiều tối liền rồi đối chiếu với bản đồ sao. Khi thấy nhận xét ban đầu chưa chính xác, Nhật sửa lại ghi chép. Em muốn tham gia câu lạc bộ khoa học để học thêm cách quan sát.\nĐơn xin vào câu lạc bộ cần nêu gì?",
+      "opts": [
+        "Mọi địa chỉ của các bạn",
+        "Nguyện vọng và lí do tham gia",
+        "Chỉ một lời chào"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Nguyện vọng và lí do tham gia."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu nguyện vọng phù hợp trong đơn?",
+      "opts": [
+        "Bạn Nhật đã mua một cuốn sổ.",
+        "Em kính xin được tham gia câu lạc bộ khoa học.",
+        "Bầu trời có nhiều ngôi sao."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Em kính xin được tham gia câu lạc bộ khoa học."
+    },
+    {
+      "type": "mc",
+      "q": "Trong đơn, câu nào nêu lí do rõ nhất?",
+      "opts": [
+        "Hôm qua trời nhiều mây.",
+        "Em có một chiếc cặp xanh.",
+        "Em muốn học thêm cách quan sát và tìm hiểu bầu trời."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Em muốn học thêm cách quan sát và tìm hiểu bầu trời."
+    },
+    {
+      "type": "mc",
+      "q": "Tính từ nào phù hợp miêu tả một đêm ít mây?",
+      "opts": [
+        "ồn ào",
+        "chật chội",
+        "quang đãng"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: quang đãng."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp nào đều là tính từ chỉ đặc điểm âm thanh?",
+      "opts": [
+        "nghe, hát",
+        "đàn, sáo",
+        "trong trẻo, trầm ấm"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: trong trẻo, trầm ấm."
+    },
+    {
+      "type": "mc",
+      "q": "Trong đơn xin tham gia hoạt động, phần nào giúp người nhận biết mong muốn của người viết?",
+      "opts": [
+        "Nguyện vọng và lí do",
+        "Màu giấy của đơn",
+        "Số trang vở của người viết"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Nguyện vọng và lí do."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhật thích quan sát bầu trời đêm. Em ghi vị trí một ngôi sao sáng vào cùng một khung giờ nhiều tối liền rồi đối chiếu với bản đồ sao. Khi thấy nhận xét ban đầu chưa chính xác, Nhật sửa lại ghi chép. Em muốn tham gia câu lạc bộ khoa học để học thêm cách quan sát.\nNhật muốn tham gia câu lạc bộ nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "khoa học",
+      "accepted": [
+        "khoa học",
+        "câu lạc bộ khoa học"
+      ],
+      "explain": "Đáp án mẫu: khoa học."
+    },
+    {
+      "type": "tl",
+      "q": "Viết tính từ trong cụm “ngôi sao sáng”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "sáng",
+      "accepted": [
+        "sáng"
+      ],
+      "explain": "Đáp án mẫu: sáng."
+    }
+  ]
+}

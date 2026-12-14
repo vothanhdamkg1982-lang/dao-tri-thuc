@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-04",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 4: E, e; Ê, ê",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “be” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "e",
+        "ê",
+        "a"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “be” có chữ ghi âm chính e."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “bê” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "a",
+        "ê",
+        "e"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “bê” có chữ ghi âm chính ê."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “bè” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "ê",
+        "e",
+        "a"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “bè” có chữ ghi âm chính e."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “bề” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "e",
+        "ê",
+        "a"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “bề” có chữ ghi âm chính ê."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng chữ ghi âm chính với “be”.",
+      "opts": [
+        "bê",
+        "bè",
+        "bề"
+      ],
+      "correct": 1,
+      "explain": "“bè” và “be” đều có chữ ghi âm chính e."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng chữ ghi âm chính với “bê”.",
+      "opts": [
+        "be",
+        "bế",
+        "bè"
+      ],
+      "correct": 1,
+      "explain": "“bế” và “bê” đều có chữ ghi âm chính ê."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng chữ ghi âm chính với “bè”.",
+      "opts": [
+        "be",
+        "bề",
+        "bê"
+      ],
+      "correct": 0,
+      "explain": "“be” và “bè” đều có chữ ghi âm chính e."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng chữ ghi âm chính với “bề”.",
+      "opts": [
+        "be",
+        "bè",
+        "bế"
+      ],
+      "correct": 2,
+      "explain": "“bế” và “bề” đều có chữ ghi âm chính ê."
+    },
+    {
+      "type": "tl",
+      "q": "Viết chữ ghi âm chính trong tiếng “be” (không thêm dấu thanh).",
+      "answer": "e",
+      "accepted": [
+        "e"
+      ],
+      "explain": "Đáp án mẫu: e."
+    },
+    {
+      "type": "tl",
+      "q": "Viết chữ ghi âm chính trong tiếng “bề” (không thêm dấu thanh).",
+      "answer": "ê",
+      "accepted": [
+        "ê"
+      ],
+      "explain": "Đáp án mẫu: ê."
+    }
+  ]
+}

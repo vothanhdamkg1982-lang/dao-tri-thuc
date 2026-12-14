@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-42",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 42: ao, eo",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “ao” có vần nào sau đây?",
+      "opts": [
+        "ao",
+        "a",
+        "eo"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “ao” có vần ao."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “heo” có vần nào sau đây?",
+      "opts": [
+        "ao",
+        "eo",
+        "e"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “heo” có vần eo."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu d với vần ao, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "ao",
+        "cao",
+        "dao"
+      ],
+      "correct": 2,
+      "explain": "Ghép d với ao, thêm thanh ngang, được tiếng dao."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu k với vần eo, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "keo",
+        "heo",
+        "leo"
+      ],
+      "correct": 0,
+      "explain": "Ghép k với eo, thêm thanh ngang, được tiếng keo."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “ao”.",
+      "opts": [
+        "keo",
+        "dao",
+        "heo"
+      ],
+      "correct": 1,
+      "explain": "“dao” và “ao” đều có vần ao."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “heo”.",
+      "opts": [
+        "dao",
+        "leo",
+        "ao"
+      ],
+      "correct": 1,
+      "explain": "“leo” và “heo” đều có vần eo."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “dao”.",
+      "opts": [
+        "keo",
+        "heo",
+        "sao"
+      ],
+      "correct": 2,
+      "explain": "“sao” và “dao” đều có vần ao."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “keo”.",
+      "opts": [
+        "heo",
+        "dao",
+        "ao"
+      ],
+      "correct": 0,
+      "explain": "“heo” và “keo” đều có vần eo."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “ao” (không thêm dấu thanh).",
+      "answer": "ao",
+      "accepted": [
+        "ao"
+      ],
+      "explain": "Đáp án mẫu: ao."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “keo” (không thêm dấu thanh).",
+      "answer": "eo",
+      "accepted": [
+        "eo"
+      ],
+      "explain": "Đáp án mẫu: eo."
+    }
+  ]
+}

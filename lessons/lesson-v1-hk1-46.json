@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-46",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 46: ac, ăc, âc",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “nhạc” có vần nào sau đây?",
+      "opts": [
+        "âc",
+        "ac",
+        "ăc"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “nhạc” có vần ac."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “mắc” có vần nào sau đây?",
+      "opts": [
+        "ac",
+        "ăc",
+        "âc"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “mắc” có vần ăc."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu g với vần âc, thanh sắc. Tiếng nào đúng?",
+      "opts": [
+        "nấc",
+        "giấc",
+        "gấc"
+      ],
+      "correct": 2,
+      "explain": "Ghép g với âc, thêm thanh sắc, được tiếng gấc."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu b với vần ac, thanh nặng. Tiếng nào đúng?",
+      "opts": [
+        "lạc",
+        "bạc",
+        "mạc"
+      ],
+      "correct": 1,
+      "explain": "Ghép b với ac, thêm thanh nặng, được tiếng bạc."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “nhạc”.",
+      "opts": [
+        "mắc",
+        "nấc",
+        "bạc"
+      ],
+      "correct": 2,
+      "explain": "“bạc” và “nhạc” đều có vần ac."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “mắc”.",
+      "opts": [
+        "mạc",
+        "bạc",
+        "lắc"
+      ],
+      "correct": 2,
+      "explain": "“lắc” và “mắc” đều có vần ăc."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “gấc”.",
+      "opts": [
+        "bạc",
+        "nấc",
+        "mạc"
+      ],
+      "correct": 1,
+      "explain": "“nấc” và “gấc” đều có vần âc."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “bạc”.",
+      "opts": [
+        "bắc",
+        "bậc",
+        "nhạc"
+      ],
+      "correct": 2,
+      "explain": "“nhạc” và “bạc” đều có vần ac."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “nhạc” (không thêm dấu thanh).",
+      "answer": "ac",
+      "accepted": [
+        "ac"
+      ],
+      "explain": "Đáp án mẫu: ac."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “bạc” (không thêm dấu thanh).",
+      "answer": "ac",
+      "accepted": [
+        "ac"
+      ],
+      "explain": "Đáp án mẫu: ac."
+    }
+  ]
+}

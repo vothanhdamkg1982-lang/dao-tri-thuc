@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk2-13",
+  "bank": "V4",
+  "term": 2,
+  "title": "Bài 13: Vườn của ông tôi",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nÔng có thói quen ghi ngày gieo hạt trên những que gỗ nhỏ. Mỗi sáng, cháu đi theo ông xem luống nào đã nhú mầm. Khi một cây héo, ông kiểm tra độ ẩm đất trước khi tưới thêm. Cháu hiểu chăm vườn không chỉ cần chăm chỉ mà còn cần quan sát và hiểu cây.\nVì sao ông kiểm tra đất trước khi tưới?",
+      "opts": [
+        "Để khỏi cần quan sát cây",
+        "Để biết cây có thực sự cần thêm nước",
+        "Để làm que gỗ ướt"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Để biết cây có thực sự cần thêm nước."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nÔng có thói quen ghi ngày gieo hạt trên những que gỗ nhỏ. Mỗi sáng, cháu đi theo ông xem luống nào đã nhú mầm. Khi một cây héo, ông kiểm tra độ ẩm đất trước khi tưới thêm. Cháu hiểu chăm vườn không chỉ cần chăm chỉ mà còn cần quan sát và hiểu cây.\nViệc ghi ngày gieo hạt giúp gì?",
+      "opts": [
+        "Thay tên từng luống",
+        "Làm hạt to ngay",
+        "Theo dõi quá trình nảy mầm"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Theo dõi quá trình nảy mầm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nÔng có thói quen ghi ngày gieo hạt trên những que gỗ nhỏ. Mỗi sáng, cháu đi theo ông xem luống nào đã nhú mầm. Khi một cây héo, ông kiểm tra độ ẩm đất trước khi tưới thêm. Cháu hiểu chăm vườn không chỉ cần chăm chỉ mà còn cần quan sát và hiểu cây.\nCâu nào thể hiện bài học từ ông?",
+      "opts": [
+        "Chỉ cần gieo rồi không theo dõi",
+        "Cây nào cũng tưới cùng một lượng",
+        "Chăm sóc cây cần dựa vào dấu hiệu quan sát được"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Chăm sóc cây cần dựa vào dấu hiệu quan sát được."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “Mỗi sáng, cháu theo ông ra vườn”, trạng ngữ chỉ thời gian là gì?",
+      "opts": [
+        "cháu",
+        "ra vườn",
+        "Mỗi sáng"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Mỗi sáng."
+    },
+    {
+      "type": "mc",
+      "q": "Cụm nào làm trạng ngữ chỉ nơi chốn?",
+      "opts": [
+        "Ở góc vườn,",
+        "Mỗi sáng,",
+        "Sau bữa cơm,"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Ở góc vườn,."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Chiều qua, ông gieo hạt”, thay “Chiều qua” bằng cụm nào vẫn chỉ thời gian?",
+      "opts": [
+        "Bên luống rau",
+        "Sáng nay",
+        "Trong vườn"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Sáng nay."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Ở đầu làng, ông trồng một cây đa”, trạng ngữ chỉ gì?",
+      "opts": [
+        "Thời gian",
+        "Nơi chốn",
+        "Người thực hiện"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Nơi chốn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào cho biết thời điểm bằng trạng ngữ ở đầu câu?",
+      "opts": [
+        "Mẹ ra đồng.",
+        "Khi trời vừa sáng, mẹ ra đồng.",
+        "Ở ngoài đồng, mẹ làm việc."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Khi trời vừa sáng, mẹ ra đồng."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nÔng có thói quen ghi ngày gieo hạt trên những que gỗ nhỏ. Mỗi sáng, cháu đi theo ông xem luống nào đã nhú mầm. Khi một cây héo, ông kiểm tra độ ẩm đất trước khi tưới thêm. Cháu hiểu chăm vườn không chỉ cần chăm chỉ mà còn cần quan sát và hiểu cây.\nÔng ghi ngày gieo hạt ở đâu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "que gỗ nhỏ",
+      "accepted": [
+        "que gỗ nhỏ",
+        "những que gỗ nhỏ"
+      ],
+      "explain": "Đáp án mẫu: que gỗ nhỏ."
+    },
+    {
+      "type": "tl",
+      "q": "Viết trạng ngữ chỉ nơi chốn: “Ở góc vườn, cây đã nảy mầm”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "Ở góc vườn",
+      "accepted": [
+        "Ở góc vườn"
+      ],
+      "explain": "Đáp án mẫu: Ở góc vườn."
+    }
+  ]
+}

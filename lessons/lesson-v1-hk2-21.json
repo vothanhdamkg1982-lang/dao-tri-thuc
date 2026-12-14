@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-21",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 4 – Bài 1: Rửa tay trước khi ăn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nTrước bữa trưa, Vy thấy tay dính đất. Em làm ướt tay, xoa xà phòng rồi rửa sạch dưới vòi nước. Vy lau khô tay trước khi ngồi vào bàn.\nVì sao Vy cần rửa tay?",
+      "opts": [
+        "Tay dính đất và sắp ăn",
+        "Tay vừa lau khô",
+        "Để làm ướt bàn"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Tay dính đất và sắp ăn. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nTrước bữa trưa, Vy thấy tay dính đất. Em làm ướt tay, xoa xà phòng rồi rửa sạch dưới vòi nước. Vy lau khô tay trước khi ngồi vào bàn.\nVy dùng gì để xoa tay?",
+      "opts": [
+        "Dầu ăn",
+        "Mực viết",
+        "Xà phòng"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Xà phòng. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nTrước bữa trưa, Vy thấy tay dính đất. Em làm ướt tay, xoa xà phòng rồi rửa sạch dưới vòi nước. Vy lau khô tay trước khi ngồi vào bàn.\nVy làm gì sau khi rửa sạch?",
+      "opts": [
+        "Bôi thêm đất",
+        "Chạm vào đất",
+        "Lau khô tay"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Lau khô tay. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nTrước bữa trưa, Vy thấy tay dính đất. Em làm ướt tay, xoa xà phòng rồi rửa sạch dưới vòi nước. Vy lau khô tay trước khi ngồi vào bàn.\nViệc nào nên làm trước bữa ăn?",
+      "opts": [
+        "Rửa tay sạch",
+        "Ăn ngay khi tay bẩn",
+        "Chỉ lau tay vào áo"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Rửa tay sạch. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nTrước bữa trưa, Vy thấy tay dính đất. Em làm ướt tay, xoa xà phòng rồi rửa sạch dưới vòi nước. Vy lau khô tay trước khi ngồi vào bàn.",
+      "opts": [
+        "trước bữa trưa, Vy thấy tay dính đất.",
+        "Trước bữa trưa, Vy thấy tay dính đất?",
+        "Trước bữa trưa, Vy thấy tay dính đất."
+      ],
+      "correct": 2,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Trước bữa trưa, Vy thấy tay dính đất.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "bữa Trước",
+        "Trước bữa",
+        "dính đất"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Trước bữa."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Trước bữa trưa, Vy thấy tay dính đất.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "dính",
+        "đất",
+        "trưa"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: đất."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Trước bữa trưa, Vy thấy tay dính đất”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu phẩy (,)",
+        "Dấu chấm (.)",
+        "Dấu hỏi (?)"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nTrước bữa trưa, Vy thấy tay dính đất. Em làm ướt tay, xoa xà phòng rồi rửa sạch dưới vòi nước. Vy lau khô tay trước khi ngồi vào bàn.\nVy rửa tay dưới đâu? (Trả lời ngắn, có dấu.)",
+      "answer": "vòi nước",
+      "accepted": [
+        "vòi nước"
+      ],
+      "explain": "Đáp án mẫu: vòi nước."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Trước bữa trưa, Vy thấy tay dính đất.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Trước bữa",
+      "accepted": [
+        "Trước bữa"
+      ],
+      "explain": "Đáp án mẫu: Trước bữa."
+    }
+  ]
+}

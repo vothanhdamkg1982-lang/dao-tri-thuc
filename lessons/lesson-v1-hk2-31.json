@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-31",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 5 – Bài 5: Tiếng vọng của núi",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nHà đứng cùng bố ở chân núi và gọi to. Một tiếng giống tiếng gọi của em vọng lại. Bố giải thích đó là âm thanh dội lại. Hà thử nói lời chào và nghe tiếng chào vọng về.\nHà nghe gì sau khi gọi?",
+      "opts": [
+        "Tiếng chuông trường",
+        "Tiếng đàn",
+        "Tiếng giống tiếng gọi của mình"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Tiếng giống tiếng gọi của mình. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nHà đứng cùng bố ở chân núi và gọi to. Một tiếng giống tiếng gọi của em vọng lại. Bố giải thích đó là âm thanh dội lại. Hà thử nói lời chào và nghe tiếng chào vọng về.\nBố giải thích tiếng đó là gì?",
+      "opts": [
+        "Tiếng gió luôn giống nhau",
+        "Âm thanh dội lại",
+        "Một người đang giận"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Âm thanh dội lại. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nHà đứng cùng bố ở chân núi và gọi to. Một tiếng giống tiếng gọi của em vọng lại. Bố giải thích đó là âm thanh dội lại. Hà thử nói lời chào và nghe tiếng chào vọng về.\nHà thử nói gì?",
+      "opts": [
+        "Lời tạm biệt",
+        "Lời chào",
+        "Tên một loài cây"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Lời chào. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nHà đứng cùng bố ở chân núi và gọi to. Một tiếng giống tiếng gọi của em vọng lại. Bố giải thích đó là âm thanh dội lại. Hà thử nói lời chào và nghe tiếng chào vọng về.\nĐiều gì giúp Hà hiểu hiện tượng?",
+      "opts": [
+        "Bịt tai",
+        "Bỏ đi ngay",
+        "Thử gọi và nghe lại"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Thử gọi và nghe lại. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nHà đứng cùng bố ở chân núi và gọi to. Một tiếng giống tiếng gọi của em vọng lại. Bố giải thích đó là âm thanh dội lại. Hà thử nói lời chào và nghe tiếng chào vọng về.",
+      "opts": [
+        "Hà đứng cùng bố ở chân núi và gọi to.",
+        "hà đứng cùng bố ở chân núi và gọi to.",
+        "Hà đứng cùng bố ở chân núi và gọi to?"
+      ],
+      "correct": 0,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Hà đứng cùng bố ở chân núi và gọi to.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "đứng Hà",
+        "Hà đứng",
+        "gọi to"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Hà đứng."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Hà đứng cùng bố ở chân núi và gọi to.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "và",
+        "Hà",
+        "to"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: to."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Hà đứng cùng bố ở chân núi và gọi to”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu phẩy (,)",
+        "Dấu hỏi (?)",
+        "Dấu chấm (.)"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nHà đứng cùng bố ở chân núi và gọi to. Một tiếng giống tiếng gọi của em vọng lại. Bố giải thích đó là âm thanh dội lại. Hà thử nói lời chào và nghe tiếng chào vọng về.\nHà đứng cùng ai? (Trả lời ngắn, có dấu.)",
+      "answer": "bố",
+      "accepted": [
+        "bố"
+      ],
+      "explain": "Đáp án mẫu: bố."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Hà đứng cùng bố ở chân núi và gọi to.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Hà đứng",
+      "accepted": [
+        "Hà đứng"
+      ],
+      "explain": "Đáp án mẫu: Hà đứng."
+    }
+  ]
+}

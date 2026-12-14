@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-07",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 7: Ô, ô; dấu nặng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “bô” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "a",
+        "ô",
+        "e"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “bô” có chữ ghi âm chính ô."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “bố” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "a",
+        "ô",
+        "e"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “bố” có chữ ghi âm chính ô."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “bộ” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "ô",
+        "a",
+        "e"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “bộ” có chữ ghi âm chính ô."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “cổ” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "a",
+        "ô",
+        "e"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “cổ” có chữ ghi âm chính ô."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng chữ ghi âm chính với “bô”.",
+      "opts": [
+        "ba",
+        "bố",
+        "bà"
+      ],
+      "correct": 1,
+      "explain": "“bố” và “bô” đều có chữ ghi âm chính ô."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng chữ ghi âm chính với “bố”.",
+      "opts": [
+        "bộ",
+        "ba",
+        "bà"
+      ],
+      "correct": 0,
+      "explain": "“bộ” và “bố” đều có chữ ghi âm chính ô."
+    },
+    {
+      "type": "mc",
+      "q": "Thêm dấu nặng vào tiếng “bô”.",
+      "opts": [
+        "bộ",
+        "bồ",
+        "bố"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: bộ."
+    },
+    {
+      "type": "mc",
+      "q": "Bỏ dấu nặng ở tiếng “bộ”.",
+      "opts": [
+        "bô",
+        "bồ",
+        "bố"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: bô."
+    },
+    {
+      "type": "tl",
+      "q": "Viết chữ ghi âm chính trong tiếng “bô” (không thêm dấu thanh).",
+      "answer": "ô",
+      "accepted": [
+        "ô"
+      ],
+      "explain": "Đáp án mẫu: ô."
+    },
+    {
+      "type": "tl",
+      "q": "Gõ “bô” có dấu nặng.",
+      "answer": "bộ",
+      "accepted": [
+        "bộ"
+      ],
+      "explain": "Đáp án mẫu: bộ."
+    }
+  ]
+}

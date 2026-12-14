@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-27",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 27: V, v; X, x",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “va” có âm đầu nào sau đây?",
+      "opts": [
+        "x",
+        "b",
+        "v"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “va” có âm đầu v."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “xa” có âm đầu nào sau đây?",
+      "opts": [
+        "b",
+        "v",
+        "x"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “xa” có âm đầu x."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “vé” có âm đầu nào sau đây?",
+      "opts": [
+        "x",
+        "v",
+        "b"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “vé” có âm đầu v."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “xe” có âm đầu nào sau đây?",
+      "opts": [
+        "v",
+        "x",
+        "b"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “xe” có âm đầu x."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “va”.",
+      "opts": [
+        "xe",
+        "xa",
+        "vé"
+      ],
+      "correct": 2,
+      "explain": "“vé” và “va” đều có âm đầu v."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “xa”.",
+      "opts": [
+        "va",
+        "xé",
+        "vé"
+      ],
+      "correct": 1,
+      "explain": "“xé” và “xa” đều có âm đầu x."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “vé”.",
+      "opts": [
+        "xé",
+        "xe",
+        "vũ"
+      ],
+      "correct": 2,
+      "explain": "“vũ” và “vé” đều có âm đầu v."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “xe”.",
+      "opts": [
+        "va",
+        "vé",
+        "xa"
+      ],
+      "correct": 2,
+      "explain": "“xa” và “xe” đều có âm đầu x."
+    },
+    {
+      "type": "tl",
+      "q": "Viết âm đầu trong tiếng “va” (không thêm dấu thanh).",
+      "answer": "v",
+      "accepted": [
+        "v"
+      ],
+      "explain": "Đáp án mẫu: v."
+    },
+    {
+      "type": "tl",
+      "q": "Viết âm đầu trong tiếng “xe” (không thêm dấu thanh).",
+      "answer": "x",
+      "accepted": [
+        "x"
+      ],
+      "explain": "Đáp án mẫu: x."
+    }
+  ]
+}

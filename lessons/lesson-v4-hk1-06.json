@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk1-06",
+  "bank": "V4",
+  "term": 1,
+  "title": "Bài 6: Nghệ sĩ trống",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong đội văn nghệ, Long dùng hai que gõ lên mặt trống để giữ nhịp. Khi nhóm hát nhanh dần, em không tăng tốc theo mà giữ nhịp đã thống nhất. Các bạn nghe tiếng trống và trở lại đúng nhịp. Sau buổi tập, nhóm ghi nhận cách phối hợp này vào báo cáo.\nVì sao Long không gõ nhanh theo nhóm?",
+      "opts": [
+        "Để nhóm phải dừng hát",
+        "Để duy trì nhịp đã thống nhất",
+        "Để tiếng trống nhỏ đi"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Để duy trì nhịp đã thống nhất."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong đội văn nghệ, Long dùng hai que gõ lên mặt trống để giữ nhịp. Khi nhóm hát nhanh dần, em không tăng tốc theo mà giữ nhịp đã thống nhất. Các bạn nghe tiếng trống và trở lại đúng nhịp. Sau buổi tập, nhóm ghi nhận cách phối hợp này vào báo cáo.\nKết quả của việc giữ nhịp là gì?",
+      "opts": [
+        "Trống không còn phát tiếng",
+        "Nhóm hát trở lại đúng nhịp",
+        "Mọi người đổi bài hát"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Nhóm hát trở lại đúng nhịp."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong đội văn nghệ, Long dùng hai que gõ lên mặt trống để giữ nhịp. Khi nhóm hát nhanh dần, em không tăng tốc theo mà giữ nhịp đã thống nhất. Các bạn nghe tiếng trống và trở lại đúng nhịp. Sau buổi tập, nhóm ghi nhận cách phối hợp này vào báo cáo.\nBáo cáo nhóm nên ghi điều gì?",
+      "opts": [
+        "Vấn đề, cách xử lí và kết quả",
+        "Nhận xét không có căn cứ",
+        "Chỉ tên người viết"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Vấn đề, cách xử lí và kết quả."
+    },
+    {
+      "type": "mc",
+      "q": "Mục nào thuộc phần kết quả thảo luận?",
+      "opts": [
+        "Thành viên: Long, Lan, Tú.",
+        "Nhóm thống nhất giữ nhịp đều.",
+        "Ngày họp: thứ sáu."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Nhóm thống nhất giữ nhịp đều."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào phù hợp phần phân công trong báo cáo?",
+      "opts": [
+        "Long giữ nhịp, Vy phụ trách phần hát.",
+        "Cả nhóm rất thích buổi sáng.",
+        "Chiếc trống có mặt tròn."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Long giữ nhịp, Vy phụ trách phần hát."
+    },
+    {
+      "type": "mc",
+      "q": "Danh từ nào chỉ người thực hiện công việc nghệ thuật?",
+      "opts": [
+        "nghệ sĩ",
+        "biểu diễn",
+        "đều đặn"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: nghệ sĩ."
+    },
+    {
+      "type": "mc",
+      "q": "Dòng nào có danh từ chỉ hiện tượng tự nhiên?",
+      "opts": [
+        "mạnh, ướt, lạnh",
+        "mưa rơi, gió thổi, chạy",
+        "cơn mưa, sấm, gió"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: cơn mưa, sấm, gió."
+    },
+    {
+      "type": "mc",
+      "q": "Khi báo cáo thảo luận nhóm, mục nào cần ghi những điều cả nhóm đã thống nhất?",
+      "opts": [
+        "Tên người lập báo cáo",
+        "Kết quả thảo luận",
+        "Thời gian họp"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Kết quả thảo luận."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong đội văn nghệ, Long dùng hai que gõ lên mặt trống để giữ nhịp. Khi nhóm hát nhanh dần, em không tăng tốc theo mà giữ nhịp đã thống nhất. Các bạn nghe tiếng trống và trở lại đúng nhịp. Sau buổi tập, nhóm ghi nhận cách phối hợp này vào báo cáo.\nLong dùng gì để gõ trống? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "hai que",
+      "accepted": [
+        "hai que",
+        "que gõ"
+      ],
+      "explain": "Đáp án mẫu: hai que."
+    },
+    {
+      "type": "tl",
+      "q": "Viết danh từ chỉ nhạc cụ Long dùng. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "trống",
+      "accepted": [
+        "trống"
+      ],
+      "explain": "Đáp án mẫu: trống."
+    }
+  ]
+}

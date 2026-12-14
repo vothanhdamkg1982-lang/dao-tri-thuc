@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk2-21",
+  "bank": "V4",
+  "term": 2,
+  "title": "Bài 21: Những cánh buồm",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBên bờ biển, Tuấn nhìn những cánh buồm xa dần trên nền trời. Em hỏi cha vì sao thuyền trông nhỏ lại dù không thay đổi kích thước. Cha giải thích đó là do khoảng cách. Tuấn tưởng tượng sau đường chân trời còn nhiều nơi chờ mình khám phá và ghi ước mơ vào sổ.\nVì sao thuyền trông nhỏ dần?",
+      "opts": [
+        "Do buồm bị đổi màu",
+        "Do khoảng cách quan sát tăng",
+        "Do thuyền co lại"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Do khoảng cách quan sát tăng."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBên bờ biển, Tuấn nhìn những cánh buồm xa dần trên nền trời. Em hỏi cha vì sao thuyền trông nhỏ lại dù không thay đổi kích thước. Cha giải thích đó là do khoảng cách. Tuấn tưởng tượng sau đường chân trời còn nhiều nơi chờ mình khám phá và ghi ước mơ vào sổ.\nCánh buồm gợi cho Tuấn điều gì?",
+      "opts": [
+        "Nỗi lo mất cuốn sổ",
+        "Khát vọng khám phá",
+        "Mong biển không còn thuyền"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Khát vọng khám phá."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBên bờ biển, Tuấn nhìn những cánh buồm xa dần trên nền trời. Em hỏi cha vì sao thuyền trông nhỏ lại dù không thay đổi kích thước. Cha giải thích đó là do khoảng cách. Tuấn tưởng tượng sau đường chân trời còn nhiều nơi chờ mình khám phá và ghi ước mơ vào sổ.\nChi tiết nào thể hiện ham hiểu biết?",
+      "opts": [
+        "Hỏi cha lí do thuyền trông nhỏ lại",
+        "Đứng bên bờ biển",
+        "Nhìn nền trời"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Hỏi cha lí do thuyền trông nhỏ lại."
+    },
+    {
+      "type": "mc",
+      "q": "Dấu ngoặc đơn trong “Chiếc thuyền (của bác Hải) đang ra khơi” dùng để làm gì?",
+      "opts": [
+        "Nối các tiếng trong tên riêng",
+        "Bổ sung thông tin về chiếc thuyền",
+        "Đánh dấu lời nói trực tiếp"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Bổ sung thông tin về chiếc thuyền."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào dùng ngoặc đơn để bổ sung thời gian?",
+      "opts": [
+        "Tuấn ghi ước mơ (vào buổi chiều) trong sổ.",
+        "Tuấn ghi “ước mơ” trong sổ.",
+        "– Tuấn ghi ước mơ trong sổ."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Tuấn ghi ước mơ (vào buổi chiều) trong sổ."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “Cha (người ngồi bên em) giải thích”, phần trong ngoặc bổ sung gì?",
+      "opts": [
+        "Câu hỏi của Tuấn",
+        "Lời nói nguyên văn",
+        "Thông tin về người cha"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Thông tin về người cha."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào dùng ngoặc đơn đúng?",
+      "opts": [
+        "Cây me được trồng năm ngoái) đã lớn.",
+        "Cây me (được trồng năm ngoái) đã lớn.",
+        "Cây me (được trồng năm ngoái đã lớn."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Cây me (được trồng năm ngoái) đã lớn."
+    },
+    {
+      "type": "mc",
+      "q": "Cách mở bài gián tiếp nào phù hợp bài tả cây?",
+      "opts": [
+        "Mỗi khi về quê, em lại nhớ bóng mát trước sân. Đó là cây xoài của ông.",
+        "Em rất yêu cây xoài ấy.",
+        "Cây xoài cao hơn mái hiên, lá xanh."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Mỗi khi về quê, em lại nhớ bóng mát trước sân. Đó là cây xoài của ông."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBên bờ biển, Tuấn nhìn những cánh buồm xa dần trên nền trời. Em hỏi cha vì sao thuyền trông nhỏ lại dù không thay đổi kích thước. Cha giải thích đó là do khoảng cách. Tuấn tưởng tượng sau đường chân trời còn nhiều nơi chờ mình khám phá và ghi ước mơ vào sổ.\nTuấn ghi ước mơ vào đâu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "sổ",
+      "accepted": [
+        "sổ",
+        "cuốn sổ"
+      ],
+      "explain": "Đáp án mẫu: sổ."
+    },
+    {
+      "type": "tl",
+      "q": "Viết tên dấu dùng để chứa chú thích: ( ). (Trả lời ngắn gọn, có dấu.)",
+      "answer": "dấu ngoặc đơn",
+      "accepted": [
+        "dấu ngoặc đơn",
+        "ngoặc đơn"
+      ],
+      "explain": "Đáp án mẫu: dấu ngoặc đơn."
+    }
+  ]
+}

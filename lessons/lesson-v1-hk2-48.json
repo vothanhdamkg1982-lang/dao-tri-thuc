@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-48",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 8 – Bài 2: Lính cứu hỏa",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nLớp xem tranh về lính cứu hỏa. Cô nói khi thấy cháy, trẻ cần rời nơi nguy hiểm, báo người lớn và không quay lại lấy đồ. Các bạn tập nhớ số 114.\nLớp xem tranh về ai?",
+      "opts": [
+        "Người bán hàng",
+        "Lính cứu hỏa",
+        "Thợ may"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Lính cứu hỏa. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nLớp xem tranh về lính cứu hỏa. Cô nói khi thấy cháy, trẻ cần rời nơi nguy hiểm, báo người lớn và không quay lại lấy đồ. Các bạn tập nhớ số 114.\nKhi thấy cháy, trẻ cần làm gì?",
+      "opts": [
+        "Trốn dưới giường",
+        "Quay vào lấy đồ",
+        "Rời nơi nguy hiểm và báo người lớn"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Rời nơi nguy hiểm và báo người lớn. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nLớp xem tranh về lính cứu hỏa. Cô nói khi thấy cháy, trẻ cần rời nơi nguy hiểm, báo người lớn và không quay lại lấy đồ. Các bạn tập nhớ số 114.\nVì sao không quay lại lấy đồ?",
+      "opts": [
+        "Đồ sẽ tự đi ra",
+        "Có thể gặp nguy hiểm",
+        "Vì đồ quá mới"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Có thể gặp nguy hiểm. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nLớp xem tranh về lính cứu hỏa. Cô nói khi thấy cháy, trẻ cần rời nơi nguy hiểm, báo người lớn và không quay lại lấy đồ. Các bạn tập nhớ số 114.\nSố gọi cứu hỏa ở Việt Nam là gì?",
+      "opts": [
+        "114",
+        "115",
+        "113"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: 114. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nLớp xem tranh về lính cứu hỏa. Cô nói khi thấy cháy, trẻ cần rời nơi nguy hiểm, báo người lớn và không quay lại lấy đồ. Các bạn tập nhớ số 114.",
+      "opts": [
+        "lớp xem tranh về lính cứu hỏa.",
+        "Lớp xem tranh về lính cứu hỏa?",
+        "Lớp xem tranh về lính cứu hỏa."
+      ],
+      "correct": 2,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Lớp xem tranh về lính cứu hỏa.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "Lớp xem",
+        "cứu hỏa",
+        "xem Lớp"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Lớp xem."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Lớp xem tranh về lính cứu hỏa.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "Lớp",
+        "tranh",
+        "hỏa"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: hỏa."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Lớp xem tranh về lính cứu hỏa”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu hỏi (?)",
+        "Dấu phẩy (,)",
+        "Dấu chấm (.)"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nLớp xem tranh về lính cứu hỏa. Cô nói khi thấy cháy, trẻ cần rời nơi nguy hiểm, báo người lớn và không quay lại lấy đồ. Các bạn tập nhớ số 114.\nCác bạn tập nhớ số nào? (Trả lời ngắn, có dấu.)",
+      "answer": "114",
+      "accepted": [
+        "114"
+      ],
+      "explain": "Đáp án mẫu: 114."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Lớp xem tranh về lính cứu hỏa.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Lớp xem",
+      "accepted": [
+        "Lớp xem"
+      ],
+      "explain": "Đáp án mẫu: Lớp xem."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-50",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 50: Ôn tập và kể chuyện",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “mắt” có vần nào sau đây?",
+      "opts": [
+        "at",
+        "ăt",
+        "ât"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “mắt” có vần ăt."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “một”.",
+      "opts": [
+        "ớt",
+        "nốt",
+        "lọt"
+      ],
+      "correct": 1,
+      "explain": "“nốt” và “một” đều có vần ôt."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “cát”.",
+      "opts": [
+        "mắt",
+        "cắt",
+        "hạt"
+      ],
+      "correct": 2,
+      "explain": "“hạt” và “cát” đều có vần at."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “mắc” có vần nào sau đây?",
+      "opts": [
+        "ac",
+        "ăc",
+        "âc"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “mắc” có vần ăc."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu m với vần ưc, thanh nặng. Tiếng nào đúng?",
+      "opts": [
+        "óc",
+        "mộc",
+        "mực"
+      ],
+      "correct": 2,
+      "explain": "Ghép m với ưc, thêm thanh nặng, được tiếng mực."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “gấc”.",
+      "opts": [
+        "bạc",
+        "nấc",
+        "mạc"
+      ],
+      "correct": 1,
+      "explain": "“nấc” và “gấc” đều có vần âc."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “gốc”.",
+      "opts": [
+        "ốc",
+        "óc",
+        "tóc"
+      ],
+      "correct": 0,
+      "explain": "“ốc” và “gốc” đều có vần ôc."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “hạt” có vần nào sau đây?",
+      "opts": [
+        "ăt",
+        "at",
+        "ât"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “hạt” có vần at."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “bạc” (không thêm dấu thanh).",
+      "answer": "ac",
+      "accepted": [
+        "ac"
+      ],
+      "explain": "Đáp án mẫu: ac."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “ngọt” (không thêm dấu thanh).",
+      "answer": "ot",
+      "accepted": [
+        "ot"
+      ],
+      "explain": "Đáp án mẫu: ot."
+    }
+  ]
+}

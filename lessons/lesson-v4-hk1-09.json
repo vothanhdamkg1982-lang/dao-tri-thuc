@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk1-09",
+  "bank": "V4",
+  "term": 1,
+  "title": "Bài 9: Bầu trời trong quả trứng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHà theo dõi một tổ chim qua cửa sổ. Lúc chim non vừa nở, mắt chúng còn nhắm, chỉ cựa mình khi chim mẹ về. Vài ngày sau, chúng ngẩng đầu và vỗ đôi cánh nhỏ. Hà ghi từng thay đổi vào sổ, hiểu rằng sự lớn lên diễn ra từng bước.\nNhận xét nào được các quan sát hỗ trợ?",
+      "opts": [
+        "Chim non bay ngay khi nở",
+        "Mắt chim luôn nhắm suốt đời",
+        "Chim non phát triển dần theo thời gian"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Chim non phát triển dần theo thời gian."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHà theo dõi một tổ chim qua cửa sổ. Lúc chim non vừa nở, mắt chúng còn nhắm, chỉ cựa mình khi chim mẹ về. Vài ngày sau, chúng ngẩng đầu và vỗ đôi cánh nhỏ. Hà ghi từng thay đổi vào sổ, hiểu rằng sự lớn lên diễn ra từng bước.\nVì sao Hà ghi theo từng ngày?",
+      "opts": [
+        "Để thấy quá trình thay đổi",
+        "Để đếm số trang sổ",
+        "Để chọn ngày nghỉ học"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Để thấy quá trình thay đổi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHà theo dõi một tổ chim qua cửa sổ. Lúc chim non vừa nở, mắt chúng còn nhắm, chỉ cựa mình khi chim mẹ về. Vài ngày sau, chúng ngẩng đầu và vỗ đôi cánh nhỏ. Hà ghi từng thay đổi vào sổ, hiểu rằng sự lớn lên diễn ra từng bước.\nNếu kể lại việc quan sát, trình tự nào hợp lí?",
+      "opts": [
+        "Ngẩng đầu, vỗ cánh, nở",
+        "Vỗ cánh, nở, ngẩng đầu",
+        "Chim nở, ngẩng đầu, vỗ cánh"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Chim nở, ngẩng đầu, vỗ cánh."
+    },
+    {
+      "type": "mc",
+      "q": "Từ nào là động từ trong câu “Chim non vỗ đôi cánh nhỏ”?",
+      "opts": [
+        "vỗ",
+        "nhỏ",
+        "cánh"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: vỗ."
+    },
+    {
+      "type": "mc",
+      "q": "Động từ nào biểu thị hoạt động của cánh chim?",
+      "opts": [
+        "mềm",
+        "lông",
+        "vỗ"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: vỗ."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Chim mẹ mang thức ăn về tổ”, cặp nào gồm động từ rồi danh từ?",
+      "opts": [
+        "mang – thức ăn",
+        "tổ – về",
+        "chim mẹ – mang"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: mang – thức ăn."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “Mầm cây nhú khỏi mặt đất”, từ nào là động từ?",
+      "opts": [
+        "mầm cây",
+        "mặt đất",
+        "nhú"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: nhú."
+    },
+    {
+      "type": "mc",
+      "q": "Khi thuật lại một sự việc, cách sắp xếp nào thường rõ ràng?",
+      "opts": [
+        "Chỉ nêu tên các đồ vật liên quan.",
+        "Nêu hoàn cảnh, diễn biến theo trình tự, kết quả.",
+        "Nêu kết quả rồi lặp lại ngẫu nhiên mọi chi tiết."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Nêu hoàn cảnh, diễn biến theo trình tự, kết quả."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHà theo dõi một tổ chim qua cửa sổ. Lúc chim non vừa nở, mắt chúng còn nhắm, chỉ cựa mình khi chim mẹ về. Vài ngày sau, chúng ngẩng đầu và vỗ đôi cánh nhỏ. Hà ghi từng thay đổi vào sổ, hiểu rằng sự lớn lên diễn ra từng bước.\nHà quan sát tổ chim qua đâu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "cửa sổ",
+      "accepted": [
+        "cửa sổ",
+        "qua cửa sổ"
+      ],
+      "explain": "Đáp án mẫu: cửa sổ."
+    },
+    {
+      "type": "tl",
+      "q": "Điền động từ còn thiếu: “Chim non … cánh” (hoạt động đập cánh liên tiếp). (Trả lời ngắn gọn, có dấu.)",
+      "answer": "vỗ",
+      "accepted": [
+        "vỗ"
+      ],
+      "explain": "Đáp án mẫu: vỗ."
+    }
+  ]
+}

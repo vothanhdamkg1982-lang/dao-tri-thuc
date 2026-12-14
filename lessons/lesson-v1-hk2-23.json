@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-23",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 4 – Bài 3: Khi mẹ vắng nhà",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nMẹ đi chợ và dặn Sơn ở nhà với bà. Sơn xếp đồ chơi, lấy nước cho bà. Có người lạ gõ cửa, em gọi bà chứ không tự mở cửa.\nMẹ dặn Sơn ở với ai?",
+      "opts": [
+        "Bạn",
+        "Người lạ",
+        "Bà"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Bà. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nMẹ đi chợ và dặn Sơn ở nhà với bà. Sơn xếp đồ chơi, lấy nước cho bà. Có người lạ gõ cửa, em gọi bà chứ không tự mở cửa.\nSơn giúp bà việc gì?",
+      "opts": [
+        "Mở cửa cho người lạ",
+        "Đi chợ một mình",
+        "Lấy nước"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Lấy nước. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nMẹ đi chợ và dặn Sơn ở nhà với bà. Sơn xếp đồ chơi, lấy nước cho bà. Có người lạ gõ cửa, em gọi bà chứ không tự mở cửa.\nKhi người lạ gõ cửa, Sơn làm gì?",
+      "opts": [
+        "Tự mở cửa",
+        "Gọi bà",
+        "Ra ngoài với người lạ"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Gọi bà. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nMẹ đi chợ và dặn Sơn ở nhà với bà. Sơn xếp đồ chơi, lấy nước cho bà. Có người lạ gõ cửa, em gọi bà chứ không tự mở cửa.\nViệc nào an toàn hơn khi mẹ vắng?",
+      "opts": [
+        "Đi theo người lạ",
+        "Tự ý ra đường",
+        "Ở cùng người lớn tin cậy"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Ở cùng người lớn tin cậy. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nMẹ đi chợ và dặn Sơn ở nhà với bà. Sơn xếp đồ chơi, lấy nước cho bà. Có người lạ gõ cửa, em gọi bà chứ không tự mở cửa.",
+      "opts": [
+        "Mẹ đi chợ và dặn Sơn ở nhà với bà.",
+        "Mẹ đi chợ và dặn Sơn ở nhà với bà?",
+        "mẹ đi chợ và dặn Sơn ở nhà với bà."
+      ],
+      "correct": 0,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Mẹ đi chợ và dặn Sơn ở nhà với bà.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "đi Mẹ",
+        "với bà",
+        "Mẹ đi"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Mẹ đi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Mẹ đi chợ và dặn Sơn ở nhà với bà.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "nhà",
+        "bà",
+        "chợ"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: bà."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Mẹ đi chợ và dặn Sơn ở nhà với bà”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu chấm (.)",
+        "Dấu hỏi (?)",
+        "Dấu phẩy (,)"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nMẹ đi chợ và dặn Sơn ở nhà với bà. Sơn xếp đồ chơi, lấy nước cho bà. Có người lạ gõ cửa, em gọi bà chứ không tự mở cửa.\nSơn xếp gì? (Trả lời ngắn, có dấu.)",
+      "answer": "đồ chơi",
+      "accepted": [
+        "đồ chơi"
+      ],
+      "explain": "Đáp án mẫu: đồ chơi."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Mẹ đi chợ và dặn Sơn ở nhà với bà.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Mẹ đi",
+      "accepted": [
+        "Mẹ đi"
+      ],
+      "explain": "Đáp án mẫu: Mẹ đi."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk2-14",
+  "bank": "V5",
+  "term": 2,
+  "title": "Bài 14: Đường quê Đồng Tháp Mười",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm của Tâm đọc một bài giới thiệu đường quê vùng đất ngập nước. Các bạn chú ý cảnh đồng rộng, kênh rạch và nhịp sinh hoạt thay đổi theo mùa. Khi lập kế hoạch tham quan, nhóm chọn đường đi dựa trên thông tin thời tiết và hướng dẫn địa phương, thay vì chỉ nhìn khoảng cách trên bản đồ.\nVì sao không chỉ dựa vào khoảng cách trên bản đồ?",
+      "opts": [
+        "Mọi tuyến đường đều giống nhau",
+        "Khoảng cách không bao giờ có ích",
+        "Điều kiện mùa và đường đi có thể ảnh hưởng chuyến tham quan"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Điều kiện mùa và đường đi có thể ảnh hưởng chuyến tham quan. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm của Tâm đọc một bài giới thiệu đường quê vùng đất ngập nước. Các bạn chú ý cảnh đồng rộng, kênh rạch và nhịp sinh hoạt thay đổi theo mùa. Khi lập kế hoạch tham quan, nhóm chọn đường đi dựa trên thông tin thời tiết và hướng dẫn địa phương, thay vì chỉ nhìn khoảng cách trên bản đồ.\nChi tiết nào làm rõ nét cảnh quan?",
+      "opts": [
+        "Màu của bìa bản đồ",
+        "Tên người ghi kế hoạch",
+        "Đồng rộng và kênh rạch"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Đồng rộng và kênh rạch. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm của Tâm đọc một bài giới thiệu đường quê vùng đất ngập nước. Các bạn chú ý cảnh đồng rộng, kênh rạch và nhịp sinh hoạt thay đổi theo mùa. Khi lập kế hoạch tham quan, nhóm chọn đường đi dựa trên thông tin thời tiết và hướng dẫn địa phương, thay vì chỉ nhìn khoảng cách trên bản đồ.\nThông tin nào cần thêm khi lập kế hoạch?",
+      "opts": [
+        "Chỉ số màu bút",
+        "Thời tiết và hướng dẫn địa phương",
+        "Tên món ăn chưa liên quan"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Thời tiết và hướng dẫn địa phương. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm của Tâm đọc một bài giới thiệu đường quê vùng đất ngập nước. Các bạn chú ý cảnh đồng rộng, kênh rạch và nhịp sinh hoạt thay đổi theo mùa. Khi lập kế hoạch tham quan, nhóm chọn đường đi dựa trên thông tin thời tiết và hướng dẫn địa phương, thay vì chỉ nhìn khoảng cách trên bản đồ.\n“Kênh rạch” gợi loại cảnh quan nào?",
+      "opts": [
+        "Đỉnh núi cao khô hạn",
+        "Các đường nước ở vùng đồng bằng",
+        "Đường hầm dưới đá"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Các đường nước ở vùng đồng bằng. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "“Bác nghệ nhân giới thiệu đàn. Người ấy chơi một bản nhạc.” Từ ngữ thay thế cho bác nghệ nhân là gì?",
+      "opts": [
+        "người ấy",
+        "một bản nhạc",
+        "đàn"
+      ],
+      "correct": 0,
+      "explain": "Người ấy chỉ lại bác nghệ nhân ở câu trước."
+    },
+    {
+      "type": "mc",
+      "q": "“Chiếc xuồng được kéo vào bến. Phương tiện nhỏ ấy cần được sửa.” Cách liên kết là gì?",
+      "opts": [
+        "Lặp nguyên văn toàn câu",
+        "Dùng từ nối biểu thị thời gian",
+        "Dùng từ ngữ thay thế cho chiếc xuồng"
+      ],
+      "correct": 2,
+      "explain": "Phương tiện nhỏ ấy thay cho chiếc xuồng."
+    },
+    {
+      "type": "mc",
+      "q": "Mục nào quan trọng để chương trình tham quan có thể thực hiện?",
+      "opts": [
+        "Chỉ tên người viết",
+        "Thời gian, địa điểm, nhiệm vụ và người phụ trách",
+        "Chỉ ảnh đẹp của nơi đến"
+      ],
+      "correct": 1,
+      "explain": "Chương trình cần các thông tin tổ chức cụ thể."
+    },
+    {
+      "type": "mc",
+      "q": "Kế hoạch có hai hoạt động cùng giờ, cùng một người phụ trách. Cần làm gì?",
+      "opts": [
+        "Điều chỉnh thời gian hoặc phân công để không chồng chéo",
+        "Giữ nguyên vì ghi đủ hai hoạt động",
+        "Xóa thời gian của tất cả hoạt động"
+      ],
+      "correct": 0,
+      "explain": "Chương trình phải có tính khả thi."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm của Tâm đọc một bài giới thiệu đường quê vùng đất ngập nước. Các bạn chú ý cảnh đồng rộng, kênh rạch và nhịp sinh hoạt thay đổi theo mùa. Khi lập kế hoạch tham quan, nhóm chọn đường đi dựa trên thông tin thời tiết và hướng dẫn địa phương, thay vì chỉ nhìn khoảng cách trên bản đồ.\nNhóm chú ý nhịp sinh hoạt thay đổi theo gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "mùa",
+      "accepted": [
+        "mùa",
+        "theo mùa"
+      ],
+      "explain": "Đáp án mẫu: mùa."
+    },
+    {
+      "type": "tl",
+      "q": "Trong “Cô giáo hướng dẫn lớp. Cô nhắc cả nhóm đi theo hàng”, viết từ ngữ thay thế cho “cô giáo”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "cô",
+      "accepted": [
+        "cô"
+      ],
+      "explain": "Đáp án mẫu: cô."
+    }
+  ]
+}

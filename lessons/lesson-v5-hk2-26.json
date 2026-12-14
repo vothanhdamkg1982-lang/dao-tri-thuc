@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk2-26",
+  "bank": "V5",
+  "term": 2,
+  "title": "Bài 26: Những con hạc giấy",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi đọc về hòa bình, nhóm của Yến gấp những con hạc giấy và ghi lời mong ước lên một bảng nhỏ. Cô nhắc biểu tượng có ý nghĩa khi đi cùng việc làm: biết giải quyết bất đồng bằng đối thoại và giúp đỡ bạn bị cô lập. Nhóm chọn thêm một cam kết không chế giễu bạn trong lớp.\nVì sao cô nhắc việc làm bên cạnh biểu tượng?",
+      "opts": [
+        "Để bỏ hoạt động gấp hạc",
+        "Để chỉ trang trí bảng đẹp hơn",
+        "Để mong ước hòa bình gắn với cách ứng xử thực tế"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Để mong ước hòa bình gắn với cách ứng xử thực tế. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi đọc về hòa bình, nhóm của Yến gấp những con hạc giấy và ghi lời mong ước lên một bảng nhỏ. Cô nhắc biểu tượng có ý nghĩa khi đi cùng việc làm: biết giải quyết bất đồng bằng đối thoại và giúp đỡ bạn bị cô lập. Nhóm chọn thêm một cam kết không chế giễu bạn trong lớp.\nCam kết nào phù hợp nội dung?",
+      "opts": [
+        "Tránh nói chuyện với mọi người",
+        "Không chế giễu và biết lắng nghe bạn",
+        "Luôn thắng mọi cuộc tranh luận"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Không chế giễu và biết lắng nghe bạn. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi đọc về hòa bình, nhóm của Yến gấp những con hạc giấy và ghi lời mong ước lên một bảng nhỏ. Cô nhắc biểu tượng có ý nghĩa khi đi cùng việc làm: biết giải quyết bất đồng bằng đối thoại và giúp đỡ bạn bị cô lập. Nhóm chọn thêm một cam kết không chế giễu bạn trong lớp.\nCách giải quyết bất đồng nào được khuyến khích?",
+      "opts": [
+        "Chế giễu người bất đồng",
+        "Ép bạn phải đồng ý",
+        "Đối thoại và tôn trọng"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Đối thoại và tôn trọng. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi đọc về hòa bình, nhóm của Yến gấp những con hạc giấy và ghi lời mong ước lên một bảng nhỏ. Cô nhắc biểu tượng có ý nghĩa khi đi cùng việc làm: biết giải quyết bất đồng bằng đối thoại và giúp đỡ bạn bị cô lập. Nhóm chọn thêm một cam kết không chế giễu bạn trong lớp.\n“Cam kết” nghĩa là gì?",
+      "opts": [
+        "Một câu hỏi không cần trả lời",
+        "Lời hứa có trách nhiệm thực hiện",
+        "Một dự đoán chưa chắc"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Lời hứa có trách nhiệm thực hiện. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Tên nào được viết đúng theo kiểu phiên âm có dấu gạch nối?",
+      "opts": [
+        "Mát-Xđa",
+        "Mát-xđa",
+        "mát-xđa"
+      ],
+      "correct": 1,
+      "explain": "Khi phiên âm thành một bộ phận tên, viết hoa chữ cái đầu và gạch nối các tiếng."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết đúng tên địa lí nước ngoài được phiên âm thành nhiều tiếng.",
+      "opts": [
+        "Tô-ki-ô",
+        "Tô-Ki-Ô",
+        "tô-ki-ô"
+      ],
+      "correct": 0,
+      "explain": "Tô-ki-ô là một tên phiên âm, chỉ tiếng đầu viết hoa."
+    },
+    {
+      "type": "mc",
+      "q": "Tên nước ngoài viết nguyên dạng chữ Latin nào đúng quy tắc viết hoa thông thường?",
+      "opts": [
+        "london",
+        "LONDON trong câu văn thông thường",
+        "London"
+      ],
+      "correct": 2,
+      "explain": "Tên riêng địa lí viết hoa chữ cái đầu khi dùng nguyên dạng này."
+    },
+    {
+      "type": "mc",
+      "q": "Khi tả một người làm việc vì hòa bình, chi tiết nào thể hiện phẩm chất rõ nhất?",
+      "opts": [
+        "Hành động lắng nghe, hòa giải mâu thuẫn bằng lời nói ôn hòa",
+        "Số ghế trong phòng",
+        "Chiếc áo màu xanh"
+      ],
+      "correct": 0,
+      "explain": "Hành động cụ thể làm nổi bật phẩm chất."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi đọc về hòa bình, nhóm của Yến gấp những con hạc giấy và ghi lời mong ước lên một bảng nhỏ. Cô nhắc biểu tượng có ý nghĩa khi đi cùng việc làm: biết giải quyết bất đồng bằng đối thoại và giúp đỡ bạn bị cô lập. Nhóm chọn thêm một cam kết không chế giễu bạn trong lớp.\nNhóm gấp hình con gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "hạc",
+      "accepted": [
+        "hạc",
+        "con hạc",
+        "hạc giấy"
+      ],
+      "explain": "Đáp án mẫu: hạc."
+    },
+    {
+      "type": "tl",
+      "q": "Trong tên phiên âm “Xa-ha-ra”, viết tên dấu nối giữa các tiếng. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "dấu gạch nối",
+      "accepted": [
+        "dấu gạch nối",
+        "gạch nối"
+      ],
+      "explain": "Đáp án mẫu: dấu gạch nối."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-20",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 3 – Ôn tập: Mái trường mến yêu",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nSáng đầu tiên đến trường, Phúc hơi lo. Cô giáo đón em ở cửa lớp và dẫn em vào chỗ ngồi. Bạn bên cạnh mời Phúc dùng chung hộp bút màu. Phúc thấy vui hơn.\nCô giáo giúp Phúc thế nào?",
+      "opts": [
+        "Đưa em về nhà",
+        "Dẫn em vào chỗ ngồi",
+        "Để em đứng ngoài"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Dẫn em vào chỗ ngồi. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Sáng đầu tiên đến trường, Phúc hơi lo.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "đầu",
+        "lo",
+        "trường"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: lo."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nSáng đầu tiên đến trường, Phúc hơi lo. Cô giáo đón em ở cửa lớp và dẫn em vào chỗ ngồi. Bạn bên cạnh mời Phúc dùng chung hộp bút màu. Phúc thấy vui hơn.\nVì sao ban đầu Phúc hơi lo?",
+      "opts": [
+        "Đã quen lớp từ lâu",
+        "Không thích bút màu",
+        "Đây là buổi học đầu tiên"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Đây là buổi học đầu tiên. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nMỗi sáng, Nga đi bộ cùng mẹ trên con đường nhỏ. Hai mẹ con dừng lại trước vạch qua đường và nhìn xe. Đường an toàn, mẹ dắt Nga sang. Nga đến trường đúng giờ.\nVì sao dừng trước vạch?",
+      "opts": [
+        "Để đợi trống trường",
+        "Để chơi đùa",
+        "Để quan sát xe"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Để quan sát xe. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Cây bàng ở cạnh lớp tỏa bóng mát.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "lớp",
+        "mát",
+        "cạnh"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: mát."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nTiếng trống vang lên báo giờ vào lớp. Các bạn đang chơi liền cất đồ chơi và xếp hàng. Sau tiết học, trống lại vang lên báo giờ nghỉ.",
+      "opts": [
+        "Tiếng trống vang lên báo giờ vào lớp?",
+        "tiếng trống vang lên báo giờ vào lớp.",
+        "Tiếng trống vang lên báo giờ vào lớp."
+      ],
+      "correct": 2,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Cô giáo bảo mỗi bạn làm một bông hoa giấy để tặng người mình quý.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "Cô giáo",
+        "giáo Cô",
+        "mình quý"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Cô giáo."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nTiếng trống vang lên báo giờ vào lớp. Các bạn đang chơi liền cất đồ chơi và xếp hàng. Sau tiết học, trống lại vang lên báo giờ nghỉ.\nCác bạn làm gì khi nghe trống?",
+      "opts": [
+        "Chạy ra cổng",
+        "Tiếp tục chơi",
+        "Cất đồ chơi và xếp hàng"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Cất đồ chơi và xếp hàng. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Tiếng trống vang lên báo giờ vào lớp.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Tiếng trống",
+      "accepted": [
+        "Tiếng trống"
+      ],
+      "explain": "Đáp án mẫu: Tiếng trống."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nCây bàng ở cạnh lớp tỏa bóng mát. Mỗi giờ ra chơi, các bạn ngồi đọc sách dưới gốc. Thấy đất khô, tổ của Tú tưới nước cho cây.\nCây gì ở cạnh lớp? (Trả lời ngắn, có dấu.)",
+      "answer": "cây bàng",
+      "accepted": [
+        "cây bàng"
+      ],
+      "explain": "Đáp án mẫu: cây bàng."
+    }
+  ]
+}

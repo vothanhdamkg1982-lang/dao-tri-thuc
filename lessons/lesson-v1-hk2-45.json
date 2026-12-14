@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-45",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 7 – Bài 7: Hoa phượng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCuối năm học, cây phượng nở hoa đỏ. Các bạn nhặt cánh hoa rụng để ép vào vở. Mai không bẻ cành vì muốn giữ cây đẹp cho các em khóa sau.\nHoa phượng trong đoạn có màu gì?",
+      "opts": [
+        "Trắng",
+        "Đỏ",
+        "Xanh lá"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Đỏ. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCuối năm học, cây phượng nở hoa đỏ. Các bạn nhặt cánh hoa rụng để ép vào vở. Mai không bẻ cành vì muốn giữ cây đẹp cho các em khóa sau.\nCác bạn lấy cánh hoa ở đâu?",
+      "opts": [
+        "Mua trong lớp",
+        "Hoa đã rụng",
+        "Bẻ cả cành"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Hoa đã rụng. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCuối năm học, cây phượng nở hoa đỏ. Các bạn nhặt cánh hoa rụng để ép vào vở. Mai không bẻ cành vì muốn giữ cây đẹp cho các em khóa sau.\nVì sao Mai không bẻ cành?",
+      "opts": [
+        "Muốn giữ cây đẹp",
+        "Không thích hoa",
+        "Muốn cây khô"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Muốn giữ cây đẹp. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nCuối năm học, cây phượng nở hoa đỏ. Các bạn nhặt cánh hoa rụng để ép vào vở. Mai không bẻ cành vì muốn giữ cây đẹp cho các em khóa sau.\nKhi lưu kỉ niệm, nên làm gì?",
+      "opts": [
+        "Khắc tên lên cây",
+        "Nhặt hoa rụng, không hại cây",
+        "Bẻ nhiều cành"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Nhặt hoa rụng, không hại cây. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nCuối năm học, cây phượng nở hoa đỏ. Các bạn nhặt cánh hoa rụng để ép vào vở. Mai không bẻ cành vì muốn giữ cây đẹp cho các em khóa sau.",
+      "opts": [
+        "Cuối năm học, cây phượng nở hoa đỏ.",
+        "Cuối năm học, cây phượng nở hoa đỏ?",
+        "cuối năm học, cây phượng nở hoa đỏ."
+      ],
+      "correct": 0,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Cuối năm học, cây phượng nở hoa đỏ.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "năm Cuối",
+        "hoa đỏ",
+        "Cuối năm"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Cuối năm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Cuối năm học, cây phượng nở hoa đỏ.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "phượng",
+        "năm",
+        "đỏ"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: đỏ."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Cuối năm học, cây phượng nở hoa đỏ”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu hỏi (?)",
+        "Dấu chấm (.)",
+        "Dấu phẩy (,)"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nCuối năm học, cây phượng nở hoa đỏ. Các bạn nhặt cánh hoa rụng để ép vào vở. Mai không bẻ cành vì muốn giữ cây đẹp cho các em khóa sau.\nCác bạn ép hoa vào đâu? (Trả lời ngắn, có dấu.)",
+      "answer": "vở",
+      "accepted": [
+        "vở"
+      ],
+      "explain": "Đáp án mẫu: vở."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Cuối năm học, cây phượng nở hoa đỏ.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Cuối năm",
+      "accepted": [
+        "Cuối năm"
+      ],
+      "explain": "Đáp án mẫu: Cuối năm."
+    }
+  ]
+}

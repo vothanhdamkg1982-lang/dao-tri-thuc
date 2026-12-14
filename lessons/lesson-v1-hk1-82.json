@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-82",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 82: Ôn tập",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Số 1 viết bằng tiếng nào?",
+      "opts": [
+        "một",
+        "mốt",
+        "mặt"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: một."
+    },
+    {
+      "type": "mc",
+      "q": "Số 5 viết bằng tiếng nào?",
+      "opts": [
+        "năm",
+        "nâm",
+        "nam"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: năm."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “bảy” có cùng vần với tiếng nào?",
+      "opts": [
+        "chẩy",
+        "chải",
+        "chảy"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: chảy."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “chín” có vần nào?",
+      "opts": [
+        "in",
+        "ên",
+        "ân"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: in."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “sáu” có cùng vần với tiếng nào?",
+      "opts": [
+        "cây",
+        "cau",
+        "câu"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: cau."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn tiếng chỉ số 10.",
+      "opts": [
+        "mười",
+        "mùi",
+        "mời"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: mười."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “tám” có vần nào?",
+      "opts": [
+        "ăm",
+        "âm",
+        "am"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: am."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết đúng số 4.",
+      "opts": [
+        "bốn",
+        "bộn",
+        "bổn"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: bốn."
+    },
+    {
+      "type": "tl",
+      "q": "Viết số 3 bằng chữ.",
+      "answer": "ba",
+      "accepted": [
+        "ba"
+      ],
+      "explain": "Đáp án mẫu: ba."
+    },
+    {
+      "type": "tl",
+      "q": "Viết số 2 bằng chữ.",
+      "answer": "hai",
+      "accepted": [
+        "hai"
+      ],
+      "explain": "Đáp án mẫu: hai."
+    }
+  ]
+}

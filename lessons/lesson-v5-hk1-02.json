@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk1-02",
+  "bank": "V5",
+  "term": 1,
+  "title": "Bài 2: Cánh đồng hoa",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột khoảng đất trống cạnh sân chơi từng đầy cỏ dại. Lớp của Mai bàn nhau trồng hoa, chia luống và lập lịch tưới. Những ngày đầu, vài cây héo vì nắng. Các bạn đổi giờ tưới sang sáng sớm, phủ gốc bằng lá khô. Khi hoa nở, lớp để dành một lối đi để mọi người ngắm mà không giẫm lên cây.\nĐiều gì giúp lớp khắc phục việc cây héo?",
+      "opts": [
+        "Trồng thật nhiều mà không chăm sóc",
+        "Chỉ thay tên các luống hoa",
+        "Điều chỉnh cách chăm sóc theo tình hình"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Điều chỉnh cách chăm sóc theo tình hình. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột khoảng đất trống cạnh sân chơi từng đầy cỏ dại. Lớp của Mai bàn nhau trồng hoa, chia luống và lập lịch tưới. Những ngày đầu, vài cây héo vì nắng. Các bạn đổi giờ tưới sang sáng sớm, phủ gốc bằng lá khô. Khi hoa nở, lớp để dành một lối đi để mọi người ngắm mà không giẫm lên cây.\nChi tiết lối đi thể hiện điều gì?",
+      "opts": [
+        "Muốn ngăn mọi người đến gần",
+        "Muốn lấy thêm đất trồng hoa",
+        "Biết chia sẻ vẻ đẹp và bảo vệ cây"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Biết chia sẻ vẻ đẹp và bảo vệ cây. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột khoảng đất trống cạnh sân chơi từng đầy cỏ dại. Lớp của Mai bàn nhau trồng hoa, chia luống và lập lịch tưới. Những ngày đầu, vài cây héo vì nắng. Các bạn đổi giờ tưới sang sáng sớm, phủ gốc bằng lá khô. Khi hoa nở, lớp để dành một lối đi để mọi người ngắm mà không giẫm lên cây.\nNhan đề nào phù hợp nhất với đoạn đọc?",
+      "opts": [
+        "Cùng nhau làm đẹp sân chơi",
+        "Những luống hoa không cần chăm sóc",
+        "Một ngày nghỉ học"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Cùng nhau làm đẹp sân chơi. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột khoảng đất trống cạnh sân chơi từng đầy cỏ dại. Lớp của Mai bàn nhau trồng hoa, chia luống và lập lịch tưới. Những ngày đầu, vài cây héo vì nắng. Các bạn đổi giờ tưới sang sáng sớm, phủ gốc bằng lá khô. Khi hoa nở, lớp để dành một lối đi để mọi người ngắm mà không giẫm lên cây.\n“Để dành” trong đoạn có nghĩa gì?",
+      "opts": [
+        "Chuyển sang nơi khác",
+        "Bỏ đi vì không dùng",
+        "Giữ lại cho một mục đích"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Giữ lại cho một mục đích. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “Cơn gió nhẹ làm tán lá rung”, cặp nào lần lượt là động từ và tính từ?",
+      "opts": [
+        "nhẹ, gió",
+        "rung, nhẹ",
+        "gió, tán lá"
+      ],
+      "correct": 1,
+      "explain": "Rung chỉ hoạt động; nhẹ chỉ đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Thay “đẹp” bằng từ nào để câu “Bầu trời sau mưa thật đẹp” gợi rõ độ sáng?",
+      "opts": [
+        "chật chội",
+        "trong trẻo",
+        "ồn ào"
+      ],
+      "correct": 1,
+      "explain": "Trong trẻo gợi bầu trời sáng, trong."
+    },
+    {
+      "type": "mc",
+      "q": "Khi kể lại truyện từ góc nhìn nhân vật phụ, điều gì cần giữ nhất?",
+      "opts": [
+        "Các sự kiện chính nhất quán với câu chuyện",
+        "Mọi câu phải giống nguyên văn",
+        "Thêm tình tiết trái ngược diễn biến mà không giải thích"
+      ],
+      "correct": 0,
+      "explain": "Sáng tạo điểm nhìn không có nghĩa làm sai logic truyện."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào thích hợp mở đầu truyện sáng tạo về chuyến đi?",
+      "opts": [
+        "Chiếc diều có nhiều màu và có dây.",
+        "Sáng ấy, chiếc diều đột nhiên kéo tôi về phía bờ biển.",
+        "Bờ biển là nơi tiếp giáp đất và nước."
+      ],
+      "correct": 1,
+      "explain": "Câu mở đầu đặt nhân vật vào sự kiện gợi diễn biến tiếp theo."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột khoảng đất trống cạnh sân chơi từng đầy cỏ dại. Lớp của Mai bàn nhau trồng hoa, chia luống và lập lịch tưới. Những ngày đầu, vài cây héo vì nắng. Các bạn đổi giờ tưới sang sáng sớm, phủ gốc bằng lá khô. Khi hoa nở, lớp để dành một lối đi để mọi người ngắm mà không giẫm lên cây.\nCác bạn đổi giờ tưới sang lúc nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "sáng sớm",
+      "accepted": [
+        "sáng sớm",
+        "buổi sáng sớm"
+      ],
+      "explain": "Đáp án mẫu: sáng sớm."
+    },
+    {
+      "type": "tl",
+      "q": "Trong “em chăm chú quan sát cánh hoa”, viết động từ chỉ hoạt động nhìn kĩ. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "quan sát",
+      "accepted": [
+        "quan sát"
+      ],
+      "explain": "Đáp án mẫu: quan sát."
+    }
+  ]
+}

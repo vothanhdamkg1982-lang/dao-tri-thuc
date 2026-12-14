@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-06",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 6: O, o; dấu hỏi",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “bo” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "e",
+        "a",
+        "o"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “bo” có chữ ghi âm chính o."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “bò” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "a",
+        "o",
+        "e"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “bò” có chữ ghi âm chính o."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “bỏ” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "o",
+        "a",
+        "e"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “bỏ” có chữ ghi âm chính o."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “cỏ” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "a",
+        "o",
+        "e"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “cỏ” có chữ ghi âm chính o."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng chữ ghi âm chính với “bo”.",
+      "opts": [
+        "bò",
+        "ba",
+        "bà"
+      ],
+      "correct": 0,
+      "explain": "“bò” và “bo” đều có chữ ghi âm chính o."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng chữ ghi âm chính với “bò”.",
+      "opts": [
+        "ba",
+        "bà",
+        "bỏ"
+      ],
+      "correct": 2,
+      "explain": "“bỏ” và “bò” đều có chữ ghi âm chính o."
+    },
+    {
+      "type": "mc",
+      "q": "Thêm dấu hỏi vào tiếng “co”.",
+      "opts": [
+        "cỏ",
+        "cò",
+        "có"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: cỏ."
+    },
+    {
+      "type": "mc",
+      "q": "Bỏ dấu hỏi ở tiếng “cỏ”.",
+      "opts": [
+        "co",
+        "có",
+        "cò"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: co."
+    },
+    {
+      "type": "tl",
+      "q": "Viết chữ ghi âm chính trong tiếng “bo” (không thêm dấu thanh).",
+      "answer": "o",
+      "accepted": [
+        "o"
+      ],
+      "explain": "Đáp án mẫu: o."
+    },
+    {
+      "type": "tl",
+      "q": "Gõ “co” có dấu hỏi.",
+      "answer": "cỏ",
+      "accepted": [
+        "cỏ"
+      ],
+      "explain": "Đáp án mẫu: cỏ."
+    }
+  ]
+}

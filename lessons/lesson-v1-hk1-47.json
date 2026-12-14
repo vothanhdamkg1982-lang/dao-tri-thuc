@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-47",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 47: oc, ôc, uc, ưc",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “óc” có vần nào sau đây?",
+      "opts": [
+        "oc",
+        "uc",
+        "ôc"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “óc” có vần oc."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “gốc” có vần nào sau đây?",
+      "opts": [
+        "ôc",
+        "oc",
+        "uc"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “gốc” có vần ôc."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu c với vần uc, thanh sắc. Tiếng nào đúng?",
+      "opts": [
+        "lúc",
+        "cốc",
+        "cúc"
+      ],
+      "correct": 2,
+      "explain": "Ghép c với uc, thêm thanh sắc, được tiếng cúc."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu m với vần ưc, thanh nặng. Tiếng nào đúng?",
+      "opts": [
+        "óc",
+        "mộc",
+        "mực"
+      ],
+      "correct": 2,
+      "explain": "Ghép m với ưc, thêm thanh nặng, được tiếng mực."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “óc”.",
+      "opts": [
+        "gốc",
+        "ốc",
+        "tóc"
+      ],
+      "correct": 2,
+      "explain": "“tóc” và “óc” đều có vần oc."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “gốc”.",
+      "opts": [
+        "ốc",
+        "óc",
+        "tóc"
+      ],
+      "correct": 0,
+      "explain": "“ốc” và “gốc” đều có vần ôc."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “cúc”.",
+      "opts": [
+        "óc",
+        "cốc",
+        "lúc"
+      ],
+      "correct": 2,
+      "explain": "“lúc” và “cúc” đều có vần uc."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “mực”.",
+      "opts": [
+        "mộc",
+        "óc",
+        "sức"
+      ],
+      "correct": 2,
+      "explain": "“sức” và “mực” đều có vần ưc."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “óc” (không thêm dấu thanh).",
+      "answer": "oc",
+      "accepted": [
+        "oc"
+      ],
+      "explain": "Đáp án mẫu: oc."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “mực” (không thêm dấu thanh).",
+      "answer": "ưc",
+      "accepted": [
+        "ưc"
+      ],
+      "explain": "Đáp án mẫu: ưc."
+    }
+  ]
+}

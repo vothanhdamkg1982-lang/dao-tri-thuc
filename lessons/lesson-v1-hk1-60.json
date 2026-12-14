@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-60",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 60: Ôn tập và kể chuyện",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “sách”.",
+      "opts": [
+        "gạch",
+        "lệch",
+        "ếch"
+      ],
+      "correct": 0,
+      "explain": "“gạch” và “sách” đều có vần ach."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “bếp”.",
+      "opts": [
+        "xếp",
+        "úp",
+        "búp"
+      ],
+      "correct": 0,
+      "explain": "“xếp” và “bếp” đều có vần êp."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “măng”.",
+      "opts": [
+        "răng",
+        "bàng",
+        "sang"
+      ],
+      "correct": 0,
+      "explain": "“răng” và “măng” đều có vần ăng."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “sang”.",
+      "opts": [
+        "bàng",
+        "măng",
+        "răng"
+      ],
+      "correct": 0,
+      "explain": "“bàng” và “sang” đều có vần ang."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu c với vần up, thanh sắc. Tiếng nào đúng?",
+      "opts": [
+        "úp",
+        "búp",
+        "cúp"
+      ],
+      "correct": 2,
+      "explain": "Ghép c với up, thêm thanh sắc, được tiếng cúp."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “xanh”.",
+      "opts": [
+        "kênh",
+        "chanh",
+        "xinh"
+      ],
+      "correct": 1,
+      "explain": "“chanh” và “xanh” đều có vần anh."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “kênh” có vần nào sau đây?",
+      "opts": [
+        "anh",
+        "ênh",
+        "inh"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “kênh” có vần ênh."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “kênh”.",
+      "opts": [
+        "kính",
+        "bênh",
+        "xanh"
+      ],
+      "correct": 1,
+      "explain": "“bênh” và “kênh” đều có vần ênh."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “sang” (không thêm dấu thanh).",
+      "answer": "ang",
+      "accepted": [
+        "ang"
+      ],
+      "explain": "Đáp án mẫu: ang."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “đẹp” (không thêm dấu thanh).",
+      "answer": "ep",
+      "accepted": [
+        "ep"
+      ],
+      "explain": "Đáp án mẫu: ep."
+    }
+  ]
+}

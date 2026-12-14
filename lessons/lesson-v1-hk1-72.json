@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-72",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 72: ươm, ươp",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “bướm” có vần nào sau đây?",
+      "opts": [
+        "ươm",
+        "ơm",
+        "ươp"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “bướm” có vần ươm."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “mướp” có vần nào sau đây?",
+      "opts": [
+        "ơp",
+        "ươp",
+        "ươm"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “mướp” có vần ươp."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu g với vần ươm, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "ươm",
+        "bướm",
+        "gươm"
+      ],
+      "correct": 2,
+      "explain": "Ghép g với ươm, thêm thanh ngang, được tiếng gươm."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “ướp” có vần nào sau đây?",
+      "opts": [
+        "ươp",
+        "ơp",
+        "ươm"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “ướp” có vần ươp."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “bướm”.",
+      "opts": [
+        "gươm",
+        "ướp",
+        "mướp"
+      ],
+      "correct": 0,
+      "explain": "“gươm” và “bướm” đều có vần ươm."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “mướp”.",
+      "opts": [
+        "bướm",
+        "ươm",
+        "cướp"
+      ],
+      "correct": 2,
+      "explain": "“cướp” và “mướp” đều có vần ươp."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “gươm”.",
+      "opts": [
+        "lượm",
+        "mướp",
+        "ướp"
+      ],
+      "correct": 0,
+      "explain": "“lượm” và “gươm” đều có vần ươm."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “ướp”.",
+      "opts": [
+        "cướp",
+        "ươm",
+        "bướm"
+      ],
+      "correct": 0,
+      "explain": "“cướp” và “ướp” đều có vần ươp."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “bướm” (không thêm dấu thanh).",
+      "answer": "ươm",
+      "accepted": [
+        "ươm"
+      ],
+      "explain": "Đáp án mẫu: ươm."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “ướp” (không thêm dấu thanh).",
+      "answer": "ươp",
+      "accepted": [
+        "ươp"
+      ],
+      "explain": "Đáp án mẫu: ươp."
+    }
+  ]
+}

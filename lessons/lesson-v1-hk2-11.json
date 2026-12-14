@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-11",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 2 – Bài 5: Bữa cơm gia đình",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nTối đến, mẹ dọn cơm. Hà đặt bát lên bàn, anh lấy đũa. Cả nhà ngồi ăn và kể chuyện trong ngày. Sau bữa ăn, Hà giúp thu bát.\nHà giúp gì trước khi ăn?",
+      "opts": [
+        "Đặt bát lên bàn",
+        "Rửa nồi",
+        "Nấu canh"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Đặt bát lên bàn. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nTối đến, mẹ dọn cơm. Hà đặt bát lên bàn, anh lấy đũa. Cả nhà ngồi ăn và kể chuyện trong ngày. Sau bữa ăn, Hà giúp thu bát.\nAi lấy đũa?",
+      "opts": [
+        "Anh",
+        "Hà",
+        "Mẹ"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Anh. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nTối đến, mẹ dọn cơm. Hà đặt bát lên bàn, anh lấy đũa. Cả nhà ngồi ăn và kể chuyện trong ngày. Sau bữa ăn, Hà giúp thu bát.\nĐiều gì làm bữa cơm thêm vui?",
+      "opts": [
+        "Mỗi người ăn riêng",
+        "Cả nhà kể chuyện",
+        "Không ai nói gì"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Cả nhà kể chuyện. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nTối đến, mẹ dọn cơm. Hà đặt bát lên bàn, anh lấy đũa. Cả nhà ngồi ăn và kể chuyện trong ngày. Sau bữa ăn, Hà giúp thu bát.\nHà giúp gì sau khi ăn?",
+      "opts": [
+        "Thu bát",
+        "Lấy thêm cơm",
+        "Đi mua bát"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Thu bát. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nTối đến, mẹ dọn cơm. Hà đặt bát lên bàn, anh lấy đũa. Cả nhà ngồi ăn và kể chuyện trong ngày. Sau bữa ăn, Hà giúp thu bát.",
+      "opts": [
+        "Tối đến, mẹ dọn cơm.",
+        "tối đến, mẹ dọn cơm.",
+        "Tối đến, mẹ dọn cơm?"
+      ],
+      "correct": 0,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Tối đến, mẹ dọn cơm.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "dọn cơm",
+        "đến, Tối",
+        "Tối đến,"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Tối đến,."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Tối đến, mẹ dọn cơm.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "cơm",
+        "dọn",
+        "đến"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: cơm."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Tối đến, mẹ dọn cơm”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu phẩy (,)",
+        "Dấu hỏi (?)",
+        "Dấu chấm (.)"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nTối đến, mẹ dọn cơm. Hà đặt bát lên bàn, anh lấy đũa. Cả nhà ngồi ăn và kể chuyện trong ngày. Sau bữa ăn, Hà giúp thu bát.\nCả nhà ăn vào lúc nào? (Trả lời ngắn, có dấu.)",
+      "answer": "tối",
+      "accepted": [
+        "tối"
+      ],
+      "explain": "Đáp án mẫu: tối."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Tối đến, mẹ dọn cơm.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Tối đến,",
+      "accepted": [
+        "Tối đến,"
+      ],
+      "explain": "Đáp án mẫu: Tối đến,."
+    }
+  ]
+}

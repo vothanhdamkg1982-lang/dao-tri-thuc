@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk1-31",
+  "bank": "V5",
+  "term": 1,
+  "title": "Bài 31: Một ngôi chùa độc đáo",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong chuyến tìm hiểu kiến trúc, nhóm của Thảo xem ảnh mái chùa, cột đỡ và những chi tiết trang trí. Các bạn ghi lại hình dáng nổi bật rồi hỏi thêm về ý nghĩa văn hóa của công trình. Khi làm bài giới thiệu, nhóm tránh khẳng định điều chưa kiểm chứng và nhắc người tham quan giữ gìn không gian trang nghiêm.\nVì sao nhóm hỏi thêm về ý nghĩa văn hóa?",
+      "opts": [
+        "Để hiểu công trình không chỉ ở hình dáng",
+        "Để thay đổi màu mái chùa",
+        "Để không cần quan sát kiến trúc"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Để hiểu công trình không chỉ ở hình dáng. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong chuyến tìm hiểu kiến trúc, nhóm của Thảo xem ảnh mái chùa, cột đỡ và những chi tiết trang trí. Các bạn ghi lại hình dáng nổi bật rồi hỏi thêm về ý nghĩa văn hóa của công trình. Khi làm bài giới thiệu, nhóm tránh khẳng định điều chưa kiểm chứng và nhắc người tham quan giữ gìn không gian trang nghiêm.\nCách giới thiệu nào có trách nhiệm?",
+      "opts": [
+        "Chỉ đếm số ảnh mà không đọc",
+        "Tự bịa niên đại cho hấp dẫn",
+        "Dựa trên thông tin đã kiểm chứng và nhắc ứng xử phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Dựa trên thông tin đã kiểm chứng và nhắc ứng xử phù hợp. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong chuyến tìm hiểu kiến trúc, nhóm của Thảo xem ảnh mái chùa, cột đỡ và những chi tiết trang trí. Các bạn ghi lại hình dáng nổi bật rồi hỏi thêm về ý nghĩa văn hóa của công trình. Khi làm bài giới thiệu, nhóm tránh khẳng định điều chưa kiểm chứng và nhắc người tham quan giữ gìn không gian trang nghiêm.\nĐiều nào thể hiện tôn trọng nơi tham quan?",
+      "opts": [
+        "Viết tên lên cột",
+        "Giữ yên lặng khi cần và không làm hỏng hiện vật",
+        "Tự ý di chuyển đồ thờ"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Giữ yên lặng khi cần và không làm hỏng hiện vật. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong chuyến tìm hiểu kiến trúc, nhóm của Thảo xem ảnh mái chùa, cột đỡ và những chi tiết trang trí. Các bạn ghi lại hình dáng nổi bật rồi hỏi thêm về ý nghĩa văn hóa của công trình. Khi làm bài giới thiệu, nhóm tránh khẳng định điều chưa kiểm chứng và nhắc người tham quan giữ gìn không gian trang nghiêm.\n“Trang nghiêm” gợi không khí thế nào?",
+      "opts": [
+        "Bừa bộn",
+        "Nghiêm túc và tôn kính",
+        "Ồn ào náo nhiệt"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Nghiêm túc và tôn kính. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Điền cặp kết từ: “... trời mưa ... buổi diễn chuyển vào hội trường.”",
+      "opts": [
+        "Vì – nên",
+        "Nếu – thì",
+        "Tuy – nhưng"
+      ],
+      "correct": 0,
+      "explain": "Câu thể hiện nguyên nhân thực tế và kết quả đã xảy ra."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “Nhân vật nhỏ nhưng rất dũng cảm”, thay “nhưng” bằng từ nào giữ quan hệ tương phản?",
+      "opts": [
+        "nên",
+        "song",
+        "và"
+      ],
+      "correct": 1,
+      "explain": "Song cũng thể hiện quan hệ tương phản trong ngữ cảnh này."
+    },
+    {
+      "type": "mc",
+      "q": "Khi đoạn giới thiệu phim nhầm hành động của nhân vật phụ thành nhân vật chính, cần làm gì?",
+      "opts": [
+        "Giữ nguyên vì nghe hấp dẫn",
+        "Xóa tên phim",
+        "Kiểm tra lại cảnh phim và sửa chi tiết"
+      ],
+      "correct": 2,
+      "explain": "Thông tin về nhân vật cần chính xác."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào dùng cặp kết từ biểu thị điều kiện – kết quả?",
+      "opts": [
+        "Nếu cả nhóm phối hợp tốt thì tiết mục sẽ mạch lạc.",
+        "Tuy khó nhưng em vẫn làm.",
+        "Vì trời mưa nên sân ướt."
+      ],
+      "correct": 0,
+      "explain": "Nếu – thì biểu thị điều kiện và hệ quả."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong chuyến tìm hiểu kiến trúc, nhóm của Thảo xem ảnh mái chùa, cột đỡ và những chi tiết trang trí. Các bạn ghi lại hình dáng nổi bật rồi hỏi thêm về ý nghĩa văn hóa của công trình. Khi làm bài giới thiệu, nhóm tránh khẳng định điều chưa kiểm chứng và nhắc người tham quan giữ gìn không gian trang nghiêm.\nNhóm quan sát chi tiết đỡ mái nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "cột đỡ",
+      "accepted": [
+        "cột đỡ",
+        "cột"
+      ],
+      "explain": "Đáp án mẫu: cột đỡ."
+    },
+    {
+      "type": "tl",
+      "q": "Trong “Em thích nhân vật vì bạn ấy rất trung thực”, viết kết từ nêu nguyên nhân. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "vì",
+      "accepted": [
+        "vì"
+      ],
+      "explain": "Đáp án mẫu: vì."
+    }
+  ]
+}

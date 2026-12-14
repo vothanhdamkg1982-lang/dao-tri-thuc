@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-32",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 32: on, ôn, ơn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “con” có vần nào sau đây?",
+      "opts": [
+        "ơn",
+        "ôn",
+        "on"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “con” có vần on."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “khôn” có vần nào sau đây?",
+      "opts": [
+        "ơn",
+        "on",
+        "ôn"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “khôn” có vần ôn."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu s với vần ơn, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "son",
+        "sơn",
+        "cơn"
+      ],
+      "correct": 1,
+      "explain": "Ghép s với ơn, thêm thanh ngang, được tiếng sơn."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu n với vần on, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "non",
+        "son",
+        "con"
+      ],
+      "correct": 0,
+      "explain": "Ghép n với on, thêm thanh ngang, được tiếng non."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “con”.",
+      "opts": [
+        "chồn",
+        "non",
+        "cơn"
+      ],
+      "correct": 1,
+      "explain": "“non” và “con” đều có vần on."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “khôn”.",
+      "opts": [
+        "chồn",
+        "con",
+        "hơn"
+      ],
+      "correct": 0,
+      "explain": "“chồn” và “khôn” đều có vần ôn."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “sơn”.",
+      "opts": [
+        "con",
+        "hơn",
+        "son"
+      ],
+      "correct": 1,
+      "explain": "“hơn” và “sơn” đều có vần ơn."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “non”.",
+      "opts": [
+        "bốn",
+        "con",
+        "tốn"
+      ],
+      "correct": 1,
+      "explain": "“con” và “non” đều có vần on."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “con” (không thêm dấu thanh).",
+      "answer": "on",
+      "accepted": [
+        "on"
+      ],
+      "explain": "Đáp án mẫu: on."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “non” (không thêm dấu thanh).",
+      "answer": "on",
+      "accepted": [
+        "on"
+      ],
+      "explain": "Đáp án mẫu: on."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-38",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 6 – Ôn tập: Thiên nhiên kì thú",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nSau cơn mưa, trời hửng nắng. Bé thấy cầu vồng cong trên bầu trời. Bé nhìn các dải màu và kể lại cho bà nghe.\nNếu muốn kể cho bạn về cầu vồng, em nên nói gì?",
+      "opts": [
+        "Hình và màu em thấy",
+        "Chỉ tên của mình",
+        "Điều em chưa từng thấy"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Hình và màu em thấy. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nSau cơn mưa, trời hửng nắng. Bé thấy cầu vồng cong trên bầu trời. Bé nhìn các dải màu và kể lại cho bà nghe.",
+      "opts": [
+        "sau cơn mưa, trời hửng nắng.",
+        "Sau cơn mưa, trời hửng nắng?",
+        "Sau cơn mưa, trời hửng nắng."
+      ],
+      "correct": 2,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Các con vật tổ chức hội vui”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu phẩy (,)",
+        "Dấu hỏi (?)",
+        "Dấu chấm (.)"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Sau cơn mưa, trời hửng nắng.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "Sau cơn",
+        "cơn Sau",
+        "hửng nắng"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Sau cơn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nGió thổi mạnh làm cành liễu nghiêng xuống. Khi gió yếu, cành lại nâng lên. Bé nhìn thấy cành mềm có thể uốn theo gió.\nCành mềm giúp cây thế nào trong đoạn?",
+      "opts": [
+        "Không có lá",
+        "Uốn theo gió",
+        "Không cần nước"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Uốn theo gió. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nGió thổi mạnh làm cành liễu nghiêng xuống. Khi gió yếu, cành lại nâng lên. Bé nhìn thấy cành mềm có thể uốn theo gió.\nKhi gió yếu, cành thế nào?",
+      "opts": [
+        "Rơi hết",
+        "Nâng lên",
+        "Chìm xuống nước"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Nâng lên. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nBên bờ biển, An nhìn thấy chim hải âu bay trên mặt nước. Chim sà xuống rồi lại bay lên. An quan sát từ xa để không làm chim sợ.\nVì sao An đứng xa?",
+      "opts": [
+        "Không làm chim sợ",
+        "Không muốn nhìn chim",
+        "Muốn bắt chim"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Không làm chim sợ. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nCác con vật tổ chức hội vui. Chim hót, sóc leo cây, thỏ chạy nhanh. Ban tổ chức khen mỗi bạn có một tài riêng. Các con vật cổ vũ nhau.",
+      "opts": [
+        "các con vật tổ chức hội vui.",
+        "Các con vật tổ chức hội vui?",
+        "Các con vật tổ chức hội vui."
+      ],
+      "correct": 2,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Sau cơn mưa, trời hửng nắng.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Sau cơn",
+      "accepted": [
+        "Sau cơn"
+      ],
+      "explain": "Đáp án mẫu: Sau cơn."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Các con vật tổ chức hội vui.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Các con",
+      "accepted": [
+        "Các con"
+      ],
+      "explain": "Đáp án mẫu: Các con."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-20",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 20: Ôn tập và kể chuyện",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “ma”.",
+      "opts": [
+        "nô",
+        "mẹ",
+        "na"
+      ],
+      "correct": 1,
+      "explain": "“mẹ” và “ma” đều có âm đầu m."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “mẹ” có âm đầu nào sau đây?",
+      "opts": [
+        "b",
+        "n",
+        "m"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “mẹ” có âm đầu m."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “nha” có âm đầu nào sau đây?",
+      "opts": [
+        "h",
+        "nh",
+        "gh"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “nha” có âm đầu nh."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “ghé”.",
+      "opts": [
+        "nhà",
+        "nha",
+        "ghi"
+      ],
+      "correct": 2,
+      "explain": "“ghi” và “ghé” đều có âm đầu gh."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “ngà”.",
+      "opts": [
+        "nghe",
+        "ngủ",
+        "nghé"
+      ],
+      "correct": 1,
+      "explain": "“ngủ” và “ngà” đều có âm đầu ng."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “nô”.",
+      "opts": [
+        "mẹ",
+        "na",
+        "ma"
+      ],
+      "correct": 1,
+      "explain": "“na” và “nô” đều có âm đầu n."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “nô” có âm đầu nào sau đây?",
+      "opts": [
+        "m",
+        "n",
+        "b"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “nô” có âm đầu n."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “ghe” có âm đầu nào sau đây?",
+      "opts": [
+        "h",
+        "nh",
+        "gh"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “ghe” có âm đầu gh."
+    },
+    {
+      "type": "tl",
+      "q": "Viết âm đầu trong tiếng “nghé” (không thêm dấu thanh).",
+      "answer": "ngh",
+      "accepted": [
+        "ngh"
+      ],
+      "explain": "Đáp án mẫu: ngh."
+    },
+    {
+      "type": "tl",
+      "q": "Viết âm đầu trong tiếng “nô” (không thêm dấu thanh).",
+      "answer": "n",
+      "accepted": [
+        "n"
+      ],
+      "explain": "Đáp án mẫu: n."
+    }
+  ]
+}

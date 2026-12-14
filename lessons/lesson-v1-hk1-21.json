@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-21",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 21: R, r; S, s",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “ra” có âm đầu nào sau đây?",
+      "opts": [
+        "r",
+        "b",
+        "s"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “ra” có âm đầu r."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “sa” có âm đầu nào sau đây?",
+      "opts": [
+        "s",
+        "b",
+        "r"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “sa” có âm đầu s."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “rễ” có âm đầu nào sau đây?",
+      "opts": [
+        "s",
+        "b",
+        "r"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “rễ” có âm đầu r."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “sẻ” có âm đầu nào sau đây?",
+      "opts": [
+        "s",
+        "r",
+        "b"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “sẻ” có âm đầu s."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “ra”.",
+      "opts": [
+        "rễ",
+        "sẻ",
+        "sa"
+      ],
+      "correct": 0,
+      "explain": "“rễ” và “ra” đều có âm đầu r."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “sa”.",
+      "opts": [
+        "rễ",
+        "ra",
+        "sổ"
+      ],
+      "correct": 2,
+      "explain": "“sổ” và “sa” đều có âm đầu s."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “rễ”.",
+      "opts": [
+        "rủ",
+        "sẻ",
+        "sa"
+      ],
+      "correct": 0,
+      "explain": "“rủ” và “rễ” đều có âm đầu r."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “sẻ”.",
+      "opts": [
+        "ra",
+        "sa",
+        "rễ"
+      ],
+      "correct": 1,
+      "explain": "“sa” và “sẻ” đều có âm đầu s."
+    },
+    {
+      "type": "tl",
+      "q": "Viết âm đầu trong tiếng “ra” (không thêm dấu thanh).",
+      "answer": "r",
+      "accepted": [
+        "r"
+      ],
+      "explain": "Đáp án mẫu: r."
+    },
+    {
+      "type": "tl",
+      "q": "Viết âm đầu trong tiếng “sẻ” (không thêm dấu thanh).",
+      "answer": "s",
+      "accepted": [
+        "s"
+      ],
+      "explain": "Đáp án mẫu: s."
+    }
+  ]
+}

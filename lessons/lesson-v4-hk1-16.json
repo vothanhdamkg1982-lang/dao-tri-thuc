@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk1-16",
+  "bank": "V4",
+  "term": 1,
+  "title": "Bài 16: Trước ngày xa quê",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrước khi chuyển nhà, Phương đi qua con đường quen và chụp ảnh cây bàng cạnh sân trường. Em không hái cành cây mang theo mà ghi lại những kỉ niệm vào sổ. Khi đến nơi ở mới, Phương mở sổ kể cho bạn nghe về quê mình. Những kỉ niệm giúp em bớt nhớ nhà.\nVì sao Phương ghi kỉ niệm?",
+      "opts": [
+        "Để lưu giữ hình ảnh quê hương",
+        "Để quên những người bạn cũ",
+        "Để học cách chuyển nhà"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Để lưu giữ hình ảnh quê hương."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrước khi chuyển nhà, Phương đi qua con đường quen và chụp ảnh cây bàng cạnh sân trường. Em không hái cành cây mang theo mà ghi lại những kỉ niệm vào sổ. Khi đến nơi ở mới, Phương mở sổ kể cho bạn nghe về quê mình. Những kỉ niệm giúp em bớt nhớ nhà.\nChi tiết nào thể hiện tình cảm với quê?",
+      "opts": [
+        "Chọn một chỗ ngồi mới",
+        "Chụp ảnh cây bàng và ghi kỉ niệm",
+        "Đóng cuốn sổ ngay"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Chụp ảnh cây bàng và ghi kỉ niệm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrước khi chuyển nhà, Phương đi qua con đường quen và chụp ảnh cây bàng cạnh sân trường. Em không hái cành cây mang theo mà ghi lại những kỉ niệm vào sổ. Khi đến nơi ở mới, Phương mở sổ kể cho bạn nghe về quê mình. Những kỉ niệm giúp em bớt nhớ nhà.\nThông điệp phù hợp là gì?",
+      "opts": [
+        "Có thể giữ tình yêu quê qua những kỉ niệm",
+        "Xa quê thì phải quên quê",
+        "Chỉ có vật đắt tiền mới đáng nhớ"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Có thể giữ tình yêu quê qua những kỉ niệm."
+    },
+    {
+      "type": "mc",
+      "q": "Khi cần tra nghĩa một từ khó trong nhật kí, bước đầu phù hợp là gì?",
+      "opts": [
+        "Đọc ngẫu nhiên một mục rồi lấy nghĩa",
+        "Tìm mục từ theo thứ tự chữ cái",
+        "Tìm trang có nhiều hình nhất"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Tìm mục từ theo thứ tự chữ cái."
+    },
+    {
+      "type": "mc",
+      "q": "Dãy từ nào được xếp đúng thứ tự chữ cái?",
+      "opts": [
+        "bàng, cây, quê",
+        "quê, cây, bàng",
+        "cây, bàng, quê"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: bàng, cây, quê."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu không hiểu từ “kỉ niệm”, cách nào đáng tin cậy?",
+      "opts": [
+        "Tra từ điển rồi đối chiếu với câu văn.",
+        "Thay bằng từ dài hơn.",
+        "Chỉ đoán theo chữ đầu."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Tra từ điển rồi đối chiếu với câu văn."
+    },
+    {
+      "type": "mc",
+      "q": "Khi tra từ điển, chữ cái đầu của từ “quê” là gì?",
+      "opts": [
+        "u",
+        "ê",
+        "q"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: q."
+    },
+    {
+      "type": "mc",
+      "q": "Một từ có hai nghĩa. Em chọn nghĩa nào để giải thích câu văn?",
+      "opts": [
+        "Nghĩa dài nhất trong mọi trường hợp.",
+        "Nghĩa phù hợp với những từ và ý xung quanh.",
+        "Nghĩa có số thứ tự lớn nhất."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Nghĩa phù hợp với những từ và ý xung quanh."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrước khi chuyển nhà, Phương đi qua con đường quen và chụp ảnh cây bàng cạnh sân trường. Em không hái cành cây mang theo mà ghi lại những kỉ niệm vào sổ. Khi đến nơi ở mới, Phương mở sổ kể cho bạn nghe về quê mình. Những kỉ niệm giúp em bớt nhớ nhà.\nPhương chụp ảnh cây gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "cây bàng",
+      "accepted": [
+        "cây bàng",
+        "bàng"
+      ],
+      "explain": "Đáp án mẫu: cây bàng."
+    },
+    {
+      "type": "tl",
+      "q": "Viết từ chỉ công cụ giúp tra nghĩa của từ. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "từ điển",
+      "accepted": [
+        "từ điển"
+      ],
+      "explain": "Đáp án mẫu: từ điển."
+    }
+  ]
+}

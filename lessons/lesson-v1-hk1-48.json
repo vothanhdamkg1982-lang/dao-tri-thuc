@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-48",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 48: at, ăt, ât",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “hạt” có vần nào sau đây?",
+      "opts": [
+        "ăt",
+        "at",
+        "ât"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “hạt” có vần at."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “mắt” có vần nào sau đây?",
+      "opts": [
+        "at",
+        "ăt",
+        "ât"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “mắt” có vần ăt."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu đ với vần ât, thanh sắc. Tiếng nào đúng?",
+      "opts": [
+        "nhất",
+        "đặt",
+        "đất"
+      ],
+      "correct": 2,
+      "explain": "Ghép đ với ât, thêm thanh sắc, được tiếng đất."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu c với vần at, thanh sắc. Tiếng nào đúng?",
+      "opts": [
+        "cắt",
+        "hạt",
+        "cát"
+      ],
+      "correct": 2,
+      "explain": "Ghép c với at, thêm thanh sắc, được tiếng cát."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “hạt”.",
+      "opts": [
+        "thật",
+        "nhất",
+        "cát"
+      ],
+      "correct": 2,
+      "explain": "“cát” và “hạt” đều có vần at."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “mắt”.",
+      "opts": [
+        "hạt",
+        "mật",
+        "cắt"
+      ],
+      "correct": 2,
+      "explain": "“cắt” và “mắt” đều có vần ăt."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “đất”.",
+      "opts": [
+        "đặt",
+        "nhất",
+        "hạt"
+      ],
+      "correct": 1,
+      "explain": "“nhất” và “đất” đều có vần ât."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “cát”.",
+      "opts": [
+        "mắt",
+        "cắt",
+        "hạt"
+      ],
+      "correct": 2,
+      "explain": "“hạt” và “cát” đều có vần at."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “hạt” (không thêm dấu thanh).",
+      "answer": "at",
+      "accepted": [
+        "at"
+      ],
+      "explain": "Đáp án mẫu: at."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “cát” (không thêm dấu thanh).",
+      "answer": "at",
+      "accepted": [
+        "at"
+      ],
+      "explain": "Đáp án mẫu: at."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk1-15",
+  "bank": "V5",
+  "term": 1,
+  "title": "Bài 15: Bài ca về mặt trời",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrước lúc bình minh, bến cá chỉ có vài đốm đèn. Khi mặt trời lên, những mái thuyền ánh vàng, người bán hàng bắt đầu sắp giỏ cá. Linh nghe tiếng chào nhau rộn rã. Em viết rằng ánh sáng không chỉ làm cảnh vật rõ hơn mà còn gợi nhịp sống bắt đầu của một ngày mới.\nVì sao đoạn nhắc cả âm thanh và ánh sáng?",
+      "opts": [
+        "Chỉ để kể tên các loại cá",
+        "Tạo bức tranh buổi sáng sinh động bằng nhiều giác quan",
+        "Để chứng minh ánh sáng tạo ra tiếng chào"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Tạo bức tranh buổi sáng sinh động bằng nhiều giác quan. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrước lúc bình minh, bến cá chỉ có vài đốm đèn. Khi mặt trời lên, những mái thuyền ánh vàng, người bán hàng bắt đầu sắp giỏ cá. Linh nghe tiếng chào nhau rộn rã. Em viết rằng ánh sáng không chỉ làm cảnh vật rõ hơn mà còn gợi nhịp sống bắt đầu của một ngày mới.\nChi tiết nào gợi sự chuyển từ đêm sang ngày?",
+      "opts": [
+        "Người bán hàng có giỏ cá",
+        "Đốm đèn thưa rồi mái thuyền ánh vàng",
+        "Linh viết một câu văn"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Đốm đèn thưa rồi mái thuyền ánh vàng. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrước lúc bình minh, bến cá chỉ có vài đốm đèn. Khi mặt trời lên, những mái thuyền ánh vàng, người bán hàng bắt đầu sắp giỏ cá. Linh nghe tiếng chào nhau rộn rã. Em viết rằng ánh sáng không chỉ làm cảnh vật rõ hơn mà còn gợi nhịp sống bắt đầu của một ngày mới.\nÝ nghĩa mặt trời trong đoạn là gì?",
+      "opts": [
+        "Tượng trưng cho sự cô đơn",
+        "Chỉ gợi cảnh vật ngừng hoạt động",
+        "Gợi sự khởi đầu và sức sống"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Gợi sự khởi đầu và sức sống. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrước lúc bình minh, bến cá chỉ có vài đốm đèn. Khi mặt trời lên, những mái thuyền ánh vàng, người bán hàng bắt đầu sắp giỏ cá. Linh nghe tiếng chào nhau rộn rã. Em viết rằng ánh sáng không chỉ làm cảnh vật rõ hơn mà còn gợi nhịp sống bắt đầu của một ngày mới.\n“Rộn rã” gợi không khí thế nào?",
+      "opts": [
+        "Căng thẳng và im ắng",
+        "Vắng lặng",
+        "Vui, nhiều âm thanh"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Vui, nhiều âm thanh. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “Đường lên bản quanh co”, từ “đường” có nghĩa nào?",
+      "opts": [
+        "Lối đi",
+        "Chất có vị ngọt",
+        "Mạch điện trong thiết bị"
+      ],
+      "correct": 0,
+      "explain": "Đường trong ngữ cảnh này là lối để di chuyển."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào dùng “đầu” theo nghĩa chỉ thời điểm bắt đầu?",
+      "opts": [
+        "Đầu tháng, nhóm lập kế hoạch.",
+        "Em đội mũ trên đầu.",
+        "Đầu bút đã mòn."
+      ],
+      "correct": 0,
+      "explain": "Đầu tháng chỉ thời gian ở phần bắt đầu tháng."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào dùng “lưng” theo nghĩa chuyển chỉ vị trí?",
+      "opts": [
+        "Nhà nằm ở lưng chừng đồi.",
+        "Bạn đeo cặp trên lưng.",
+        "Lưng em hơi mỏi."
+      ],
+      "correct": 0,
+      "explain": "Lưng chừng đồi là phần giữa độ cao của đồi."
+    },
+    {
+      "type": "mc",
+      "q": "Khi bài tả sa mạc khẳng định “mọi nơi đều giống hệt nhau” nhưng ảnh cho thấy cảnh đa dạng, sửa thế nào?",
+      "opts": [
+        "Xóa ảnh khác với lời tả",
+        "Thêm nhiều tính từ không căn cứ",
+        "Nêu những đặc điểm thực sự quan sát được và tránh khái quát tuyệt đối"
+      ],
+      "correct": 2,
+      "explain": "Miêu tả cần chính xác, tránh khẳng định vượt bằng chứng."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrước lúc bình minh, bến cá chỉ có vài đốm đèn. Khi mặt trời lên, những mái thuyền ánh vàng, người bán hàng bắt đầu sắp giỏ cá. Linh nghe tiếng chào nhau rộn rã. Em viết rằng ánh sáng không chỉ làm cảnh vật rõ hơn mà còn gợi nhịp sống bắt đầu của một ngày mới.\nLinh quan sát bình minh ở đâu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bến cá",
+      "accepted": [
+        "bến cá",
+        "ở bến cá"
+      ],
+      "explain": "Đáp án mẫu: bến cá."
+    },
+    {
+      "type": "tl",
+      "q": "Trong “cổ chai” và “cổ người”, viết từ có nghĩa chuyển trong “cổ chai”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "cổ",
+      "accepted": [
+        "cổ"
+      ],
+      "explain": "Đáp án mẫu: cổ."
+    }
+  ]
+}

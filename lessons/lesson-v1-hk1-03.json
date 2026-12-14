@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-03",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 3: C, c; dấu sắc",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Ghép c với a rồi thêm dấu sắc.",
+      "opts": [
+        "ca",
+        "cá",
+        "cà"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: cá."
+    },
+    {
+      "type": "mc",
+      "q": "Bỏ dấu sắc ở cá, còn tiếng nào?",
+      "opts": [
+        "ba",
+        "cà",
+        "ca"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: ca."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng nào bắt đầu bằng c và có dấu huyền?",
+      "opts": [
+        "cá",
+        "cà",
+        "bà"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: cà."
+    },
+    {
+      "type": "mc",
+      "q": "Đổi dấu huyền của cà thành dấu sắc.",
+      "opts": [
+        "ca",
+        "cá",
+        "bá"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: cá."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cặp tiếng chỉ khác dấu thanh.",
+      "opts": [
+        "ca – cá",
+        "ba – ca",
+        "bà – cá"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: ca – cá."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng nào cùng chữ đầu với cá?",
+      "opts": [
+        "ca",
+        "ba",
+        "bà"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: ca."
+    },
+    {
+      "type": "mc",
+      "q": "Thêm dấu sắc vào ba, được tiếng nào?",
+      "opts": [
+        "bà",
+        "ca",
+        "bá"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: bá."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn chữ c thường trong các chữ sau.",
+      "opts": [
+        "C",
+        "b",
+        "c"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: c."
+    },
+    {
+      "type": "tl",
+      "q": "Gõ tiếng ca có dấu sắc.",
+      "answer": "cá",
+      "accepted": [
+        "cá"
+      ],
+      "explain": "Đáp án mẫu: cá."
+    },
+    {
+      "type": "tl",
+      "q": "Gõ tiếng ca có dấu huyền.",
+      "answer": "cà",
+      "accepted": [
+        "cà"
+      ],
+      "explain": "Đáp án mẫu: cà."
+    }
+  ]
+}

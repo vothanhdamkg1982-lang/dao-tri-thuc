@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk2-07",
+  "bank": "V5",
+  "term": 2,
+  "title": "Bài 7: Đoàn thuyền đánh cá",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTừ bờ, My nhìn những chiếc thuyền rời bến lúc trời còn tối. Mỗi người trên thuyền có một nhiệm vụ, nhưng cả đội đều theo dõi dự báo và chuẩn bị áo phao. Khi đoàn trở về, bến cá nhộn nhịp hơn. My muốn tả cảnh lao động bằng cả vẻ đẹp của biển và sự phối hợp an toàn của con người.\nVì sao My muốn tả cả biển và con người?",
+      "opts": [
+        "Để bỏ qua vẻ đẹp thiên nhiên",
+        "Để làm rõ cảnh thiên nhiên gắn với nhịp lao động",
+        "Để chỉ liệt kê thiết bị"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Để làm rõ cảnh thiên nhiên gắn với nhịp lao động. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTừ bờ, My nhìn những chiếc thuyền rời bến lúc trời còn tối. Mỗi người trên thuyền có một nhiệm vụ, nhưng cả đội đều theo dõi dự báo và chuẩn bị áo phao. Khi đoàn trở về, bến cá nhộn nhịp hơn. My muốn tả cảnh lao động bằng cả vẻ đẹp của biển và sự phối hợp an toàn của con người.\nChi tiết nào thể hiện sự chuẩn bị an toàn?",
+      "opts": [
+        "Bến cá nhộn nhịp",
+        "Thuyền rời bến lúc tối",
+        "Theo dõi dự báo và chuẩn bị áo phao"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Theo dõi dự báo và chuẩn bị áo phao. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTừ bờ, My nhìn những chiếc thuyền rời bến lúc trời còn tối. Mỗi người trên thuyền có một nhiệm vụ, nhưng cả đội đều theo dõi dự báo và chuẩn bị áo phao. Khi đoàn trở về, bến cá nhộn nhịp hơn. My muốn tả cảnh lao động bằng cả vẻ đẹp của biển và sự phối hợp an toàn của con người.\nTrình tự thời gian nào phù hợp với đoạn?",
+      "opts": [
+        "Trở về rồi mới rời bến",
+        "Chỉ kể cảnh giữa trưa",
+        "Rời bến rồi trở về"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Rời bến rồi trở về. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTừ bờ, My nhìn những chiếc thuyền rời bến lúc trời còn tối. Mỗi người trên thuyền có một nhiệm vụ, nhưng cả đội đều theo dõi dự báo và chuẩn bị áo phao. Khi đoàn trở về, bến cá nhộn nhịp hơn. My muốn tả cảnh lao động bằng cả vẻ đẹp của biển và sự phối hợp an toàn của con người.\n“Nhộn nhịp” chỉ trạng thái nào?",
+      "opts": [
+        "Hoàn toàn vắng lặng",
+        "Nhiều hoạt động diễn ra sôi nổi",
+        "Bị ngừng lại"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Nhiều hoạt động diễn ra sôi nổi. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nối hai vế để biểu thị điều kiện – kết quả?",
+      "opts": [
+        "Nếu thời tiết thuận lợi thì đoàn thuyền sẽ ra khơi.",
+        "Tuy thời tiết xấu nhưng mọi người vẫn chuẩn bị.",
+        "Vì thời tiết thuận lợi nên thuyền đã ra khơi."
+      ],
+      "correct": 0,
+      "explain": "Nếu – thì nêu điều kiện và kết quả có thể xảy ra."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào là câu ghép có hai vế nối trực tiếp?",
+      "opts": [
+        "Mát trồng và tưới cây.",
+        "Mát trồng cây, các bạn tưới nước.",
+        "Mát chăm sóc cây mỗi ngày."
+      ],
+      "correct": 1,
+      "explain": "Hai vế có hai cụm chủ ngữ – vị ngữ riêng."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn nối “Trời đã tối” và “Bác vẫn kiểm tra áo phao” để thể hiện tương phản, chọn cách nào?",
+      "opts": [
+        "Trời đã tối nhưng bác vẫn kiểm tra áo phao.",
+        "Trời đã tối để bác vẫn kiểm tra áo phao.",
+        "Trời đã tối nên bác vẫn kiểm tra áo phao."
+      ],
+      "correct": 0,
+      "explain": "Nhưng nối hai vế có ý đối lập với điều thường dự đoán."
+    },
+    {
+      "type": "mc",
+      "q": "Khi bài tả người lặp lại “rất tốt bụng” nhiều lần, nên sửa ra sao?",
+      "opts": [
+        "Thay một số nhận xét bằng hành động cụ thể thể hiện phẩm chất",
+        "Tăng số lần lặp",
+        "Bỏ mọi chi tiết về hoạt động"
+      ],
+      "correct": 0,
+      "explain": "Dẫn chứng giúp miêu tả sinh động và giảm lặp không cần thiết."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTừ bờ, My nhìn những chiếc thuyền rời bến lúc trời còn tối. Mỗi người trên thuyền có một nhiệm vụ, nhưng cả đội đều theo dõi dự báo và chuẩn bị áo phao. Khi đoàn trở về, bến cá nhộn nhịp hơn. My muốn tả cảnh lao động bằng cả vẻ đẹp của biển và sự phối hợp an toàn của con người.\nMọi người chuẩn bị vật bảo hộ gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "áo phao",
+      "accepted": [
+        "áo phao",
+        "áo cứu sinh"
+      ],
+      "explain": "Đáp án mẫu: áo phao."
+    },
+    {
+      "type": "tl",
+      "q": "Trong câu “Cô hướng dẫn, nhóm ghi chép”, viết vị ngữ của vế thứ hai. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "ghi chép",
+      "accepted": [
+        "ghi chép"
+      ],
+      "explain": "Đáp án mẫu: ghi chép."
+    }
+  ]
+}

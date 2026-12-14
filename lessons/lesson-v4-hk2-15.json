@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk2-15",
+  "bank": "V4",
+  "term": 2,
+  "title": "Bài 15: Người thầy đầu tiên của bố tôi",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBố dẫn An thăm người thầy từng dạy bố lúc nhỏ. Vì thầy đã lớn tuổi, bố chuẩn bị một món quà giản dị và hỏi thăm sức khỏe. Bố kể thầy từng kiên nhẫn hướng dẫn mình đọc từng dòng. An hiểu sự biết ơn không mất đi dù nhiều năm đã qua.\nVì sao bố vẫn đến thăm thầy?",
+      "opts": [
+        "Để đổi món quà",
+        "Để xin điểm cho An",
+        "Để bày tỏ lòng biết ơn"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Để bày tỏ lòng biết ơn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBố dẫn An thăm người thầy từng dạy bố lúc nhỏ. Vì thầy đã lớn tuổi, bố chuẩn bị một món quà giản dị và hỏi thăm sức khỏe. Bố kể thầy từng kiên nhẫn hướng dẫn mình đọc từng dòng. An hiểu sự biết ơn không mất đi dù nhiều năm đã qua.\nChi tiết nào cho thấy công lao của thầy?",
+      "opts": [
+        "Thầy đã lớn tuổi",
+        "Kiên nhẫn hướng dẫn bố đọc từng dòng",
+        "Bố chuẩn bị quà"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Kiên nhẫn hướng dẫn bố đọc từng dòng."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBố dẫn An thăm người thầy từng dạy bố lúc nhỏ. Vì thầy đã lớn tuổi, bố chuẩn bị một món quà giản dị và hỏi thăm sức khỏe. Bố kể thầy từng kiên nhẫn hướng dẫn mình đọc từng dòng. An hiểu sự biết ơn không mất đi dù nhiều năm đã qua.\nCách thể hiện biết ơn phù hợp là gì?",
+      "opts": [
+        "So sánh giá trị các món quà",
+        "Chỉ nhớ khi cần giúp đỡ",
+        "Thăm hỏi và trân trọng điều đã được dạy"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Thăm hỏi và trân trọng điều đã được dạy."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “Để bày tỏ lòng biết ơn, bố đến thăm thầy”, trạng ngữ chỉ gì?",
+      "opts": [
+        "Thời gian",
+        "Mục đích",
+        "Nơi chốn"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Mục đích."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào có trạng ngữ chỉ nguyên nhân?",
+      "opts": [
+        "Sáng nay, bố chuẩn bị quà.",
+        "Để thăm thầy, bố đi sớm.",
+        "Vì trời mưa, bố mang ô đến thăm thầy."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Vì trời mưa, bố mang ô đến thăm thầy."
+    },
+    {
+      "type": "mc",
+      "q": "Cụm nào bổ sung mục đích cho câu “Bố đến thăm thầy”?",
+      "opts": [
+        "Vào chủ nhật,",
+        "Để hỏi thăm sức khỏe thầy,",
+        "Vì đường xa,"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Để hỏi thăm sức khỏe thầy,."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu mục đích qua trạng ngữ?",
+      "opts": [
+        "Vào thứ sáu, lớp làm thiệp.",
+        "Vì trời mưa, lớp ở trong phòng.",
+        "Để tri ân thầy cô, lớp làm thiệp."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Để tri ân thầy cô, lớp làm thiệp."
+    },
+    {
+      "type": "mc",
+      "q": "Cụm nào chỉ nguyên nhân?",
+      "opts": [
+        "Vì đường trơn,",
+        "Để đến sớm,",
+        "Bằng xe đạp,"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Vì đường trơn,."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBố dẫn An thăm người thầy từng dạy bố lúc nhỏ. Vì thầy đã lớn tuổi, bố chuẩn bị một món quà giản dị và hỏi thăm sức khỏe. Bố kể thầy từng kiên nhẫn hướng dẫn mình đọc từng dòng. An hiểu sự biết ơn không mất đi dù nhiều năm đã qua.\nThầy từng hướng dẫn bố làm gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "đọc từng dòng",
+      "accepted": [
+        "đọc từng dòng",
+        "đọc"
+      ],
+      "explain": "Đáp án mẫu: đọc từng dòng."
+    },
+    {
+      "type": "tl",
+      "q": "Viết trạng ngữ chỉ nguyên nhân trong “Vì trời mưa, bố mang ô”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "Vì trời mưa",
+      "accepted": [
+        "Vì trời mưa"
+      ],
+      "explain": "Đáp án mẫu: Vì trời mưa."
+    }
+  ]
+}

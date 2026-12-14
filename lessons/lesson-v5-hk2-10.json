@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk2-10",
+  "bank": "V5",
+  "term": 2,
+  "title": "Bài 10: Những búp chè trên cây cổ thụ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên chuyến tham quan vùng chè, Dũng nhìn thấy những thân cây lớn và búp non ở đầu cành. Người hướng dẫn giải thích cây lâu năm vẫn cần được chăm sóc đúng cách. Dũng ghi hình ảnh búp non cạnh thân cây già, rồi viết rằng sự mới mẻ có thể bắt đầu từ những gì đã được gìn giữ qua nhiều năm.\nVì sao Dũng đặt hình ảnh búp non cạnh thân cây già?",
+      "opts": [
+        "Để cho rằng cây già không còn sống",
+        "Làm nổi bật sức sống mới trên nền truyền thống lâu đời",
+        "Để chỉ so sánh chiều dài hai vật"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Làm nổi bật sức sống mới trên nền truyền thống lâu đời. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên chuyến tham quan vùng chè, Dũng nhìn thấy những thân cây lớn và búp non ở đầu cành. Người hướng dẫn giải thích cây lâu năm vẫn cần được chăm sóc đúng cách. Dũng ghi hình ảnh búp non cạnh thân cây già, rồi viết rằng sự mới mẻ có thể bắt đầu từ những gì đã được gìn giữ qua nhiều năm.\nCách chăm sóc nào phù hợp thông điệp?",
+      "opts": [
+        "Bứt hết lá non để chụp ảnh",
+        "Giữ gìn cây lâu năm và chăm đúng cách",
+        "Chặt cây chỉ vì thân già"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Giữ gìn cây lâu năm và chăm đúng cách. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên chuyến tham quan vùng chè, Dũng nhìn thấy những thân cây lớn và búp non ở đầu cành. Người hướng dẫn giải thích cây lâu năm vẫn cần được chăm sóc đúng cách. Dũng ghi hình ảnh búp non cạnh thân cây già, rồi viết rằng sự mới mẻ có thể bắt đầu từ những gì đã được gìn giữ qua nhiều năm.\nCâu nào phù hợp khi nêu cảm xúc về chuyến đi?",
+      "opts": [
+        "Em quý những búp non vì chúng gợi công sức giữ gìn cây qua năm tháng",
+        "Chuyến đi dài bao nhiêu phút chưa rõ",
+        "Cây có thân và lá"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Em quý những búp non vì chúng gợi công sức giữ gìn cây qua năm tháng. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên chuyến tham quan vùng chè, Dũng nhìn thấy những thân cây lớn và búp non ở đầu cành. Người hướng dẫn giải thích cây lâu năm vẫn cần được chăm sóc đúng cách. Dũng ghi hình ảnh búp non cạnh thân cây già, rồi viết rằng sự mới mẻ có thể bắt đầu từ những gì đã được gìn giữ qua nhiều năm.\n“Cổ thụ” chỉ cây như thế nào?",
+      "opts": [
+        "Cây được làm bằng giấy",
+        "Cây vừa nảy mầm",
+        "Cây sống lâu năm, thường có thân lớn"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Cây sống lâu năm, thường có thân lớn. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "“Cuộc thi diễn ra ở sân đình. Cuộc thi thu hút nhiều người.” Hai câu liên kết nhờ gì?",
+      "opts": [
+        "Lặp từ ngữ “cuộc thi”",
+        "Dùng từ nối tuy nhiên",
+        "Thay thế bằng đại từ"
+      ],
+      "correct": 0,
+      "explain": "Cụm cuộc thi được lặp để duy trì đối tượng đang nói đến."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp câu nào lặp từ có tác dụng duy trì chủ đề?",
+      "opts": [
+        "Búp chè vừa hái. Con mèo ngủ trên ghế.",
+        "Búp chè vừa hái. Tuy nhiên, trời có mây.",
+        "Búp chè vừa hái còn thơm. Búp chè được xếp cẩn thận vào giỏ."
+      ],
+      "correct": 2,
+      "explain": "Cụm búp chè xuất hiện trong cả hai câu có cùng chủ đề."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết cảm xúc về lễ hội, câu nào nêu cảm xúc có căn cứ?",
+      "opts": [
+        "Em rất vui, rất vui, rất vui.",
+        "Em vui vì thấy các thành viên phối hợp nhịp nhàng để hoàn thành việc chung.",
+        "Lễ hội có tên gọi."
+      ],
+      "correct": 1,
+      "explain": "Cảm xúc gắn với chi tiết quan sát được."
+    },
+    {
+      "type": "mc",
+      "q": "Trường hợp nào nên tránh lặp từ?",
+      "opts": [
+        "Lặp liên tiếp không cần thiết khiến câu nặng nề mà không giúp làm rõ chủ đề",
+        "Lặp đối tượng chính để người đọc nhận biết chủ đề",
+        "Lặp từ khóa ở hai câu liên quan"
+      ],
+      "correct": 0,
+      "explain": "Lặp có ích cần phân biệt với lặp thừa."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên chuyến tham quan vùng chè, Dũng nhìn thấy những thân cây lớn và búp non ở đầu cành. Người hướng dẫn giải thích cây lâu năm vẫn cần được chăm sóc đúng cách. Dũng ghi hình ảnh búp non cạnh thân cây già, rồi viết rằng sự mới mẻ có thể bắt đầu từ những gì đã được gìn giữ qua nhiều năm.\nDũng nhìn thấy búp non ở đâu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "đầu cành",
+      "accepted": [
+        "đầu cành",
+        "ở đầu cành"
+      ],
+      "explain": "Đáp án mẫu: đầu cành."
+    },
+    {
+      "type": "tl",
+      "q": "Trong “Lễ hội bắt đầu lúc sáng. Lễ hội kết thúc vào chiều”, viết cụm từ được lặp. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "lễ hội",
+      "accepted": [
+        "lễ hội"
+      ],
+      "explain": "Đáp án mẫu: lễ hội."
+    }
+  ]
+}

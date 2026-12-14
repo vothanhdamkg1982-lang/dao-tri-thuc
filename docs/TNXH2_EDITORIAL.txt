@@ -1,0 +1,287 @@
+#1 Các thế hệ trong gia đình
+Nhà có ông bà, bố mẹ và con. Có mấy thế hệ cùng sống?|Ba|Hai|Bốn
+Nhà chỉ có mẹ và hai con. Có mấy thế hệ?|Hai|Ba|Một
+Ông và bà thuộc cùng thế hệ nào trong gia đình ba thế hệ?|Thế hệ thứ nhất|Thế hệ thứ hai|Thế hệ thứ ba
+Hai anh em cùng sống với bố mẹ. Hai anh em thuộc thế hệ nào?|Cùng một thế hệ|Hai thế hệ khác nhau|Thế hệ của ông bà
+Vì sao không thể đếm số người để biết số thế hệ?|Một thế hệ có thể có nhiều người|Mỗi người là một thế hệ riêng|Số thế hệ luôn bằng số người
+Khi ông khó đi lại, em nên?|Hỏi thăm và giúp việc vừa sức|Bắt ông chạy nhanh|Chê ông
+Nhà bạn không sống cùng ông bà, điều nào đúng?|Gia đình có thể có số thế hệ cùng sống khác nhau|Bạn không có gia đình|Mọi nhà phải có ba thế hệ
+Muốn lập sơ đồ thế hệ, nên sắp xếp thế nào?|Từ ông bà đến bố mẹ rồi con|Theo màu áo|Theo chiều cao
+!Gia đình sống cùng ông bà, bố mẹ và con có bao nhiêu thế hệ?|3|ba|ba thế hệ|3 thế hệ
+!Trong gia đình gồm bố mẹ và con, con thuộc thế hệ thứ mấy?|2|hai|thứ hai|thế hệ thứ hai
+#2 Nghề nghiệp của người lớn trong gia đình
+Mẹ làm thợ may. Sản phẩm thường tạo ra là gì?|Quần áo|Cây giống|Bánh mì
+Bố sửa xe, công việc giúp ích thế nào?|Giúp phương tiện hoạt động tốt|Dạy đọc sách|Trồng lúa
+Một người làm việc nhà không nhận lương. Nhận xét nào đúng?|Công việc vẫn có ích cho gia đình|Không có giá trị|Không cần tôn trọng
+Người bán hàng và người vận chuyển phối hợp giúp gì?|Đưa hàng đến người mua|Làm mất hàng|Thay thế mọi nghề khác
+Khi tìm hiểu nghề của người thân, nên hỏi gì?|Công việc và ích lợi của nghề|Chỉ tiền lương|Mật khẩu tài khoản
+Vì sao nên trân trọng cả người thu gom rác?|Họ góp phần giữ môi trường sạch|Chỉ nghề ở văn phòng đáng quý|Họ không làm việc
+Người làm nghề đánh cá thường cung cấp gì?|Thủy sản|Gạch nung|Sách vở
+Em giúp người thân đi làm về bằng cách nào?|Tự làm việc vừa sức và hỏi thăm|Yêu cầu phục vụ ngay|Vứt đồ ra sàn
+!Người khám bệnh cho người gọi là gì?|bác sĩ|thầy thuốc
+!Người làm nghề trồng trọt thường gọi là gì?|nông dân|nhà nông
+#3 Phòng tránh ngộ độc khi ở nhà
+Chai nước có nhãn hóa chất đặt cạnh đồ uống. Nên làm gì?|Không uống, báo người lớn cất riêng|Nếm thử|Đổ vào cốc
+Thuốc có màu giống kẹo, em nên?|Chỉ dùng khi người lớn hướng dẫn theo chỉ định|Ăn như kẹo|Chia bạn
+Thức ăn để lâu có mùi lạ, nên làm gì?|Không ăn và báo người lớn|Hâm rồi ăn bất kể mùi|Cho em bé ăn
+Vì sao giữ hóa chất trong bao bì có nhãn?|Giúp nhận biết, tránh nhầm|Để biến hóa chất thành thực phẩm|Để dễ ăn thử
+Bạn uống nhầm chất tẩy rửa, việc đầu tiên là gì?|Báo người lớn, gọi trợ giúp y tế ngay|Bắt bạn nôn|Chờ đến mai
+Thấy nấm lạ mọc ngoài sân, em nên?|Không ăn và báo người lớn nếu cần|Nếm một ít|Hái làm thức ăn
+Vì sao cần rửa tay trước khi chế biến thực phẩm?|Giảm chất bẩn và mầm bệnh|Làm thực phẩm chín|Thay cho nấu chín
+Thuốc hết hạn cần làm gì?|Nhờ người lớn xử lí đúng cách|Dùng cho hết|Trộn với đồ ăn
+!Điền từ: Không dùng thuốc của người khác khi chưa có … phù hợp.|chỉ định|hướng dẫn|chỉ định của bác sĩ
+!Số điện thoại cấp cứu y tế ở Việt Nam là gì?|115
+#4 Giữ sạch nhà ở
+Sàn nhà có vụn thức ăn, nên làm gì?|Quét và bỏ vào nơi chứa rác|Đẩy dưới giường|Để qua nhiều ngày
+Chậu nước đọng lâu ngoài sân có thể gây gì?|Tạo nơi muỗi sinh sản|Làm nhà tự sạch|Làm muỗi biến mất
+Sau khi sử dụng nhà vệ sinh, cần làm gì?|Xả nước và rửa tay|Bỏ rác vào bồn cầu|Không rửa tay
+Vì sao nên phân công việc dọn nhà?|Mọi người cùng giữ sạch và đỡ vất vả|Một người chịu hết|Không ai cần làm
+Khi lau sàn, cách nào an toàn?|Lau vừa sức và báo để tránh trượt|Chạy trên sàn ướt|Đổ thêm dầu
+Nhà có nhiều bụi, nên làm gì?|Lau bằng dụng cụ phù hợp|Thổi bụi vào mặt bạn|Dùng hóa chất lạ một mình
+Đồ ăn thừa thu gom thế nào?|Cho vào nơi chứa phù hợp, có nắp nếu cần|Vứt sau tủ|Đổ ra lối đi
+Vì sao mở cửa thông thoáng khi điều kiện an toàn?|Giúp không khí lưu thông|Để bụi tích tụ|Để nhà luôn tối
+!Con vật thường sinh sản trong nước đọng là gì?|muỗi|con muỗi
+!Điền từ: Giữ nhà sạch giúp bảo vệ …|sức khỏe|sức khoẻ
+#5 Ôn tập chủ đề Gia đình
+@1-4
+#6 Chào đón ngày khai giảng
+Khi tập trung khai giảng, em đến muộn. Nên làm gì?|Báo cô và vào hàng trật tự|Chen lên đầu|Chạy xuyên sân
+Bạn mới chưa biết vị trí lớp, em nên?|Hướng dẫn hoặc nhờ giáo viên|Trêu bạn|Để bạn đi lạc
+Vì sao khai giảng có ý nghĩa?|Mở đầu năm học mới|Kết thúc tất cả môn học|Thay cho nghỉ hè
+Khi chào cờ, hành vi phù hợp là gì?|Đứng nghiêm theo hướng dẫn|Chạy đùa|Nói chuyện to
+Nhóm trang trí lớp, em nên làm gì?|Nhận việc vừa sức và phối hợp|Giành mọi vật liệu|Bỏ việc
+Sau buổi lễ, sân có rác. Nhóm làm gì?|Thu gom đúng nơi|Đá rác ra cổng|Đợi gió thổi
+Nếu trời nắng nóng trong lễ, em thấy mệt. Nên?|Báo giáo viên để được nghỉ phù hợp|Cố chịu im lặng|Tự rời trường
+Muốn lưu kỉ niệm khai giảng, nên làm gì?|Ghi lại hoạt động và cảm xúc|Viết thông tin riêng của bạn lên mạng|Chỉ ghi điều không xảy ra
+!Buổi lễ mở đầu năm học gọi là gì?|khai giảng|lễ khai giảng
+!Nghi thức đứng nghiêm hướng về Quốc kì gọi là gì?|chào cờ|lễ chào cờ
+#7 Ngày hội đọc sách của chúng em
+Muốn giới thiệu sách, nên nói gì?|Tên sách và nội dung em thích|Chỉ giá tiền|Thông tin chưa từng đọc
+Bạn đang đọc sách, em muốn mượn. Nên?|Chờ hoặc hỏi lịch sự|Giật sách|Xé trang
+Sau ngày hội, sách chung cần được làm gì?|Trả đúng nơi và kiểm tra tình trạng|Để ngoài mưa|Mang về không xin phép
+Vì sao có nhiều thể loại sách?|Đáp ứng sở thích và nhu cầu khác nhau|Mọi sách giống nhau|Để không ai đọc
+Em đọc điều khó hiểu trong sách. Nên?|Hỏi thầy cô hoặc tìm nguồn phù hợp|Đoán rồi khẳng định|Bỏ mọi sách
+Nhóm muốn nhiều bạn đọc cùng, cách nào tốt?|Sắp xếp lượt mượn|Giữ sách cho một bạn|Khóa tủ
+Khi thấy trang sách bị rách, em làm gì?|Báo người phụ trách để sửa|Xé thêm|Dán che chữ tùy ý
+Ngày hội đọc sách góp phần hình thành gì?|Thói quen đọc và chia sẻ sách|Thói quen vứt sách|Thói quen tránh đọc
+!Nơi mượn sách trong trường gọi là gì?|thư viện
+!Điền từ: Sau khi đọc, em cần … sách đúng nơi.|trả|cất|xếp|đặt
+#8 An toàn khi ở trường
+Thấy ổ điện hỏng trong lớp, nên làm gì?|Tránh xa, báo giáo viên|Chạm thử|Rủ bạn sửa
+Sân trơn do mưa, chọn cách nào?|Đi chậm, tránh vùng trơn|Chạy đuổi nhau|Trượt chân thử
+Bạn bị ngã đau chân, em nên?|Báo thầy cô, không kéo bạn đứng dậy vội|Kéo chân mạnh|Để bạn một mình
+Vì sao không chạy chen trên cầu thang?|Có thể va chạm và ngã|Làm cầu thang bẩn hơn ngay|Để không phải học
+Kéo cắt giấy dùng thế nào?|Dùng đúng mục đích, đưa cán kéo cho bạn|Chĩa mũi kéo vào bạn|Vừa chạy vừa cầm
+Khi có tín hiệu sơ tán, em làm gì?|Đi theo lối được hướng dẫn, không chen|Quay lại lấy hết đồ|Trốn trong nhà vệ sinh
+Bóng bay lên mái trường, em nên?|Nhờ người lớn|Tự trèo lên|Chồng ghế leo
+Thấy bạn bắt nạt bạn khác, nên làm gì?|Báo người lớn tin cậy và hỗ trợ an toàn|Cổ vũ|Quay phim chế giễu
+!Nơi cần đến theo hướng dẫn khi sơ tán gọi là gì?|điểm tập kết|nơi tập kết|điểm an toàn
+!Điền từ: Không chạy nhảy trên nền …|trơn|ướt|trơn trượt
+#9 Giữ vệ sinh trường học
+Sau giờ ăn, vỏ hộp nên bỏ đâu?|Thùng rác phù hợp|Ngăn bàn|Bồn cây
+Vì sao không vứt giấy xuống bồn cầu?|Có thể gây tắc và mất vệ sinh|Giúp nước sạch|Làm giấy biến mất an toàn
+Bạn thấy vòi nước chảy liên tục. Nên?|Khóa vòi nếu an toàn hoặc báo người phụ trách|Bỏ qua|Mở thêm vòi
+Khi thu gom mảnh kính vỡ, học sinh nên?|Báo người lớn xử lí|Nhặt bằng tay|Đá vào góc
+Nhóm trực nhật cần làm gì trước khi kết thúc?|Kiểm tra lớp sạch và cất dụng cụ|Để chổi giữa lối|Đổ rác ra sân
+Vì sao cần rửa tay sau khi đi vệ sinh?|Giảm lây mầm bệnh|Để khỏi ăn cơm|Để tay bẩn hơn
+Lớp có thùng rác phân loại, em nên?|Bỏ đúng loại theo nhãn|Trộn mọi loại|Vứt ngoài thùng
+Muốn giảm rác từ đồ uống, cách nào tốt?|Dùng bình nước cá nhân|Dùng nhiều cốc một lần|Mua thêm túi nhựa
+!Dụng cụ thường dùng quét lớp là gì?|chổi|cây chổi
+!Điền từ: Rửa tay với nước sạch và …|xà phòng|xà bông
+#10 Ôn tập chủ đề Trường học
+@6-9
+#11 Hoạt động mua bán hàng hóa
+Cần mua rau cho bữa ăn, nên đến đâu?|Chợ hoặc cửa hàng thực phẩm|Hiệu sửa xe|Thư viện
+Khi mua sữa đóng hộp, nên xem gì?|Hạn dùng và bao bì|Chỉ màu hộp|Chỉ hình quảng cáo
+Vì sao hỏi giá trước khi mua?|Để cân nhắc số tiền và lựa chọn|Để không cần trả tiền|Để đổi tên hàng
+Hai cửa hàng bán cùng loại hàng, em nên so sánh gì?|Giá, chất lượng và nhu cầu|Chỉ tiếng nhạc|Chỉ màu cửa
+Người bán trả thừa tiền, em nên?|Nói lại và trả phần thừa|Giữ im lặng|Chạy đi
+Khi chọn thực phẩm tươi, đâu là dấu hiệu nên tránh?|Mùi ôi và hư hỏng|Màu sắc tự nhiên|Bao bì còn nguyên
+Mua một món không cần thiết làm gì với tiền?|Giảm tiền dành cho nhu cầu khác|Tăng tiền trong túi|Không ảnh hưởng
+Ở nơi bán hàng đông, em cần?|Xếp hàng và giữ đồ cá nhân|Chen lấn|Tách khỏi người lớn
+!Thông tin cho biết dùng sản phẩm đến ngày nào gọi là gì?|hạn sử dụng|hạn dùng
+!Người mua trả tiền để nhận hàng là hoạt động gì?|mua hàng|mua|mua bán
+#12 Thực hành mua bán hàng hóa
+Có 20 nghìn, mua bút 8 nghìn và vở 10 nghìn. Còn bao nhiêu?|2 nghìn|8 nghìn|18 nghìn
+Cần mua vở nhưng chỉ đủ tiền mua một món. Nên?|Ưu tiên vở cần học|Mua đồ trang trí không cần|Mua vượt tiền
+Người bán đưa nhầm loại hàng, em nên?|Nói lịch sự và đề nghị đổi|La hét|Bỏ hàng không nói
+Khi đóng vai người bán, điều gì cần rõ?|Giá và hàng hóa|Thông tin riêng khách|Lời hứa không có thật
+Trả 10 nghìn cho món giá 7 nghìn. Tiền thừa là?|3 nghìn|7 nghìn|17 nghìn
+Trước khi rời quầy, em nên kiểm tra?|Hàng và tiền thừa|Chỉ quần áo người bán|Chỉ cửa ra
+Vì sao tập lập danh sách mua hàng?|Giúp mua đúng nhu cầu|Để mua mọi thứ|Để quên món cần
+Bạn đang chờ thanh toán trước em. Em nên?|Chờ lượt|Đẩy bạn ra|Bỏ hàng vào túi không trả
+!Món hàng giá 6 nghìn, trả 10 nghìn. Tiền thừa bao nhiêu nghìn? (Gõ số)|4|4 nghìn|4 nghìn đồng
+!Điền từ: Khi giao tiếp mua bán, em cần …|lễ phép|lịch sự
+#13 Hoạt động giao thông
+Tàu chở khách giữa hai đảo đi theo loại đường nào?|Đường thủy|Đường sắt|Đường bộ
+Tàu hỏa chạy trên đâu?|Đường sắt|Đường thủy|Đường hàng không
+Máy bay phù hợp với loại đường nào?|Đường hàng không|Đường bộ|Đường sắt
+Muốn đến nhà gần bằng lối đi an toàn, có thể chọn gì?|Đi bộ|Máy bay|Tàu hỏa bắt buộc
+Xe cứu thương có nhiệm vụ gì?|Hỗ trợ vận chuyển người cần cấp cứu|Chở hàng mua bán thường ngày|Dọn cỏ
+Vì sao bến tàu cần tuân thủ quy định?|Để lên xuống an toàn|Để chen lấn|Để chạy sát mép nước
+Khi qua nơi giao đường sắt, cần làm gì?|Tuân thủ tín hiệu và rào chắn|Chui qua rào đã đóng|Đứng trên ray
+Phương tiện nào thuộc giao thông đường bộ?|Xe buýt|Tàu thủy|Máy bay
+!Phương tiện chạy trên đường ray gọi là gì?|tàu hỏa|tàu hoả|xe lửa
+!Đường mà tàu thuyền đi lại gọi là đường gì?|đường thủy|đường thuỷ|thủy|thuỷ
+#14 Cùng tham gia giao thông
+Đèn xanh dành cho người đi bộ bật, em cần gì trước khi qua?|Quan sát để chắc chắn an toàn|Chạy không nhìn|Nhìn điện thoại
+Khi đi tàu khách, cách bảo vệ phù hợp?|Mặc áo phao theo hướng dẫn|Đứng sát lan can chơi|Chạy trên boong
+Ngồi sau xe máy, mũ bảo hiểm cần thế nào?|Vừa đầu, cài quai đúng|Cầm trên tay|Đội không cài
+Vì sao không bám xe đang chạy?|Dễ mất thăng bằng, va chạm|Giúp xe an toàn hơn|Làm xe chậm chắc chắn
+Ở nơi có vỉa hè, người đi bộ nên đi ở đâu?|Trên vỉa hè|Giữa làn xe|Sát xe tải
+Khi xe đang lùi, em nên?|Tránh vùng phía sau xe|Chạy cắt qua sau xe|Đứng sát bánh
+Khi người điều khiển giao thông ra hiệu dừng, em làm gì?|Dừng theo hiệu lệnh|Chỉ nhìn bạn|Chạy nhanh qua
+Vì sao cần xếp hàng khi lên xe buýt?|Giảm chen lấn và ngã|Làm xe hỏng|Để không ai lên
+!Thiết bị nổi bảo vệ khi đi tàu thuyền gọi là gì?|áo phao|phao cứu sinh
+!Điều cần làm với quai mũ bảo hiểm trước khi đi xe là gì?|cài quai|cài quai mũ|cài|cài quai chắc chắn
+#15 Ôn tập chủ đề Cộng đồng địa phương
+@11-14
+#16 Thực vật sống ở đâu?
+Sen thường sống trong môi trường nào?|Nước, ao hồ|Trên đá khô|Trong nhà tối
+Cây xương rồng phù hợp nơi nào?|Nơi khô, nhiều ánh sáng phù hợp|Ao ngập sâu lâu ngày|Trong tủ kín
+Cây phong lan bám trên thân cây khác cho thấy gì?|Có cây sống bám trên cây khác|Mọi cây đều sống dưới nước|Cây không cần môi trường
+Rau muống có thể sống ở đâu?|Nơi đất ẩm hoặc nước phù hợp|Nơi không có nước bao giờ|Trong ngăn đá
+Muốn phân nhóm cây theo nơi sống, cần quan sát gì?|Nơi cây mọc và điều kiện xung quanh|Tên người chụp|Màu bút ghi
+Cây thủy sinh đưa lên đất khô lâu ngày có thể thế nào?|Khó sống do không phù hợp môi trường|Luôn phát triển tốt hơn|Không thay đổi
+Vì sao không thể tưới mọi cây giống nhau?|Các cây có nhu cầu nước khác nhau|Cây nào cũng cần ngập nước|Không cây nào cần nước
+Nơi sống của cây dừa thường gặp là gì?|Đất ở vùng nhiệt đới, cả ven biển|Đáy biển sâu|Trên mặt trăng
+!Cây có lá nổi lớn và hoa thường trồng trong ao gọi là cây gì?|sen|cây sen
+!Cây xanh nhận gì từ Mặt Trời để tạo chất dinh dưỡng? (Hai tiếng)|ánh sáng
+#17 Động vật sống ở đâu?
+Cá heo thường sống ở đâu?|Biển|Trên cành cây|Sa mạc
+Giun đất sống chủ yếu ở đâu?|Trong đất ẩm|Trên mây|Nước biển sâu
+Ếch có thể sống ở môi trường nào?|Cả trên cạn và dưới nước tùy giai đoạn|Chỉ trong sa mạc|Chỉ trên cây cao
+Chim làm tổ trên cây, cây có vai trò gì?|Nơi trú và sinh sản|Thức ăn duy nhất mọi loài|Nơi không có ích
+Vì sao không thả cá biển tùy tiện vào nước ngọt?|Môi trường có thể không phù hợp|Mọi loài cá giống nhau|Nước ngọt luôn tốt hơn
+Muốn ghi nơi sống của con cua quan sát được, cần làm gì?|Ghi đúng nơi thấy cua, không bắt tùy ý|Đoán tên nơi khác|Mang cua về bằng mọi cách
+Loài vật nào thường sống chủ yếu trên cạn?|Bò|Cá chép|Cá ngừ
+Vì sao môi trường sống quan trọng?|Cung cấp điều kiện để con vật sống|Chỉ quyết định tên gọi|Không liên quan
+!Con vật có thân dài mềm thường gặp trong đất ẩm là gì?|giun đất|giun
+!Con vật lưỡng cư thường có tiếng kêu ộp ộp là gì?|ếch|con ếch
+#18 Cần làm gì để bảo vệ môi trường sống của thực vật và động vật?
+Túi nhựa trôi xuống biển có thể gây gì?|Động vật mắc kẹt hoặc nuốt phải|Biển sạch hơn|Cá luôn nhiều hơn
+Nhóm muốn giúp chim có nơi trú, nên làm gì?|Bảo vệ cây và tổ chim|Bẻ cành có tổ|Bắt chim về nuôi
+Ao có rác, học sinh nên?|Báo người lớn và tham gia dọn nơi an toàn|Lội xuống ao một mình|Đẩy thêm rác
+Khi tham quan rừng, cách nào bảo vệ sinh vật?|Đi đúng đường, không hái bắt tùy tiện|Chặt cây làm kỉ niệm|Đuổi thú
+Vì sao cần giảm nước thải bẩn vào ao?|Giữ nước phù hợp cho sinh vật|Để ao đổi màu|Để cá không cần nước
+Em thấy bạn phá tổ kiến để chơi. Nên?|Khuyên dừng, không làm hại nơi sống|Cổ vũ|Phá thêm
+Cách giảm rác nhựa ở lớp là gì?|Dùng đồ tái sử dụng phù hợp|Mua nhiều đồ một lần|Vứt rác vào cống
+Bảo vệ nơi sống có lợi lâu dài nào?|Giúp nhiều loài tồn tại|Làm mọi loài mất đi|Chỉ làm đẹp ảnh
+!Điền từ: Không xả rác xuống sông, hồ để bảo vệ … sống.|môi trường|môi trường sống
+!Vật liệu phổ biến khó phân hủy từ túi dùng một lần là gì?|nhựa|ni lông|nilon|nylon
+#19 Thực vật và động vật quanh em
+Khi khảo sát sân trường, em cần ghi gì?|Tên hoặc đặc điểm, nơi quan sát|Chỉ số bạn trong nhóm|Tên loài do mình đoán
+Hai nhóm thấy số cây khác nhau. Nên làm gì?|So sánh khu vực và cách đếm|Xóa số liệu nhóm bạn|Cộng số tùy ý
+Thấy loài cây chưa biết tên, nên?|Ghi đặc điểm rồi hỏi giáo viên|Tự đặt tên khoa học|Bẻ cây mang đi
+Muốn quan sát kiến, cách nào ít ảnh hưởng?|Nhìn từ khoảng cách phù hợp|Đổ nước vào tổ|Dẫm đường đi
+Khi vẽ sơ đồ nơi thấy cây và con vật, nên dùng gì?|Kí hiệu và chú thích rõ|Chỉ màu tùy ý không giải thích|Tên bạn thay cho loài
+Vì sao cần ghi đúng nơi quan sát?|Giúp hiểu môi trường sống|Để kết quả đẹp hơn|Để không cần tìm hiểu
+Thấy con vật lạ có thể gây nguy hiểm, em nên?|Giữ khoảng cách và báo người lớn|Bắt bằng tay|Chạm để kiểm tra
+Kết quả khảo sát cho thấy nhiều cây ở nơi ẩm. Em kết luận gì?|Ở khu vực quan sát, nhiều cây mọc nơi ẩm|Mọi cây trên thế giới chỉ sống nơi ẩm|Cây không cần ánh sáng
+!Điền từ: Ghi lại điều thực sự nhìn thấy gọi là ghi kết quả …|quan sát|khảo sát
+!Khi chưa biết tên loài, em có thể ghi hình dạng và … của nó.|đặc điểm|màu sắc|nơi sống
+#20 Ôn tập chủ đề Thực vật và động vật
+@16-19
+#21 Tìm hiểu cơ quan vận động
+Khi gập khuỷu tay, bộ phận nào cho phép xương cử động với nhau?|Khớp|Da|Tóc
+Cơ quan vận động gồm chủ yếu những gì?|Xương, khớp và cơ|Tim, phổi và da|Mắt, tai và mũi
+Khi co cơ cánh tay, điều gì có thể xảy ra?|Xương chuyển động tại khớp|Xương tự biến mất|Da ngừng hoạt động
+Xương giúp cơ thể thế nào?|Nâng đỡ và bảo vệ một số cơ quan|Chỉ tạo màu da|Chỉ giúp nghe
+Vì sao các ngón tay có thể gập?|Có khớp và cơ phối hợp|Ngón tay không có xương|Chỉ do móng tay
+Khi chạy, cơ quan vận động hoạt động thế nào?|Các cơ, xương, khớp phối hợp|Chỉ xương tự chạy|Chỉ da chuyển động
+Khi đứng thẳng, bộ phận nào nâng đỡ cơ thể?|Bộ xương|Tóc|Móng tay
+Nếu khớp đau sau ngã, em nên?|Dừng vận động và báo người lớn|Cố gập mạnh|Tự nắn khớp
+!Nơi nối giữa các xương giúp cử động gọi là gì?|khớp|khớp xương
+!Bộ phận co duỗi tạo lực giúp vận động gọi là gì?|cơ|cơ bắp
+#22 Chăm sóc, bảo vệ cơ quan vận động
+Đeo cặp nặng một bên lâu ngày không tốt vì sao?|Có thể làm tư thế lệch và đau|Giúp xương luôn khỏe hơn|Không ảnh hưởng
+Tư thế ngồi học phù hợp là gì?|Lưng thẳng tự nhiên, chân có điểm tựa|Cúi sát bàn|Vặn người lâu
+Muốn tập thể dục an toàn, cần?|Khởi động và tập vừa sức|Tập đến đau|Bỏ qua khởi động
+Thức ăn đa dạng giúp xương thế nào?|Cung cấp dưỡng chất cho phát triển|Thay thế mọi vận động|Làm xương mềm ngay
+Sau khi ngã nghi gãy xương, em nên?|Giữ yên, báo người lớn và đi khám|Tự kéo nắn|Chạy thử
+Vì sao nên thay đổi tư thế khi ngồi lâu?|Giúp giảm mỏi cơ|Để mỏi hơn|Để khỏi cần ngủ
+Khi nâng đồ quá nặng, nên?|Nhờ người lớn hoặc chia nhỏ phù hợp|Cố nâng một mình|Kéo bằng cổ
+Hoạt động nào có lợi cho cơ xương?|Đi bộ và vận động phù hợp thường xuyên|Ngồi suốt ngày|Chạy khi đau khớp
+!Điền từ: Trước khi tập, cần … cơ thể.|khởi động|làm nóng
+!Khi mang cặp, nên đeo đều mấy quai? (Gõ số)|2|hai|hai quai|2 quai
+#23 Tìm hiểu cơ quan hô hấp
+Khi hít vào, không khí thường đi qua mũi rồi đến đâu?|Đường dẫn khí và phổi|Dạ dày|Bàng quang
+Vai trò chính của phổi là gì?|Trao đổi khí|Nghiền thức ăn|Lọc nước tiểu
+Khi chạy vừa sức, nhịp thở thường thế nào?|Nhanh hơn lúc nghỉ|Luôn chậm hơn|Ngừng hẳn
+Cơ thể cần khí nào từ không khí để sống?|Ô-xi|Khí các-bô-níc là chính|Khói
+Khi thở ra, cơ thể thải bớt khí nào?|Các-bô-níc|Khí ô-xi duy nhất|Hơi xăng
+Vì sao mũi có ích khi hít thở?|Giúp lọc bớt bụi và làm ẩm không khí|Làm thức ăn chín|Bơm máu
+Nhóm quan sát nhịp thở trước và sau vận động nhằm biết gì?|Sự thay đổi nhịp thở|Màu máu|Độ dài xương
+Cơ quan nào tham gia trực tiếp vào hô hấp?|Phổi|Ruột già|Thận
+!Cơ quan chính trao đổi khí gọi là gì?|phổi|hai lá phổi
+!Khí cơ thể lấy từ không khí để sống là gì?|ô xi|ô-xi|oxi|oxy|oxygen|ôxy
+#24 Chăm sóc, bảo vệ cơ quan hô hấp
+Thấy người hút thuốc gần em, nên?|Tránh nơi có khói và báo người lớn nếu cần|Đứng sát để ngửi|Thử hút
+Khi đi qua nơi bụi nhiều, nên?|Hạn chế tiếp xúc và đeo khẩu trang phù hợp|Hít thật sâu|Chạy sát nguồn bụi
+Khi ho, cách nào hạn chế lây bệnh?|Che miệng bằng khăn giấy hoặc khuỷu tay|Ho vào mặt bạn|Dùng tay rồi chạm đồ chung
+Vì sao giữ phòng thông thoáng phù hợp?|Giúp không khí lưu thông|Làm bụi tăng chắc chắn|Để không cần thở
+Khi khó thở, em nên?|Báo người lớn và được hỗ trợ y tế|Giấu triệu chứng|Tự uống thuốc của bạn
+Thói quen nào có lợi cho hô hấp?|Vận động phù hợp và tránh khói bụi|Hít khói|Nín thở để thi
+Sau khi ho vào khăn giấy, cần làm gì?|Bỏ khăn đúng nơi và rửa tay|Để trên bàn chung|Dùng lại cho bạn
+Vì sao không đốt rác gần nhà?|Khói có thể hại đường hô hấp|Khói làm không khí sạch|Khói giúp phổi khỏe
+!Đồ che mũi miệng giúp giảm tiếp xúc bụi khi dùng đúng gọi là gì?|khẩu trang
+!Điền từ: Không hút thuốc và tránh hít phải … thuốc lá.|khói|khói thuốc lá
+#25 Tìm hiểu cơ quan bài tiết nước tiểu
+Bộ phận nào lọc máu để tạo nước tiểu?|Thận|Phổi|Dạ dày
+Nước tiểu từ thận xuống bàng quang qua đâu?|Ống dẫn nước tiểu|Thực quản|Khí quản
+Bàng quang có chức năng gì?|Chứa nước tiểu trước khi thải ra|Tiêu hóa thức ăn|Bơm máu
+Nước tiểu được thải ra ngoài qua đâu?|Ống đái|Ống dẫn khí|Ruột non
+Vì sao cơ thể cần bài tiết nước tiểu?|Loại bỏ một số chất thải và nước dư|Tạo thức ăn mới|Thay thế hô hấp
+Bộ phận nào không thuộc cơ quan bài tiết nước tiểu?|Tim|Thận|Bàng quang
+Khi bàng quang chứa nhiều nước tiểu, cơ thể thường báo gì?|Cảm giác muốn đi tiểu|Muốn nghe nhạc|Mắt nhìn rõ hơn
+Trình tự nào đúng?|Thận → ống dẫn → bàng quang → ống đái|Bàng quang → tim → phổi|Phổi → thận → ruột
+!Cơ quan có chức năng lọc máu tạo nước tiểu là gì?|thận|quả thận|hai quả thận
+!Nơi chứa nước tiểu trước khi thải ra ngoài là gì?|bàng quang|bóng đái
+#26 Chăm sóc, bảo vệ cơ quan bài tiết nước tiểu
+Khi buồn tiểu trong giờ học, em nên?|Xin phép đi vệ sinh|Nhịn đến tối|Không uống nước nữa
+Vì sao nên uống đủ nước sạch?|Giúp cơ thể hoạt động và bài tiết phù hợp|Để không bao giờ đi tiểu|Để thận ngừng làm việc
+Khi thấy đau lúc đi tiểu, nên?|Báo người lớn để được khám|Giấu vì xấu hổ|Tự uống thuốc lạ
+Sau khi đi vệ sinh, việc nào cần thiết?|Vệ sinh đúng cách và rửa tay|Không rửa tay|Dùng khăn bẩn chung
+Nắng nóng, vận động ra mồ hôi, em nên?|Bổ sung nước phù hợp|Nhịn uống cả ngày|Chỉ uống nước ngọt
+Vì sao không nên nhịn tiểu thường xuyên?|Có thể ảnh hưởng sức khỏe đường tiết niệu|Giúp thận khỏe hơn chắc chắn|Làm hết chất thải ngay
+Đồ uống thường dùng phù hợp nhất để bù nước là gì?|Nước sạch|Nước tăng lực|Nước có cồn
+Thói quen nào tốt hơn?|Đi vệ sinh khi có nhu cầu|Cố thi nhịn tiểu|Chỉ đi một lần mỗi ngày
+!Điền từ: Không nên … tiểu khi có nhu cầu.|nhịn|nhịn tiểu
+!Đồ uống phù hợp để bổ sung nước hằng ngày là gì?|nước sạch|nước lọc|nước uống sạch
+#27 Ôn tập chủ đề Con người và sức khỏe
+@21-26
+#28 Các mùa trong năm
+Ở miền Bắc, mùa nào thường lạnh hơn?|Mùa đông|Mùa hè|Mùa xuân luôn nóng nhất
+Ở nhiều nơi miền Nam, thời tiết thường được chia thành gì?|Mùa mưa và mùa khô|Bốn mùa có tuyết|Một mùa đông kéo dài
+Vào mùa nóng, trang phục nào phù hợp?|Thoáng mát và che nắng phù hợp|Áo quá dày|Áo ướt lạnh
+Mùa mưa, khi ra ngoài cần chuẩn bị gì?|Áo mưa hoặc ô phù hợp khi không giông sét|Chỉ kính râm|Quạt điện cầm tay luôn đủ
+Vì sao không nên nói mọi vùng có bốn mùa giống nhau?|Khí hậu và mùa khác nhau theo vùng|Mọi nơi luôn giống nhau|Mùa do con người đặt tùy ý
+Muốn theo dõi mùa, em nên ghi gì?|Nhiệt độ cảm nhận, mưa nắng qua nhiều ngày|Màu bút|Chỉ một giờ
+Khi trời rét, cách nào phù hợp?|Giữ ấm và ăn uống đủ|Mặc áo ướt|Tắm nước lạnh lâu
+Mùa khô kéo dài có thể làm gì với nguồn nước?|Giảm lượng nước sẵn có|Luôn gây ngập|Tạo tuyết ở mọi nơi
+!Mùa thường nóng nhất trong bốn mùa ở miền Bắc gọi là gì?|mùa hè|mùa hạ|hè|hạ
+!Mùa có nhiều ngày mưa ở miền Nam gọi là gì?|mùa mưa|mưa
+#29 Một số thiên tai thường gặp
+Mưa lớn kéo dài làm nước dâng tràn vào nhà. Hiện tượng gì?|Ngập lụt|Hạn hán|Nắng nóng
+Nhiều ngày ít mưa, ruộng nứt nẻ. Hiện tượng gì?|Hạn hán|Lũ lụt|Bão tuyết
+Gió mạnh kèm mưa lớn do bão có thể gây gì?|Cây đổ và hư hại nhà|Mọi đường an toàn|Không ảnh hưởng
+Đất đá trượt xuống sườn dốc sau mưa là hiện tượng gì?|Sạt lở đất|Hạn hán|Sương mù
+Vì sao không lội qua dòng nước lũ?|Dòng nước có thể cuốn người|Nước luôn nông|Lũ luôn sạch
+Nguồn thông tin nào hữu ích trước thiên tai?|Cảnh báo chính thức và hướng dẫn người lớn|Tin đồn chưa kiểm chứng|Chỉ trò chơi
+Vì sao thiên tai ảnh hưởng đến sinh hoạt?|Có thể làm hư hại đường, nhà và nguồn nước|Chỉ đổi màu trời|Không ảnh hưởng
+Khi nắng nóng kéo dài, điều nào nên làm?|Tiết kiệm nước và tránh nắng gắt|Lãng phí nước|Chơi dưới nắng cả ngày
+!Hiện tượng thiếu mưa kéo dài gây thiếu nước gọi là gì?|hạn hán|hạn
+!Đất đá trượt xuống sườn dốc gọi là gì?|sạt lở đất|sạt lở
+#30 Luyện tập ứng phó với thiên tai
+Có cảnh báo bão, em nên làm gì?|Ở nơi an toàn theo hướng dẫn người lớn|Ra biển xem sóng|Trèo mái nhà
+Khi gặp giông sét ngoài trời, nên?|Tìm nơi trú kiên cố an toàn|Đứng dưới cây cao|Đứng giữa bãi trống
+Nhà có nguy cơ ngập, người lớn yêu cầu sơ tán. Em nên?|Đi theo hướng dẫn, không quay lại lấy đồ|Trốn để ở lại|Ra xem nước
+Túi đồ thiết yếu chuẩn bị cùng gia đình nên có gì?|Nước sạch, đèn pin và vật dụng cần thiết|Đồ chơi nặng là chính|Nhiều đồ dễ vỡ
+Sau bão, thấy dây điện đứt, em nên?|Tránh xa, báo người lớn và đơn vị có trách nhiệm|Chạm thử|Kéo dây ra đường
+Nếu đường bị ngập, em nên?|Không tự đi qua, chờ hướng dẫn|Thử lội dò sâu|Chạy nhanh qua
+Vì sao cần biết điểm tập kết an toàn?|Để đi đúng nơi khi sơ tán|Để đi xem thiên tai|Để tách người thân
+Sau thiên tai, nước uống chưa rõ an toàn. Nên?|Dùng nguồn nước an toàn theo hướng dẫn|Uống nước lũ|Nếm thử nước đục
+!Điền từ: Khi có lệnh rời nơi nguy hiểm đến nơi an toàn gọi là …|sơ tán|di tản
+!Dụng cụ chiếu sáng cầm tay khi mất điện gọi là gì?|đèn pin
+#31 Ôn tập chủ đề Trái Đất và bầu trời
+@28-30

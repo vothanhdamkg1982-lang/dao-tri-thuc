@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-49",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 49: ot, ôt, ơt",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “ngọt” có vần nào sau đây?",
+      "opts": [
+        "ơt",
+        "ot",
+        "ôt"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “ngọt” có vần ot."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “một” có vần nào sau đây?",
+      "opts": [
+        "ot",
+        "ôt",
+        "ơt"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “một” có vần ôt."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “ớt” có vần nào sau đây?",
+      "opts": [
+        "ot",
+        "ôt",
+        "ơt"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “ớt” có vần ơt."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu gi với vần ot, thanh nặng. Tiếng nào đúng?",
+      "opts": [
+        "lọt",
+        "ngọt",
+        "giọt"
+      ],
+      "correct": 2,
+      "explain": "Ghép gi với ot, thêm thanh nặng, được tiếng giọt."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “ngọt”.",
+      "opts": [
+        "ớt",
+        "nốt",
+        "giọt"
+      ],
+      "correct": 2,
+      "explain": "“giọt” và “ngọt” đều có vần ot."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “một”.",
+      "opts": [
+        "ớt",
+        "nốt",
+        "lọt"
+      ],
+      "correct": 1,
+      "explain": "“nốt” và “một” đều có vần ôt."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “ớt”.",
+      "opts": [
+        "hót",
+        "thớt",
+        "lọt"
+      ],
+      "correct": 1,
+      "explain": "“thớt” và “ớt” đều có vần ơt."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “giọt”.",
+      "opts": [
+        "ngọt",
+        "ớt",
+        "một"
+      ],
+      "correct": 0,
+      "explain": "“ngọt” và “giọt” đều có vần ot."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “ngọt” (không thêm dấu thanh).",
+      "answer": "ot",
+      "accepted": [
+        "ot"
+      ],
+      "explain": "Đáp án mẫu: ot."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “giọt” (không thêm dấu thanh).",
+      "answer": "ot",
+      "accepted": [
+        "ot"
+      ],
+      "explain": "Đáp án mẫu: ot."
+    }
+  ]
+}

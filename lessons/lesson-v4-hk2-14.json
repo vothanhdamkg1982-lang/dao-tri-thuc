@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk2-14",
+  "bank": "V4",
+  "term": 2,
+  "title": "Bài 14: Trong lời mẹ hát",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMẹ thường hát một giai điệu quê nhà khi chuẩn bị bữa cơm. Có lần con hỏi về những hình ảnh cánh đồng trong lời hát, mẹ kể thời nhỏ đi học qua bờ ruộng. Con hình dung tuổi thơ của mẹ và hiểu thêm vì sao mẹ quý từng hạt gạo. Bài hát trở thành sợi dây nối hai thế hệ.\nVì sao lời hát nối hai thế hệ?",
+      "opts": [
+        "Vì lời hát không có nội dung",
+        "Vì hai người cùng tuổi",
+        "Giúp con hiểu kỉ niệm và giá trị mẹ trân trọng"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Giúp con hiểu kỉ niệm và giá trị mẹ trân trọng."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMẹ thường hát một giai điệu quê nhà khi chuẩn bị bữa cơm. Có lần con hỏi về những hình ảnh cánh đồng trong lời hát, mẹ kể thời nhỏ đi học qua bờ ruộng. Con hình dung tuổi thơ của mẹ và hiểu thêm vì sao mẹ quý từng hạt gạo. Bài hát trở thành sợi dây nối hai thế hệ.\nChi tiết nào giúp con hiểu tuổi thơ mẹ?",
+      "opts": [
+        "Con nghe tiếng xe",
+        "Mẹ chuẩn bị bữa cơm",
+        "Mẹ kể chuyện đi học qua bờ ruộng"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Mẹ kể chuyện đi học qua bờ ruộng."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMẹ thường hát một giai điệu quê nhà khi chuẩn bị bữa cơm. Có lần con hỏi về những hình ảnh cánh đồng trong lời hát, mẹ kể thời nhỏ đi học qua bờ ruộng. Con hình dung tuổi thơ của mẹ và hiểu thêm vì sao mẹ quý từng hạt gạo. Bài hát trở thành sợi dây nối hai thế hệ.\nKhi thuật lại cuộc trò chuyện, nên tập trung vào gì?",
+      "opts": [
+        "Chỉ thời lượng bài hát",
+        "Câu hỏi, lời kể của mẹ và điều con hiểu ra",
+        "Chỉ tên các món ăn"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Câu hỏi, lời kể của mẹ và điều con hiểu ra."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “Trong bếp, mẹ hát một giai điệu quê nhà”, trạng ngữ chỉ nơi chốn là gì?",
+      "opts": [
+        "giai điệu quê nhà",
+        "mẹ",
+        "Trong bếp"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Trong bếp."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào có trạng ngữ chỉ thời gian?",
+      "opts": [
+        "Mẹ hát ru con.",
+        "Bên bếp, mẹ hát ru con.",
+        "Mỗi tối, mẹ hát ru con."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Mỗi tối, mẹ hát ru con."
+    },
+    {
+      "type": "mc",
+      "q": "Cụm nào chỉ nơi chốn?",
+      "opts": [
+        "Khi còn nhỏ",
+        "Hôm qua",
+        "Bên bờ ruộng"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Bên bờ ruộng."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Ở đầu làng, ông trồng một cây đa”, trạng ngữ chỉ gì?",
+      "opts": [
+        "Nơi chốn",
+        "Người thực hiện",
+        "Thời gian"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Nơi chốn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào cho biết thời điểm bằng trạng ngữ ở đầu câu?",
+      "opts": [
+        "Ở ngoài đồng, mẹ làm việc.",
+        "Khi trời vừa sáng, mẹ ra đồng.",
+        "Mẹ ra đồng."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Khi trời vừa sáng, mẹ ra đồng."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMẹ thường hát một giai điệu quê nhà khi chuẩn bị bữa cơm. Có lần con hỏi về những hình ảnh cánh đồng trong lời hát, mẹ kể thời nhỏ đi học qua bờ ruộng. Con hình dung tuổi thơ của mẹ và hiểu thêm vì sao mẹ quý từng hạt gạo. Bài hát trở thành sợi dây nối hai thế hệ.\nMẹ từng đi học qua đâu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bờ ruộng",
+      "accepted": [
+        "bờ ruộng"
+      ],
+      "explain": "Đáp án mẫu: bờ ruộng."
+    },
+    {
+      "type": "tl",
+      "q": "Viết trạng ngữ của “Mỗi tối, mẹ hát”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "Mỗi tối",
+      "accepted": [
+        "Mỗi tối"
+      ],
+      "explain": "Đáp án mẫu: Mỗi tối."
+    }
+  ]
+}

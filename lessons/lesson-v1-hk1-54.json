@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-54",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 54: op, ôp, ơp",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “họp” có vần nào sau đây?",
+      "opts": [
+        "op",
+        "ôp",
+        "ơp"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “họp” có vần op."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “hộp” có vần nào sau đây?",
+      "opts": [
+        "ơp",
+        "ôp",
+        "op"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “hộp” có vần ôp."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu l với vần ơp, thanh sắc. Tiếng nào đúng?",
+      "opts": [
+        "lớp",
+        "lốp",
+        "lợp"
+      ],
+      "correct": 0,
+      "explain": "Ghép l với ơp, thêm thanh sắc, được tiếng lớp."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu g với vần op, thanh sắc. Tiếng nào đúng?",
+      "opts": [
+        "họp",
+        "góp",
+        "bóp"
+      ],
+      "correct": 1,
+      "explain": "Ghép g với op, thêm thanh sắc, được tiếng góp."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “họp”.",
+      "opts": [
+        "góp",
+        "hộp",
+        "hợp"
+      ],
+      "correct": 0,
+      "explain": "“góp” và “họp” đều có vần op."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “hộp”.",
+      "opts": [
+        "xốp",
+        "họp",
+        "hợp"
+      ],
+      "correct": 0,
+      "explain": "“xốp” và “hộp” đều có vần ôp."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “lớp”.",
+      "opts": [
+        "lốp",
+        "họp",
+        "lợp"
+      ],
+      "correct": 2,
+      "explain": "“lợp” và “lớp” đều có vần ơp."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “góp”.",
+      "opts": [
+        "lốp",
+        "hộp",
+        "họp"
+      ],
+      "correct": 2,
+      "explain": "“họp” và “góp” đều có vần op."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “họp” (không thêm dấu thanh).",
+      "answer": "op",
+      "accepted": [
+        "op"
+      ],
+      "explain": "Đáp án mẫu: op."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “góp” (không thêm dấu thanh).",
+      "answer": "op",
+      "accepted": [
+        "op"
+      ],
+      "explain": "Đáp án mẫu: op."
+    }
+  ]
+}

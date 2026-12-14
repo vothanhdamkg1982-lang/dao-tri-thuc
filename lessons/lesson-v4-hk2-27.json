@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk2-27",
+  "bank": "V4",
+  "term": 2,
+  "title": "Bài 27: Băng tan",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong tiết đọc về khí hậu, lớp quan sát hai hình ảnh băng ở hai thời điểm và đọc chú thích đi kèm. Các bạn nhận ra diện tích băng trong hình sau nhỏ hơn. Cô nhắc rằng một cặp ảnh chưa đủ giải thích mọi nguyên nhân, cần xem thêm dữ liệu dài hạn. Nhóm thảo luận những việc có thể làm để tiết kiệm năng lượng.\nVì sao cần dữ liệu dài hạn?",
+      "opts": [
+        "Để đánh giá xu hướng thay đổi đáng tin cậy hơn",
+        "Để chọn ảnh nhiều màu",
+        "Để không cần đọc chú thích"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Để đánh giá xu hướng thay đổi đáng tin cậy hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong tiết đọc về khí hậu, lớp quan sát hai hình ảnh băng ở hai thời điểm và đọc chú thích đi kèm. Các bạn nhận ra diện tích băng trong hình sau nhỏ hơn. Cô nhắc rằng một cặp ảnh chưa đủ giải thích mọi nguyên nhân, cần xem thêm dữ liệu dài hạn. Nhóm thảo luận những việc có thể làm để tiết kiệm năng lượng.\nĐiều nào có thể kết luận trực tiếp từ hai ảnh?",
+      "opts": [
+        "Biết chính xác mọi nguyên nhân biến đổi khí hậu",
+        "Mọi vùng băng trên thế giới đều tan hết",
+        "Diện tích băng trong ảnh sau nhỏ hơn"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Diện tích băng trong ảnh sau nhỏ hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong tiết đọc về khí hậu, lớp quan sát hai hình ảnh băng ở hai thời điểm và đọc chú thích đi kèm. Các bạn nhận ra diện tích băng trong hình sau nhỏ hơn. Cô nhắc rằng một cặp ảnh chưa đủ giải thích mọi nguyên nhân, cần xem thêm dữ liệu dài hạn. Nhóm thảo luận những việc có thể làm để tiết kiệm năng lượng.\nHành động nào phù hợp với thảo luận?",
+      "opts": [
+        "Bật đèn cả ngày trong phòng trống",
+        "Lãng phí nước nóng",
+        "Tắt thiết bị điện khi không sử dụng"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Tắt thiết bị điện khi không sử dụng."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ thích hợp: “Cần … số liệu trước khi đưa ra kết luận.”",
+      "opts": [
+        "đối chiếu",
+        "trang hoàng",
+        "cất giấu"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: đối chiếu."
+    },
+    {
+      "type": "mc",
+      "q": "Từ nào phù hợp nói về xu thế băng giảm dần?",
+      "opts": [
+        "kéo dài",
+        "thu hẹp",
+        "tô màu"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: thu hẹp."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào diễn đạt thận trọng?",
+      "opts": [
+        "Hai ảnh chứng minh mọi nơi đều giống nhau.",
+        "Hai ảnh giải thích toàn bộ khí hậu thế giới.",
+        "Hai ảnh cho thấy sự thay đổi tại nơi được chụp."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Hai ảnh cho thấy sự thay đổi tại nơi được chụp."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ phù hợp trong “Nhóm … các ghi chép ở hai thời điểm để nhận ra sự thay đổi.”",
+      "opts": [
+        "trang trí",
+        "che giấu",
+        "so sánh"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: so sánh."
+    },
+    {
+      "type": "mc",
+      "q": "Phần nội dung thư kể chuyến đi nên gồm gì?",
+      "opts": [
+        "Chỉ ngày tháng và chữ kí.",
+        "Lời hỏi thăm, trải nghiệm tiêu biểu, cảm nhận.",
+        "Chỉ tên người nhận và lời chúc."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Lời hỏi thăm, trải nghiệm tiêu biểu, cảm nhận."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong tiết đọc về khí hậu, lớp quan sát hai hình ảnh băng ở hai thời điểm và đọc chú thích đi kèm. Các bạn nhận ra diện tích băng trong hình sau nhỏ hơn. Cô nhắc rằng một cặp ảnh chưa đủ giải thích mọi nguyên nhân, cần xem thêm dữ liệu dài hạn. Nhóm thảo luận những việc có thể làm để tiết kiệm năng lượng.\nNhóm muốn tiết kiệm gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "năng lượng",
+      "accepted": [
+        "năng lượng"
+      ],
+      "explain": "Đáp án mẫu: năng lượng."
+    },
+    {
+      "type": "tl",
+      "q": "Điền từ thích hợp: “So sánh và đối … số liệu.” (Trả lời ngắn gọn, có dấu.)",
+      "answer": "chiếu",
+      "accepted": [
+        "chiếu"
+      ],
+      "explain": "Đáp án mẫu: chiếu."
+    }
+  ]
+}

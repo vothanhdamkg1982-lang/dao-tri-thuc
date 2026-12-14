@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk2-10",
+  "bank": "V4",
+  "term": 2,
+  "title": "Bài 10: Cảm xúc Trường Sa",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ đọc, cô cho xem những hình ảnh về sinh hoạt trên đảo. Học sinh chú ý các chậu cây được chăm sóc cẩn thận bên công trình, dù nắng và gió biển khá mạnh. Các em viết lời thăm hỏi gửi người đang công tác xa đất liền. Cả lớp thêm trân trọng những việc làm bền bỉ nơi biển đảo.\nChi tiết chậu cây gợi điều gì?",
+      "opts": [
+        "Nỗ lực chăm sóc sự sống trong điều kiện khó khăn",
+        "Trên đảo không có gió",
+        "Cây tự lớn không cần chăm"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Nỗ lực chăm sóc sự sống trong điều kiện khó khăn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ đọc, cô cho xem những hình ảnh về sinh hoạt trên đảo. Học sinh chú ý các chậu cây được chăm sóc cẩn thận bên công trình, dù nắng và gió biển khá mạnh. Các em viết lời thăm hỏi gửi người đang công tác xa đất liền. Cả lớp thêm trân trọng những việc làm bền bỉ nơi biển đảo.\nVì sao học sinh viết lời thăm hỏi?",
+      "opts": [
+        "Muốn bày tỏ sự quan tâm và trân trọng",
+        "Muốn thay thế bài tập toán",
+        "Muốn yêu cầu gửi cây về lớp"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Muốn bày tỏ sự quan tâm và trân trọng."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ đọc, cô cho xem những hình ảnh về sinh hoạt trên đảo. Học sinh chú ý các chậu cây được chăm sóc cẩn thận bên công trình, dù nắng và gió biển khá mạnh. Các em viết lời thăm hỏi gửi người đang công tác xa đất liền. Cả lớp thêm trân trọng những việc làm bền bỉ nơi biển đảo.\nLời nào thích hợp nhất?",
+      "opts": [
+        "Các cô chú phải gửi quà cho lớp.",
+        "Chúng em kính chúc các cô chú mạnh khỏe và công tác tốt.",
+        "Chúng em không muốn tìm hiểu về đảo."
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Chúng em kính chúc các cô chú mạnh khỏe và công tác tốt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “Các em viết lời thăm hỏi”, vị ngữ là gì?",
+      "opts": [
+        "lời thăm hỏi",
+        "viết lời thăm hỏi",
+        "Các em"
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: viết lời thăm hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Những chậu cây đứng vững trước gió”, chủ ngữ là gì?",
+      "opts": [
+        "Những chậu cây",
+        "trước gió",
+        "đứng vững trước gió"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Những chậu cây."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp nào tạo câu đầy đủ và hợp nghĩa?",
+      "opts": [
+        "Trên đảo / ngoài biển.",
+        "Các em / viết lời thăm hỏi.",
+        "Viết lời / các em."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Các em / viết lời thăm hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào có vị ngữ chỉ đặc điểm?",
+      "opts": [
+        "Ngọc tìm bản đồ.",
+        "Biển hôm nay rất yên ả.",
+        "Các bạn viết thư."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Biển hôm nay rất yên ả."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp chủ ngữ – vị ngữ nào hợp nghĩa?",
+      "opts": [
+        "Những lá thư / ở nơi xa mà.",
+        "Mang theo / những lá thư.",
+        "Những lá thư / mang theo lời thăm hỏi."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Những lá thư / mang theo lời thăm hỏi."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ đọc, cô cho xem những hình ảnh về sinh hoạt trên đảo. Học sinh chú ý các chậu cây được chăm sóc cẩn thận bên công trình, dù nắng và gió biển khá mạnh. Các em viết lời thăm hỏi gửi người đang công tác xa đất liền. Cả lớp thêm trân trọng những việc làm bền bỉ nơi biển đảo.\nCác em chú ý vật gì được chăm sóc? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "chậu cây",
+      "accepted": [
+        "chậu cây",
+        "các chậu cây"
+      ],
+      "explain": "Đáp án mẫu: chậu cây."
+    },
+    {
+      "type": "tl",
+      "q": "Viết chủ ngữ của câu “Học sinh quan sát ảnh”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "Học sinh",
+      "accepted": [
+        "Học sinh"
+      ],
+      "explain": "Đáp án mẫu: Học sinh."
+    }
+  ]
+}

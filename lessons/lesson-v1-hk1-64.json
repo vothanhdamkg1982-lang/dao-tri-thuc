@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-64",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 64: iêt, iêu, yêu",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “viết” có vần nào sau đây?",
+      "opts": [
+        "iêu",
+        "iêt",
+        "yêu"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “viết” có vần iêt."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “diều” có vần nào sau đây?",
+      "opts": [
+        "iêt",
+        "iêu",
+        "yêu"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “diều” có vần iêu."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “yêu” có vần nào sau đây?",
+      "opts": [
+        "iêu",
+        "iêt",
+        "yêu"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “yêu” có vần yêu."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu b với vần iêt, thanh sắc. Tiếng nào đúng?",
+      "opts": [
+        "tiết",
+        "viết",
+        "biết"
+      ],
+      "correct": 2,
+      "explain": "Ghép b với iêt, thêm thanh sắc, được tiếng biết."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “viết”.",
+      "opts": [
+        "tiêu",
+        "biết",
+        "diều"
+      ],
+      "correct": 1,
+      "explain": "“biết” và “viết” đều có vần iêt."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “diều”.",
+      "opts": [
+        "yêu",
+        "yếu",
+        "chiều"
+      ],
+      "correct": 2,
+      "explain": "“chiều” và “diều” đều có vần iêu."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “yêu”.",
+      "opts": [
+        "yếu",
+        "diều",
+        "tiêu"
+      ],
+      "correct": 0,
+      "explain": "“yếu” và “yêu” đều có vần yêu."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “biết”.",
+      "opts": [
+        "diều",
+        "tiêu",
+        "viết"
+      ],
+      "correct": 2,
+      "explain": "“viết” và “biết” đều có vần iêt."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “viết” (không thêm dấu thanh).",
+      "answer": "iêt",
+      "accepted": [
+        "iêt"
+      ],
+      "explain": "Đáp án mẫu: iêt."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “biết” (không thêm dấu thanh).",
+      "answer": "iêt",
+      "accepted": [
+        "iêt"
+      ],
+      "explain": "Đáp án mẫu: iêt."
+    }
+  ]
+}

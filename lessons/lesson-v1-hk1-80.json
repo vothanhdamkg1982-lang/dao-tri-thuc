@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-80",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 80: Ôn tập và kể chuyện",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “hoạt”.",
+      "opts": [
+        "hoắt",
+        "hoàn",
+        "khoát"
+      ],
+      "correct": 2,
+      "explain": "“khoát” và “hoạt” đều có vần oat."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu h với vần uy, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "huệ",
+        "khuy",
+        "huy"
+      ],
+      "correct": 2,
+      "explain": "Ghép h với uy, thêm thanh ngang, được tiếng huy."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “tuyết”.",
+      "opts": [
+        "thuyền",
+        "huyết",
+        "truyện"
+      ],
+      "correct": 1,
+      "explain": "“huyết” và “tuyết” đều có vần uyêt."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “thuê” có vần nào sau đây?",
+      "opts": [
+        "uê",
+        "uy",
+        "oai"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “thuê” có vần uê."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “chuyên”.",
+      "opts": [
+        "huyết",
+        "thuyền",
+        "tuyết"
+      ],
+      "correct": 1,
+      "explain": "“thuyền” và “chuyên” đều có vần uyên."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “khoai” có vần nào sau đây?",
+      "opts": [
+        "uê",
+        "uy",
+        "oai"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “khoai” có vần oai."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “xoăn” có vần nào sau đây?",
+      "opts": [
+        "oăn",
+        "oăt",
+        "oan"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “xoăn” có vần oăn."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu h với vần oat, thanh nặng. Tiếng nào đúng?",
+      "opts": [
+        "hoắt",
+        "loạt",
+        "hoạt"
+      ],
+      "correct": 2,
+      "explain": "Ghép h với oat, thêm thanh nặng, được tiếng hoạt."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “chuyên” (không thêm dấu thanh).",
+      "answer": "uyên",
+      "accepted": [
+        "uyên"
+      ],
+      "explain": "Đáp án mẫu: uyên."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “thuật” (không thêm dấu thanh).",
+      "answer": "uât",
+      "accepted": [
+        "uât"
+      ],
+      "explain": "Đáp án mẫu: uât."
+    }
+  ]
+}

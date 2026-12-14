@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-09",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 9: Ơ, ơ; dấu ngã",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “bơ” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "e",
+        "a",
+        "ơ"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “bơ” có chữ ghi âm chính ơ."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “bờ” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "e",
+        "a",
+        "ơ"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “bờ” có chữ ghi âm chính ơ."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “bỡ” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "a",
+        "ơ",
+        "e"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “bỡ” có chữ ghi âm chính ơ."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “cờ” có chữ ghi âm chính nào sau đây?",
+      "opts": [
+        "e",
+        "ơ",
+        "a"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “cờ” có chữ ghi âm chính ơ."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng chữ ghi âm chính với “bơ”.",
+      "opts": [
+        "bờ",
+        "ba",
+        "bà"
+      ],
+      "correct": 0,
+      "explain": "“bờ” và “bơ” đều có chữ ghi âm chính ơ."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng chữ ghi âm chính với “bờ”.",
+      "opts": [
+        "bỡ",
+        "ba",
+        "bà"
+      ],
+      "correct": 0,
+      "explain": "“bỡ” và “bờ” đều có chữ ghi âm chính ơ."
+    },
+    {
+      "type": "mc",
+      "q": "Thêm dấu ngã vào tiếng “bơ”.",
+      "opts": [
+        "bỡ",
+        "bở",
+        "bờ"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: bỡ."
+    },
+    {
+      "type": "mc",
+      "q": "Bỏ dấu ngã ở tiếng “bỡ”.",
+      "opts": [
+        "bơ",
+        "bờ",
+        "bở"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: bơ."
+    },
+    {
+      "type": "tl",
+      "q": "Viết chữ ghi âm chính trong tiếng “bơ” (không thêm dấu thanh).",
+      "answer": "ơ",
+      "accepted": [
+        "ơ"
+      ],
+      "explain": "Đáp án mẫu: ơ."
+    },
+    {
+      "type": "tl",
+      "q": "Gõ “bơ” có dấu ngã.",
+      "answer": "bỡ",
+      "accepted": [
+        "bỡ"
+      ],
+      "explain": "Đáp án mẫu: bỡ."
+    }
+  ]
+}

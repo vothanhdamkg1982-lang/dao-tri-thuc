@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk1-13",
+  "bank": "V4",
+  "term": 1,
+  "title": "Bài 13: Con vẹt xanh",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột con vẹt nuôi trong nhà thường lặp lại tiếng chào của chủ. Khi Tâm nói quá lớn và tiến sát lồng, con vẹt lùi vào góc. Tâm chuyển sang nói nhỏ, đứng cách xa và để con vật tự làm quen. Sau vài hôm, vẹt bình tĩnh hơn khi nghe em đến.\nVì sao Tâm đổi cách tiếp cận?",
+      "opts": [
+        "Muốn chuyển lồng ra xa mãi mãi",
+        "Nhận ra vẹt sợ khi bị áp sát",
+        "Muốn vẹt học nhiều từ ngay"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Nhận ra vẹt sợ khi bị áp sát."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột con vẹt nuôi trong nhà thường lặp lại tiếng chào của chủ. Khi Tâm nói quá lớn và tiến sát lồng, con vẹt lùi vào góc. Tâm chuyển sang nói nhỏ, đứng cách xa và để con vật tự làm quen. Sau vài hôm, vẹt bình tĩnh hơn khi nghe em đến.\nChi tiết nào chứng tỏ vẹt bớt sợ?",
+      "opts": [
+        "Lùi vào góc lồng",
+        "Bình tĩnh hơn khi nghe Tâm đến",
+        "Tâm nói lớn"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Bình tĩnh hơn khi nghe Tâm đến."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột con vẹt nuôi trong nhà thường lặp lại tiếng chào của chủ. Khi Tâm nói quá lớn và tiến sát lồng, con vẹt lùi vào góc. Tâm chuyển sang nói nhỏ, đứng cách xa và để con vật tự làm quen. Sau vài hôm, vẹt bình tĩnh hơn khi nghe em đến.\nCách ứng xử phù hợp với vật nuôi là gì?",
+      "opts": [
+        "Chọc vật nuôi để nó kêu",
+        "Quan sát dấu hiệu và tôn trọng khoảng cách",
+        "Ép vật nuôi quen ngay"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Quan sát dấu hiệu và tôn trọng khoảng cách."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “Con vẹt lùi vào góc”, động từ là từ nào?",
+      "opts": [
+        "lùi",
+        "con vẹt",
+        "góc"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: lùi."
+    },
+    {
+      "type": "mc",
+      "q": "Từ nào là động từ chỉ trạng thái trong “Con vẹt sợ tiếng động mạnh”?",
+      "opts": [
+        "mạnh",
+        "tiếng động",
+        "sợ"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: sợ."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào thích hợp làm kết bài nêu bài học?",
+      "opts": [
+        "Trong nhà có một chú vẹt xanh.",
+        "Một hôm Tâm đến gần lồng.",
+        "Tâm hiểu cần kiên nhẫn khi chăm sóc vật nuôi."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Tâm hiểu cần kiên nhẫn khi chăm sóc vật nuôi."
+    },
+    {
+      "type": "mc",
+      "q": "Dãy nào có hai động từ chỉ hoạt động?",
+      "opts": [
+        "trong trẻo, xanh tươi",
+        "âm thanh, khu vườn",
+        "lắng nghe, chăm sóc"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: lắng nghe, chăm sóc."
+    },
+    {
+      "type": "mc",
+      "q": "Kết bài mở rộng cho câu chuyện thường có thể thêm gì?",
+      "opts": [
+        "Suy nghĩ hoặc bài học rút ra từ câu chuyện.",
+        "Một tiêu đề không liên quan.",
+        "Một danh sách nhân vật chưa từng xuất hiện."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Suy nghĩ hoặc bài học rút ra từ câu chuyện."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột con vẹt nuôi trong nhà thường lặp lại tiếng chào của chủ. Khi Tâm nói quá lớn và tiến sát lồng, con vẹt lùi vào góc. Tâm chuyển sang nói nhỏ, đứng cách xa và để con vật tự làm quen. Sau vài hôm, vẹt bình tĩnh hơn khi nghe em đến.\nTâm giảm âm lượng bằng cách nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "nói nhỏ",
+      "accepted": [
+        "nói nhỏ",
+        "nói khẽ"
+      ],
+      "explain": "Đáp án mẫu: nói nhỏ."
+    },
+    {
+      "type": "tl",
+      "q": "Viết động từ trong cụm “lùi vào góc”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "lùi",
+      "accepted": [
+        "lùi"
+      ],
+      "explain": "Đáp án mẫu: lùi."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk2-12",
+  "bank": "V5",
+  "term": 2,
+  "title": "Bài 12: Vũ điệu trên nền thổ cẩm",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tìm hiểu văn hóa, nhóm của Lệ quan sát hoa văn trên vải thổ cẩm và xem một tiết mục múa. Người giới thiệu nói mỗi cộng đồng có những nét riêng, không nên coi mọi hoa văn đều mang cùng một ý nghĩa. Lệ hỏi nguồn gốc mẫu vải trước khi ghi chú, tránh gán ý nghĩa tùy tiện.\nVì sao Lệ hỏi nguồn gốc mẫu vải?",
+      "opts": [
+        "Để không cần quan sát",
+        "Để khẳng định mọi mẫu vải giống nhau",
+        "Để hiểu đúng bối cảnh văn hóa của hoa văn"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Để hiểu đúng bối cảnh văn hóa của hoa văn. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tìm hiểu văn hóa, nhóm của Lệ quan sát hoa văn trên vải thổ cẩm và xem một tiết mục múa. Người giới thiệu nói mỗi cộng đồng có những nét riêng, không nên coi mọi hoa văn đều mang cùng một ý nghĩa. Lệ hỏi nguồn gốc mẫu vải trước khi ghi chú, tránh gán ý nghĩa tùy tiện.\nThái độ nào thể hiện tôn trọng sự đa dạng?",
+      "opts": [
+        "Gán cùng một ý nghĩa cho mọi hoa văn",
+        "Tìm hiểu riêng từng cộng đồng trước khi nhận xét",
+        "Chỉ khen mẫu giống của mình"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Tìm hiểu riêng từng cộng đồng trước khi nhận xét. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tìm hiểu văn hóa, nhóm của Lệ quan sát hoa văn trên vải thổ cẩm và xem một tiết mục múa. Người giới thiệu nói mỗi cộng đồng có những nét riêng, không nên coi mọi hoa văn đều mang cùng một ý nghĩa. Lệ hỏi nguồn gốc mẫu vải trước khi ghi chú, tránh gán ý nghĩa tùy tiện.\nNếu viết đoạn giới thiệu, điều gì nên tránh?",
+      "opts": [
+        "Khẳng định ý nghĩa hoa văn khi chưa có căn cứ",
+        "Nêu hình dáng đã quan sát",
+        "Ghi nguồn thông tin"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Khẳng định ý nghĩa hoa văn khi chưa có căn cứ. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tìm hiểu văn hóa, nhóm của Lệ quan sát hoa văn trên vải thổ cẩm và xem một tiết mục múa. Người giới thiệu nói mỗi cộng đồng có những nét riêng, không nên coi mọi hoa văn đều mang cùng một ý nghĩa. Lệ hỏi nguồn gốc mẫu vải trước khi ghi chú, tránh gán ý nghĩa tùy tiện.\n“Tùy tiện” nghĩa là gì?",
+      "opts": [
+        "Thống nhất theo quy định",
+        "Theo ý riêng mà thiếu căn cứ hoặc quy tắc",
+        "Cẩn thận và có kiểm chứng"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Theo ý riêng mà thiếu căn cứ hoặc quy tắc. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "“Trời mưa to. ..., buổi trưng bày vẫn diễn ra trong nhà.” Chọn từ nối phù hợp.",
+      "opts": [
+        "Tuy nhiên",
+        "Trước hết",
+        "Vì thế"
+      ],
+      "correct": 0,
+      "explain": "Tuy nhiên biểu thị sự tương phản với trở ngại mưa to."
+    },
+    {
+      "type": "mc",
+      "q": "“Các bạn tìm hiểu nguồn gốc hoa văn. ..., các bạn ghi chú có căn cứ.” Điền từ nối thể hiện trình tự.",
+      "opts": [
+        "Tuy nhiên",
+        "Trái lại",
+        "Sau đó"
+      ],
+      "correct": 2,
+      "explain": "Sau đó nối hai sự việc theo thứ tự."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nối với “Bà kể về người làm cốm” để thể hiện kết quả của lời kể?",
+      "opts": [
+        "Đầu tiên, em chưa từng có bà.",
+        "Ngược lại, chiếc ghế rất cao.",
+        "Vì thế, em càng trân trọng món cốm."
+      ],
+      "correct": 2,
+      "explain": "Vì thế thể hiện quan hệ kết quả từ điều vừa nêu."
+    },
+    {
+      "type": "mc",
+      "q": "Khi chỉnh đoạn cảm xúc về chuyến đi, điều gì giúp tăng tính mạch lạc?",
+      "opts": [
+        "Sắp xếp chi tiết theo diễn biến và chọn từ nối phù hợp",
+        "Đổi chủ đề sau từng câu",
+        "Thêm từ nối ngẫu nhiên vào mỗi câu"
+      ],
+      "correct": 0,
+      "explain": "Từ nối phải phản ánh đúng quan hệ ý nghĩa giữa các câu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tìm hiểu văn hóa, nhóm của Lệ quan sát hoa văn trên vải thổ cẩm và xem một tiết mục múa. Người giới thiệu nói mỗi cộng đồng có những nét riêng, không nên coi mọi hoa văn đều mang cùng một ý nghĩa. Lệ hỏi nguồn gốc mẫu vải trước khi ghi chú, tránh gán ý nghĩa tùy tiện.\nLệ quan sát hoa văn trên vật liệu gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "vải thổ cẩm",
+      "accepted": [
+        "vải thổ cẩm",
+        "thổ cẩm"
+      ],
+      "explain": "Đáp án mẫu: vải thổ cẩm."
+    },
+    {
+      "type": "tl",
+      "q": "Trong “Nhóm đã chuẩn bị kĩ. Vì vậy, buổi biểu diễn diễn ra suôn sẻ”, viết cụm từ nối biểu thị kết quả. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "vì vậy",
+      "accepted": [
+        "vì vậy"
+      ],
+      "explain": "Đáp án mẫu: vì vậy."
+    }
+  ]
+}

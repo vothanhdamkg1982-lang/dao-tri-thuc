@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk1-30",
+  "bank": "V4",
+  "term": 1,
+  "title": "Bài 30: Cánh chim nhỏ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột chú chim non tập bay từ cành thấp. Nó chao đảo rồi quay lại cành, nghỉ một lúc và thử tiếp khi gió nhẹ. Chim mẹ đậu gần đó. Qua nhiều lần, chú chim bay được quãng dài hơn. Người quan sát hiểu rằng tiến bộ cần thời gian và sự an toàn.\nVì sao chim non chọn lúc gió nhẹ?",
+      "opts": [
+        "Cành cây sẽ biến mất",
+        "Gió nhẹ làm nó không cần cánh",
+        "Điều kiện thuận lợi hơn để tập bay"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Điều kiện thuận lợi hơn để tập bay."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột chú chim non tập bay từ cành thấp. Nó chao đảo rồi quay lại cành, nghỉ một lúc và thử tiếp khi gió nhẹ. Chim mẹ đậu gần đó. Qua nhiều lần, chú chim bay được quãng dài hơn. Người quan sát hiểu rằng tiến bộ cần thời gian và sự an toàn.\nChi tiết nào cho thấy tiến bộ?",
+      "opts": [
+        "Chim mẹ ở gần",
+        "Bay được quãng dài hơn",
+        "Đậu lại cành thấp"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Bay được quãng dài hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột chú chim non tập bay từ cành thấp. Nó chao đảo rồi quay lại cành, nghỉ một lúc và thử tiếp khi gió nhẹ. Chim mẹ đậu gần đó. Qua nhiều lần, chú chim bay được quãng dài hơn. Người quan sát hiểu rằng tiến bộ cần thời gian và sự an toàn.\nThông điệp nào phù hợp?",
+      "opts": [
+        "Thử ngay việc khó nhất dù nguy hiểm",
+        "Tập luyện từng bước trong điều kiện an toàn",
+        "Chỉ cần chờ không cần luyện tập"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Tập luyện từng bước trong điều kiện an toàn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu đặc điểm ngoại hình của chim?",
+      "opts": [
+        "Đôi cánh nhỏ phủ lông xám mềm.",
+        "Chim vỗ cánh liên tục.",
+        "Chim tập bay mỗi sáng."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Đôi cánh nhỏ phủ lông xám mềm."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào phù hợp làm kết bài tả chim?",
+      "opts": [
+        "Chú chim có đôi cánh nhỏ.",
+        "Em thêm yêu chú chim nhỏ và mong nó bay thật vững.",
+        "Buổi sáng chú chim đậu trên cành."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Em thêm yêu chú chim nhỏ và mong nó bay thật vững."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp nào đều là tính từ?",
+      "opts": [
+        "bay, nghỉ",
+        "chim, cành",
+        "nhỏ, vững vàng"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: nhỏ, vững vàng."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào có dấu gạch ngang mở đầu lời nói trực tiếp?",
+      "opts": [
+        "– Chúng mình cùng chăm sóc cây nhé!",
+        "Chúng mình cùng chăm sóc – cây nhé!",
+        "Chúng mình cùng – chăm sóc cây nhé!"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: – Chúng mình cùng chăm sóc cây nhé!."
+    },
+    {
+      "type": "mc",
+      "q": "Câu kết bài nào nêu tình cảm với con vật rõ nhất?",
+      "opts": [
+        "Chú chó ăn cơm mỗi tối.",
+        "Chú chó nặng khoảng sáu ki-lô-gam.",
+        "Em yêu chú chó vì nó luôn quấn quýt bên em."
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Em yêu chú chó vì nó luôn quấn quýt bên em."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột chú chim non tập bay từ cành thấp. Nó chao đảo rồi quay lại cành, nghỉ một lúc và thử tiếp khi gió nhẹ. Chim mẹ đậu gần đó. Qua nhiều lần, chú chim bay được quãng dài hơn. Người quan sát hiểu rằng tiến bộ cần thời gian và sự an toàn.\nChim non tập bay từ đâu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "cành thấp",
+      "accepted": [
+        "cành thấp",
+        "cành cây thấp"
+      ],
+      "explain": "Đáp án mẫu: cành thấp."
+    },
+    {
+      "type": "tl",
+      "q": "Viết tính từ trong cụm “cành thấp”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "thấp",
+      "accepted": [
+        "thấp"
+      ],
+      "explain": "Đáp án mẫu: thấp."
+    }
+  ]
+}

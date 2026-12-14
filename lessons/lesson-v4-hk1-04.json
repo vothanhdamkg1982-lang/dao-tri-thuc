@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk1-04",
+  "bank": "V4",
+  "term": 1,
+  "title": "Bài 4: Công chúa và người dẫn chuyện",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLớp dựng một vở kịch. Thu định xin vai chính nhưng sau khi thử đọc, cô nhận thấy giọng Thu rõ và giàu cảm xúc, thích hợp dẫn chuyện. Thu hơi buồn rồi quyết định tập thật kĩ. Đến hôm diễn, lời dẫn giúp khán giả hiểu được những đoạn chuyển cảnh, khiến cả vở kịch liền mạch.\nVì sao vai dẫn chuyện quan trọng?",
+      "opts": [
+        "Giúp người diễn khỏi học lời thoại",
+        "Thay thế tất cả nhân vật",
+        "Giúp khán giả theo dõi diễn biến"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Giúp khán giả theo dõi diễn biến."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLớp dựng một vở kịch. Thu định xin vai chính nhưng sau khi thử đọc, cô nhận thấy giọng Thu rõ và giàu cảm xúc, thích hợp dẫn chuyện. Thu hơi buồn rồi quyết định tập thật kĩ. Đến hôm diễn, lời dẫn giúp khán giả hiểu được những đoạn chuyển cảnh, khiến cả vở kịch liền mạch.\nThu thể hiện phẩm chất gì?",
+      "opts": [
+        "Không quan tâm tập thể",
+        "Biết chấp nhận và cố gắng",
+        "Muốn tranh vai bằng mọi giá"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Biết chấp nhận và cố gắng."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLớp dựng một vở kịch. Thu định xin vai chính nhưng sau khi thử đọc, cô nhận thấy giọng Thu rõ và giàu cảm xúc, thích hợp dẫn chuyện. Thu hơi buồn rồi quyết định tập thật kĩ. Đến hôm diễn, lời dẫn giúp khán giả hiểu được những đoạn chuyển cảnh, khiến cả vở kịch liền mạch.\nEm đồng ý với ý kiến nào?",
+      "opts": [
+        "Chỉ người ít khả năng mới dẫn chuyện",
+        "Vai chính luôn có ích hơn mọi vai khác",
+        "Giá trị của một vai phụ thuộc vào đóng góp của người diễn"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Giá trị của một vai phụ thuộc vào đóng góp của người diễn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào thích hợp làm câu chủ đề đoạn văn nêu ý kiến?",
+      "opts": [
+        "Mỗi vai diễn đều có giá trị riêng.",
+        "Sau đó Thu bước lên sân khấu.",
+        "Chiếc rèm màu đỏ được kéo ra."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Mỗi vai diễn đều có giá trị riêng."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào làm rõ ý kiến vai phụ quan trọng?",
+      "opts": [
+        "Thu đi học bằng xe đạp.",
+        "Lời dẫn giúp người xem hiểu các cảnh nối tiếp.",
+        "Sân khấu có rèm màu xanh."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Lời dẫn giúp người xem hiểu các cảnh nối tiếp."
+    },
+    {
+      "type": "mc",
+      "q": "Từ nào là danh từ chỉ người?",
+      "opts": [
+        "khán giả",
+        "liền mạch",
+        "tập luyện"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: khán giả."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào dùng danh từ riêng đúng quy tắc?",
+      "opts": [
+        "Bạn lan đến Hà Nội.",
+        "Bạn Lan đến Hà Nội.",
+        "Bạn Lan đến hà nội."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Bạn Lan đến Hà Nội."
+    },
+    {
+      "type": "mc",
+      "q": "Để đoạn văn nêu ý kiến có sức thuyết phục, cần làm gì?",
+      "opts": [
+        "Chỉ viết một danh sách tên người.",
+        "Nêu ý kiến rồi giải thích bằng lí lẽ, dẫn chứng phù hợp.",
+        "Lặp lại ý kiến bằng nhiều câu giống nhau."
+      ],
+      "correct": 1,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Nêu ý kiến rồi giải thích bằng lí lẽ, dẫn chứng phù hợp."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLớp dựng một vở kịch. Thu định xin vai chính nhưng sau khi thử đọc, cô nhận thấy giọng Thu rõ và giàu cảm xúc, thích hợp dẫn chuyện. Thu hơi buồn rồi quyết định tập thật kĩ. Đến hôm diễn, lời dẫn giúp khán giả hiểu được những đoạn chuyển cảnh, khiến cả vở kịch liền mạch.\nThu nhận nhiệm vụ gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "dẫn chuyện",
+      "accepted": [
+        "dẫn chuyện",
+        "người dẫn chuyện"
+      ],
+      "explain": "Đáp án mẫu: dẫn chuyện."
+    },
+    {
+      "type": "tl",
+      "q": "Viết tên riêng của bạn nhận vai dẫn chuyện. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "Thu",
+      "accepted": [
+        "Thu"
+      ],
+      "explain": "Đáp án mẫu: Thu."
+    }
+  ]
+}

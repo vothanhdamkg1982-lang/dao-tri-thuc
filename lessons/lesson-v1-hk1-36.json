@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-36",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 36: om, ôm, ơm",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “lom” có vần nào sau đây?",
+      "opts": [
+        "om",
+        "ôm",
+        "ơm"
+      ],
+      "correct": 0,
+      "explain": "Tiếng “lom” có vần om."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “tôm” có vần nào sau đây?",
+      "opts": [
+        "om",
+        "ơm",
+        "ôm"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “tôm” có vần ôm."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu c với vần ơm, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "rơm",
+        "bơm",
+        "cơm"
+      ],
+      "correct": 2,
+      "explain": "Ghép c với ơm, thêm thanh ngang, được tiếng cơm."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu đ với vần om, thanh ngang. Tiếng nào đúng?",
+      "opts": [
+        "đom",
+        "lom",
+        "đốm"
+      ],
+      "correct": 0,
+      "explain": "Ghép đ với om, thêm thanh ngang, được tiếng đom."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “lom”.",
+      "opts": [
+        "ôm",
+        "đom",
+        "tôm"
+      ],
+      "correct": 1,
+      "explain": "“đom” và “lom” đều có vần om."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “tôm”.",
+      "opts": [
+        "thơm",
+        "lom",
+        "hôm"
+      ],
+      "correct": 2,
+      "explain": "“hôm” và “tôm” đều có vần ôm."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “cơm”.",
+      "opts": [
+        "bơm",
+        "lom",
+        "ôm"
+      ],
+      "correct": 0,
+      "explain": "“bơm” và “cơm” đều có vần ơm."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “đom”.",
+      "opts": [
+        "ôm",
+        "đốm",
+        "lom"
+      ],
+      "correct": 2,
+      "explain": "“lom” và “đom” đều có vần om."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “lom” (không thêm dấu thanh).",
+      "answer": "om",
+      "accepted": [
+        "om"
+      ],
+      "explain": "Đáp án mẫu: om."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “đom” (không thêm dấu thanh).",
+      "answer": "om",
+      "accepted": [
+        "om"
+      ],
+      "explain": "Đáp án mẫu: om."
+    }
+  ]
+}

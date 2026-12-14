@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk1-32",
+  "bank": "V4",
+  "term": 1,
+  "title": "Bài 32: Anh Ba",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi kể chuyện về những người có lí tưởng, cô cho học sinh đọc tư liệu về một thanh niên quyết tâm đi xa để học hỏi cách giúp đất nước. Minh chú ý đến tinh thần dám vượt khó và ham tìm hiểu. Em viết thư cho bạn, kể điều mình học được và dự định chăm học hơn.\nMinh chú ý phẩm chất nào?",
+      "opts": [
+        "Thích đi xa để vui chơi",
+        "Muốn nổi tiếng nhanh chóng",
+        "Dám vượt khó và ham tìm hiểu"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Dám vượt khó và ham tìm hiểu."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi kể chuyện về những người có lí tưởng, cô cho học sinh đọc tư liệu về một thanh niên quyết tâm đi xa để học hỏi cách giúp đất nước. Minh chú ý đến tinh thần dám vượt khó và ham tìm hiểu. Em viết thư cho bạn, kể điều mình học được và dự định chăm học hơn.\nVì sao Minh viết thư?",
+      "opts": [
+        "Muốn xin nghỉ học",
+        "Muốn chia sẻ điều học được với bạn",
+        "Muốn thay đổi địa chỉ lớp"
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Muốn chia sẻ điều học được với bạn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi kể chuyện về những người có lí tưởng, cô cho học sinh đọc tư liệu về một thanh niên quyết tâm đi xa để học hỏi cách giúp đất nước. Minh chú ý đến tinh thần dám vượt khó và ham tìm hiểu. Em viết thư cho bạn, kể điều mình học được và dự định chăm học hơn.\nĐoạn kết thư nào thích hợp?",
+      "opts": [
+        "Danh sách lớp có nhiều bạn.",
+        "Mình chúc bạn học tốt và mong sớm nhận thư hồi âm.",
+        "Trước hết, câu chuyện bắt đầu ở một nơi xa."
+      ],
+      "correct": 1,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Mình chúc bạn học tốt và mong sớm nhận thư hồi âm."
+    },
+    {
+      "type": "mc",
+      "q": "Phần đầu thư thường có nội dung nào?",
+      "opts": [
+        "Địa điểm, thời gian và lời xưng hô",
+        "Danh sách mọi người trong lớp",
+        "Lời kí tên rồi mới ghi ngày"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Địa điểm, thời gian và lời xưng hô."
+    },
+    {
+      "type": "mc",
+      "q": "Dãy nào có danh từ, động từ, tính từ lần lượt?",
+      "opts": [
+        "lá thư – kể – bền bỉ",
+        "bền bỉ – kể – lá thư",
+        "kể – lá thư – bền bỉ"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: lá thư – kể – bền bỉ."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào phù hợp mở đầu phần nội dung thư gửi bạn?",
+      "opts": [
+        "Dạo này bạn có khỏe không? Mình muốn kể bạn nghe một câu chuyện.",
+        "Người viết đơn xin xác nhận của nhà trường.",
+        "Hết giờ, lớp thu vở."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Dạo này bạn có khỏe không? Mình muốn kể bạn nghe một câu chuyện."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Những bạn nhỏ chăm chỉ đọc sách”, từ “chăm chỉ” chỉ điều gì?",
+      "opts": [
+        "Đặc điểm",
+        "Sự vật",
+        "Hoạt động đọc"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết thư cho bạn, thứ tự nào thường phù hợp?",
+      "opts": [
+        "Địa điểm, ngày tháng và lời chào; nội dung; lời chúc và kí tên.",
+        "Kí tên; lời chúc; địa chỉ; lời chào ngẫu nhiên.",
+        "Chỉ viết lời chúc mà không có nội dung."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Địa điểm, ngày tháng và lời chào; nội dung; lời chúc và kí tên."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi kể chuyện về những người có lí tưởng, cô cho học sinh đọc tư liệu về một thanh niên quyết tâm đi xa để học hỏi cách giúp đất nước. Minh chú ý đến tinh thần dám vượt khó và ham tìm hiểu. Em viết thư cho bạn, kể điều mình học được và dự định chăm học hơn.\nMinh dự định làm gì hơn? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "chăm học",
+      "accepted": [
+        "chăm học",
+        "chăm học hơn"
+      ],
+      "explain": "Đáp án mẫu: chăm học."
+    },
+    {
+      "type": "tl",
+      "q": "Viết động từ trong cụm “kể chuyện”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "kể",
+      "accepted": [
+        "kể"
+      ],
+      "explain": "Đáp án mẫu: kể."
+    }
+  ]
+}

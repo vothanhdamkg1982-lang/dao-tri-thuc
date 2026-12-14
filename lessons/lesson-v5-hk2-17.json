@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk2-17",
+  "bank": "V5",
+  "term": 2,
+  "title": "Bài 17: Nghìn năm văn hiến",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTại phòng truyền thống, lớp quan sát ảnh bia đá, sách cổ và tư liệu về việc học của người xưa. Cô yêu cầu các bạn phân biệt hiện vật với lời giải thích về hiện vật. Nhóm của Lan chọn ghi nguồn và nêu ý nghĩa của truyền thống hiếu học đối với việc học hôm nay.\nVì sao cần phân biệt hiện vật và lời giải thích?",
+      "opts": [
+        "Để bỏ qua ý nghĩa hiện vật",
+        "Để mọi lời giải thích đều thành hiện vật",
+        "Để nhận xét có căn cứ rõ ràng"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Để nhận xét có căn cứ rõ ràng. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTại phòng truyền thống, lớp quan sát ảnh bia đá, sách cổ và tư liệu về việc học của người xưa. Cô yêu cầu các bạn phân biệt hiện vật với lời giải thích về hiện vật. Nhóm của Lan chọn ghi nguồn và nêu ý nghĩa của truyền thống hiếu học đối với việc học hôm nay.\nĐiều nào giúp nối truyền thống với hiện tại?",
+      "opts": [
+        "Chỉ đếm số ảnh",
+        "Liên hệ tinh thần hiếu học với việc học có trách nhiệm hôm nay",
+        "Chỉ nhớ tên phòng"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Liên hệ tinh thần hiếu học với việc học có trách nhiệm hôm nay. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTại phòng truyền thống, lớp quan sát ảnh bia đá, sách cổ và tư liệu về việc học của người xưa. Cô yêu cầu các bạn phân biệt hiện vật với lời giải thích về hiện vật. Nhóm của Lan chọn ghi nguồn và nêu ý nghĩa của truyền thống hiếu học đối với việc học hôm nay.\nCách ghi nào có trách nhiệm?",
+      "opts": [
+        "Ghi nguồn và kiểm tra thông tin trước khi chia sẻ",
+        "Tự thêm niên đại chưa biết",
+        "Gộp mọi hiện vật thành một loại"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Ghi nguồn và kiểm tra thông tin trước khi chia sẻ. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTại phòng truyền thống, lớp quan sát ảnh bia đá, sách cổ và tư liệu về việc học của người xưa. Cô yêu cầu các bạn phân biệt hiện vật với lời giải thích về hiện vật. Nhóm của Lan chọn ghi nguồn và nêu ý nghĩa của truyền thống hiếu học đối với việc học hôm nay.\n“Hiếu học” nghĩa là gì?",
+      "opts": [
+        "Muốn hơn người mà không học",
+        "Chỉ thích nghỉ ngơi",
+        "Ham học, coi trọng việc học"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Ham học, coi trọng việc học. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "“Những tấm bia có giá trị lịch sử. Chúng cần được bảo vệ.” “Chúng” thay cho gì?",
+      "opts": [
+        "Giá trị lịch sử",
+        "Những tấm bia",
+        "Người bảo vệ"
+      ],
+      "correct": 1,
+      "explain": "Chúng là đại từ thay cho những tấm bia."
+    },
+    {
+      "type": "mc",
+      "q": "Điền kết từ: “Em tán thành việc đọc sách ... việc ấy giúp mở rộng hiểu biết.”",
+      "opts": [
+        "vì",
+        "hoặc",
+        "nhưng"
+      ],
+      "correct": 0,
+      "explain": "Vì dẫn ra lí do cho ý kiến tán thành."
+    },
+    {
+      "type": "mc",
+      "q": "Lí lẽ nào phù hợp ý kiến “Nên giữ gìn hiện vật lịch sử”?",
+      "opts": [
+        "Phòng trưng bày có cửa.",
+        "Hiện vật có nhiều hình dạng.",
+        "Hiện vật giúp thế hệ sau tìm hiểu và trân trọng quá khứ."
+      ],
+      "correct": 2,
+      "explain": "Lí lẽ giải thích lợi ích của việc bảo vệ hiện vật."
+    },
+    {
+      "type": "mc",
+      "q": "Đoạn nêu ý kiến tán thành cần có cấu trúc nào?",
+      "opts": [
+        "Chỉ nêu kết luận, không có lí do",
+        "Nêu ý kiến – đưa lí lẽ, dẫn chứng – khẳng định lại",
+        "Chỉ liệt kê tên sự vật"
+      ],
+      "correct": 1,
+      "explain": "Đoạn thuyết phục cần ý kiến và căn cứ rõ ràng."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTại phòng truyền thống, lớp quan sát ảnh bia đá, sách cổ và tư liệu về việc học của người xưa. Cô yêu cầu các bạn phân biệt hiện vật với lời giải thích về hiện vật. Nhóm của Lan chọn ghi nguồn và nêu ý nghĩa của truyền thống hiếu học đối với việc học hôm nay.\nLớp quan sát loại hiện vật bằng đá nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bia đá",
+      "accepted": [
+        "bia đá",
+        "bia"
+      ],
+      "explain": "Đáp án mẫu: bia đá."
+    },
+    {
+      "type": "tl",
+      "q": "Trong “Em đồng ý vì cách làm ấy tiết kiệm giấy”, viết kết từ chỉ nguyên nhân. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "vì",
+      "accepted": [
+        "vì"
+      ],
+      "explain": "Đáp án mẫu: vì."
+    }
+  ]
+}

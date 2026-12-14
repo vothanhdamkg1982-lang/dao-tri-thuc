@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk2-24",
+  "bank": "V5",
+  "term": 2,
+  "title": "Bài 24: Việt Nam quê hương ta",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm của Mai làm bản đồ tranh về cảnh đẹp Việt Nam. Các bạn chọn hình ruộng, núi, sông và biển ở các vùng khác nhau, ghi chú địa danh đã kiểm tra. Nhóm kết thúc bằng một câu nói về trách nhiệm giữ gìn cảnh quan và sự tôn trọng lối sống của cộng đồng địa phương.\nVì sao nhóm chọn cảnh từ nhiều vùng?",
+      "opts": [
+        "Để mọi vùng được miêu tả giống nhau",
+        "Để tránh ghi tên địa danh",
+        "Để thể hiện vẻ đẹp đa dạng của quê hương"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Để thể hiện vẻ đẹp đa dạng của quê hương. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm của Mai làm bản đồ tranh về cảnh đẹp Việt Nam. Các bạn chọn hình ruộng, núi, sông và biển ở các vùng khác nhau, ghi chú địa danh đã kiểm tra. Nhóm kết thúc bằng một câu nói về trách nhiệm giữ gìn cảnh quan và sự tôn trọng lối sống của cộng đồng địa phương.\nChi tiết nào làm bài giới thiệu đáng tin cậy hơn?",
+      "opts": [
+        "Ghi chú địa danh đã kiểm tra",
+        "Dùng nhiều màu nhưng không ghi nguồn",
+        "Chọn ngẫu nhiên tên địa danh"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Ghi chú địa danh đã kiểm tra. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm của Mai làm bản đồ tranh về cảnh đẹp Việt Nam. Các bạn chọn hình ruộng, núi, sông và biển ở các vùng khác nhau, ghi chú địa danh đã kiểm tra. Nhóm kết thúc bằng một câu nói về trách nhiệm giữ gìn cảnh quan và sự tôn trọng lối sống của cộng đồng địa phương.\nThông điệp cuối phù hợp nhất là gì?",
+      "opts": [
+        "Yêu quê hương gắn với giữ gìn cảnh đẹp và tôn trọng con người",
+        "Chỉ yêu nơi mình sinh sống",
+        "Chỉ cần chụp nhiều ảnh"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Yêu quê hương gắn với giữ gìn cảnh đẹp và tôn trọng con người. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm của Mai làm bản đồ tranh về cảnh đẹp Việt Nam. Các bạn chọn hình ruộng, núi, sông và biển ở các vùng khác nhau, ghi chú địa danh đã kiểm tra. Nhóm kết thúc bằng một câu nói về trách nhiệm giữ gìn cảnh quan và sự tôn trọng lối sống của cộng đồng địa phương.\n“Cảnh quan” nghĩa là gì?",
+      "opts": [
+        "Kết quả một cuộc thi",
+        "Tên riêng của một người",
+        "Cảnh vật của một khu vực"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Cảnh vật của một khu vực. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Trong “Bác Tư – người thợ xây lâu năm – đang hướng dẫn nhóm”, gạch ngang đánh dấu phần nào?",
+      "opts": [
+        "Lời thoại của bác Tư",
+        "Phần giải thích thêm về bác Tư",
+        "Nơi diễn ra công việc"
+      ],
+      "correct": 1,
+      "explain": "Cụm người thợ xây lâu năm chú thích cho bác Tư."
+    },
+    {
+      "type": "mc",
+      "q": "Dấu nào thích hợp đứng đầu mỗi lượt lời trong hội thoại trình bày xuống dòng?",
+      "opts": [
+        "Dấu phẩy",
+        "Dấu chấm phẩy",
+        "Dấu gạch ngang"
+      ],
+      "correct": 2,
+      "explain": "Gạch ngang đầu dòng đánh dấu lời nói trực tiếp."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào dùng gạch ngang để nối hai đầu tuyến đường?",
+      "opts": [
+        "Bạn – đang đọc – sách.",
+        "Tuyến Hà Nội – Hải Phòng được thể hiện trên bản đồ.",
+        "Em – vừa – đến – lớp."
+      ],
+      "correct": 1,
+      "explain": "Gạch ngang nối hai địa danh của tuyến."
+    },
+    {
+      "type": "mc",
+      "q": "Khi tả một công trình từ xa đến gần, trình tự nào hợp lí?",
+      "opts": [
+        "Hình dáng chung – các phần nổi bật – chi tiết quan sát được",
+        "Chi tiết ngẫu nhiên – đổi cảnh không báo hiệu – bỏ kết bài",
+        "Kể chuyện khác rồi liệt kê tên công trình"
+      ],
+      "correct": 0,
+      "explain": "Trình tự không gian giúp hình dung cảnh rõ ràng."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm của Mai làm bản đồ tranh về cảnh đẹp Việt Nam. Các bạn chọn hình ruộng, núi, sông và biển ở các vùng khác nhau, ghi chú địa danh đã kiểm tra. Nhóm kết thúc bằng một câu nói về trách nhiệm giữ gìn cảnh quan và sự tôn trọng lối sống của cộng đồng địa phương.\nNhóm làm loại bản đồ nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bản đồ tranh",
+      "accepted": [
+        "bản đồ tranh",
+        "bản đồ bằng tranh"
+      ],
+      "explain": "Đáp án mẫu: bản đồ tranh."
+    },
+    {
+      "type": "tl",
+      "q": "Trong “Lan – người dẫn chương trình – giới thiệu tiết mục”, viết phần chú thích. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "người dẫn chương trình",
+      "accepted": [
+        "người dẫn chương trình"
+      ],
+      "explain": "Đáp án mẫu: người dẫn chương trình."
+    }
+  ]
+}

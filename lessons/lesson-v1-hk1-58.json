@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-58",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 58: ach, êch, ich",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “sách” có vần nào sau đây?",
+      "opts": [
+        "ich",
+        "ach",
+        "êch"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “sách” có vần ach."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “ếch” có vần nào sau đây?",
+      "opts": [
+        "ach",
+        "ich",
+        "êch"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “ếch” có vần êch."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu l với vần ich, thanh nặng. Tiếng nào đúng?",
+      "opts": [
+        "lạch",
+        "lệch",
+        "lịch"
+      ],
+      "correct": 2,
+      "explain": "Ghép l với ich, thêm thanh nặng, được tiếng lịch."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu g với vần ach, thanh nặng. Tiếng nào đúng?",
+      "opts": [
+        "lạch",
+        "gạch",
+        "ếch"
+      ],
+      "correct": 1,
+      "explain": "Ghép g với ach, thêm thanh nặng, được tiếng gạch."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “sách”.",
+      "opts": [
+        "gạch",
+        "lệch",
+        "ếch"
+      ],
+      "correct": 0,
+      "explain": "“gạch” và “sách” đều có vần ach."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “ếch”.",
+      "opts": [
+        "gạch",
+        "chệch",
+        "sách"
+      ],
+      "correct": 1,
+      "explain": "“chệch” và “ếch” đều có vần êch."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “lịch”.",
+      "opts": [
+        "tích",
+        "lạch",
+        "lệch"
+      ],
+      "correct": 0,
+      "explain": "“tích” và “lịch” đều có vần ich."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “gạch”.",
+      "opts": [
+        "sách",
+        "ếch",
+        "lệch"
+      ],
+      "correct": 0,
+      "explain": "“sách” và “gạch” đều có vần ach."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “sách” (không thêm dấu thanh).",
+      "answer": "ach",
+      "accepted": [
+        "ach"
+      ],
+      "explain": "Đáp án mẫu: ach."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “gạch” (không thêm dấu thanh).",
+      "answer": "ach",
+      "accepted": [
+        "ach"
+      ],
+      "explain": "Đáp án mẫu: ach."
+    }
+  ]
+}

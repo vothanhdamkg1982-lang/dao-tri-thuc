@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-53",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 53: ap, ăp, âp",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “đáp” có vần nào sau đây?",
+      "opts": [
+        "âp",
+        "ap",
+        "ăp"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “đáp” có vần ap."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “bắp” có vần nào sau đây?",
+      "opts": [
+        "âp",
+        "ap",
+        "ăp"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “bắp” có vần ăp."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu t với vần âp, thanh nặng. Tiếng nào đúng?",
+      "opts": [
+        "tháp",
+        "đập",
+        "tập"
+      ],
+      "correct": 2,
+      "explain": "Ghép t với âp, thêm thanh nặng, được tiếng tập."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép âm đầu th với vần ap, thanh sắc. Tiếng nào đúng?",
+      "opts": [
+        "nháp",
+        "tháp",
+        "thấp"
+      ],
+      "correct": 1,
+      "explain": "Ghép th với ap, thêm thanh sắc, được tiếng tháp."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “đáp”.",
+      "opts": [
+        "tháp",
+        "đập",
+        "đắp"
+      ],
+      "correct": 0,
+      "explain": "“tháp” và “đáp” đều có vần ap."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “bắp”.",
+      "opts": [
+        "sáp",
+        "ắp",
+        "đáp"
+      ],
+      "correct": 1,
+      "explain": "“ắp” và “bắp” đều có vần ăp."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “tập”.",
+      "opts": [
+        "đập",
+        "ắp",
+        "tháp"
+      ],
+      "correct": 0,
+      "explain": "“đập” và “tập” đều có vần âp."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng vần với “tháp”.",
+      "opts": [
+        "tập",
+        "đáp",
+        "thấp"
+      ],
+      "correct": 1,
+      "explain": "“đáp” và “tháp” đều có vần ap."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “đáp” (không thêm dấu thanh).",
+      "answer": "ap",
+      "accepted": [
+        "ap"
+      ],
+      "explain": "Đáp án mẫu: ap."
+    },
+    {
+      "type": "tl",
+      "q": "Viết vần trong tiếng “tháp” (không thêm dấu thanh).",
+      "answer": "ap",
+      "accepted": [
+        "ap"
+      ],
+      "explain": "Đáp án mẫu: ap."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk1-17",
+  "bank": "V1",
+  "term": 1,
+  "title": "Bài 17: G, g; Gi, gi",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tiếng “ga” có âm đầu nào sau đây?",
+      "opts": [
+        "gi",
+        "b",
+        "g"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “ga” có âm đầu g."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “gia” có âm đầu nào sau đây?",
+      "opts": [
+        "b",
+        "g",
+        "gi"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “gia” có âm đầu gi."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “gà” có âm đầu nào sau đây?",
+      "opts": [
+        "gi",
+        "g",
+        "b"
+      ],
+      "correct": 1,
+      "explain": "Tiếng “gà” có âm đầu g."
+    },
+    {
+      "type": "mc",
+      "q": "Tiếng “già” có âm đầu nào sau đây?",
+      "opts": [
+        "g",
+        "b",
+        "gi"
+      ],
+      "correct": 2,
+      "explain": "Tiếng “già” có âm đầu gi."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “ga”.",
+      "opts": [
+        "già",
+        "gà",
+        "gia"
+      ],
+      "correct": 1,
+      "explain": "“gà” và “ga” đều có âm đầu g."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “gia”.",
+      "opts": [
+        "ga",
+        "gà",
+        "giỏ"
+      ],
+      "correct": 2,
+      "explain": "“giỏ” và “gia” đều có âm đầu gi."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “gà”.",
+      "opts": [
+        "già",
+        "gia",
+        "gù"
+      ],
+      "correct": 2,
+      "explain": "“gù” và “gà” đều có âm đầu g."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm tiếng có cùng âm đầu với “già”.",
+      "opts": [
+        "gia",
+        "ga",
+        "gà"
+      ],
+      "correct": 0,
+      "explain": "“gia” và “già” đều có âm đầu gi."
+    },
+    {
+      "type": "tl",
+      "q": "Viết âm đầu trong tiếng “ga” (không thêm dấu thanh).",
+      "answer": "g",
+      "accepted": [
+        "g"
+      ],
+      "explain": "Đáp án mẫu: g."
+    },
+    {
+      "type": "tl",
+      "q": "Viết âm đầu trong tiếng “già” (không thêm dấu thanh).",
+      "answer": "gi",
+      "accepted": [
+        "gi"
+      ],
+      "explain": "Đáp án mẫu: gi."
+    }
+  ]
+}

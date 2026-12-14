@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-42",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 7 – Bài 4: Hỏi mẹ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nBé Duy thấy hạt đậu nảy mầm và hỏi mẹ vì sao. Mẹ hướng dẫn em quan sát cây mỗi ngày và tưới vừa đủ. Duy ghi lại điều mình thấy bằng tranh.\nDuy thắc mắc về gì?",
+      "opts": [
+        "Hạt đậu nảy mầm",
+        "Cái bàn",
+        "Một chiếc xe"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Hạt đậu nảy mầm. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nBé Duy thấy hạt đậu nảy mầm và hỏi mẹ vì sao. Mẹ hướng dẫn em quan sát cây mỗi ngày và tưới vừa đủ. Duy ghi lại điều mình thấy bằng tranh.\nMẹ hướng dẫn Duy làm gì?",
+      "opts": [
+        "Để cây khô",
+        "Nhổ mầm lên",
+        "Quan sát cây mỗi ngày"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Quan sát cây mỗi ngày. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nBé Duy thấy hạt đậu nảy mầm và hỏi mẹ vì sao. Mẹ hướng dẫn em quan sát cây mỗi ngày và tưới vừa đủ. Duy ghi lại điều mình thấy bằng tranh.\nDuy ghi lại bằng cách nào?",
+      "opts": [
+        "Đếm cặp",
+        "Vẽ tranh",
+        "Xé giấy"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Vẽ tranh. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nBé Duy thấy hạt đậu nảy mầm và hỏi mẹ vì sao. Mẹ hướng dẫn em quan sát cây mỗi ngày và tưới vừa đủ. Duy ghi lại điều mình thấy bằng tranh.\nKhi chưa hiểu điều gì, em nên làm gì?",
+      "opts": [
+        "Đoán rồi khẳng định",
+        "Bỏ qua mọi câu hỏi",
+        "Hỏi và tìm hiểu"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Hỏi và tìm hiểu. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nBé Duy thấy hạt đậu nảy mầm và hỏi mẹ vì sao. Mẹ hướng dẫn em quan sát cây mỗi ngày và tưới vừa đủ. Duy ghi lại điều mình thấy bằng tranh.",
+      "opts": [
+        "Bé Duy thấy hạt đậu nảy mầm và hỏi mẹ vì sao?",
+        "bé Duy thấy hạt đậu nảy mầm và hỏi mẹ vì sao.",
+        "Bé Duy thấy hạt đậu nảy mầm và hỏi mẹ vì sao."
+      ],
+      "correct": 2,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Bé Duy thấy hạt đậu nảy mầm và hỏi mẹ vì sao.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "Duy Bé",
+        "Bé Duy",
+        "vì sao"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Bé Duy."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Bé Duy thấy hạt đậu nảy mầm và hỏi mẹ vì sao.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "sao",
+        "đậu",
+        "Duy"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: sao."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Bé Duy thấy hạt đậu nảy mầm và hỏi mẹ vì sao”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu chấm (.)",
+        "Dấu phẩy (,)",
+        "Dấu hỏi (?)"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nBé Duy thấy hạt đậu nảy mầm và hỏi mẹ vì sao. Mẹ hướng dẫn em quan sát cây mỗi ngày và tưới vừa đủ. Duy ghi lại điều mình thấy bằng tranh.\nDuy hỏi ai? (Trả lời ngắn, có dấu.)",
+      "answer": "mẹ",
+      "accepted": [
+        "mẹ"
+      ],
+      "explain": "Đáp án mẫu: mẹ."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Bé Duy thấy hạt đậu nảy mầm và hỏi mẹ vì sao.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Bé Duy",
+      "accepted": [
+        "Bé Duy"
+      ],
+      "explain": "Đáp án mẫu: Bé Duy."
+    }
+  ]
+}

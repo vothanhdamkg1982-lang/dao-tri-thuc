@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v1-hk2-37",
+  "bank": "V1",
+  "term": 2,
+  "title": "Chủ điểm 6 – Bài 5: Cây liễu dẻo dai",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nGió thổi mạnh làm cành liễu nghiêng xuống. Khi gió yếu, cành lại nâng lên. Bé nhìn thấy cành mềm có thể uốn theo gió.\nCành liễu làm gì khi gió mạnh?",
+      "opts": [
+        "Đứng thẳng mãi",
+        "Nghiêng xuống",
+        "Biến mất"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Nghiêng xuống. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nGió thổi mạnh làm cành liễu nghiêng xuống. Khi gió yếu, cành lại nâng lên. Bé nhìn thấy cành mềm có thể uốn theo gió.\nKhi gió yếu, cành thế nào?",
+      "opts": [
+        "Rơi hết",
+        "Nâng lên",
+        "Chìm xuống nước"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Nâng lên. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nGió thổi mạnh làm cành liễu nghiêng xuống. Khi gió yếu, cành lại nâng lên. Bé nhìn thấy cành mềm có thể uốn theo gió.\nCành mềm giúp cây thế nào trong đoạn?",
+      "opts": [
+        "Không có lá",
+        "Uốn theo gió",
+        "Không cần nước"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Uốn theo gió. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc đoạn văn tự biên soạn:\nGió thổi mạnh làm cành liễu nghiêng xuống. Khi gió yếu, cành lại nâng lên. Bé nhìn thấy cành mềm có thể uốn theo gió.\nBé biết cành mềm nhờ đâu?",
+      "opts": [
+        "Quan sát lúc gió thổi",
+        "Nghe tiếng trống",
+        "Đếm hoa trong nhà"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Quan sát lúc gió thổi. Đối chiếu tình huống trong đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu được viết đúng như câu mở đầu đoạn đọc:\nGió thổi mạnh làm cành liễu nghiêng xuống. Khi gió yếu, cành lại nâng lên. Bé nhìn thấy cành mềm có thể uốn theo gió.",
+      "opts": [
+        "Gió thổi mạnh làm cành liễu nghiêng xuống?",
+        "gió thổi mạnh làm cành liễu nghiêng xuống.",
+        "Gió thổi mạnh làm cành liễu nghiêng xuống."
+      ],
+      "correct": 2,
+      "explain": "Câu kể trong đoạn bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Gió thổi mạnh làm cành liễu nghiêng xuống.”\nHai tiếng đầu tiên là gì?",
+      "opts": [
+        "Gió thổi",
+        "nghiêng xuống",
+        "thổi Gió"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Gió thổi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc câu: “Gió thổi mạnh làm cành liễu nghiêng xuống.”\nTiếng cuối câu là tiếng nào?",
+      "opts": [
+        "thổi",
+        "xuống",
+        "mạnh"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: xuống."
+    },
+    {
+      "type": "mc",
+      "q": "Khi viết lại câu kể “Gió thổi mạnh làm cành liễu nghiêng xuống”, cần dùng dấu nào ở cuối câu như trong đoạn?",
+      "opts": [
+        "Dấu hỏi (?)",
+        "Dấu chấm (.)",
+        "Dấu phẩy (,)"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Dấu chấm (.)."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc đoạn văn tự biên soạn:\nGió thổi mạnh làm cành liễu nghiêng xuống. Khi gió yếu, cành lại nâng lên. Bé nhìn thấy cành mềm có thể uốn theo gió.\nCây gì được nhắc đến? (Trả lời ngắn, có dấu.)",
+      "answer": "cây liễu",
+      "accepted": [
+        "cây liễu"
+      ],
+      "explain": "Đáp án mẫu: cây liễu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc câu: “Gió thổi mạnh làm cành liễu nghiêng xuống.”\nGõ hai tiếng đầu câu, đúng dấu tiếng Việt.",
+      "answer": "Gió thổi",
+      "accepted": [
+        "Gió thổi"
+      ],
+      "explain": "Đáp án mẫu: Gió thổi."
+    }
+  ]
+}

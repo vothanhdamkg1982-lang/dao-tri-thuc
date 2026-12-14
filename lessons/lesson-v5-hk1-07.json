@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v5-hk1-07",
+  "bank": "V5",
+  "term": 1,
+  "title": "Bài 7: Bộ sưu tập độc đáo",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHải sưu tập những chiếc vé xe đã dùng. Em ghi ngày, nơi đến và một điều nhớ nhất ở mặt sau mỗi tấm vé. Khi bạn tặng vé mà không biết xuất xứ, Hải đặt vào túi riêng, chờ hỏi thêm rồi mới xếp vào bộ sưu tập. Với em, câu chuyện đi kèm mới làm cho vật nhỏ trở nên đáng nhớ.\nVì sao Hải chưa xếp ngay chiếc vé được tặng?",
+      "opts": [
+        "Chưa đủ thông tin về xuất xứ",
+        "Chiếc vé không có màu đẹp",
+        "Hải đã bỏ sở thích sưu tập"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Chưa đủ thông tin về xuất xứ. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHải sưu tập những chiếc vé xe đã dùng. Em ghi ngày, nơi đến và một điều nhớ nhất ở mặt sau mỗi tấm vé. Khi bạn tặng vé mà không biết xuất xứ, Hải đặt vào túi riêng, chờ hỏi thêm rồi mới xếp vào bộ sưu tập. Với em, câu chuyện đi kèm mới làm cho vật nhỏ trở nên đáng nhớ.\nĐiểm đặc biệt của bộ sưu tập là gì?",
+      "opts": [
+        "Chỉ lưu những vé có giá cao",
+        "Mỗi vé gắn với thông tin và kỉ niệm",
+        "Mọi vé phải cùng một màu"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Mỗi vé gắn với thông tin và kỉ niệm. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHải sưu tập những chiếc vé xe đã dùng. Em ghi ngày, nơi đến và một điều nhớ nhất ở mặt sau mỗi tấm vé. Khi bạn tặng vé mà không biết xuất xứ, Hải đặt vào túi riêng, chờ hỏi thêm rồi mới xếp vào bộ sưu tập. Với em, câu chuyện đi kèm mới làm cho vật nhỏ trở nên đáng nhớ.\nNếu giới thiệu một tấm vé, Hải nên ưu tiên điều gì?",
+      "opts": [
+        "Tên tất cả cửa hàng trong phố",
+        "Nơi đến và câu chuyện liên quan",
+        "Số tiền bạn bè có"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Nơi đến và câu chuyện liên quan. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHải sưu tập những chiếc vé xe đã dùng. Em ghi ngày, nơi đến và một điều nhớ nhất ở mặt sau mỗi tấm vé. Khi bạn tặng vé mà không biết xuất xứ, Hải đặt vào túi riêng, chờ hỏi thêm rồi mới xếp vào bộ sưu tập. Với em, câu chuyện đi kèm mới làm cho vật nhỏ trở nên đáng nhớ.\n“Xuất xứ” chỉ điều gì?",
+      "opts": [
+        "Hình dáng",
+        "Nguồn gốc",
+        "Giá bán"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Nguồn gốc. Hãy đối chiếu các chi tiết trong ngữ liệu và yêu cầu của câu hỏi."
+    },
+    {
+      "type": "mc",
+      "q": "“Bình nói với Nam: Tớ sẽ gửi ảnh cho cậu.” Từ “cậu” chỉ ai?",
+      "opts": [
+        "Nam",
+        "người đọc báo cáo",
+        "Bình"
+      ],
+      "correct": 0,
+      "explain": "Cậu chỉ người nghe trong lời Bình nói với Nam."
+    },
+    {
+      "type": "mc",
+      "q": "“Những cuốn truyện này rất hay. ... được lớp mượn nhiều.” Chọn từ thay thế hợp lí.",
+      "opts": [
+        "Cậu",
+        "Ai",
+        "Chúng"
+      ],
+      "correct": 2,
+      "explain": "Chúng thay cho những cuốn truyện."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào phù hợp phần công việc chưa hoàn thành của báo cáo?",
+      "opts": [
+        "Thư viện có cửa sổ lớn.",
+        "Tất cả mọi việc đều tuyệt vời.",
+        "Còn thiếu nhãn cho hai ngăn sách, dự kiến bổ sung thứ sáu."
+      ],
+      "correct": 2,
+      "explain": "Nêu việc chưa xong và hướng hoàn thành giúp báo cáo hữu ích."
+    },
+    {
+      "type": "mc",
+      "q": "Thông tin nào nên đặt ở phần kế hoạch tiếp theo?",
+      "opts": [
+        "Phân công người kiểm tra nhãn vào chiều thứ sáu",
+        "Nêu màu áo của người báo cáo",
+        "Kể lại một trò chơi không liên quan"
+      ],
+      "correct": 0,
+      "explain": "Kế hoạch cần thời gian và người thực hiện."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHải sưu tập những chiếc vé xe đã dùng. Em ghi ngày, nơi đến và một điều nhớ nhất ở mặt sau mỗi tấm vé. Khi bạn tặng vé mà không biết xuất xứ, Hải đặt vào túi riêng, chờ hỏi thêm rồi mới xếp vào bộ sưu tập. Với em, câu chuyện đi kèm mới làm cho vật nhỏ trở nên đáng nhớ.\nHải ghi thông tin ở đâu trên vé? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "mặt sau",
+      "accepted": [
+        "mặt sau",
+        "mặt sau tấm vé"
+      ],
+      "explain": "Đáp án mẫu: mặt sau."
+    },
+    {
+      "type": "tl",
+      "q": "Trong câu “Ai phụ trách ghi chép?”, viết đại từ dùng để hỏi người thực hiện. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "ai",
+      "accepted": [
+        "ai"
+      ],
+      "explain": "Đáp án mẫu: ai."
+    }
+  ]
+}

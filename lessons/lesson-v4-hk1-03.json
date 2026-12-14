@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v4-hk1-03",
+  "bank": "V4",
+  "term": 1,
+  "title": "Bài 3: Anh em sinh đôi",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMinh và Mẫn giống nhau đến mức người mới gặp thường nhầm tên. Minh thích quan sát côn trùng, còn Mẫn thích chế tạo đồ chơi. Khi tham gia hội thi, hai anh em làm một mô hình vườn có các loài bướm bằng giấy. Bạn bè nhận ra mỗi người có sở thích riêng dù vẻ ngoài rất giống nhau.\nĐiều nào giúp phân biệt hai anh em?",
+      "opts": [
+        "Sở thích riêng của từng người",
+        "Chiều cao chênh lệch",
+        "Màu tóc khác nhau"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Sở thích riêng của từng người."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMinh và Mẫn giống nhau đến mức người mới gặp thường nhầm tên. Minh thích quan sát côn trùng, còn Mẫn thích chế tạo đồ chơi. Khi tham gia hội thi, hai anh em làm một mô hình vườn có các loài bướm bằng giấy. Bạn bè nhận ra mỗi người có sở thích riêng dù vẻ ngoài rất giống nhau.\nVì sao mô hình là sản phẩm chung phù hợp?",
+      "opts": [
+        "Mỗi bạn làm một mô hình khác",
+        "Hai bạn chỉ thích vẽ bướm",
+        "Kết hợp hiểu biết côn trùng và khả năng chế tạo"
+      ],
+      "correct": 2,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Kết hợp hiểu biết côn trùng và khả năng chế tạo."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMinh và Mẫn giống nhau đến mức người mới gặp thường nhầm tên. Minh thích quan sát côn trùng, còn Mẫn thích chế tạo đồ chơi. Khi tham gia hội thi, hai anh em làm một mô hình vườn có các loài bướm bằng giấy. Bạn bè nhận ra mỗi người có sở thích riêng dù vẻ ngoài rất giống nhau.\nNhận xét nào phù hợp nhất?",
+      "opts": [
+        "Không nên đánh giá con người chỉ qua vẻ ngoài",
+        "Sở thích phải thay đổi theo người thân",
+        "Người giống nhau luôn thích cùng một việc"
+      ],
+      "correct": 0,
+      "explain": "Căn cứ vào chi tiết và ý nghĩa của đoạn đọc: Không nên đánh giá con người chỉ qua vẻ ngoài."
+    },
+    {
+      "type": "mc",
+      "q": "Trong các từ sau, danh từ riêng là từ nào?",
+      "opts": [
+        "Minh",
+        "côn trùng",
+        "mô hình"
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Minh."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp nào gồm danh từ riêng và danh từ chung theo thứ tự?",
+      "opts": [
+        "anh em – Minh",
+        "côn trùng – bạn bè",
+        "Mẫn – mô hình"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Mẫn – mô hình."
+    },
+    {
+      "type": "mc",
+      "q": "Cách viết nào đúng khi gọi tên hai anh em?",
+      "opts": [
+        "minh và Mẫn",
+        "Minh và mẫn",
+        "Minh và Mẫn"
+      ],
+      "correct": 2,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Minh và Mẫn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào dùng danh từ riêng đúng quy tắc?",
+      "opts": [
+        "Bạn Lan đến Hà Nội.",
+        "Bạn lan đến Hà Nội.",
+        "Bạn Lan đến hà nội."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Bạn Lan đến Hà Nội."
+    },
+    {
+      "type": "mc",
+      "q": "Để đoạn văn nêu ý kiến có sức thuyết phục, cần làm gì?",
+      "opts": [
+        "Nêu ý kiến rồi giải thích bằng lí lẽ, dẫn chứng phù hợp.",
+        "Lặp lại ý kiến bằng nhiều câu giống nhau.",
+        "Chỉ viết một danh sách tên người."
+      ],
+      "correct": 0,
+      "explain": "Đáp án phù hợp với yêu cầu về từ ngữ, câu hoặc cách diễn đạt: Nêu ý kiến rồi giải thích bằng lí lẽ, dẫn chứng phù hợp."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMinh và Mẫn giống nhau đến mức người mới gặp thường nhầm tên. Minh thích quan sát côn trùng, còn Mẫn thích chế tạo đồ chơi. Khi tham gia hội thi, hai anh em làm một mô hình vườn có các loài bướm bằng giấy. Bạn bè nhận ra mỗi người có sở thích riêng dù vẻ ngoài rất giống nhau.\nAi thích chế tạo đồ chơi? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "Mẫn",
+      "accepted": [
+        "Mẫn"
+      ],
+      "explain": "Đáp án mẫu: Mẫn."
+    },
+    {
+      "type": "tl",
+      "q": "Viết danh từ chung chỉ một loài côn trùng trong cụm “đàn bướm”. (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bướm",
+      "accepted": [
+        "bướm"
+      ],
+      "explain": "Đáp án mẫu: bướm."
+    }
+  ]
+}
