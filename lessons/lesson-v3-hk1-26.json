@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk1-26",
+  "bank": "V3",
+  "term": 1,
+  "title": "Bài 26: Đi tìm mặt trời",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột chú chim nhỏ trong truyện tưởng mặt trời biến mất khi mây đen kéo tới. Chú bay về hỏi bạn Sóc. Sóc khuyên chờ cơn mưa qua. Khi mây tan, ánh sáng trở lại, chim hiểu không nên vội kết luận từ điều mình thấy lúc đầu.\nVì sao chim tưởng mặt trời biến mất?",
+      "opts": [
+        "Mặt trời rơi xuống đất",
+        "Sóc tắt ánh sáng",
+        "Mây đen che khuất ánh sáng"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Mây đen che khuất ánh sáng. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột chú chim nhỏ trong truyện tưởng mặt trời biến mất khi mây đen kéo tới. Chú bay về hỏi bạn Sóc. Sóc khuyên chờ cơn mưa qua. Khi mây tan, ánh sáng trở lại, chim hiểu không nên vội kết luận từ điều mình thấy lúc đầu.\nLời khuyên của Sóc giúp chim làm gì?",
+      "opts": [
+        "Kiên nhẫn quan sát thêm",
+        "Tin rằng trời không còn sáng",
+        "Bay xa khỏi rừng ngay"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Kiên nhẫn quan sát thêm. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột chú chim nhỏ trong truyện tưởng mặt trời biến mất khi mây đen kéo tới. Chú bay về hỏi bạn Sóc. Sóc khuyên chờ cơn mưa qua. Khi mây tan, ánh sáng trở lại, chim hiểu không nên vội kết luận từ điều mình thấy lúc đầu.\nBài học nào phù hợp?",
+      "opts": [
+        "Điều thấy ban đầu luôn đúng",
+        "Cần quan sát đủ trước khi kết luận",
+        "Không nên hỏi người khác"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Cần quan sát đủ trước khi kết luận. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Từ nào trái nghĩa với “tối” trong cụm “trời tối”?",
+      "opts": [
+        "mờ",
+        "sáng",
+        "đen"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: sáng. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Đi tìm mặt trời”, từ ngữ nào chỉ hoạt động?",
+      "opts": [
+        "mây đen",
+        "tối",
+        "quan sát"
+      ],
+      "correct": 2,
+      "explain": "“quan sát” là từ ngữ chỉ hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – đặc điểm?",
+      "opts": [
+        "tối – quan sát",
+        "quan sát – mây đen",
+        "mây đen – tối"
+      ],
+      "correct": 2,
+      "explain": "“mây đen – tối” lần lượt chỉ sự vật – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Mây đen … khuất mặt trời.",
+      "opts": [
+        "tre",
+        "che",
+        "chê"
+      ],
+      "correct": 1,
+      "explain": "Cách viết phù hợp trong câu là “che”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "một chú chim nhỏ trong truyện tưởng mặt trời biến mất khi mây đen kéo tới.",
+        "Một chú chim nhỏ trong truyện tưởng mặt trời biến mất khi mây đen kéo tới.",
+        "Một chú chim nhỏ trong truyện tưởng mặt trời biến mất khi mây đen kéo tới,"
+      ],
+      "correct": 1,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột chú chim nhỏ trong truyện tưởng mặt trời biến mất khi mây đen kéo tới. Chú bay về hỏi bạn Sóc. Sóc khuyên chờ cơn mưa qua. Khi mây tan, ánh sáng trở lại, chim hiểu không nên vội kết luận từ điều mình thấy lúc đầu.\nChim hỏi ai? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "Sóc",
+      "accepted": [
+        "Sóc",
+        "bạn Sóc"
+      ],
+      "explain": "Đáp án mẫu: Sóc. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột chú chim nhỏ trong truyện tưởng mặt trời biến mất khi mây đen kéo tới. Chú bay về hỏi bạn Sóc. Sóc khuyên chờ cơn mưa qua. Khi mây tan, ánh sáng trở lại, chim hiểu không nên vội kết luận từ điều mình thấy lúc đầu.\nÁnh sáng trở lại khi nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "khi mây tan",
+      "accepted": [
+        "khi mây tan",
+        "mây tan"
+      ],
+      "explain": "Đáp án mẫu: khi mây tan. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

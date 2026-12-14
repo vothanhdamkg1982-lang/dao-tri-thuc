@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk1-19",
+  "bank": "V3",
+  "term": 1,
+  "title": "Bài 19: Khi cả nhà bé tí",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTối chủ nhật, cả nhà xem những bức ảnh cũ. Mẹ kể ngày nhỏ từng rất sợ bóng tối, bố kể từng tập đi xe nhiều lần mới thành công. Tuấn ngạc nhiên vì người lớn cũng từng có những khó khăn như mình. Em thấy gần gũi và dễ chia sẻ hơn.\nVì sao Tuấn thấy gần gũi với bố mẹ hơn?",
+      "opts": [
+        "Biết bố mẹ luôn làm mọi việc hoàn hảo",
+        "Biết bố mẹ từng trải qua khó khăn giống mình",
+        "Thấy ảnh chụp rất mới"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Biết bố mẹ từng trải qua khó khăn giống mình. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTối chủ nhật, cả nhà xem những bức ảnh cũ. Mẹ kể ngày nhỏ từng rất sợ bóng tối, bố kể từng tập đi xe nhiều lần mới thành công. Tuấn ngạc nhiên vì người lớn cũng từng có những khó khăn như mình. Em thấy gần gũi và dễ chia sẻ hơn.\nCâu chuyện bố tập xe gợi bài học gì?",
+      "opts": [
+        "Kiên trì giúp vượt qua khó khăn",
+        "Chỉ người lớn mới có thể tập xe",
+        "Không nên thử lại khi thất bại"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Kiên trì giúp vượt qua khó khăn. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTối chủ nhật, cả nhà xem những bức ảnh cũ. Mẹ kể ngày nhỏ từng rất sợ bóng tối, bố kể từng tập đi xe nhiều lần mới thành công. Tuấn ngạc nhiên vì người lớn cũng từng có những khó khăn như mình. Em thấy gần gũi và dễ chia sẻ hơn.\nĐoạn văn nói nhiều nhất về điều gì?",
+      "opts": [
+        "Kỉ niệm tuổi thơ giúp gia đình hiểu nhau",
+        "Cách chụp ảnh đẹp",
+        "Cách sửa một chiếc xe"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Kỉ niệm tuổi thơ giúp gia đình hiểu nhau. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Cách kể lại kỉ niệm tuổi thơ của bố nào rõ nhất?",
+      "opts": [
+        "Bố kể rằng hồi nhỏ bố tập xe nhiều lần mới đi được.",
+        "Bố hồi nhỏ rồi xe đạp.",
+        "Ngày xưa có nhiều việc."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Bố kể rằng hồi nhỏ bố tập xe nhiều lần mới đi được.. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Khi cả nhà bé tí”, từ ngữ nào chỉ sự vật?",
+      "opts": [
+        "chia sẻ",
+        "gần gũi",
+        "bức ảnh"
+      ],
+      "correct": 2,
+      "explain": "“bức ảnh” là từ ngữ chỉ sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: hoạt động – đặc điểm?",
+      "opts": [
+        "gần gũi – bức ảnh",
+        "chia sẻ – gần gũi",
+        "bức ảnh – chia sẻ"
+      ],
+      "correct": 1,
+      "explain": "“chia sẻ – gần gũi” lần lượt chỉ hoạt động – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Tuấn cảm thấy … gũi hơn.",
+      "opts": [
+        "gầng",
+        "gần",
+        "gẩn"
+      ],
+      "correct": 1,
+      "explain": "Cách viết phù hợp trong câu là “gần”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Tối chủ nhật, cả nhà xem những bức ảnh cũ.",
+        "tối chủ nhật, cả nhà xem những bức ảnh cũ.",
+        "Tối chủ nhật, cả nhà xem những bức ảnh cũ,"
+      ],
+      "correct": 0,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTối chủ nhật, cả nhà xem những bức ảnh cũ. Mẹ kể ngày nhỏ từng rất sợ bóng tối, bố kể từng tập đi xe nhiều lần mới thành công. Tuấn ngạc nhiên vì người lớn cũng từng có những khó khăn như mình. Em thấy gần gũi và dễ chia sẻ hơn.\nMẹ từng sợ điều gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bóng tối",
+      "accepted": [
+        "bóng tối"
+      ],
+      "explain": "Đáp án mẫu: bóng tối. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTối chủ nhật, cả nhà xem những bức ảnh cũ. Mẹ kể ngày nhỏ từng rất sợ bóng tối, bố kể từng tập đi xe nhiều lần mới thành công. Tuấn ngạc nhiên vì người lớn cũng từng có những khó khăn như mình. Em thấy gần gũi và dễ chia sẻ hơn.\nCả nhà xem ảnh vào tối ngày nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "chủ nhật",
+      "accepted": [
+        "chủ nhật"
+      ],
+      "explain": "Đáp án mẫu: chủ nhật. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

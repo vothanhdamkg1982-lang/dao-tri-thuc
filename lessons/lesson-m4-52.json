@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m4-52",
+  "bank": "M4",
+  "term": 2,
+  "title": "Bài 52: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 15, lớp B 19, lớp C 10. Cả ba lớp trồng bao nhiêu cây?",
+      "opts": [
+        "43",
+        "45",
+        "44"
+      ],
+      "correct": 2,
+      "explain": "15+19+10 = 44."
+    },
+    {
+      "type": "mc",
+      "q": "Biểu đồ cột số cây: A 22, B 26, C 20. Lớp B hơn lớp C bao nhiêu cây?",
+      "opts": [
+        "6",
+        "5",
+        "7"
+      ],
+      "correct": 0,
+      "explain": "26-20 = 6."
+    },
+    {
+      "type": "mc",
+      "q": "Rút thẻ rồi hoàn lại: đỏ 17 lần, xanh 25 lần, vàng 15 lần. Tổng số lượt?",
+      "opts": [
+        "58",
+        "57",
+        "56"
+      ],
+      "correct": 1,
+      "explain": "17+25+15 = 57."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 16, lớp B 24, lớp C 14. Nếu lớp C trồng thêm 3 cây thì lớp C có bao nhiêu?",
+      "opts": [
+        "18",
+        "17",
+        "16"
+      ],
+      "correct": 1,
+      "explain": "14+3 = 17."
+    },
+    {
+      "type": "mc",
+      "q": "Biểu đồ cột số cây: A 13, B 20, C 8. Hai lớp A và C trồng bao nhiêu cây?",
+      "opts": [
+        "22",
+        "20",
+        "21"
+      ],
+      "correct": 2,
+      "explain": "13+8 = 21."
+    },
+    {
+      "type": "mc",
+      "q": "Tung đồng xu 44 lần, mặt sấp xuất hiện 19 lần. Mặt ngửa xuất hiện bao nhiêu lần?",
+      "opts": [
+        "24",
+        "25",
+        "26"
+      ],
+      "correct": 1,
+      "explain": "44-19 = 25."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 17, lớp B 21, lớp C 10. Lớp B hơn lớp C bao nhiêu cây?",
+      "opts": [
+        "11",
+        "12",
+        "10"
+      ],
+      "correct": 0,
+      "explain": "21-10 = 11."
+    },
+    {
+      "type": "mc",
+      "q": "Biểu đồ cột số cây: A 14, B 20, C 6. Lớp nào trồng nhiều nhất?",
+      "opts": [
+        "Lớp A",
+        "Lớp C",
+        "Lớp B"
+      ],
+      "correct": 2,
+      "explain": "20 là số lớn nhất."
+    },
+    {
+      "type": "tl",
+      "q": "Tung xu 36 lần, sấp 14, ngửa 22. Mặt nào xuất hiện nhiều hơn?",
+      "answer": "Mặt ngửa",
+      "accepted": [
+        "Mặt ngửa",
+        "ngửa"
+      ],
+      "explain": "22 lớn hơn 14."
+    },
+    {
+      "type": "tl",
+      "q": "Bảng số cây: lớp A 20, lớp B 23, lớp C 15. Hai lớp A và C trồng bao nhiêu cây? (Chỉ nhập số.)",
+      "answer": "35",
+      "accepted": [
+        "35"
+      ],
+      "explain": "20+15 = 35."
+    }
+  ]
+}

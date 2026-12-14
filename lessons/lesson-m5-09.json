@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m5-09",
+  "bank": "M5",
+  "term": 1,
+  "title": "Bài 9: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trong số 896452835, giá trị của chữ số ở hàng trăm nghìn là bao nhiêu?",
+      "opts": [
+        "400000",
+        "500000",
+        "600000"
+      ],
+      "correct": 0,
+      "explain": "4 × 100000 = 400000."
+    },
+    {
+      "type": "mc",
+      "q": "Bình có 2/9 lít nước, thêm 6/11 lít. Có bao nhiêu lít (viết phân số tối giản)?",
+      "opts": [
+        "25/33",
+        "76/99",
+        "7/9"
+      ],
+      "correct": 1,
+      "explain": "Quy đồng mẫu số, cộng các tử số rồi rút gọn. Kết quả 76/99."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 14/15 − 6/12; viết kết quả tối giản.",
+      "opts": [
+        "7/15",
+        "13/30",
+        "2/5"
+      ],
+      "correct": 1,
+      "explain": "Quy đồng mẫu số, trừ các tử số rồi rút gọn. Kết quả 13/30."
+    },
+    {
+      "type": "mc",
+      "q": "Viết hỗn số 9 và 4/10 thành phân số tối giản.",
+      "opts": [
+        "48/5",
+        "47/5",
+        "46/5"
+      ],
+      "correct": 1,
+      "explain": "Nhân phần nguyên với mẫu rồi cộng tử: (9 × 10 + 4)/10; rút gọn nếu được."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật dài 13 cm, rộng 5 cm. Chu vi?",
+      "opts": [
+        "36",
+        "37",
+        "35"
+      ],
+      "correct": 0,
+      "explain": "2 × (13+5) = 36."
+    },
+    {
+      "type": "mc",
+      "q": "Trong số 967604743, giá trị của chữ số ở hàng trăm là bao nhiêu?",
+      "opts": [
+        "800",
+        "900",
+        "700"
+      ],
+      "correct": 2,
+      "explain": "7 × 100 = 700."
+    },
+    {
+      "type": "mc",
+      "q": "Bình có 3/5 lít nước, thêm 7/9 lít. Có bao nhiêu lít (viết phân số tối giản)?",
+      "opts": [
+        "61/45",
+        "62/45",
+        "7/5"
+      ],
+      "correct": 1,
+      "explain": "Quy đồng mẫu số, cộng các tử số rồi rút gọn. Kết quả 62/45."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 7/10 − 4/6; viết kết quả tối giản.",
+      "opts": [
+        "1/15",
+        "0",
+        "1/30"
+      ],
+      "correct": 2,
+      "explain": "Quy đồng mẫu số, trừ các tử số rồi rút gọn. Kết quả 1/30."
+    },
+    {
+      "type": "tl",
+      "q": "Viết hỗn số 12 và 3/5 thành phân số tối giản.",
+      "answer": "63/5",
+      "accepted": [
+        "63/5"
+      ],
+      "explain": "Nhân phần nguyên với mẫu rồi cộng tử: (12 × 5 + 3)/5; rút gọn nếu được."
+    },
+    {
+      "type": "tl",
+      "q": "Hình chữ nhật dài 10 cm, rộng 3 cm. Chu vi? (Chỉ nhập số.)",
+      "answer": "26",
+      "accepted": [
+        "26",
+        "26 cm",
+        "26cm"
+      ],
+      "explain": "2 × (10+3) = 26."
+    }
+  ]
+}

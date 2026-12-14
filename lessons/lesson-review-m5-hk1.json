@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-review-m5-hk1",
+  "bank": "M5",
+  "term": 1,
+  "title": "Ôn tập cuối học kỳ I",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trong số 572416153, giá trị của chữ số ở hàng chục nghìn là bao nhiêu?",
+      "opts": [
+        "30000",
+        "20000",
+        "10000"
+      ],
+      "correct": 2,
+      "explain": "1 × 10000 = 10000."
+    },
+    {
+      "type": "mc",
+      "q": "Có 3/6 m dây, cắt 2/8 m. Còn bao nhiêu mét (viết phân số tối giản)?",
+      "opts": [
+        "1/2",
+        "1/4",
+        "0"
+      ],
+      "correct": 1,
+      "explain": "Quy đồng mẫu số, trừ các tử số rồi rút gọn. Kết quả 1/4."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 14/15 − 6/12; viết kết quả tối giản.",
+      "opts": [
+        "7/15",
+        "13/30",
+        "2/5"
+      ],
+      "correct": 1,
+      "explain": "Quy đồng mẫu số, trừ các tử số rồi rút gọn. Kết quả 13/30."
+    },
+    {
+      "type": "mc",
+      "q": "3,004 kg bằng bao nhiêu g?",
+      "opts": [
+        "3004",
+        "3003",
+        "3005"
+      ],
+      "correct": 0,
+      "explain": "(3+4 : 1000) × 1000 = 3004."
+    },
+    {
+      "type": "mc",
+      "q": "Cần thêm bao nhiêu m² vào 90007 m² để đủ 10 ha?",
+      "opts": [
+        "9994",
+        "9993",
+        "9992"
+      ],
+      "correct": 1,
+      "explain": "(9+1) × 10000-90007 = 9993."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 6,01 − 0,12.",
+      "opts": [
+        "5,99",
+        "5,79",
+        "5,89"
+      ],
+      "correct": 2,
+      "explain": "6,01 − 0,12 = 5,89."
+    },
+    {
+      "type": "mc",
+      "q": "Có 7,7 m dây, cắt 0,37 m. Còn bao nhiêu mét?",
+      "opts": [
+        "7,33",
+        "7,23",
+        "7,43"
+      ],
+      "correct": 0,
+      "explain": "7,7 − 0,37 = 7,33."
+    },
+    {
+      "type": "mc",
+      "q": "Đường kính hình tròn dài 16 cm. Chu vi bao nhiêu cm (lấy 3,14)?",
+      "opts": [
+        "50,34",
+        "50,24",
+        "50,14"
+      ],
+      "correct": 1,
+      "explain": "16 × 314 : 100 = 50,24."
+    },
+    {
+      "type": "tl",
+      "q": "Có 1,242 kg gạo. Mỗi túi chứa 0,46 kg. Khối lượng gạo bằng bao nhiêu lần khối lượng mỗi túi? (Chỉ nhập số; dùng dấu phẩy cho phần thập phân.)",
+      "answer": "2,7",
+      "accepted": [
+        "2,7",
+        "2.7"
+      ],
+      "explain": "1,242 : 0,46 = 2,7."
+    },
+    {
+      "type": "tl",
+      "q": "Số gồm 59 đơn vị và 5 phần trăm viết thế nào? (Chỉ nhập số; dùng dấu phẩy cho phần thập phân.)",
+      "answer": "59,05",
+      "accepted": [
+        "59,05",
+        "59.05"
+      ],
+      "explain": "Chữ số hàng phần trăm đứng ở vị trí thứ hai sau dấu phẩy."
+    }
+  ]
+}

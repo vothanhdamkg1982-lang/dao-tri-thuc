@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk2-07",
+  "bank": "V3",
+  "term": 2,
+  "title": "Bài 7: Mặt trời xanh của tôi",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên đường về quê, Lộc nhìn những tán cọ xòe tròn như chiếc ô xanh. Dưới bóng cọ, em thấy mát hơn ngoài nắng. Lộc vẽ một bức tranh với những tán lá lớn và gọi đó là những mặt trời xanh của mình.\nVì sao Lộc gọi tán cọ là mặt trời xanh?",
+      "opts": [
+        "Cây cọ chỉ sống trên mặt trời",
+        "Hình tán tròn xòe rộng gợi hình mặt trời và có màu xanh",
+        "Tán cọ tự phát sáng như bóng đèn"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Hình tán tròn xòe rộng gợi hình mặt trời và có màu xanh. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên đường về quê, Lộc nhìn những tán cọ xòe tròn như chiếc ô xanh. Dưới bóng cọ, em thấy mát hơn ngoài nắng. Lộc vẽ một bức tranh với những tán lá lớn và gọi đó là những mặt trời xanh của mình.\nCâu nào cho thấy ích lợi thực tế của tán cọ?",
+      "opts": [
+        "Lộc vẽ một bức tranh",
+        "Dưới bóng cọ, em thấy mát hơn",
+        "Em gọi tán cọ là mặt trời xanh"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Dưới bóng cọ, em thấy mát hơn. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên đường về quê, Lộc nhìn những tán cọ xòe tròn như chiếc ô xanh. Dưới bóng cọ, em thấy mát hơn ngoài nắng. Lộc vẽ một bức tranh với những tán lá lớn và gọi đó là những mặt trời xanh của mình.\nHình ảnh tán lá như chiếc ô giúp người đọc làm gì?",
+      "opts": [
+        "Biết giá bán của chiếc ô",
+        "Hình dung dáng lá và bóng che",
+        "Tính được tuổi chính xác của cây"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Hình dung dáng lá và bóng che. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Trong hình ảnh “Tán cọ tròn như chiếc ô”, hai sự vật giống nhau ở đặc điểm nào?",
+      "opts": [
+        "Hình dáng xòe rộng",
+        "Khả năng tự phát sáng",
+        "Chất liệu làm nên chúng"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Hình dáng xòe rộng. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Mặt trời xanh của tôi”, từ ngữ nào chỉ đặc điểm?",
+      "opts": [
+        "xòe",
+        "tán cọ",
+        "mát"
+      ],
+      "correct": 2,
+      "explain": "“mát” là từ ngữ chỉ đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – hoạt động?",
+      "opts": [
+        "xòe – mát",
+        "mát – tán cọ",
+        "tán cọ – xòe"
+      ],
+      "correct": 2,
+      "explain": "“tán cọ – xòe” lần lượt chỉ sự vật – hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Tán cọ … tròn trên cao.",
+      "opts": [
+        "sòe",
+        "xèo",
+        "xòe"
+      ],
+      "correct": 2,
+      "explain": "Cách viết phù hợp trong câu là “xòe”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "trên đường về quê, Lộc nhìn những tán cọ xòe tròn như chiếc ô xanh.",
+        "Trên đường về quê, Lộc nhìn những tán cọ xòe tròn như chiếc ô xanh.",
+        "Trên đường về quê, Lộc nhìn những tán cọ xòe tròn như chiếc ô xanh,"
+      ],
+      "correct": 1,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên đường về quê, Lộc nhìn những tán cọ xòe tròn như chiếc ô xanh. Dưới bóng cọ, em thấy mát hơn ngoài nắng. Lộc vẽ một bức tranh với những tán lá lớn và gọi đó là những mặt trời xanh của mình.\nLộc vẽ gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bức tranh",
+      "accepted": [
+        "bức tranh",
+        "tranh"
+      ],
+      "explain": "Đáp án mẫu: bức tranh. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên đường về quê, Lộc nhìn những tán cọ xòe tròn như chiếc ô xanh. Dưới bóng cọ, em thấy mát hơn ngoài nắng. Lộc vẽ một bức tranh với những tán lá lớn và gọi đó là những mặt trời xanh của mình.\nTán cọ được ví với vật gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "chiếc ô xanh",
+      "accepted": [
+        "chiếc ô xanh",
+        "chiếc ô"
+      ],
+      "explain": "Đáp án mẫu: chiếc ô xanh. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

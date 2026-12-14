@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m5-28",
+  "bank": "M5",
+  "term": 1,
+  "title": "Bài 28: Thực hành và trải nghiệm đo, vẽ, lắp ghép, tạo hình",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tam giác có đáy 8 cm, chiều cao tương ứng 5 cm. Diện tích bao nhiêu cm²?",
+      "opts": [
+        "20",
+        "19",
+        "21"
+      ],
+      "correct": 0,
+      "explain": "8 × 5 : 2 = 20."
+    },
+    {
+      "type": "mc",
+      "q": "Hình thang diện tích 64 cm², hai đáy 6 và 10 cm. Chiều cao?",
+      "opts": [
+        "9",
+        "7",
+        "8"
+      ],
+      "correct": 2,
+      "explain": "(64) × 2 : (6+10) = 8."
+    },
+    {
+      "type": "mc",
+      "q": "Đường kính hình tròn dài 12 cm. Chu vi bao nhiêu cm (lấy 3,14)?",
+      "opts": [
+        "37,68",
+        "37,58",
+        "37,78"
+      ],
+      "correct": 0,
+      "explain": "12 × 314 : 100 = 37,68."
+    },
+    {
+      "type": "mc",
+      "q": "Tam giác đáy 16 cm, chiều cao 4 cm; tăng đáy thêm 2 cm, giữ chiều cao. Diện tích tăng bao nhiêu cm²?",
+      "opts": [
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": 1,
+      "explain": "2 × 4 : 2 = 4."
+    },
+    {
+      "type": "mc",
+      "q": "Hình thang diện tích 36 cm², chiều cao 4 cm, đáy bé 7 cm. Đáy lớn?",
+      "opts": [
+        "12",
+        "11",
+        "10"
+      ],
+      "correct": 1,
+      "explain": "(36) × 2 : 4-7 = 11."
+    },
+    {
+      "type": "mc",
+      "q": "Hình tròn có bán kính 4 cm. Chu vi bao nhiêu cm (lấy 3,14)?",
+      "opts": [
+        "25,22",
+        "25,02",
+        "25,12"
+      ],
+      "correct": 2,
+      "explain": "2 × 4 × 314 : 100 = 25,12."
+    },
+    {
+      "type": "mc",
+      "q": "Tam giác có diện tích 48 cm², đáy 12 cm. Chiều cao?",
+      "opts": [
+        "8",
+        "9",
+        "7"
+      ],
+      "correct": 0,
+      "explain": "(48) × 2 : 12 = 8."
+    },
+    {
+      "type": "mc",
+      "q": "Hình thang diện tích 20 cm², chiều cao 4 cm. Tổng độ dài hai đáy?",
+      "opts": [
+        "9",
+        "11",
+        "10"
+      ],
+      "correct": 2,
+      "explain": "(20) × 2 : 4 = 10."
+    },
+    {
+      "type": "tl",
+      "q": "Đường tròn chu vi 50,24 cm. Bán kính bao nhiêu cm (lấy 3,14)? (Chỉ nhập số.)",
+      "answer": "8",
+      "accepted": [
+        "8"
+      ],
+      "explain": "(1256 : 25) : (2 × 314 : 100) = 8."
+    },
+    {
+      "type": "tl",
+      "q": "Hai tam giác cùng đáy 8 cm, chiều cao lần lượt 3 và 5 cm. Diện tích hơn kém bao nhiêu cm²? (Chỉ nhập số.)",
+      "answer": "8",
+      "accepted": [
+        "8"
+      ],
+      "explain": "8 × 2 : 2 = 8."
+    }
+  ]
+}

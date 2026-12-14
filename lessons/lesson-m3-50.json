@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m3-50",
+  "bank": "M3",
+  "term": 2,
+  "title": "Bài 50: Chu vi hình tam giác, hình tứ giác, hình chữ nhật, hình vuông",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật dài 13 cm, rộng 2 cm. Chu vi?",
+      "opts": [
+        "15",
+        "26",
+        "30"
+      ],
+      "correct": 2,
+      "explain": "(13 + 2) × 2 = 30."
+    },
+    {
+      "type": "mc",
+      "q": "Hình vuông cạnh 8 cm. Chu vi?",
+      "opts": [
+        "33",
+        "31",
+        "32"
+      ],
+      "correct": 2,
+      "explain": "8 × 4 = 32."
+    },
+    {
+      "type": "mc",
+      "q": "Tam giác có ba cạnh 8, 9, 10 cm. Chu vi?",
+      "opts": [
+        "26",
+        "28",
+        "27"
+      ],
+      "correct": 2,
+      "explain": "8 + 9 + 10 = 27."
+    },
+    {
+      "type": "mc",
+      "q": "Tứ giác có bốn cạnh 8, 9, 10, 11 cm. Chu vi?",
+      "opts": [
+        "37",
+        "38",
+        "39"
+      ],
+      "correct": 1,
+      "explain": "8 + 9 + 10 + 11 = 38."
+    },
+    {
+      "type": "mc",
+      "q": "Hình vuông chu vi 32 cm. Cạnh dài bao nhiêu?",
+      "opts": [
+        "9",
+        "8",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "32 : 4 = 8."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật chu vi 30 cm, rộng 2 cm. Chiều dài?",
+      "opts": [
+        "13",
+        "12",
+        "14"
+      ],
+      "correct": 0,
+      "explain": "30 : 2 = 15; 15 - 2 = 13."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật dài 15 cm, rộng 2 cm. Chu vi hơn hình dài 13 cm rộng 2 cm bao nhiêu?",
+      "opts": [
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": 1,
+      "explain": "Hai cạnh dài cùng tăng 2 cm nên chu vi tăng 4 cm."
+    },
+    {
+      "type": "mc",
+      "q": "Để mua dây viền quanh một tấm bìa, cần tính đại lượng nào?",
+      "opts": [
+        "Chu vi",
+        "Số đỉnh",
+        "Số góc"
+      ],
+      "correct": 0,
+      "explain": "Chu vi là độ dài đường bao quanh."
+    },
+    {
+      "type": "tl",
+      "q": "Hình vuông cạnh 9 cm. Chu vi? (Chỉ nhập số.)",
+      "answer": "36",
+      "accepted": [
+        "36",
+        "36 cm",
+        "36cm"
+      ],
+      "explain": "9 × 4 = 36."
+    },
+    {
+      "type": "tl",
+      "q": "Hình chữ nhật dài 14 cm, rộng 3 cm. Chu vi? (Chỉ nhập số.)",
+      "answer": "34",
+      "accepted": [
+        "34",
+        "34 cm",
+        "34cm"
+      ],
+      "explain": "(14 + 3) × 2 = 34."
+    }
+  ]
+}

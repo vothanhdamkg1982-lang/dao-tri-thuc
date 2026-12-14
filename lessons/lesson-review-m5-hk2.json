@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-review-m5-hk2",
+  "bank": "M5",
+  "term": 2,
+  "title": "Ôn tập cuối học kỳ II",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Có 120 bạn chọn cờ vua trong tổng 400 bạn. Tỉ số số bạn chọn cờ vua và tổng số bạn (phân số tối giản)?",
+      "opts": [
+        "1/5",
+        "3/10",
+        "2/5"
+      ],
+      "correct": 1,
+      "explain": "120 : 400 = 3/10."
+    },
+    {
+      "type": "mc",
+      "q": "Trong 320 sản phẩm có 128 sản phẩm màu xanh. Chiếm bao nhiêu phần trăm?",
+      "opts": [
+        "39",
+        "40",
+        "41"
+      ],
+      "correct": 1,
+      "explain": "128 × 100 : 320 = 40."
+    },
+    {
+      "type": "mc",
+      "q": "Hai hình A và B đều ghép từ 11 khối lập phương giống hệt nhau nhưng xếp khác cách. So sánh thể tích.",
+      "opts": [
+        "B lớn hơn A",
+        "Bằng nhau",
+        "A lớn hơn B"
+      ],
+      "correct": 1,
+      "explain": "Cùng số khối cùng kích thước thì thể tích bằng nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Hình trụ có đường kính đáy 12 cm. Hai đáy trong hình khai triển có dạng gì?",
+      "opts": [
+        "Hai hình tròn bằng nhau",
+        "Hai hình tam giác",
+        "Hai hình vuông"
+      ],
+      "correct": 0,
+      "explain": "Hình trụ có hai đáy tròn bằng nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Hình lập phương cạnh 6 cm. Thể tích bao nhiêu cm³?",
+      "opts": [
+        "215",
+        "216",
+        "217"
+      ],
+      "correct": 1,
+      "explain": "1 × 6 × 6 × 6 = 216."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 19 giờ 50 phút : 7. Viết kết quả bằng phút.",
+      "opts": [
+        "170",
+        "169",
+        "171"
+      ],
+      "correct": 0,
+      "explain": "1190 : 7 = 170."
+    },
+    {
+      "type": "mc",
+      "q": "Xe đi đều 110 km với vận tốc 44 km/giờ. Thời gian đi bao nhiêu phút?",
+      "opts": [
+        "151",
+        "149",
+        "150"
+      ],
+      "correct": 2,
+      "explain": "110 × 60 : 44 = 150."
+    },
+    {
+      "type": "mc",
+      "q": "Biểu đồ hình quạt: ổi 20%, xoài 10%, chuối 70%. Tổng số phiếu 900. Số phiếu chọn chuối?",
+      "opts": [
+        "630",
+        "631",
+        "629"
+      ],
+      "correct": 0,
+      "explain": "70 × 900 : 100 = 630."
+    },
+    {
+      "type": "tl",
+      "q": "Hình thang có hai đáy 3 và 7 cm, chiều cao 8 cm. Nếu tăng mỗi đáy 1 cm, diện tích tăng bao nhiêu cm²? (Chỉ nhập số.)",
+      "answer": "8",
+      "accepted": [
+        "8"
+      ],
+      "explain": "2 × 8 : 2 = 8."
+    },
+    {
+      "type": "tl",
+      "q": "Gieo xúc xắc 42 lần, mặt 6 xuất hiện 8 lần. Tỉ số số lần xuất hiện mặt 6 so với tổng số lần gieo (viết phân số tối giản)?",
+      "answer": "4/21",
+      "accepted": [
+        "4/21"
+      ],
+      "explain": "8 : 42 = 4/21."
+    }
+  ]
+}

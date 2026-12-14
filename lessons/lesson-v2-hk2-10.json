@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk2-10",
+  "bank": "V2",
+  "term": 2,
+  "title": "Bài 10: Khủng long",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ bảo tàng, Linh xem bộ xương khủng long lớn và đọc bảng giới thiệu. Bảng cho biết có loài ăn thực vật, có loài ăn thịt. Linh hiểu không phải mọi khủng long đều giống nhau.\nLinh biết thêm kiến thức từ đâu?",
+      "opts": [
+        "Bảng giới thiệu",
+        "Một trò chơi ngoài sân",
+        "Bìa vở"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Bảng giới thiệu. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ bảo tàng, Linh xem bộ xương khủng long lớn và đọc bảng giới thiệu. Bảng cho biết có loài ăn thực vật, có loài ăn thịt. Linh hiểu không phải mọi khủng long đều giống nhau.\nNhận xét nào đúng theo đoạn?",
+      "opts": [
+        "Khủng long có cách ăn khác nhau",
+        "Mọi khủng long đều giống nhau",
+        "Mọi khủng long chỉ ăn cỏ"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Khủng long có cách ăn khác nhau. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ bảo tàng, Linh xem bộ xương khủng long lớn và đọc bảng giới thiệu. Bảng cho biết có loài ăn thực vật, có loài ăn thịt. Linh hiểu không phải mọi khủng long đều giống nhau.\nKhi đến bảo tàng, nên làm gì?",
+      "opts": [
+        "Chạy đuổi nhau",
+        "Đọc thông tin và không chạm hiện vật",
+        "Tự lấy xương về"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Đọc thông tin và không chạm hiện vật. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu hỏi nào dùng dấu đúng?",
+      "opts": [
+        "Khủng long ăn gì.",
+        "Khủng long ăn gì!",
+        "Khủng long ăn gì?"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Khủng long ăn gì?. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Khủng long”.",
+      "opts": [
+        "lớn",
+        "đọc",
+        "bảo tàng"
+      ],
+      "correct": 1,
+      "explain": "“đọc” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Khủng long”.",
+      "opts": [
+        "đọc",
+        "bảo tàng",
+        "lớn"
+      ],
+      "correct": 2,
+      "explain": "“lớn” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Linh xem bộ … khủng long ở bảo tàng.",
+      "opts": [
+        "xươn",
+        "sương",
+        "xương"
+      ],
+      "correct": 2,
+      "explain": "Trong câu này, cách viết đúng là “xương”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Ở bảo tàng, Linh xem bộ xương khủng long lớn và đọc bảng giới thiệu.",
+        "ở bảo tàng, Linh xem bộ xương khủng long lớn và đọc bảng giới thiệu.",
+        "Ở bảo tàng, Linh xem bộ xương khủng long lớn và đọc bảng giới thiệu,"
+      ],
+      "correct": 0,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ bảo tàng, Linh xem bộ xương khủng long lớn và đọc bảng giới thiệu. Bảng cho biết có loài ăn thực vật, có loài ăn thịt. Linh hiểu không phải mọi khủng long đều giống nhau.\nLinh xem vật gì của khủng long? (Viết ngắn gọn, có dấu.)",
+      "answer": "bộ xương",
+      "accepted": [
+        "bộ xương"
+      ],
+      "explain": "Đáp án mẫu: bộ xương. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ bảo tàng, Linh xem bộ xương khủng long lớn và đọc bảng giới thiệu. Bảng cho biết có loài ăn thực vật, có loài ăn thịt. Linh hiểu không phải mọi khủng long đều giống nhau.\nLinh đến đâu? (Viết ngắn gọn, có dấu.)",
+      "answer": "bảo tàng",
+      "accepted": [
+        "bảo tàng"
+      ],
+      "explain": "Đáp án mẫu: bảo tàng. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

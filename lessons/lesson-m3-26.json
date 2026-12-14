@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m3-26",
+  "bank": "M3",
+  "term": 1,
+  "title": "Bài 26: Chia số có hai chữ số cho số có một chữ số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Chia đều 16 quyển vở cho 2 lớp. Mỗi lớp được bao nhiêu?",
+      "opts": [
+        "8",
+        "7",
+        "10"
+      ],
+      "correct": 0,
+      "explain": "16 : 2 = 8."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 18 : 2.",
+      "opts": [
+        "10",
+        "9",
+        "8"
+      ],
+      "correct": 1,
+      "explain": "18 : 2 = 9."
+    },
+    {
+      "type": "mc",
+      "q": "Có 19 vật, xếp 2 vật mỗi hộp. Số dư là?",
+      "opts": [
+        "1",
+        "0",
+        "2"
+      ],
+      "correct": 0,
+      "explain": "19 = 2 × 9 + 1."
+    },
+    {
+      "type": "mc",
+      "q": "Có 17 viên bi, xếp mỗi túi 2 viên. Xếp được bao nhiêu túi đầy?",
+      "opts": [
+        "7",
+        "8",
+        "9"
+      ],
+      "correct": 1,
+      "explain": "17 : 2 được 8, dư 1."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 20 : 2.",
+      "opts": [
+        "10",
+        "8",
+        "9"
+      ],
+      "correct": 0,
+      "explain": "20 : 2 = 10."
+    },
+    {
+      "type": "mc",
+      "q": "Phép tính nào kiểm tra đúng 16 : 2 = 8?",
+      "opts": [
+        "8 + 2 = 16",
+        "16 × 2 = 8",
+        "8 × 2 = 16"
+      ],
+      "correct": 2,
+      "explain": "Thương nhân số chia bằng số bị chia."
+    },
+    {
+      "type": "mc",
+      "q": "Chia 22 kg gạo đều vào 2 bao. Mỗi bao bao nhiêu kg?",
+      "opts": [
+        "8",
+        "10",
+        "11"
+      ],
+      "correct": 2,
+      "explain": "22 : 2 = 11."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 14 : 2.",
+      "opts": [
+        "9",
+        "7",
+        "8"
+      ],
+      "correct": 1,
+      "explain": "14 : 2 = 7."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 26 : 2. (Nhập số.)",
+      "answer": "13",
+      "accepted": [
+        "13"
+      ],
+      "explain": "26 : 2 = 13."
+    },
+    {
+      "type": "tl",
+      "q": "Có 28 tấm thẻ, chia đều cho 2 nhóm. Mỗi nhóm có mấy thẻ? (Chỉ nhập số.)",
+      "answer": "14",
+      "accepted": [
+        "14",
+        "14 thẻ",
+        "14thẻ"
+      ],
+      "explain": "28 : 2 = 14."
+    }
+  ]
+}

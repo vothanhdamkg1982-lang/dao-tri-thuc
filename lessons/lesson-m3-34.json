@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m3-34",
+  "bank": "M3",
+  "term": 1,
+  "title": "Bài 34: Thực hành và trải nghiệm với các đơn vị mi-li-mét, gam, mi-li-lít, độ C",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "2 cm bằng bao nhiêu mm?",
+      "opts": [
+        "20",
+        "21",
+        "19"
+      ],
+      "correct": 0,
+      "explain": "2 × 10 = 20."
+    },
+    {
+      "type": "mc",
+      "q": "Đại lượng nào bằng 1 kg?",
+      "opts": [
+        "100 g",
+        "10 g",
+        "1000 g"
+      ],
+      "correct": 2,
+      "explain": "1 kg = 1000 g."
+    },
+    {
+      "type": "mc",
+      "q": "Có 60 ml, thêm 70 ml. Tổng bao nhiêu ml?",
+      "opts": [
+        "120",
+        "140",
+        "130"
+      ],
+      "correct": 2,
+      "explain": "60 + 70 = 130."
+    },
+    {
+      "type": "mc",
+      "q": "Nơi A 20 °C, nơi B 27 °C. Nơi nào nóng hơn?",
+      "opts": [
+        "Nơi A",
+        "Nơi B",
+        "Hai nơi bằng nhau"
+      ],
+      "correct": 1,
+      "explain": "Nhiệt độ B cao hơn."
+    },
+    {
+      "type": "mc",
+      "q": "30 mm bằng bao nhiêu cm?",
+      "opts": [
+        "4",
+        "2",
+        "3"
+      ],
+      "correct": 2,
+      "explain": "30 : 10 = 3."
+    },
+    {
+      "type": "mc",
+      "q": "Có hai phần 50 g và 70 g. Tổng bao nhiêu g?",
+      "opts": [
+        "120",
+        "110",
+        "130"
+      ],
+      "correct": 0,
+      "explain": "50 + 70 = 120."
+    },
+    {
+      "type": "mc",
+      "q": "Đo dung tích một thìa nước, đơn vị phù hợp nhất?",
+      "opts": [
+        "ml",
+        "km",
+        "l"
+      ],
+      "correct": 0,
+      "explain": "ml phù hợp với lượng nhỏ."
+    },
+    {
+      "type": "mc",
+      "q": "Từ 24 °C giảm 2 °C, còn bao nhiêu?",
+      "opts": [
+        "22",
+        "23",
+        "21"
+      ],
+      "correct": 0,
+      "explain": "24 - 2 = 22."
+    },
+    {
+      "type": "tl",
+      "q": "5 cm bằng bao nhiêu mm? (Chỉ nhập số.)",
+      "answer": "50",
+      "accepted": [
+        "50",
+        "50 mm",
+        "50mm"
+      ],
+      "explain": "5 × 10 = 50."
+    },
+    {
+      "type": "tl",
+      "q": "Có 40 ml, thêm 50 ml. Tổng bao nhiêu ml? (Chỉ nhập số.)",
+      "answer": "90",
+      "accepted": [
+        "90",
+        "90 ml",
+        "90ml"
+      ],
+      "explain": "40 + 50 = 90."
+    }
+  ]
+}

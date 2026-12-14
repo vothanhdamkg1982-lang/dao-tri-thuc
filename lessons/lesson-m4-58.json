@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m4-58",
+  "bank": "M4",
+  "term": 2,
+  "title": "Bài 58: So sánh phân số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền dấu thích hợp: 4/9 … 6/11.",
+      "opts": [
+        "<",
+        ">",
+        "="
+      ],
+      "correct": 0,
+      "explain": "Tích chéo lần lượt là 44 và 54; so sánh hai tích."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu thích hợp: 7/8 … 3/12.",
+      "opts": [
+        ">",
+        "<",
+        "="
+      ],
+      "correct": 0,
+      "explain": "Tích chéo lần lượt là 84 và 24; so sánh hai tích."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu thích hợp: 11/12 … 1/13.",
+      "opts": [
+        "=",
+        ">",
+        "<"
+      ],
+      "correct": 1,
+      "explain": "Tích chéo lần lượt là 143 và 12; so sánh hai tích."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu thích hợp: 3/10 … 3/15.",
+      "opts": [
+        "<",
+        "=",
+        ">"
+      ],
+      "correct": 2,
+      "explain": "Tích chéo lần lượt là 45 và 30; so sánh hai tích."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu thích hợp: 4/9 … 8/13.",
+      "opts": [
+        ">",
+        "<",
+        "="
+      ],
+      "correct": 1,
+      "explain": "Tích chéo lần lượt là 52 và 72; so sánh hai tích."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu thích hợp: 4/9 … 5/11.",
+      "opts": [
+        ">",
+        "=",
+        "<"
+      ],
+      "correct": 2,
+      "explain": "Tích chéo lần lượt là 44 và 45; so sánh hai tích."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu thích hợp: 4/5 … 3/8.",
+      "opts": [
+        ">",
+        "=",
+        "<"
+      ],
+      "correct": 0,
+      "explain": "Tích chéo lần lượt là 32 và 15; so sánh hai tích."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu thích hợp: 6/11 … 7/15.",
+      "opts": [
+        "<",
+        "=",
+        ">"
+      ],
+      "correct": 2,
+      "explain": "Tích chéo lần lượt là 90 và 77; so sánh hai tích."
+    },
+    {
+      "type": "tl",
+      "q": "Điền dấu thích hợp: 5/10 … 12/14.",
+      "answer": "<",
+      "accepted": [
+        "<"
+      ],
+      "explain": "Tích chéo lần lượt là 70 và 120; so sánh hai tích."
+    },
+    {
+      "type": "tl",
+      "q": "Điền dấu thích hợp: 2/7 … 6/11.",
+      "answer": "<",
+      "accepted": [
+        "<"
+      ],
+      "explain": "Tích chéo lần lượt là 22 và 42; so sánh hai tích."
+    }
+  ]
+}

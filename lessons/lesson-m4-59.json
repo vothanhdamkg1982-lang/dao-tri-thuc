@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m4-59",
+  "bank": "M4",
+  "term": 2,
+  "title": "Bài 59: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Chia một hình thành 5 phần bằng nhau, tô 3 phần. Viết phân số theo số phần đã tô (chưa rút gọn).",
+      "opts": [
+        "2/5",
+        "5/3",
+        "3/5"
+      ],
+      "correct": 2,
+      "explain": "Tử số là 3, mẫu số là 5."
+    },
+    {
+      "type": "mc",
+      "q": "Chia đều 33 chiếc bánh cho 8 bạn. Viết lượng bánh mỗi bạn dưới dạng phân số với mẫu 8.",
+      "opts": [
+        "33/8",
+        "41/8",
+        "8/33"
+      ],
+      "correct": 0,
+      "explain": "33 : 8 = 33/8."
+    },
+    {
+      "type": "mc",
+      "q": "Điền tử số còn thiếu: 3/5 = □/25.",
+      "opts": [
+        "14",
+        "16",
+        "15"
+      ],
+      "correct": 2,
+      "explain": "Nhân cả tử và mẫu với cùng một số khác 0."
+    },
+    {
+      "type": "mc",
+      "q": "Rút gọn 12/20 đến tối giản.",
+      "opts": [
+        "3/5",
+        "4/5",
+        "2/5"
+      ],
+      "correct": 0,
+      "explain": "Chia cả tử và mẫu cho 4, được 3/5."
+    },
+    {
+      "type": "mc",
+      "q": "Quy đồng 8/10 và 6/11 với mẫu chung nhỏ nhất 110. Tử số của phân số thứ nhất sau quy đồng?",
+      "opts": [
+        "87",
+        "88",
+        "89"
+      ],
+      "correct": 1,
+      "explain": "Nhân tử và mẫu phân số thứ nhất với 11."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu thích hợp: 8/9 … 6/11.",
+      "opts": [
+        ">",
+        "=",
+        "<"
+      ],
+      "correct": 0,
+      "explain": "Tích chéo lần lượt là 88 và 54; so sánh hai tích."
+    },
+    {
+      "type": "mc",
+      "q": "Chia một hình thành 6 phần bằng nhau, tô 2 phần. Viết phân số theo số phần đã tô (chưa rút gọn).",
+      "opts": [
+        "4/6",
+        "2/6",
+        "6/2"
+      ],
+      "correct": 1,
+      "explain": "Tử số là 2, mẫu số là 6."
+    },
+    {
+      "type": "mc",
+      "q": "Chia đều 15 chiếc bánh cho 7 bạn. Viết lượng bánh mỗi bạn dưới dạng phân số với mẫu 7.",
+      "opts": [
+        "7/15",
+        "22/7",
+        "15/7"
+      ],
+      "correct": 2,
+      "explain": "15 : 7 = 15/7."
+    },
+    {
+      "type": "tl",
+      "q": "Điền tử số còn thiếu: 2/5 = □/35. (Chỉ nhập số.)",
+      "answer": "14",
+      "accepted": [
+        "14"
+      ],
+      "explain": "Nhân cả tử và mẫu với cùng một số khác 0."
+    },
+    {
+      "type": "tl",
+      "q": "Rút gọn 20/48 đến tối giản.",
+      "answer": "5/12",
+      "accepted": [
+        "5/12"
+      ],
+      "explain": "Chia cả tử và mẫu cho 4, được 5/12."
+    }
+  ]
+}

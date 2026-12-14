@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk1-01",
+  "bank": "V2",
+  "term": 1,
+  "title": "Bài 1: Tôi là học sinh lớp 2",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNgày đầu năm học, Lan thấy một bạn mới đứng lặng ở cửa lớp. Lan mỉm cười, dẫn bạn đến chỗ ngồi trống. Bạn vui vẻ lấy sách ra cùng Lan.\nVì sao Lan dẫn bạn đến chỗ ngồi?",
+      "opts": [
+        "Muốn đổi chỗ ngồi với bạn",
+        "Muốn mượn sách của bạn",
+        "Giúp bạn mới hòa nhập"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Giúp bạn mới hòa nhập. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNgày đầu năm học, Lan thấy một bạn mới đứng lặng ở cửa lớp. Lan mỉm cười, dẫn bạn đến chỗ ngồi trống. Bạn vui vẻ lấy sách ra cùng Lan.\nChi tiết nào cho thấy bạn đã bớt lo?",
+      "opts": [
+        "Bạn đứng lặng",
+        "Bạn vui vẻ lấy sách",
+        "Chỗ ngồi trống"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Bạn vui vẻ lấy sách. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNgày đầu năm học, Lan thấy một bạn mới đứng lặng ở cửa lớp. Lan mỉm cười, dẫn bạn đến chỗ ngồi trống. Bạn vui vẻ lấy sách ra cùng Lan.\nNếu là Lan, em nên nói gì?",
+      "opts": [
+        "Mình không quen bạn!",
+        "Bạn đừng vào lớp!",
+        "Mình ngồi cùng nhau nhé!"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Mình ngồi cùng nhau nhé!. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào giới thiệu bản thân phù hợp?",
+      "opts": [
+        "Em là Lan, học sinh lớp 2.",
+        "Em đang đọc sách.",
+        "Cuốn sách rất đẹp."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Em là Lan, học sinh lớp 2.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Tôi là học sinh lớp 2”.",
+      "opts": [
+        "vui vẻ",
+        "mỉm cười",
+        "sách"
+      ],
+      "correct": 1,
+      "explain": "“mỉm cười” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ sự vật (người, vật, nơi chốn) trong nhóm từ của chủ đề “Tôi là học sinh lớp 2”.",
+      "opts": [
+        "sách",
+        "mỉm cười",
+        "vui vẻ"
+      ],
+      "correct": 0,
+      "explain": "“sách” gọi tên sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Lan … cười khi gặp bạn mới.",
+      "opts": [
+        "mỉn",
+        "mỉm",
+        "mĩm"
+      ],
+      "correct": 1,
+      "explain": "Trong câu này, cách viết đúng là “mỉm”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Ngày đầu năm học, Lan thấy một bạn mới đứng lặng ở cửa lớp,",
+        "Ngày đầu năm học, Lan thấy một bạn mới đứng lặng ở cửa lớp.",
+        "ngày đầu năm học, Lan thấy một bạn mới đứng lặng ở cửa lớp."
+      ],
+      "correct": 1,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNgày đầu năm học, Lan thấy một bạn mới đứng lặng ở cửa lớp. Lan mỉm cười, dẫn bạn đến chỗ ngồi trống. Bạn vui vẻ lấy sách ra cùng Lan.\nLan gặp bạn mới ở đâu? (Viết ngắn gọn, có dấu.)",
+      "answer": "cửa lớp",
+      "accepted": [
+        "cửa lớp",
+        "ở cửa lớp",
+        "trước cửa lớp"
+      ],
+      "explain": "Đáp án mẫu: cửa lớp. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNgày đầu năm học, Lan thấy một bạn mới đứng lặng ở cửa lớp. Lan mỉm cười, dẫn bạn đến chỗ ngồi trống. Bạn vui vẻ lấy sách ra cùng Lan.\nLan dẫn bạn đến đâu? (Viết ngắn gọn, có dấu.)",
+      "answer": "chỗ ngồi trống",
+      "accepted": [
+        "chỗ ngồi trống",
+        "chỗ trống",
+        "ghế trống"
+      ],
+      "explain": "Đáp án mẫu: chỗ ngồi trống. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

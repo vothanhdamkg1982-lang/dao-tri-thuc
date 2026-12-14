@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk1-15",
+  "bank": "V2",
+  "term": 1,
+  "title": "Bài 15: Cuốn sách của em",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nQuyển sách mới của Ngọc có bìa đỏ. Ngọc xem mục lục để tìm truyện ở trang mười, sau đó dùng thẻ đánh dấu trang đang đọc. Sách luôn được em giữ phẳng phiu.\nMuốn tìm nhanh truyện, Ngọc xem phần nào?",
+      "opts": [
+        "Thẻ đánh dấu",
+        "Bìa sau",
+        "Mục lục"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Mục lục. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nQuyển sách mới của Ngọc có bìa đỏ. Ngọc xem mục lục để tìm truyện ở trang mười, sau đó dùng thẻ đánh dấu trang đang đọc. Sách luôn được em giữ phẳng phiu.\nThẻ đánh dấu giúp gì?",
+      "opts": [
+        "Đổi tên sách",
+        "Làm sách dài hơn",
+        "Nhớ trang đang đọc"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Nhớ trang đang đọc. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nQuyển sách mới của Ngọc có bìa đỏ. Ngọc xem mục lục để tìm truyện ở trang mười, sau đó dùng thẻ đánh dấu trang đang đọc. Sách luôn được em giữ phẳng phiu.\nCách giữ sách đúng là gì?",
+      "opts": [
+        "Lật trang nhẹ và giữ sạch",
+        "Vẽ lên mọi trang",
+        "Gấp góc thật mạnh"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Lật trang nhẹ và giữ sạch. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào phù hợp để giới thiệu sách?",
+      "opts": [
+        "Hôm nay trời nóng.",
+        "Đây là cuốn truyện em yêu thích.",
+        "Em đang chạy rất nhanh."
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Đây là cuốn truyện em yêu thích.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Cuốn sách của em”.",
+      "opts": [
+        "đọc",
+        "đỏ",
+        "sách"
+      ],
+      "correct": 0,
+      "explain": "“đọc” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ sự vật (người, vật, nơi chốn) trong nhóm từ của chủ đề “Cuốn sách của em”.",
+      "opts": [
+        "sách",
+        "đỏ",
+        "đọc"
+      ],
+      "correct": 0,
+      "explain": "“sách” gọi tên sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Ngọc xem mục … để tìm truyện trong sách.",
+      "opts": [
+        "nục",
+        "lục",
+        "lụt"
+      ],
+      "correct": 1,
+      "explain": "Trong câu này, cách viết đúng là “lục”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Quyển sách mới của Ngọc có bìa đỏ,",
+        "quyển sách mới của Ngọc có bìa đỏ.",
+        "Quyển sách mới của Ngọc có bìa đỏ."
+      ],
+      "correct": 2,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nQuyển sách mới của Ngọc có bìa đỏ. Ngọc xem mục lục để tìm truyện ở trang mười, sau đó dùng thẻ đánh dấu trang đang đọc. Sách luôn được em giữ phẳng phiu.\nBìa sách màu gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "đỏ",
+      "accepted": [
+        "đỏ",
+        "màu đỏ"
+      ],
+      "explain": "Đáp án mẫu: đỏ. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nQuyển sách mới của Ngọc có bìa đỏ. Ngọc xem mục lục để tìm truyện ở trang mười, sau đó dùng thẻ đánh dấu trang đang đọc. Sách luôn được em giữ phẳng phiu.\nTruyện Ngọc tìm ở trang mấy? (Viết ngắn gọn, có dấu.)",
+      "answer": "mười",
+      "accepted": [
+        "mười",
+        "10",
+        "trang mười",
+        "trang 10"
+      ],
+      "explain": "Đáp án mẫu: mười. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

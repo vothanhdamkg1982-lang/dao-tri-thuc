@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m5-49",
+  "bank": "M5",
+  "term": 2,
+  "title": "Bài 49: Hình khai triển của hình lập phương, hình hộp chữ nhật và hình trụ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hình khai triển của hình lập phương cạnh 4 cm gồm mấy hình vuông bằng nhau?",
+      "opts": [
+        "8",
+        "6",
+        "4"
+      ],
+      "correct": 1,
+      "explain": "6 = 6."
+    },
+    {
+      "type": "mc",
+      "q": "Khai triển mặt bên của hình trụ bán kính đáy 4 cm, chiều cao 5 cm được hình gì?",
+      "opts": [
+        "Hình tròn",
+        "Hình tam giác",
+        "Hình chữ nhật"
+      ],
+      "correct": 2,
+      "explain": "Mặt xung quanh mở phẳng thành hình chữ nhật."
+    },
+    {
+      "type": "mc",
+      "q": "Hộp chữ nhật dài 18, rộng 5, cao 7 cm. Hình khai triển có mấy mặt?",
+      "opts": [
+        "6",
+        "4",
+        "8"
+      ],
+      "correct": 0,
+      "explain": "6 = 6."
+    },
+    {
+      "type": "mc",
+      "q": "Hình trụ có đường kính đáy 12 cm. Hai đáy trong hình khai triển có dạng gì?",
+      "opts": [
+        "Hai hình tròn bằng nhau",
+        "Hai hình tam giác",
+        "Hai hình vuông"
+      ],
+      "correct": 0,
+      "explain": "Hình trụ có hai đáy tròn bằng nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Hình khai triển của hình lập phương cạnh 7 cm. Mỗi mặt là hình có mấy cạnh?",
+      "opts": [
+        "3",
+        "4",
+        "6"
+      ],
+      "correct": 1,
+      "explain": "4 = 4."
+    },
+    {
+      "type": "mc",
+      "q": "Hình khai triển của hình lập phương cạnh 9 cm gồm mấy hình vuông bằng nhau?",
+      "opts": [
+        "6",
+        "8",
+        "4"
+      ],
+      "correct": 0,
+      "explain": "6 = 6."
+    },
+    {
+      "type": "mc",
+      "q": "Khai triển mặt bên của hình trụ bán kính đáy 4 cm, chiều cao 3 cm được hình gì?",
+      "opts": [
+        "Hình chữ nhật",
+        "Hình tròn",
+        "Hình tam giác"
+      ],
+      "correct": 0,
+      "explain": "Mặt xung quanh mở phẳng thành hình chữ nhật."
+    },
+    {
+      "type": "mc",
+      "q": "Hộp chữ nhật dài 8, rộng 7, cao 3 cm. Hình khai triển có mấy mặt?",
+      "opts": [
+        "6",
+        "8",
+        "4"
+      ],
+      "correct": 0,
+      "explain": "6 = 6."
+    },
+    {
+      "type": "tl",
+      "q": "Hình trụ có đường kính đáy 18 cm. Hai đáy trong hình khai triển có dạng gì?",
+      "answer": "Hai hình tròn bằng nhau",
+      "accepted": [
+        "Hai hình tròn bằng nhau"
+      ],
+      "explain": "Hình trụ có hai đáy tròn bằng nhau."
+    },
+    {
+      "type": "tl",
+      "q": "Hình khai triển của hình lập phương cạnh 6 cm. Mỗi mặt là hình có mấy cạnh? (Chỉ nhập số.)",
+      "answer": "4",
+      "accepted": [
+        "4"
+      ],
+      "explain": "4 = 4."
+    }
+  ]
+}

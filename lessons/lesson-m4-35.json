@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m4-35",
+  "bank": "M4",
+  "term": 1,
+  "title": "Bài 35: Ôn tập hình học",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Khi đo góc 90°, tâm thước đo góc cần trùng với vị trí nào?",
+      "opts": [
+        "Điểm ở ngoài góc",
+        "Điểm bất kỳ trên cạnh",
+        "Đỉnh góc"
+      ],
+      "correct": 2,
+      "explain": "Tâm thước đặt trùng đỉnh, vạch 0 trùng một cạnh."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn đo được góc M là 36°. M là góc gì?",
+      "opts": [
+        "Góc tù",
+        "Góc nhọn",
+        "Góc vuông"
+      ],
+      "correct": 1,
+      "explain": "Góc nhọn bé hơn 90°, góc vuông bằng 90°, góc tù giữa 90° và 180°, góc bẹt bằng 180°."
+    },
+    {
+      "type": "mc",
+      "q": "Hai đường thẳng CS và NM cắt nhau tạo góc vuông. Quan hệ của chúng?",
+      "opts": [
+        "Vuông góc",
+        "Trùng nhau",
+        "Song song"
+      ],
+      "correct": 0,
+      "explain": "Hai đường thẳng vuông góc tạo thành góc vuông; ê ke hỗ trợ vẽ góc vuông."
+    },
+    {
+      "type": "mc",
+      "q": "Khi vẽ đường thẳng song song với QJ qua S bằng ê ke và thước, đường cần vẽ có cắt QJ không (nếu S ngoài QJ)?",
+      "opts": [
+        "Luôn cắt",
+        "Không cắt",
+        "Luôn vuông góc"
+      ],
+      "correct": 1,
+      "explain": "Hai đường thẳng song song không có điểm chung; các cạnh đối diện hình chữ nhật song song."
+    },
+    {
+      "type": "mc",
+      "q": "Hình bình hành ULYV có bốn cạnh bằng nhau. Có thể gọi là hình gì?",
+      "opts": [
+        "Hình thoi",
+        "Hình tam giác",
+        "Hình thang chỉ có một cặp cạnh song song"
+      ],
+      "correct": 0,
+      "explain": "Hình thoi có bốn cạnh bằng nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Khi đo góc 50°, tâm thước đo góc cần trùng với vị trí nào?",
+      "opts": [
+        "Điểm bất kỳ trên cạnh",
+        "Đỉnh góc",
+        "Điểm ở ngoài góc"
+      ],
+      "correct": 1,
+      "explain": "Tâm thước đặt trùng đỉnh, vạch 0 trùng một cạnh."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn đo được góc M là 90°. M là góc gì?",
+      "opts": [
+        "Góc nhọn",
+        "Góc vuông",
+        "Góc tù"
+      ],
+      "correct": 1,
+      "explain": "Góc nhọn bé hơn 90°, góc vuông bằng 90°, góc tù giữa 90° và 180°, góc bẹt bằng 180°."
+    },
+    {
+      "type": "mc",
+      "q": "Hai đường thẳng AB và XK cắt nhau tạo góc vuông. Quan hệ của chúng?",
+      "opts": [
+        "Trùng nhau",
+        "Vuông góc",
+        "Song song"
+      ],
+      "correct": 1,
+      "explain": "Hai đường thẳng vuông góc tạo thành góc vuông; ê ke hỗ trợ vẽ góc vuông."
+    },
+    {
+      "type": "tl",
+      "q": "Khi vẽ đường thẳng song song với FE qua V bằng ê ke và thước, đường cần vẽ có cắt FE không (nếu V ngoài FE)?",
+      "answer": "Không cắt",
+      "accepted": [
+        "Không cắt"
+      ],
+      "explain": "Hai đường thẳng song song không có điểm chung; các cạnh đối diện hình chữ nhật song song."
+    },
+    {
+      "type": "tl",
+      "q": "Hình bình hành RGFM có bốn cạnh bằng nhau. Có thể gọi là hình gì?",
+      "answer": "Hình thoi",
+      "accepted": [
+        "Hình thoi"
+      ],
+      "explain": "Hình thoi có bốn cạnh bằng nhau."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk2-07",
+  "bank": "V2",
+  "term": 2,
+  "title": "Bài 7: Hạt thóc",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nAn ngâm vài hạt thóc với sự hướng dẫn của bà rồi gieo vào đất ẩm. Mấy ngày sau, những mầm xanh nhú lên. An đặt chậu nơi đủ sáng và chăm sóc mỗi ngày.\nDấu hiệu hạt đã nảy mầm là gì?",
+      "opts": [
+        "Chậu đổi màu",
+        "Hạt biến thành đá",
+        "Mầm xanh nhú lên"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Mầm xanh nhú lên. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nAn ngâm vài hạt thóc với sự hướng dẫn của bà rồi gieo vào đất ẩm. Mấy ngày sau, những mầm xanh nhú lên. An đặt chậu nơi đủ sáng và chăm sóc mỗi ngày.\nVì sao An đặt chậu nơi đủ sáng?",
+      "opts": [
+        "Để đất luôn khô",
+        "Để hạt biến mất",
+        "Để cây con phát triển"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Để cây con phát triển. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nAn ngâm vài hạt thóc với sự hướng dẫn của bà rồi gieo vào đất ẩm. Mấy ngày sau, những mầm xanh nhú lên. An đặt chậu nơi đủ sáng và chăm sóc mỗi ngày.\nCách chăm sóc phù hợp là gì?",
+      "opts": [
+        "Đổ nước ngập mãi",
+        "Bẻ mầm mỗi ngày",
+        "Giữ ẩm vừa phải, quan sát cây"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Giữ ẩm vừa phải, quan sát cây. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Từ nào chỉ bộ phận cây mới mọc?",
+      "opts": [
+        "Mầm",
+        "Bà",
+        "Chậu"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Mầm. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Hạt thóc”.",
+      "opts": [
+        "chậu",
+        "gieo",
+        "ẩm"
+      ],
+      "correct": 1,
+      "explain": "“gieo” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ sự vật (người, vật, nơi chốn) trong nhóm từ của chủ đề “Hạt thóc”.",
+      "opts": [
+        "chậu",
+        "gieo",
+        "ẩm"
+      ],
+      "correct": 0,
+      "explain": "“chậu” gọi tên sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Hạt thóc nảy … sau vài ngày.",
+      "opts": [
+        "mẫm",
+        "mằm",
+        "mầm"
+      ],
+      "correct": 2,
+      "explain": "Trong câu này, cách viết đúng là “mầm”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "an ngâm vài hạt thóc với sự hướng dẫn của bà rồi gieo vào đất ẩm.",
+        "An ngâm vài hạt thóc với sự hướng dẫn của bà rồi gieo vào đất ẩm.",
+        "An ngâm vài hạt thóc với sự hướng dẫn của bà rồi gieo vào đất ẩm,"
+      ],
+      "correct": 1,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nAn ngâm vài hạt thóc với sự hướng dẫn của bà rồi gieo vào đất ẩm. Mấy ngày sau, những mầm xanh nhú lên. An đặt chậu nơi đủ sáng và chăm sóc mỗi ngày.\nAi hướng dẫn An ngâm thóc? (Viết ngắn gọn, có dấu.)",
+      "answer": "bà",
+      "accepted": [
+        "bà",
+        "người bà"
+      ],
+      "explain": "Đáp án mẫu: bà. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nAn ngâm vài hạt thóc với sự hướng dẫn của bà rồi gieo vào đất ẩm. Mấy ngày sau, những mầm xanh nhú lên. An đặt chậu nơi đủ sáng và chăm sóc mỗi ngày.\nAn gieo thóc vào đâu? (Viết ngắn gọn, có dấu.)",
+      "answer": "đất ẩm",
+      "accepted": [
+        "đất ẩm",
+        "đất ẩm trong chậu"
+      ],
+      "explain": "Đáp án mẫu: đất ẩm. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

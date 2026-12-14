@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m4-31",
+  "bank": "M4",
+  "term": 1,
+  "title": "Bài 31: Hình bình hành, hình thoi",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hình bình hành XSEC, cạnh XS song song cạnh nào?",
+      "opts": [
+        "SE",
+        "EC",
+        "XC"
+      ],
+      "correct": 1,
+      "explain": "Các cạnh đối diện của hình bình hành song song."
+    },
+    {
+      "type": "mc",
+      "q": "Hình thoi VRGN có cạnh VR dài 8 cm. Cạnh RG dài bao nhiêu?",
+      "opts": [
+        "16",
+        "9",
+        "8"
+      ],
+      "correct": 2,
+      "explain": "Bốn cạnh hình thoi bằng nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Hình thoi QEDN cạnh 8 cm. Chu vi?",
+      "opts": [
+        "32",
+        "33",
+        "31"
+      ],
+      "correct": 0,
+      "explain": "4 × 8 = 32."
+    },
+    {
+      "type": "mc",
+      "q": "Hình ETXB có hai cặp cạnh đối diện song song. Kết luận chắc chắn?",
+      "opts": [
+        "Luôn là hình vuông",
+        "Luôn là hình chữ nhật",
+        "Là hình bình hành"
+      ],
+      "correct": 2,
+      "explain": "Đây là dấu hiệu của hình bình hành."
+    },
+    {
+      "type": "mc",
+      "q": "Hình bình hành RHPT có bốn cạnh bằng nhau. Có thể gọi là hình gì?",
+      "opts": [
+        "Hình thoi",
+        "Hình tam giác",
+        "Hình thang chỉ có một cặp cạnh song song"
+      ],
+      "correct": 0,
+      "explain": "Hình thoi có bốn cạnh bằng nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Hình bình hành DKLG, cạnh DK song song cạnh nào?",
+      "opts": [
+        "KL",
+        "DG",
+        "LG"
+      ],
+      "correct": 2,
+      "explain": "Các cạnh đối diện của hình bình hành song song."
+    },
+    {
+      "type": "mc",
+      "q": "Hình thoi MDCT có cạnh MD dài 5 cm. Cạnh DC dài bao nhiêu?",
+      "opts": [
+        "10",
+        "6",
+        "5"
+      ],
+      "correct": 2,
+      "explain": "Bốn cạnh hình thoi bằng nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Hình thoi BREH cạnh 3 cm. Chu vi?",
+      "opts": [
+        "11",
+        "12",
+        "13"
+      ],
+      "correct": 1,
+      "explain": "4 × 3 = 12."
+    },
+    {
+      "type": "tl",
+      "q": "Hình ZVHL có hai cặp cạnh đối diện song song. Kết luận chắc chắn?",
+      "answer": "Là hình bình hành",
+      "accepted": [
+        "Là hình bình hành"
+      ],
+      "explain": "Đây là dấu hiệu của hình bình hành."
+    },
+    {
+      "type": "tl",
+      "q": "Hình bình hành EPFM có bốn cạnh bằng nhau. Có thể gọi là hình gì?",
+      "answer": "Hình thoi",
+      "accepted": [
+        "Hình thoi"
+      ],
+      "explain": "Hình thoi có bốn cạnh bằng nhau."
+    }
+  ]
+}

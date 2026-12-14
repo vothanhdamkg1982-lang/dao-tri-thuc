@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m5-38",
+  "bank": "M5",
+  "term": 2,
+  "title": "Bài 38: Tìm hai số khi biết tổng và tỉ số của hai số đó",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 225, tỉ số số bé và số lớn là 4/5. Tìm số lớn.",
+      "opts": [
+        "125",
+        "100",
+        "225"
+      ],
+      "correct": 0,
+      "explain": "Tổng số phần là 9; một phần bằng 25; số cần tìm bằng 25 × 5 = 125."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 70, tỉ số số bé và số lớn là 2/5. Tìm số bé.",
+      "opts": [
+        "50",
+        "20",
+        "70"
+      ],
+      "correct": 1,
+      "explain": "Tổng số phần là 7; một phần bằng 10; số cần tìm bằng 10 × 2 = 20."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 88, tỉ số số bé và số lớn là 1/3. Tìm số lớn.",
+      "opts": [
+        "66",
+        "88",
+        "22"
+      ],
+      "correct": 0,
+      "explain": "Tổng số phần là 4; một phần bằng 22; số cần tìm bằng 22 × 3 = 66."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 264, tỉ số số bé và số lớn là 4/7. Tìm số bé.",
+      "opts": [
+        "264",
+        "168",
+        "96"
+      ],
+      "correct": 2,
+      "explain": "Tổng số phần là 11; một phần bằng 24; số cần tìm bằng 24 × 4 = 96."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 140, tỉ số số bé và số lớn là 3/4. Tìm số lớn.",
+      "opts": [
+        "60",
+        "80",
+        "140"
+      ],
+      "correct": 1,
+      "explain": "Tổng số phần là 7; một phần bằng 20; số cần tìm bằng 20 × 4 = 80."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 132, tỉ số số bé và số lớn là 4/7. Tìm số lớn.",
+      "opts": [
+        "84",
+        "132",
+        "48"
+      ],
+      "correct": 0,
+      "explain": "Tổng số phần là 11; một phần bằng 12; số cần tìm bằng 12 × 7 = 84."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 90, tỉ số số bé và số lớn là 4/6. Tìm số bé.",
+      "opts": [
+        "36",
+        "54",
+        "90"
+      ],
+      "correct": 0,
+      "explain": "Tổng số phần là 10; một phần bằng 9; số cần tìm bằng 9 × 4 = 36."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 36, tỉ số số bé và số lớn là 1/3. Tìm số lớn.",
+      "opts": [
+        "27",
+        "9",
+        "36"
+      ],
+      "correct": 0,
+      "explain": "Tổng số phần là 4; một phần bằng 9; số cần tìm bằng 9 × 3 = 27."
+    },
+    {
+      "type": "tl",
+      "q": "Hai số có tổng 144, tỉ số số bé và số lớn là 4/8. Tìm số bé. (Chỉ nhập số.)",
+      "answer": "48",
+      "accepted": [
+        "48"
+      ],
+      "explain": "Tổng số phần là 12; một phần bằng 12; số cần tìm bằng 12 × 4 = 48."
+    },
+    {
+      "type": "tl",
+      "q": "Hai số có tổng 147, tỉ số số bé và số lớn là 2/5. Tìm số lớn. (Chỉ nhập số.)",
+      "answer": "105",
+      "accepted": [
+        "105"
+      ],
+      "explain": "Tổng số phần là 7; một phần bằng 21; số cần tìm bằng 21 × 5 = 105."
+    }
+  ]
+}

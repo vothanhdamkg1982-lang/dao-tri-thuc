@@ -1,0 +1,121 @@
+{
+  "v": 1,
+  "id": "lesson-m3-78",
+  "bank": "M3",
+  "term": 2,
+  "title": "Bài 78: Ôn tập phép nhân, phép chia trong phạm vi 100 000",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Mỗi thùng có 17264 gói. 3 thùng có bao nhiêu gói?",
+      "opts": [
+        "51792",
+        "69056",
+        "34528"
+      ],
+      "correct": 0,
+      "explain": "17264 × 3 = 51792."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 12732 : 2.",
+      "opts": [
+        "6367",
+        "6366",
+        "6365"
+      ],
+      "correct": 1,
+      "explain": "12732 : 2 = 6366."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 13236 × 3.",
+      "opts": [
+        "39708",
+        "39720",
+        "39712"
+      ],
+      "correct": 0,
+      "explain": "13236 × 3 = 39708."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 18168 : 2.",
+      "opts": [
+        "9083",
+        "9084",
+        "9082"
+      ],
+      "correct": 1,
+      "explain": "18168 : 2 = 9084."
+    },
+    {
+      "type": "mc",
+      "q": "Tích 13573 × 2 lớn hơn tích 13573 × 1 bao nhiêu?",
+      "opts": [
+        "13573",
+        "13574",
+        "2"
+      ],
+      "correct": 0,
+      "explain": "Hơn đúng một lần 13573."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 18828 : 2.",
+      "opts": [
+        "9414",
+        "9416",
+        "9415"
+      ],
+      "correct": 0,
+      "explain": "18828 : 2 = 9414."
+    },
+    {
+      "type": "mc",
+      "q": "2 kho có cùng 14750 bao mỗi kho. Tất cả bao nhiêu bao?",
+      "opts": [
+        "29500",
+        "29510",
+        "29490"
+      ],
+      "correct": 0,
+      "explain": "14750 × 2 = 29500."
+    },
+    {
+      "type": "mc",
+      "q": "Chia đều 18152 quyển vở cho 2 lớp. Mỗi lớp được bao nhiêu?",
+      "opts": [
+        "9076",
+        "9078",
+        "9075"
+      ],
+      "correct": 0,
+      "explain": "18152 : 2 = 9076."
+    },
+    {
+      "type": "tl",
+      "q": "Mỗi xe chở 10432 kg, 4 xe chở bao nhiêu kg? (Chỉ nhập số.)",
+      "answer": "41728",
+      "accepted": [
+        "41728",
+        "41728 kg",
+        "41728kg",
+        "41 728"
+      ],
+      "explain": "10432 × 4 = 41728."
+    },
+    {
+      "type": "tl",
+      "q": "Có 15715 viên bi, xếp mỗi túi 3 viên. Xếp được bao nhiêu túi đầy? (Chỉ nhập số.)",
+      "answer": "5238",
+      "accepted": [
+        "5238",
+        "5238 túi",
+        "5238túi",
+        "5 238"
+      ],
+      "explain": "15715 : 3 được 5238, dư 1."
+    }
+  ]
+}

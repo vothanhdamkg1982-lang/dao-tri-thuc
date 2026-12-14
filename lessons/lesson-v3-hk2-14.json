@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk2-14",
+  "bank": "V3",
+  "term": 2,
+  "title": "Bài 14: Học nghề",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHuy đến thăm xưởng làm gốm cùng người lớn. Cô thợ hướng dẫn em nặn thử một chiếc đĩa nhỏ bằng đất mềm. Mép đĩa chưa đều, Huy xin làm lại và quan sát cách cô đặt tay. Em nhận ra học nghề cần luyện tập và chịu khó hỏi.\nVì sao Huy xin làm lại?",
+      "opts": [
+        "Muốn dùng hết đất của cô",
+        "Muốn đổi sang nghề khác",
+        "Muốn sửa phần mép chưa đều"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Muốn sửa phần mép chưa đều. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHuy đến thăm xưởng làm gốm cùng người lớn. Cô thợ hướng dẫn em nặn thử một chiếc đĩa nhỏ bằng đất mềm. Mép đĩa chưa đều, Huy xin làm lại và quan sát cách cô đặt tay. Em nhận ra học nghề cần luyện tập và chịu khó hỏi.\nCách học của Huy đáng quý ở điểm nào?",
+      "opts": [
+        "Quan sát, hỏi và thực hành lại",
+        "Chỉ xem sản phẩm cuối cùng",
+        "Không quan tâm lời hướng dẫn"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Quan sát, hỏi và thực hành lại. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHuy đến thăm xưởng làm gốm cùng người lớn. Cô thợ hướng dẫn em nặn thử một chiếc đĩa nhỏ bằng đất mềm. Mép đĩa chưa đều, Huy xin làm lại và quan sát cách cô đặt tay. Em nhận ra học nghề cần luyện tập và chịu khó hỏi.\nNếu học một kĩ năng mới, nên làm gì?",
+      "opts": [
+        "Giấu mọi chỗ chưa hiểu",
+        "Đòi thành thạo ngay lần đầu",
+        "Thực hành từng bước và sửa lỗi"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Thực hành từng bước và sửa lỗi. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Dấu gạch ngang ở đầu dòng “– Cháu muốn nặn lại chiếc đĩa ạ.” có tác dụng gì?",
+      "opts": [
+        "Kết thúc đoạn văn",
+        "Nối hai tiếng của một từ",
+        "Đánh dấu lời nói trực tiếp"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Đánh dấu lời nói trực tiếp. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Học nghề”, từ ngữ nào chỉ sự vật?",
+      "opts": [
+        "nặn",
+        "kiên nhẫn",
+        "đất mềm"
+      ],
+      "correct": 2,
+      "explain": "“đất mềm” là từ ngữ chỉ sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: hoạt động – đặc điểm?",
+      "opts": [
+        "nặn – kiên nhẫn",
+        "đất mềm – nặn",
+        "kiên nhẫn – đất mềm"
+      ],
+      "correct": 0,
+      "explain": "“nặn – kiên nhẫn” lần lượt chỉ hoạt động – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Cô thợ làm …",
+      "opts": [
+        "gớm",
+        "gỗm",
+        "gốm"
+      ],
+      "correct": 2,
+      "explain": "Cách viết phù hợp trong câu là “gốm”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Huy đến thăm xưởng làm gốm cùng người lớn,",
+        "huy đến thăm xưởng làm gốm cùng người lớn.",
+        "Huy đến thăm xưởng làm gốm cùng người lớn."
+      ],
+      "correct": 2,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHuy đến thăm xưởng làm gốm cùng người lớn. Cô thợ hướng dẫn em nặn thử một chiếc đĩa nhỏ bằng đất mềm. Mép đĩa chưa đều, Huy xin làm lại và quan sát cách cô đặt tay. Em nhận ra học nghề cần luyện tập và chịu khó hỏi.\nHuy nặn vật gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "chiếc đĩa nhỏ",
+      "accepted": [
+        "chiếc đĩa nhỏ",
+        "đĩa",
+        "chiếc đĩa"
+      ],
+      "explain": "Đáp án mẫu: chiếc đĩa nhỏ. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHuy đến thăm xưởng làm gốm cùng người lớn. Cô thợ hướng dẫn em nặn thử một chiếc đĩa nhỏ bằng đất mềm. Mép đĩa chưa đều, Huy xin làm lại và quan sát cách cô đặt tay. Em nhận ra học nghề cần luyện tập và chịu khó hỏi.\nBộ phận nào chưa đều? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "mép đĩa",
+      "accepted": [
+        "mép đĩa",
+        "mép"
+      ],
+      "explain": "Đáp án mẫu: mép đĩa. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk1-09",
+  "bank": "V2",
+  "term": 1,
+  "title": "Bài 9: Cô giáo lớp em",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nCô Hạnh viết mẫu trên bảng rồi đi xem từng bàn. Thấy Vân viết chưa đều, cô nhẹ nhàng chỉ cách đặt bút. Vân sửa từng nét và viết đẹp hơn.\nCô giúp Vân bằng cách nào?",
+      "opts": [
+        "Chỉ cách đặt bút",
+        "Viết hộ cả bài",
+        "Xóa vở của Vân"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Chỉ cách đặt bút. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nCô Hạnh viết mẫu trên bảng rồi đi xem từng bàn. Thấy Vân viết chưa đều, cô nhẹ nhàng chỉ cách đặt bút. Vân sửa từng nét và viết đẹp hơn.\nVân tiến bộ nhờ điều gì?",
+      "opts": [
+        "Không cần tập",
+        "Chỉ nhìn bạn",
+        "Tự sửa theo lời hướng dẫn"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Tự sửa theo lời hướng dẫn. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nCô Hạnh viết mẫu trên bảng rồi đi xem từng bàn. Thấy Vân viết chưa đều, cô nhẹ nhàng chỉ cách đặt bút. Vân sửa từng nét và viết đẹp hơn.\nLời nào thể hiện lòng biết ơn?",
+      "opts": [
+        "Em cảm ơn cô đã hướng dẫn ạ.",
+        "Cô viết hộ em đi!",
+        "Em không cần cô."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Em cảm ơn cô đã hướng dẫn ạ.. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào viết hoa tên riêng đúng?",
+      "opts": [
+        "Cô Hạnh hướng dẫn Vân.",
+        "cô Hạnh hướng dẫn Vân.",
+        "Cô hạnh hướng dẫn vân."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Cô Hạnh hướng dẫn Vân.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Cô giáo lớp em”.",
+      "opts": [
+        "nhẹ nhàng",
+        "viết",
+        "bảng"
+      ],
+      "correct": 1,
+      "explain": "“viết” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ sự vật (người, vật, nơi chốn) trong nhóm từ của chủ đề “Cô giáo lớp em”.",
+      "opts": [
+        "bảng",
+        "nhẹ nhàng",
+        "viết"
+      ],
+      "correct": 0,
+      "explain": "“bảng” gọi tên sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Vân cố gắng viết từng … chữ cho đều.",
+      "opts": [
+        "nét",
+        "néc",
+        "lét"
+      ],
+      "correct": 0,
+      "explain": "Trong câu này, cách viết đúng là “nét”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Cô Hạnh viết mẫu trên bảng rồi đi xem từng bàn,",
+        "Cô Hạnh viết mẫu trên bảng rồi đi xem từng bàn.",
+        "cô Hạnh viết mẫu trên bảng rồi đi xem từng bàn."
+      ],
+      "correct": 1,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nCô Hạnh viết mẫu trên bảng rồi đi xem từng bàn. Thấy Vân viết chưa đều, cô nhẹ nhàng chỉ cách đặt bút. Vân sửa từng nét và viết đẹp hơn.\nCô giáo tên gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "Hạnh",
+      "accepted": [
+        "Hạnh"
+      ],
+      "explain": "Đáp án mẫu: Hạnh. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nCô Hạnh viết mẫu trên bảng rồi đi xem từng bàn. Thấy Vân viết chưa đều, cô nhẹ nhàng chỉ cách đặt bút. Vân sửa từng nét và viết đẹp hơn.\nVân sửa từng gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "nét",
+      "accepted": [
+        "nét"
+      ],
+      "explain": "Đáp án mẫu: nét. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

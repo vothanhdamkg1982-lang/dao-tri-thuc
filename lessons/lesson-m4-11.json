@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m4-11",
+  "bank": "M4",
+  "term": 1,
+  "title": "Bài 11: Hàng và lớp",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trong số 871342869, giá trị của chữ số ở hàng chục triệu là bao nhiêu?",
+      "opts": [
+        "70000000",
+        "80000000",
+        "90000000"
+      ],
+      "correct": 0,
+      "explain": "7 × 10000000 = 70000000."
+    },
+    {
+      "type": "mc",
+      "q": "Trong ba số 569235331, 569235332, 569235342, số bé nhất là số nào?",
+      "opts": [
+        "569235332",
+        "569235331",
+        "569235342"
+      ],
+      "correct": 1,
+      "explain": "So sánh các chữ số từ hàng cao nhất đến hàng thấp hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Trong số 802506418, giá trị của chữ số ở hàng trăm nghìn là bao nhiêu?",
+      "opts": [
+        "500000",
+        "600000",
+        "700000"
+      ],
+      "correct": 0,
+      "explain": "5 × 100000 = 500000."
+    },
+    {
+      "type": "mc",
+      "q": "Trong số 596585989, giá trị của chữ số ở hàng triệu là bao nhiêu?",
+      "opts": [
+        "8000000",
+        "6000000",
+        "7000000"
+      ],
+      "correct": 1,
+      "explain": "6 × 1000000 = 6000000."
+    },
+    {
+      "type": "mc",
+      "q": "Trong số 100801786, giá trị của chữ số ở hàng triệu là bao nhiêu?",
+      "opts": [
+        "1000000",
+        "0",
+        "2000000"
+      ],
+      "correct": 1,
+      "explain": "0 × 1000000 = 0."
+    },
+    {
+      "type": "mc",
+      "q": "Trong số 950177679, giá trị của chữ số ở hàng triệu là bao nhiêu?",
+      "opts": [
+        "2000000",
+        "0",
+        "1000000"
+      ],
+      "correct": 1,
+      "explain": "0 × 1000000 = 0."
+    },
+    {
+      "type": "mc",
+      "q": "Trong ba số 834899590, 834899578, 834899577, số bé nhất là số nào?",
+      "opts": [
+        "834899578",
+        "834899590",
+        "834899577"
+      ],
+      "correct": 2,
+      "explain": "So sánh các chữ số từ hàng cao nhất đến hàng thấp hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Trong số 369250575, giá trị của chữ số ở hàng nghìn là bao nhiêu?",
+      "opts": [
+        "0",
+        "2000",
+        "1000"
+      ],
+      "correct": 0,
+      "explain": "0 × 1000 = 0."
+    },
+    {
+      "type": "tl",
+      "q": "Trong số 303224704, giá trị của chữ số ở hàng nghìn là bao nhiêu? (Chỉ nhập số.)",
+      "answer": "4000",
+      "accepted": [
+        "4000",
+        "4 000"
+      ],
+      "explain": "4 × 1000 = 4000."
+    },
+    {
+      "type": "tl",
+      "q": "Trong số 163140250, giá trị của chữ số ở hàng triệu là bao nhiêu? (Chỉ nhập số.)",
+      "answer": "3000000",
+      "accepted": [
+        "3000000",
+        "3 000 000"
+      ],
+      "explain": "3 × 1000000 = 3000000."
+    }
+  ]
+}

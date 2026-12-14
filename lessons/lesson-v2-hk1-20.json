@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk1-20",
+  "bank": "V2",
+  "term": 1,
+  "title": "Bài 20: Nhím nâu kết bạn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột bạn nhỏ mới đến sân chơi thường ngồi riêng. Khoa mang hai quả bóng mềm đến và mời bạn chuyền bóng. Sau vài lượt, bạn mỉm cười rồi rủ thêm một người cùng chơi.\nĐiều gì giúp bạn mới hòa nhập?",
+      "opts": [
+        "Bị giành bóng",
+        "Việc bị bỏ một mình",
+        "Lời mời cùng chơi"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Lời mời cùng chơi. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột bạn nhỏ mới đến sân chơi thường ngồi riêng. Khoa mang hai quả bóng mềm đến và mời bạn chuyền bóng. Sau vài lượt, bạn mỉm cười rồi rủ thêm một người cùng chơi.\nBạn mới thay đổi thế nào?",
+      "opts": [
+        "Không thay đổi",
+        "Từ ngồi riêng đến cùng chơi",
+        "Từ vui đến bỏ về"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Từ ngồi riêng đến cùng chơi. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột bạn nhỏ mới đến sân chơi thường ngồi riêng. Khoa mang hai quả bóng mềm đến và mời bạn chuyền bóng. Sau vài lượt, bạn mỉm cười rồi rủ thêm một người cùng chơi.\nNếu thấy bạn nhút nhát, em nên làm gì?",
+      "opts": [
+        "Mời bạn tham gia nhẹ nhàng",
+        "Trêu bạn",
+        "Ép bạn chơi ngay"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Mời bạn tham gia nhẹ nhàng. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nêu hoạt động nào đúng?",
+      "opts": [
+        "Quả bóng mềm.",
+        "Khoa chuyền bóng.",
+        "Khoa là bạn em."
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Khoa chuyền bóng.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Nhím nâu kết bạn”.",
+      "opts": [
+        "bóng",
+        "chuyền",
+        "mềm"
+      ],
+      "correct": 1,
+      "explain": "“chuyền” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Nhím nâu kết bạn”.",
+      "opts": [
+        "mềm",
+        "bóng",
+        "chuyền"
+      ],
+      "correct": 0,
+      "explain": "“mềm” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Khoa mời bạn mới cùng … bóng.",
+      "opts": [
+        "chuyền",
+        "chiền",
+        "chuyềnn"
+      ],
+      "correct": 0,
+      "explain": "Trong câu này, cách viết đúng là “chuyền”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Một bạn nhỏ mới đến sân chơi thường ngồi riêng,",
+        "một bạn nhỏ mới đến sân chơi thường ngồi riêng.",
+        "Một bạn nhỏ mới đến sân chơi thường ngồi riêng."
+      ],
+      "correct": 2,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột bạn nhỏ mới đến sân chơi thường ngồi riêng. Khoa mang hai quả bóng mềm đến và mời bạn chuyền bóng. Sau vài lượt, bạn mỉm cười rồi rủ thêm một người cùng chơi.\nKhoa mang bao nhiêu quả bóng? (Viết ngắn gọn, có dấu.)",
+      "answer": "hai",
+      "accepted": [
+        "hai",
+        "2",
+        "hai quả",
+        "2 quả"
+      ],
+      "explain": "Đáp án mẫu: hai. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột bạn nhỏ mới đến sân chơi thường ngồi riêng. Khoa mang hai quả bóng mềm đến và mời bạn chuyền bóng. Sau vài lượt, bạn mỉm cười rồi rủ thêm một người cùng chơi.\nBạn mới làm gì sau vài lượt? (Viết ngắn gọn, có dấu.)",
+      "answer": "mỉm cười",
+      "accepted": [
+        "mỉm cười",
+        "cười"
+      ],
+      "explain": "Đáp án mẫu: mỉm cười. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

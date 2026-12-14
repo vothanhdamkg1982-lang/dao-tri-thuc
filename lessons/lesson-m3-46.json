@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m3-46",
+  "bank": "M3",
+  "term": 2,
+  "title": "Bài 46: So sánh các số trong phạm vi 10 000",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền dấu: 4661 … 4671.",
+      "opts": [
+        "=",
+        ">",
+        "<"
+      ],
+      "correct": 2,
+      "explain": "Hai số cùng số chữ số, số bên trái bé hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 4661 … 4651.",
+      "opts": [
+        "=",
+        ">",
+        "<"
+      ],
+      "correct": 1,
+      "explain": "Số bên trái lớn hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Số lớn nhất trong 4651, 4671, 4661 là?",
+      "opts": [
+        "4651",
+        "4671",
+        "4661"
+      ],
+      "correct": 1,
+      "explain": "4651 < 4661 < 4671."
+    },
+    {
+      "type": "mc",
+      "q": "Số bé nhất trong 4671, 4661, 4651 là?",
+      "opts": [
+        "4671",
+        "4651",
+        "4661"
+      ],
+      "correct": 1,
+      "explain": "4651 < 4661 < 4671."
+    },
+    {
+      "type": "mc",
+      "q": "Xếp tăng dần ba số 4661, 4671, 4651.",
+      "opts": [
+        "4661; 4651; 4671",
+        "4671; 4661; 4651",
+        "4651; 4661; 4671"
+      ],
+      "correct": 2,
+      "explain": "Từ bé đến lớn."
+    },
+    {
+      "type": "mc",
+      "q": "Số nằm giữa 4660 và 4662 là?",
+      "opts": [
+        "4660",
+        "4662",
+        "4661"
+      ],
+      "correct": 2,
+      "explain": "Hai số liền kề với 4661."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 4761 … 4671.",
+      "opts": [
+        "=",
+        "<",
+        ">"
+      ],
+      "correct": 2,
+      "explain": "Hơn 90 đơn vị."
+    },
+    {
+      "type": "mc",
+      "q": "Trong 4661, 4662, 4660, số lớn nhất?",
+      "opts": [
+        "4661",
+        "4660",
+        "4662"
+      ],
+      "correct": 2,
+      "explain": "Số liền sau lớn hơn số đã cho."
+    },
+    {
+      "type": "tl",
+      "q": "Viết số lớn hơn 4661 đúng 1 đơn vị (Chỉ nhập số.)",
+      "answer": "4662",
+      "accepted": [
+        "4662",
+        "4 662"
+      ],
+      "explain": "4661 + 1 = 4662."
+    },
+    {
+      "type": "tl",
+      "q": "Số bé hơn 4661 đúng 1 đơn vị? (Chỉ nhập số.)",
+      "answer": "4660",
+      "accepted": [
+        "4660",
+        "4 660"
+      ],
+      "explain": "4661 - 1 = 4660."
+    }
+  ]
+}

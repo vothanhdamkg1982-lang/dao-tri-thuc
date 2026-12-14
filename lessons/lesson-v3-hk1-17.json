@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk1-17",
+  "bank": "V3",
+  "term": 1,
+  "title": "Bài 17: Ngưỡng cửa",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMỗi chiều đi học về, Thảo thường dừng ở cửa nhà để chào bà. Một hôm bà đi khám bệnh, ngưỡng cửa vắng lặng khiến em thấy thiếu tiếng chào quen thuộc. Thảo đặt dép ngay ngắn rồi viết mẩu giấy hỏi thăm bà.\nVì sao Thảo thấy ngưỡng cửa khác ngày thường?",
+      "opts": [
+        "Thiếu bà và lời chào quen thuộc",
+        "Cửa nhà được thay bằng cửa mới",
+        "Thảo đi học về muộn hơn"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Thiếu bà và lời chào quen thuộc. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMỗi chiều đi học về, Thảo thường dừng ở cửa nhà để chào bà. Một hôm bà đi khám bệnh, ngưỡng cửa vắng lặng khiến em thấy thiếu tiếng chào quen thuộc. Thảo đặt dép ngay ngắn rồi viết mẩu giấy hỏi thăm bà.\nMẩu giấy hỏi thăm thể hiện điều gì?",
+      "opts": [
+        "Muốn sửa lại cửa nhà",
+        "Muốn bà mua dép mới",
+        "Tình cảm quan tâm đến bà"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Tình cảm quan tâm đến bà. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMỗi chiều đi học về, Thảo thường dừng ở cửa nhà để chào bà. Một hôm bà đi khám bệnh, ngưỡng cửa vắng lặng khiến em thấy thiếu tiếng chào quen thuộc. Thảo đặt dép ngay ngắn rồi viết mẩu giấy hỏi thăm bà.\nHình ảnh ngưỡng cửa gợi điều gì?",
+      "opts": [
+        "Những kỉ niệm thân thuộc trong gia đình",
+        "Một vật trang trí ở trường",
+        "Một nơi chỉ để cất đồ"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Những kỉ niệm thân thuộc trong gia đình. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu được tình cảm với ngôi nhà bằng một chi tiết cụ thể?",
+      "opts": [
+        "Em ở trong nhà.",
+        "Em nhớ tiếng bà chào mỗi chiều ở ngưỡng cửa.",
+        "Nhà em có một cửa."
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Em nhớ tiếng bà chào mỗi chiều ở ngưỡng cửa.. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Ngưỡng cửa”, từ ngữ nào chỉ hoạt động?",
+      "opts": [
+        "chào",
+        "ngưỡng cửa",
+        "vắng lặng"
+      ],
+      "correct": 0,
+      "explain": "“chào” là từ ngữ chỉ hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – đặc điểm?",
+      "opts": [
+        "chào – ngưỡng cửa",
+        "ngưỡng cửa – vắng lặng",
+        "vắng lặng – chào"
+      ],
+      "correct": 1,
+      "explain": "“ngưỡng cửa – vắng lặng” lần lượt chỉ sự vật – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Thảo đặt dép … ngắn.",
+      "opts": [
+        "ngây",
+        "ngai",
+        "ngay"
+      ],
+      "correct": 2,
+      "explain": "Cách viết phù hợp trong câu là “ngay”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "mỗi chiều đi học về, Thảo thường dừng ở cửa nhà để chào bà.",
+        "Mỗi chiều đi học về, Thảo thường dừng ở cửa nhà để chào bà.",
+        "Mỗi chiều đi học về, Thảo thường dừng ở cửa nhà để chào bà,"
+      ],
+      "correct": 1,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMỗi chiều đi học về, Thảo thường dừng ở cửa nhà để chào bà. Một hôm bà đi khám bệnh, ngưỡng cửa vắng lặng khiến em thấy thiếu tiếng chào quen thuộc. Thảo đặt dép ngay ngắn rồi viết mẩu giấy hỏi thăm bà.\nBà đi đâu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "khám bệnh",
+      "accepted": [
+        "khám bệnh",
+        "đi khám bệnh"
+      ],
+      "explain": "Đáp án mẫu: khám bệnh. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMỗi chiều đi học về, Thảo thường dừng ở cửa nhà để chào bà. Một hôm bà đi khám bệnh, ngưỡng cửa vắng lặng khiến em thấy thiếu tiếng chào quen thuộc. Thảo đặt dép ngay ngắn rồi viết mẩu giấy hỏi thăm bà.\nThảo viết gì cho bà? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "mẩu giấy hỏi thăm",
+      "accepted": [
+        "mẩu giấy hỏi thăm",
+        "giấy hỏi thăm"
+      ],
+      "explain": "Đáp án mẫu: mẩu giấy hỏi thăm. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

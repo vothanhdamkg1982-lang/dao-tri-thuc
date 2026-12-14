@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m4-05",
+  "bank": "M4",
+  "term": 1,
+  "title": "Bài 5: Giải bài toán có ba bước tính",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Cửa hàng có 22 hộp, mỗi hộp 6 bút; nhập thêm 8 hộp cùng loại rồi bán 3 bút. Còn bao nhiêu bút?",
+      "opts": [
+        "177",
+        "176",
+        "178"
+      ],
+      "correct": 0,
+      "explain": "22 × 6+8 × 6-3 = 177."
+    },
+    {
+      "type": "mc",
+      "q": "Lớp A có 49 quyển sách, B hơn A 6 quyển, C ít hơn B 2 quyển. Cả ba lớp có bao nhiêu?",
+      "opts": [
+        "157",
+        "156",
+        "158"
+      ],
+      "correct": 0,
+      "explain": "49+(49+6)+(49+6-2) = 157."
+    },
+    {
+      "type": "mc",
+      "q": "Mua 3 túi mỗi túi 34 quả và 7 túi mỗi túi 4 quả. Có tất cả bao nhiêu quả?",
+      "opts": [
+        "130",
+        "129",
+        "131"
+      ],
+      "correct": 0,
+      "explain": "3 × 34+7 × 4 = 130."
+    },
+    {
+      "type": "mc",
+      "q": "Có 306 viên bi chia đều 9 túi. Bớt mỗi túi 7 viên, sau đó lấy 7 túi. Có bao nhiêu viên trong 7 túi đó?",
+      "opts": [
+        "189",
+        "190",
+        "188"
+      ],
+      "correct": 0,
+      "explain": "(306 : 9-7) × 7 = 189."
+    },
+    {
+      "type": "mc",
+      "q": "Vườn có 42 cây cam, cây xoài gấp 3 lần cây cam, cây ổi ít hơn xoài 5 cây. Tổng số cây?",
+      "opts": [
+        "290",
+        "289",
+        "288"
+      ],
+      "correct": 1,
+      "explain": "42+42 × 3+(42 × 3-5) = 289."
+    },
+    {
+      "type": "mc",
+      "q": "Cửa hàng có 17 hộp, mỗi hộp 4 bút; nhập thêm 8 hộp cùng loại rồi bán 3 bút. Còn bao nhiêu bút?",
+      "opts": [
+        "98",
+        "97",
+        "96"
+      ],
+      "correct": 1,
+      "explain": "17 × 4+8 × 4-3 = 97."
+    },
+    {
+      "type": "mc",
+      "q": "Lớp A có 37 quyển sách, B hơn A 5 quyển, C ít hơn B 5 quyển. Cả ba lớp có bao nhiêu?",
+      "opts": [
+        "115",
+        "116",
+        "117"
+      ],
+      "correct": 1,
+      "explain": "37+(37+5)+(37+5-5) = 116."
+    },
+    {
+      "type": "mc",
+      "q": "Mua 4 túi mỗi túi 41 quả và 4 túi mỗi túi 5 quả. Có tất cả bao nhiêu quả?",
+      "opts": [
+        "185",
+        "183",
+        "184"
+      ],
+      "correct": 2,
+      "explain": "4 × 41+4 × 5 = 184."
+    },
+    {
+      "type": "tl",
+      "q": "Có 140 viên bi chia đều 5 túi. Bớt mỗi túi 2 viên, sau đó lấy 6 túi. Có bao nhiêu viên trong 6 túi đó? (Chỉ nhập số.)",
+      "answer": "156",
+      "accepted": [
+        "156"
+      ],
+      "explain": "(140 : 5-2) × 6 = 156."
+    },
+    {
+      "type": "tl",
+      "q": "Vườn có 46 cây cam, cây xoài gấp 4 lần cây cam, cây ổi ít hơn xoài 3 cây. Tổng số cây? (Chỉ nhập số.)",
+      "answer": "411",
+      "accepted": [
+        "411"
+      ],
+      "explain": "46+46 × 4+(46 × 4-3) = 411."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk1-30",
+  "bank": "V2",
+  "term": 1,
+  "title": "Bài 30: Thương ông",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nÔng đi bộ chậm vì chân đau. Tín kéo ghế lại gần rồi lấy kính cho ông đọc báo. Ông vui vẻ cảm ơn Tín.\nVì sao Tín kéo ghế lại gần?",
+      "opts": [
+        "Để giấu kính",
+        "Để ông phải đi xa",
+        "Để ông dễ ngồi nghỉ"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Để ông dễ ngồi nghỉ. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nÔng đi bộ chậm vì chân đau. Tín kéo ghế lại gần rồi lấy kính cho ông đọc báo. Ông vui vẻ cảm ơn Tín.\nViệc lấy kính giúp ông làm gì?",
+      "opts": [
+        "Đi chợ",
+        "Tưới cây",
+        "Đọc báo"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Đọc báo. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nÔng đi bộ chậm vì chân đau. Tín kéo ghế lại gần rồi lấy kính cho ông đọc báo. Ông vui vẻ cảm ơn Tín.\nNếu ông cần đứng dậy, em nên làm gì?",
+      "opts": [
+        "Kéo ông thật mạnh",
+        "Hỏi ông cần giúp và gọi người lớn nếu cần",
+        "Chạy đi nơi khác"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Hỏi ông cần giúp và gọi người lớn nếu cần. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu hoạt động của Tín?",
+      "opts": [
+        "Ông đi chậm.",
+        "Chiếc ghế thấp.",
+        "Tín lấy kính."
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Tín lấy kính.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Thương ông”.",
+      "opts": [
+        "kính",
+        "kéo",
+        "vui vẻ"
+      ],
+      "correct": 1,
+      "explain": "“kéo” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Thương ông”.",
+      "opts": [
+        "kính",
+        "kéo",
+        "vui vẻ"
+      ],
+      "correct": 2,
+      "explain": "“vui vẻ” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Tín lấy … mắt cho ông đọc báo.",
+      "opts": [
+        "kính",
+        "kín",
+        "cính"
+      ],
+      "correct": 0,
+      "explain": "Trong câu này, cách viết đúng là “kính”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Ông đi bộ chậm vì chân đau.",
+        "Ông đi bộ chậm vì chân đau,",
+        "ông đi bộ chậm vì chân đau."
+      ],
+      "correct": 0,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nÔng đi bộ chậm vì chân đau. Tín kéo ghế lại gần rồi lấy kính cho ông đọc báo. Ông vui vẻ cảm ơn Tín.\nÔng đau ở đâu? (Viết ngắn gọn, có dấu.)",
+      "answer": "chân",
+      "accepted": [
+        "chân"
+      ],
+      "explain": "Đáp án mẫu: chân. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nÔng đi bộ chậm vì chân đau. Tín kéo ghế lại gần rồi lấy kính cho ông đọc báo. Ông vui vẻ cảm ơn Tín.\nTín kéo vật gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "ghế",
+      "accepted": [
+        "ghế"
+      ],
+      "explain": "Đáp án mẫu: ghế. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

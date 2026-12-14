@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-review-m4-hk1",
+  "bank": "M4",
+  "term": 1,
+  "title": "Ôn tập cuối học kỳ I",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trong số 29031, giá trị của chữ số ở hàng trăm là bao nhiêu?",
+      "opts": [
+        "100",
+        "0",
+        "200"
+      ],
+      "correct": 1,
+      "explain": "0 × 100 = 0."
+    },
+    {
+      "type": "mc",
+      "q": "Lớp A có 49 quyển sách, B hơn A 6 quyển, C ít hơn B 2 quyển. Cả ba lớp có bao nhiêu?",
+      "opts": [
+        "157",
+        "156",
+        "158"
+      ],
+      "correct": 0,
+      "explain": "49+(49+6)+(49+6-2) = 157."
+    },
+    {
+      "type": "mc",
+      "q": "Góc A 20°, góc B 180°. Góc B hơn A bao nhiêu độ?",
+      "opts": [
+        "159",
+        "161",
+        "160"
+      ],
+      "correct": 2,
+      "explain": "180-20 = 160."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn 6648083 đến hàng trăm nghìn, được số nào?",
+      "opts": [
+        "6600000",
+        "6500000",
+        "6700000"
+      ],
+      "correct": 0,
+      "explain": "Hai mốc tròn là 6600000 và 6700000; chọn mốc gần hơn (giữa hai mốc thì làm tròn lên)."
+    },
+    {
+      "type": "mc",
+      "q": "Cần thêm bao nhiêu kg vào 7004 kg để đủ 8 tấn?",
+      "opts": [
+        "995",
+        "996",
+        "997"
+      ],
+      "correct": 1,
+      "explain": "(7+1) × 1000-7004 = 996."
+    },
+    {
+      "type": "mc",
+      "q": "8 phút bằng bao nhiêu giây?",
+      "opts": [
+        "479",
+        "480",
+        "481"
+      ],
+      "correct": 1,
+      "explain": "8 × 60 = 480."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 36 và hiệu 18. Tìm số bé.",
+      "opts": [
+        "54",
+        "18",
+        "9"
+      ],
+      "correct": 2,
+      "explain": "(36-18) : 2 = 9."
+    },
+    {
+      "type": "mc",
+      "q": "Hai đường thẳng GR và SV cùng vuông góc với một đường thẳng và không trùng nhau. Quan hệ?",
+      "opts": [
+        "Song song",
+        "Vuông góc",
+        "Cắt nhau tại một điểm"
+      ],
+      "correct": 0,
+      "explain": "Hai đường thẳng song song không có điểm chung; các cạnh đối diện hình chữ nhật song song."
+    },
+    {
+      "type": "tl",
+      "q": "Số liền trước của 146362568 là số nào? (Chỉ nhập số.)",
+      "answer": "146362567",
+      "accepted": [
+        "146362567",
+        "146 362 567"
+      ],
+      "explain": "146362568-1 = 146362567."
+    },
+    {
+      "type": "tl",
+      "q": "Vườn có 13 cây cam, cây xoài gấp 6 lần cây cam, cây ổi ít hơn xoài 8 cây. Tổng số cây? (Chỉ nhập số.)",
+      "answer": "161",
+      "accepted": [
+        "161"
+      ],
+      "explain": "13+13 × 6+(13 × 6-8) = 161."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m3-66",
+  "bank": "M3",
+  "term": 2,
+  "title": "Bài 66: Xem đồng hồ. Tháng - năm",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đồng hồ chỉ 9 giờ 15 phút. Sau 15 phút là 9 giờ bao nhiêu phút?",
+      "opts": [
+        "29",
+        "30",
+        "31"
+      ],
+      "correct": 1,
+      "explain": "15 + 15 = 30."
+    },
+    {
+      "type": "mc",
+      "q": "Kim phút chỉ số 3. Đã qua bao nhiêu phút kể từ đầu giờ?",
+      "opts": [
+        "14",
+        "16",
+        "15"
+      ],
+      "correct": 2,
+      "explain": "3 × 5 = 15."
+    },
+    {
+      "type": "mc",
+      "q": "Đồng hồ lúc 9 giờ 45 phút còn 15 phút đến mấy giờ?",
+      "opts": [
+        "10 giờ",
+        "9 giờ",
+        "11 giờ"
+      ],
+      "correct": 0,
+      "explain": "45 + 15 = 60 phút, sang giờ tiếp theo."
+    },
+    {
+      "type": "mc",
+      "q": "Tháng 7 có bao nhiêu ngày?",
+      "opts": [
+        "31",
+        "28",
+        "30"
+      ],
+      "correct": 0,
+      "explain": "Tháng 7 có 31 ngày."
+    },
+    {
+      "type": "mc",
+      "q": "Hôm nay là thứ Ba ngày 4. Ngày mai là thứ mấy?",
+      "opts": [
+        "Thứ Tư",
+        "Thứ Hai",
+        "Thứ Năm"
+      ],
+      "correct": 0,
+      "explain": "Thứ Tư ngay sau thứ Ba."
+    },
+    {
+      "type": "mc",
+      "q": "Một buổi học bắt đầu 9 giờ 15 phút, kết thúc 9 giờ 45 phút. Kéo dài bao nhiêu phút?",
+      "opts": [
+        "29",
+        "31",
+        "30"
+      ],
+      "correct": 2,
+      "explain": "45 - 15 = 30."
+    },
+    {
+      "type": "mc",
+      "q": "Ngày cuối tháng 7 là ngày 31. Ngày tiếp theo là ngày nào?",
+      "opts": [
+        "Ngày 1 tháng 8",
+        "Ngày 2 tháng 8",
+        "Ngày 32 tháng 7"
+      ],
+      "correct": 0,
+      "explain": "Sau ngày cuối tháng là ngày đầu tháng sau."
+    },
+    {
+      "type": "mc",
+      "q": "Hai năm liên tiếp có tất cả bao nhiêu tháng?",
+      "opts": [
+        "24",
+        "25",
+        "23"
+      ],
+      "correct": 0,
+      "explain": "12 × 2 = 24."
+    },
+    {
+      "type": "tl",
+      "q": "Bắt đầu đọc lúc 9 giờ 15 phút. Đọc 10 phút. Kết thúc lúc 9 giờ bao nhiêu phút? (Chỉ nhập số.)",
+      "answer": "25",
+      "accepted": [
+        "25",
+        "25 phút",
+        "25phút"
+      ],
+      "explain": "15 + 10 = 25."
+    },
+    {
+      "type": "tl",
+      "q": "Một giờ và 15 phút bằng bao nhiêu phút? (Chỉ nhập số.)",
+      "answer": "75",
+      "accepted": [
+        "75",
+        "75 phút",
+        "75phút"
+      ],
+      "explain": "60 + 15 = 75."
+    }
+  ]
+}

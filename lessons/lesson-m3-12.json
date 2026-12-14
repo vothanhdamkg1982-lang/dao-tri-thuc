@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m3-12",
+  "bank": "M3",
+  "term": 1,
+  "title": "Bài 12: Bảng nhân 9, bảng chia 9",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Mỗi hộp có 9 bút. 8 hộp có bao nhiêu bút?",
+      "opts": [
+        "81",
+        "63",
+        "72"
+      ],
+      "correct": 2,
+      "explain": "9 × 8 = 72."
+    },
+    {
+      "type": "mc",
+      "q": "Có 72 quả chia đều vào 9 rổ. Mỗi rổ có mấy quả?",
+      "opts": [
+        "8",
+        "7",
+        "9"
+      ],
+      "correct": 0,
+      "explain": "72 : 9 = 8."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 9 × ? = 36.",
+      "opts": [
+        "4",
+        "5",
+        "3"
+      ],
+      "correct": 0,
+      "explain": "36 : 9 = 4."
+    },
+    {
+      "type": "mc",
+      "q": "Có 8 nhóm, mỗi nhóm 9 bạn. Thêm một nhóm như vậy thì có bao nhiêu bạn?",
+      "opts": [
+        "72",
+        "63",
+        "81"
+      ],
+      "correct": 2,
+      "explain": "9 × 9 = 81."
+    },
+    {
+      "type": "mc",
+      "q": "Tích 9 × 8 lớn hơn tích 9 × 7 bao nhiêu?",
+      "opts": [
+        "10",
+        "8",
+        "9"
+      ],
+      "correct": 2,
+      "explain": "Hai tích hơn kém nhau 9."
+    },
+    {
+      "type": "mc",
+      "q": "Có 36 nhãn vở, mỗi bạn nhận 9 nhãn. Có bao nhiêu bạn nhận?",
+      "opts": [
+        "5",
+        "4",
+        "6"
+      ],
+      "correct": 1,
+      "explain": "36 : 9 = 4."
+    },
+    {
+      "type": "mc",
+      "q": "Phép tính nào có kết quả bằng 9 × 8?",
+      "opts": [
+        "81 - 9",
+        "72 + 9",
+        "72 - 9"
+      ],
+      "correct": 0,
+      "explain": "Thêm rồi bớt 9 được 72."
+    },
+    {
+      "type": "mc",
+      "q": "Thương của 72 và 8 là bao nhiêu?",
+      "opts": [
+        "9",
+        "10",
+        "8"
+      ],
+      "correct": 0,
+      "explain": "72 : 8 = 9."
+    },
+    {
+      "type": "tl",
+      "q": "Mỗi khay có 9 bánh. Có 5 khay, ăn hết một khay. Còn bao nhiêu bánh? (Nhập số.)",
+      "answer": "36",
+      "accepted": [
+        "36",
+        "36 bánh",
+        "36bánh"
+      ],
+      "explain": "Còn 4 khay; 9 × 4 = 36."
+    },
+    {
+      "type": "tl",
+      "q": "Có 72 ghế, mỗi hàng 9 ghế. Bớt một hàng thì còn mấy hàng? (Nhập số.)",
+      "answer": "7",
+      "accepted": [
+        "7",
+        "7 hàng",
+        "7hàng"
+      ],
+      "explain": "72 : 9 = 8; 8 - 1 = 7."
+    }
+  ]
+}

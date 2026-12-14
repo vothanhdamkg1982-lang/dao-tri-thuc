@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m3-57",
+  "bank": "M3",
+  "term": 2,
+  "title": "Bài 57: Chia số có bốn chữ số cho số có một chữ số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Chia đều 1191 quyển vở cho 3 lớp. Mỗi lớp được bao nhiêu?",
+      "opts": [
+        "397",
+        "396",
+        "400"
+      ],
+      "correct": 0,
+      "explain": "1191 : 3 = 397."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 1194 : 3.",
+      "opts": [
+        "397",
+        "398",
+        "400"
+      ],
+      "correct": 1,
+      "explain": "1194 : 3 = 398."
+    },
+    {
+      "type": "mc",
+      "q": "Có 1195 vật, xếp 3 vật mỗi hộp. Số dư là?",
+      "opts": [
+        "1",
+        "3",
+        "0"
+      ],
+      "correct": 0,
+      "explain": "1195 = 3 × 398 + 1."
+    },
+    {
+      "type": "mc",
+      "q": "Có 1192 viên bi, xếp mỗi túi 3 viên. Xếp được bao nhiêu túi đầy?",
+      "opts": [
+        "396",
+        "397",
+        "398"
+      ],
+      "correct": 1,
+      "explain": "1192 : 3 được 397, dư 1."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 1197 : 3.",
+      "opts": [
+        "398",
+        "397",
+        "399"
+      ],
+      "correct": 2,
+      "explain": "1197 : 3 = 399."
+    },
+    {
+      "type": "mc",
+      "q": "Phép tính nào kiểm tra đúng 1191 : 3 = 397?",
+      "opts": [
+        "397 × 3 = 1191",
+        "397 + 3 = 1191",
+        "1191 × 3 = 397"
+      ],
+      "correct": 0,
+      "explain": "Thương nhân số chia bằng số bị chia."
+    },
+    {
+      "type": "mc",
+      "q": "Chia 1200 kg gạo đều vào 3 bao. Mỗi bao bao nhiêu kg?",
+      "opts": [
+        "397",
+        "400",
+        "399"
+      ],
+      "correct": 1,
+      "explain": "1200 : 3 = 400."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 1188 : 3.",
+      "opts": [
+        "398",
+        "396",
+        "397"
+      ],
+      "correct": 1,
+      "explain": "1188 : 3 = 396."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 1206 : 3. (Nhập số.)",
+      "answer": "402",
+      "accepted": [
+        "402"
+      ],
+      "explain": "1206 : 3 = 402."
+    },
+    {
+      "type": "tl",
+      "q": "Có 1209 tấm thẻ, chia đều cho 3 nhóm. Mỗi nhóm có mấy thẻ? (Chỉ nhập số.)",
+      "answer": "403",
+      "accepted": [
+        "403",
+        "403 thẻ",
+        "403thẻ"
+      ],
+      "explain": "1209 : 3 = 403."
+    }
+  ]
+}

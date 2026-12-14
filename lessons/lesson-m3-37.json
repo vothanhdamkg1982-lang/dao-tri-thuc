@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m3-37",
+  "bank": "M3",
+  "term": 1,
+  "title": "Bài 37: Chia số có ba chữ số cho số có một chữ số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Chia đều 126 quyển vở cho 2 lớp. Mỗi lớp được bao nhiêu?",
+      "opts": [
+        "63",
+        "65",
+        "62"
+      ],
+      "correct": 0,
+      "explain": "126 : 2 = 63."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 128 : 2.",
+      "opts": [
+        "63",
+        "64",
+        "65"
+      ],
+      "correct": 1,
+      "explain": "128 : 2 = 64."
+    },
+    {
+      "type": "mc",
+      "q": "Có 129 vật, xếp 2 vật mỗi hộp. Số dư là?",
+      "opts": [
+        "2",
+        "0",
+        "1"
+      ],
+      "correct": 2,
+      "explain": "129 = 2 × 64 + 1."
+    },
+    {
+      "type": "mc",
+      "q": "Có 127 viên bi, xếp mỗi túi 2 viên. Xếp được bao nhiêu túi đầy?",
+      "opts": [
+        "63",
+        "64",
+        "62"
+      ],
+      "correct": 0,
+      "explain": "127 : 2 được 63, dư 1."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 130 : 2.",
+      "opts": [
+        "65",
+        "63",
+        "64"
+      ],
+      "correct": 0,
+      "explain": "130 : 2 = 65."
+    },
+    {
+      "type": "mc",
+      "q": "Phép tính nào kiểm tra đúng 126 : 2 = 63?",
+      "opts": [
+        "63 + 2 = 126",
+        "126 × 2 = 63",
+        "63 × 2 = 126"
+      ],
+      "correct": 2,
+      "explain": "Thương nhân số chia bằng số bị chia."
+    },
+    {
+      "type": "mc",
+      "q": "Chia 132 kg gạo đều vào 2 bao. Mỗi bao bao nhiêu kg?",
+      "opts": [
+        "66",
+        "65",
+        "63"
+      ],
+      "correct": 0,
+      "explain": "132 : 2 = 66."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 124 : 2.",
+      "opts": [
+        "62",
+        "64",
+        "63"
+      ],
+      "correct": 0,
+      "explain": "124 : 2 = 62."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 136 : 2. (Nhập số.)",
+      "answer": "68",
+      "accepted": [
+        "68"
+      ],
+      "explain": "136 : 2 = 68."
+    },
+    {
+      "type": "tl",
+      "q": "Có 138 tấm thẻ, chia đều cho 2 nhóm. Mỗi nhóm có mấy thẻ? (Chỉ nhập số.)",
+      "answer": "69",
+      "accepted": [
+        "69",
+        "69 thẻ",
+        "69thẻ"
+      ],
+      "explain": "138 : 2 = 69."
+    }
+  ]
+}

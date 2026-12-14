@@ -1,0 +1,122 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk2-18",
+  "bank": "V2",
+  "term": 2,
+  "title": "Bài 18: Thư viện biết đi",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột xe sách lưu động ghé trường mỗi tháng. Các bạn chọn sách, ghi tên mượn và trả đúng hẹn. Nhờ xe sách, nhiều bạn ở xa thư viện vẫn được đọc truyện mới.\nXe sách có ích gì?",
+      "opts": [
+        "Chỉ chở học sinh đi học",
+        "Đưa sách đến nơi bạn khó tới thư viện",
+        "Thay thế mọi giờ học"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Đưa sách đến nơi bạn khó tới thư viện. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột xe sách lưu động ghé trường mỗi tháng. Các bạn chọn sách, ghi tên mượn và trả đúng hẹn. Nhờ xe sách, nhiều bạn ở xa thư viện vẫn được đọc truyện mới.\nVì sao cần trả sách đúng hẹn?",
+      "opts": [
+        "Để bạn khác có thể mượn",
+        "Để giấu sách",
+        "Để sách không ai đọc"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Để bạn khác có thể mượn. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột xe sách lưu động ghé trường mỗi tháng. Các bạn chọn sách, ghi tên mượn và trả đúng hẹn. Nhờ xe sách, nhiều bạn ở xa thư viện vẫn được đọc truyện mới.\nKhi mượn sách, em nên làm gì?",
+      "opts": [
+        "Xé trang mình thích",
+        "Không trả sách",
+        "Ghi tên và giữ gìn sách"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Ghi tên và giữ gìn sách. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào dùng dấu câu thích hợp?",
+      "opts": [
+        "Bạn đã trả sách chưa,",
+        "Bạn đã trả sách chưa.",
+        "Bạn đã trả sách chưa?"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Bạn đã trả sách chưa?. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Thư viện biết đi”.",
+      "opts": [
+        "xe",
+        "mượn",
+        "mới"
+      ],
+      "correct": 1,
+      "explain": "“mượn” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Thư viện biết đi”.",
+      "opts": [
+        "xe",
+        "mượn",
+        "mới"
+      ],
+      "correct": 2,
+      "explain": "“mới” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Mỗi tháng, xe … ghé trường một lần.",
+      "opts": [
+        "sắc",
+        "sách",
+        "xách"
+      ],
+      "correct": 1,
+      "explain": "Trong câu này, cách viết đúng là “sách”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "một xe sách lưu động ghé trường mỗi tháng.",
+        "Một xe sách lưu động ghé trường mỗi tháng.",
+        "Một xe sách lưu động ghé trường mỗi tháng,"
+      ],
+      "correct": 1,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột xe sách lưu động ghé trường mỗi tháng. Các bạn chọn sách, ghi tên mượn và trả đúng hẹn. Nhờ xe sách, nhiều bạn ở xa thư viện vẫn được đọc truyện mới.\nXe sách ghé trường bao lâu một lần? (Viết ngắn gọn, có dấu.)",
+      "answer": "mỗi tháng",
+      "accepted": [
+        "mỗi tháng",
+        "một tháng một lần",
+        "1 tháng 1 lần",
+        "mỗi tháng một lần",
+        "mỗi tháng 1 lần"
+      ],
+      "explain": "Đáp án mẫu: mỗi tháng. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột xe sách lưu động ghé trường mỗi tháng. Các bạn chọn sách, ghi tên mượn và trả đúng hẹn. Nhờ xe sách, nhiều bạn ở xa thư viện vẫn được đọc truyện mới.\nCác bạn ghi gì khi mượn? (Viết ngắn gọn, có dấu.)",
+      "answer": "tên",
+      "accepted": [
+        "tên",
+        "họ tên",
+        "họ và tên",
+        "tên mình"
+      ],
+      "explain": "Đáp án mẫu: tên. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

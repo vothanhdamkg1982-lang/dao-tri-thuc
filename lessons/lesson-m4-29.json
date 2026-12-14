@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m4-29",
+  "bank": "M4",
+  "term": 1,
+  "title": "Bài 29: Hai đường thẳng song song",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật CRJM, cạnh CR song song cạnh nào?",
+      "opts": [
+        "RJ",
+        "JM",
+        "CM"
+      ],
+      "correct": 1,
+      "explain": "Hai đường thẳng song song không có điểm chung; các cạnh đối diện hình chữ nhật song song."
+    },
+    {
+      "type": "mc",
+      "q": "Hình vuông BDSM, cạnh DS song song cạnh nào?",
+      "opts": [
+        "BM",
+        "SM",
+        "BD"
+      ],
+      "correct": 0,
+      "explain": "Hai đường thẳng song song không có điểm chung; các cạnh đối diện hình chữ nhật song song."
+    },
+    {
+      "type": "mc",
+      "q": "Hai đường thẳng DR và FX cùng vuông góc với một đường thẳng và không trùng nhau. Quan hệ?",
+      "opts": [
+        "Song song",
+        "Vuông góc",
+        "Cắt nhau tại một điểm"
+      ],
+      "correct": 0,
+      "explain": "Hai đường thẳng song song không có điểm chung; các cạnh đối diện hình chữ nhật song song."
+    },
+    {
+      "type": "mc",
+      "q": "Khi vẽ đường thẳng song song với PV qua D bằng ê ke và thước, đường cần vẽ có cắt PV không (nếu D ngoài PV)?",
+      "opts": [
+        "Luôn cắt",
+        "Luôn vuông góc",
+        "Không cắt"
+      ],
+      "correct": 2,
+      "explain": "Hai đường thẳng song song không có điểm chung; các cạnh đối diện hình chữ nhật song song."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật HKVR có bao nhiêu cặp cạnh đối diện song song?",
+      "opts": [
+        "4",
+        "1",
+        "2"
+      ],
+      "correct": 2,
+      "explain": "Hai đường thẳng song song không có điểm chung; các cạnh đối diện hình chữ nhật song song."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật CEAB, cạnh CE song song cạnh nào?",
+      "opts": [
+        "EA",
+        "CB",
+        "AB"
+      ],
+      "correct": 2,
+      "explain": "Hai đường thẳng song song không có điểm chung; các cạnh đối diện hình chữ nhật song song."
+    },
+    {
+      "type": "mc",
+      "q": "Hình vuông VYSN, cạnh YS song song cạnh nào?",
+      "opts": [
+        "VN",
+        "SN",
+        "VY"
+      ],
+      "correct": 0,
+      "explain": "Hai đường thẳng song song không có điểm chung; các cạnh đối diện hình chữ nhật song song."
+    },
+    {
+      "type": "mc",
+      "q": "Hai đường thẳng GR và SV cùng vuông góc với một đường thẳng và không trùng nhau. Quan hệ?",
+      "opts": [
+        "Song song",
+        "Vuông góc",
+        "Cắt nhau tại một điểm"
+      ],
+      "correct": 0,
+      "explain": "Hai đường thẳng song song không có điểm chung; các cạnh đối diện hình chữ nhật song song."
+    },
+    {
+      "type": "tl",
+      "q": "Khi vẽ đường thẳng song song với ZG qua E bằng ê ke và thước, đường cần vẽ có cắt ZG không (nếu E ngoài ZG)?",
+      "answer": "Không cắt",
+      "accepted": [
+        "Không cắt"
+      ],
+      "explain": "Hai đường thẳng song song không có điểm chung; các cạnh đối diện hình chữ nhật song song."
+    },
+    {
+      "type": "tl",
+      "q": "Hình chữ nhật CSEY có bao nhiêu cặp cạnh đối diện song song? (Chỉ nhập số.)",
+      "answer": "2",
+      "accepted": [
+        "2"
+      ],
+      "explain": "Hai đường thẳng song song không có điểm chung; các cạnh đối diện hình chữ nhật song song."
+    }
+  ]
+}

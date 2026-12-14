@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m3-09",
+  "bank": "M3",
+  "term": 1,
+  "title": "Bài 9: Bảng nhân 6, bảng chia 6",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Mỗi hộp có 6 bút. 8 hộp có bao nhiêu bút?",
+      "opts": [
+        "54",
+        "48",
+        "42"
+      ],
+      "correct": 1,
+      "explain": "6 × 8 = 48."
+    },
+    {
+      "type": "mc",
+      "q": "Có 48 quả chia đều vào 6 rổ. Mỗi rổ có mấy quả?",
+      "opts": [
+        "9",
+        "8",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "48 : 6 = 8."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 6 × ? = 18.",
+      "opts": [
+        "4",
+        "2",
+        "3"
+      ],
+      "correct": 2,
+      "explain": "18 : 6 = 3."
+    },
+    {
+      "type": "mc",
+      "q": "Có 8 nhóm, mỗi nhóm 6 bạn. Thêm một nhóm như vậy thì có bao nhiêu bạn?",
+      "opts": [
+        "42",
+        "48",
+        "54"
+      ],
+      "correct": 2,
+      "explain": "6 × 9 = 54."
+    },
+    {
+      "type": "mc",
+      "q": "Tích 6 × 8 lớn hơn tích 6 × 7 bao nhiêu?",
+      "opts": [
+        "8",
+        "6",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "Hai tích hơn kém nhau 6."
+    },
+    {
+      "type": "mc",
+      "q": "Có 18 nhãn vở, mỗi bạn nhận 6 nhãn. Có bao nhiêu bạn nhận?",
+      "opts": [
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": 0,
+      "explain": "18 : 6 = 3."
+    },
+    {
+      "type": "mc",
+      "q": "Phép tính nào có kết quả bằng 6 × 8?",
+      "opts": [
+        "48 - 6",
+        "48 + 6",
+        "54 - 6"
+      ],
+      "correct": 2,
+      "explain": "Thêm rồi bớt 6 được 48."
+    },
+    {
+      "type": "mc",
+      "q": "Thương của 48 và 8 là bao nhiêu?",
+      "opts": [
+        "8",
+        "6",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "48 : 8 = 6."
+    },
+    {
+      "type": "tl",
+      "q": "Mỗi khay có 6 bánh. Có 4 khay, ăn hết một khay. Còn bao nhiêu bánh? (Nhập số.)",
+      "answer": "18",
+      "accepted": [
+        "18",
+        "18 bánh",
+        "18bánh"
+      ],
+      "explain": "Còn 3 khay; 6 × 3 = 18."
+    },
+    {
+      "type": "tl",
+      "q": "Có 48 ghế, mỗi hàng 6 ghế. Bớt một hàng thì còn mấy hàng? (Nhập số.)",
+      "answer": "7",
+      "accepted": [
+        "7",
+        "7 hàng",
+        "7hàng"
+      ],
+      "explain": "48 : 6 = 8; 8 - 1 = 7."
+    }
+  ]
+}

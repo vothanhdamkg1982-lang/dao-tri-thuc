@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m4-70",
+  "bank": "M4",
+  "term": 2,
+  "title": "Bài 70: Ôn tập phép tính với phân số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tính 3/5 + 4/7; viết kết quả tối giản.",
+      "opts": [
+        "8/7",
+        "6/5",
+        "41/35"
+      ],
+      "correct": 2,
+      "explain": "Quy đồng mẫu số, cộng các tử số rồi rút gọn. Kết quả 41/35."
+    },
+    {
+      "type": "mc",
+      "q": "Có 11/12 m dây, cắt 10/13 m. Còn bao nhiêu mét (viết phân số tối giản)?",
+      "opts": [
+        "11/78",
+        "23/156",
+        "2/13"
+      ],
+      "correct": 1,
+      "explain": "Quy đồng mẫu số, trừ các tử số rồi rút gọn. Kết quả 23/156."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 2/5 × 3/10; viết kết quả tối giản.",
+      "opts": [
+        "4/25",
+        "3/25",
+        "2/25"
+      ],
+      "correct": 1,
+      "explain": "Nhân tử với tử, mẫu với mẫu rồi rút gọn. Kết quả 3/25."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 2/8 : 2/11; viết kết quả tối giản.",
+      "opts": [
+        "3/2",
+        "11/8",
+        "5/4"
+      ],
+      "correct": 1,
+      "explain": "Nhân phân số thứ nhất với phân số đảo ngược của phân số thứ hai rồi rút gọn. Kết quả 11/8."
+    },
+    {
+      "type": "mc",
+      "q": "Lớp có 243 quyển sách, tặng 2/9 số sách. Tặng bao nhiêu quyển?",
+      "opts": [
+        "54",
+        "53",
+        "55"
+      ],
+      "correct": 0,
+      "explain": "243 : 9 × 2 = 54."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 4/9 + 5/11; viết kết quả tối giản.",
+      "opts": [
+        "10/11",
+        "89/99",
+        "8/9"
+      ],
+      "correct": 1,
+      "explain": "Quy đồng mẫu số, cộng các tử số rồi rút gọn. Kết quả 89/99."
+    },
+    {
+      "type": "mc",
+      "q": "Có 8/10 m dây, cắt 1/11 m. Còn bao nhiêu mét (viết phân số tối giản)?",
+      "opts": [
+        "39/55",
+        "38/55",
+        "8/11"
+      ],
+      "correct": 0,
+      "explain": "Quy đồng mẫu số, trừ các tử số rồi rút gọn. Kết quả 39/55."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 3/6 × 3/11; viết kết quả tối giản.",
+      "opts": [
+        "3/22",
+        "1/11",
+        "2/11"
+      ],
+      "correct": 0,
+      "explain": "Nhân tử với tử, mẫu với mẫu rồi rút gọn. Kết quả 3/22."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 2/12 : 15/16; viết kết quả tối giản.",
+      "answer": "8/45",
+      "accepted": [
+        "8/45"
+      ],
+      "explain": "Nhân phân số thứ nhất với phân số đảo ngược của phân số thứ hai rồi rút gọn. Kết quả 8/45."
+    },
+    {
+      "type": "tl",
+      "q": "Lớp có 473 quyển sách, tặng 10/11 số sách. Tặng bao nhiêu quyển? (Chỉ nhập số.)",
+      "answer": "430",
+      "accepted": [
+        "430"
+      ],
+      "explain": "473 : 11 × 10 = 430."
+    }
+  ]
+}

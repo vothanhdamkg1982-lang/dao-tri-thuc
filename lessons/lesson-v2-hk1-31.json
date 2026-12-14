@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk1-31",
+  "bank": "V2",
+  "term": 1,
+  "title": "Bài 31: Ánh sáng của yêu thương",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMất điện, chị đặt đèn pin trên bàn để cả nhà nhìn rõ. Em nhỏ lo sợ, chị ngồi cạnh kể chuyện cho em nghe. Khi điện sáng lại, em đã bình tĩnh.\nĐiều gì giúp em nhỏ bớt sợ?",
+      "opts": [
+        "Để em ngồi một mình",
+        "Chị ở cạnh và kể chuyện",
+        "Chị đi khỏi nhà"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Chị ở cạnh và kể chuyện. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMất điện, chị đặt đèn pin trên bàn để cả nhà nhìn rõ. Em nhỏ lo sợ, chị ngồi cạnh kể chuyện cho em nghe. Khi điện sáng lại, em đã bình tĩnh.\nĐèn pin được đặt ở đâu và để làm gì?",
+      "opts": [
+        "Ngoài sân để chơi",
+        "Trên bàn để nhìn rõ",
+        "Dưới gầm giường để giấu"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Trên bàn để nhìn rõ. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMất điện, chị đặt đèn pin trên bàn để cả nhà nhìn rõ. Em nhỏ lo sợ, chị ngồi cạnh kể chuyện cho em nghe. Khi điện sáng lại, em đã bình tĩnh.\nNếu mất điện, việc nào an toàn?",
+      "opts": [
+        "Dùng đèn pin, báo người lớn",
+        "Tự sửa ổ điện",
+        "Chạm dây điện"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Dùng đèn pin, báo người lớn. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Lời an ủi nào phù hợp?",
+      "opts": [
+        "Em cứ sợ đi!",
+        "Chị không quan tâm.",
+        "Có chị ở đây, em đừng lo nhé!"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Có chị ở đây, em đừng lo nhé!. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Ánh sáng của yêu thương”.",
+      "opts": [
+        "kể",
+        "đèn pin",
+        "bình tĩnh"
+      ],
+      "correct": 0,
+      "explain": "“kể” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ sự vật (người, vật, nơi chốn) trong nhóm từ của chủ đề “Ánh sáng của yêu thương”.",
+      "opts": [
+        "bình tĩnh",
+        "đèn pin",
+        "kể"
+      ],
+      "correct": 1,
+      "explain": "“đèn pin” gọi tên sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Khi mất điện, chị sử dụng … pin.",
+      "opts": [
+        "đền",
+        "đẹn",
+        "đèn"
+      ],
+      "correct": 2,
+      "explain": "Trong câu này, cách viết đúng là “đèn”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "mất điện, chị đặt đèn pin trên bàn để cả nhà nhìn rõ.",
+        "Mất điện, chị đặt đèn pin trên bàn để cả nhà nhìn rõ,",
+        "Mất điện, chị đặt đèn pin trên bàn để cả nhà nhìn rõ."
+      ],
+      "correct": 2,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMất điện, chị đặt đèn pin trên bàn để cả nhà nhìn rõ. Em nhỏ lo sợ, chị ngồi cạnh kể chuyện cho em nghe. Khi điện sáng lại, em đã bình tĩnh.\nAi kể chuyện? (Viết ngắn gọn, có dấu.)",
+      "answer": "chị",
+      "accepted": [
+        "chị",
+        "người chị",
+        "chị gái"
+      ],
+      "explain": "Đáp án mẫu: chị. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMất điện, chị đặt đèn pin trên bàn để cả nhà nhìn rõ. Em nhỏ lo sợ, chị ngồi cạnh kể chuyện cho em nghe. Khi điện sáng lại, em đã bình tĩnh.\nLúc đầu nhà gặp sự cố gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "mất điện",
+      "accepted": [
+        "mất điện"
+      ],
+      "explain": "Đáp án mẫu: mất điện. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

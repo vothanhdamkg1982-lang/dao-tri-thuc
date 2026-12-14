@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m4-53",
+  "bank": "M4",
+  "term": 2,
+  "title": "Bài 53: Khái niệm phân số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Chia một hình thành 11 phần bằng nhau, tô 4 phần. Viết phân số theo số phần đã tô (chưa rút gọn).",
+      "opts": [
+        "11/4",
+        "7/11",
+        "4/11"
+      ],
+      "correct": 2,
+      "explain": "Tử số là 4, mẫu số là 11."
+    },
+    {
+      "type": "mc",
+      "q": "Chia một hình thành 10 phần bằng nhau, tô 4 phần. Viết phân số theo số phần đã tô (chưa rút gọn).",
+      "opts": [
+        "4/10",
+        "10/4",
+        "6/10"
+      ],
+      "correct": 0,
+      "explain": "Tử số là 4, mẫu số là 10."
+    },
+    {
+      "type": "mc",
+      "q": "Chia một hình thành 11 phần bằng nhau, tô 8 phần. Viết phân số theo số phần đã tô (chưa rút gọn).",
+      "opts": [
+        "3/11",
+        "11/8",
+        "8/11"
+      ],
+      "correct": 2,
+      "explain": "Tử số là 8, mẫu số là 11."
+    },
+    {
+      "type": "mc",
+      "q": "Chia một hình thành 7 phần bằng nhau, tô 2 phần. Viết phân số theo số phần đã tô (chưa rút gọn).",
+      "opts": [
+        "7/2",
+        "5/7",
+        "2/7"
+      ],
+      "correct": 2,
+      "explain": "Tử số là 2, mẫu số là 7."
+    },
+    {
+      "type": "mc",
+      "q": "Chia một hình thành 9 phần bằng nhau, tô 7 phần. Viết phân số theo số phần đã tô (chưa rút gọn).",
+      "opts": [
+        "9/7",
+        "7/9",
+        "2/9"
+      ],
+      "correct": 1,
+      "explain": "Tử số là 7, mẫu số là 9."
+    },
+    {
+      "type": "mc",
+      "q": "Chia một hình thành 6 phần bằng nhau, tô 2 phần. Viết phân số theo số phần đã tô (chưa rút gọn).",
+      "opts": [
+        "2/6",
+        "4/6",
+        "6/2"
+      ],
+      "correct": 0,
+      "explain": "Tử số là 2, mẫu số là 6."
+    },
+    {
+      "type": "mc",
+      "q": "Chia một hình thành 6 phần bằng nhau, tô 3 phần. Viết phân số theo số phần đã tô (chưa rút gọn).",
+      "opts": [
+        "2/6",
+        "6/3",
+        "3/6"
+      ],
+      "correct": 2,
+      "explain": "Tử số là 3, mẫu số là 6."
+    },
+    {
+      "type": "mc",
+      "q": "Chia một hình thành 12 phần bằng nhau, tô 7 phần. Viết phân số theo số phần đã tô (chưa rút gọn).",
+      "opts": [
+        "12/7",
+        "7/12",
+        "5/12"
+      ],
+      "correct": 1,
+      "explain": "Tử số là 7, mẫu số là 12."
+    },
+    {
+      "type": "tl",
+      "q": "Chia một hình thành 8 phần bằng nhau, tô 4 phần. Viết phân số theo số phần đã tô (chưa rút gọn).",
+      "answer": "4/8",
+      "accepted": [
+        "4/8"
+      ],
+      "explain": "Tử số là 4, mẫu số là 8."
+    },
+    {
+      "type": "tl",
+      "q": "Chia một hình thành 5 phần bằng nhau, tô 2 phần. Viết phân số theo số phần đã tô (chưa rút gọn).",
+      "answer": "2/5",
+      "accepted": [
+        "2/5"
+      ],
+      "explain": "Tử số là 2, mẫu số là 5."
+    }
+  ]
+}

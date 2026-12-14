@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m4-73",
+  "bank": "M4",
+  "term": 2,
+  "title": "Bài 73: Ôn tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trong số 468589807, giá trị của chữ số ở hàng trăm triệu là bao nhiêu?",
+      "opts": [
+        "500000000",
+        "400000000",
+        "600000000"
+      ],
+      "correct": 1,
+      "explain": "4 × 100000000 = 400000000."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 41 và hiệu 23. Tìm số bé.",
+      "opts": [
+        "18",
+        "64",
+        "9"
+      ],
+      "correct": 2,
+      "explain": "(41-23) : 2 = 9."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm □: □ : 34 = 5302 (phép chia hết).",
+      "opts": [
+        "180269",
+        "180267",
+        "180268"
+      ],
+      "correct": 2,
+      "explain": "5302 × 34 = 180268."
+    },
+    {
+      "type": "mc",
+      "q": "Có 210896 sản phẩm, đóng mỗi thùng 33. Đóng được tối đa bao nhiêu thùng đầy?",
+      "opts": [
+        "6391",
+        "6389",
+        "6390"
+      ],
+      "correct": 2,
+      "explain": "210870 : 33 = 6390."
+    },
+    {
+      "type": "mc",
+      "q": "Ba ngày thu được 20, 12, 4 kg cá. Trung bình mỗi ngày bao nhiêu kg?",
+      "opts": [
+        "11",
+        "13",
+        "12"
+      ],
+      "correct": 2,
+      "explain": "(20+12+4) : 3 = 12."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 6/8 + 7/12; viết kết quả tối giản.",
+      "opts": [
+        "1",
+        "5/3",
+        "4/3"
+      ],
+      "correct": 2,
+      "explain": "Quy đồng mẫu số, cộng các tử số rồi rút gọn. Kết quả 4/3."
+    },
+    {
+      "type": "mc",
+      "q": "Lớp có 195 quyển sách, tặng 3/5 số sách. Tặng bao nhiêu quyển?",
+      "opts": [
+        "118",
+        "116",
+        "117"
+      ],
+      "correct": 2,
+      "explain": "195 : 5 × 3 = 117."
+    },
+    {
+      "type": "mc",
+      "q": "500 dm² bằng bao nhiêu m²?",
+      "opts": [
+        "5",
+        "6",
+        "4"
+      ],
+      "correct": 0,
+      "explain": "500 : 100 = 5."
+    },
+    {
+      "type": "tl",
+      "q": "Biểu đồ cột số cây: A 18, B 25, C 10. Nếu lớp C trồng thêm 9 cây thì lớp C có bao nhiêu? (Chỉ nhập số.)",
+      "answer": "19",
+      "accepted": [
+        "19"
+      ],
+      "explain": "10+9 = 19."
+    },
+    {
+      "type": "tl",
+      "q": "Trong 51 lần thử, sự kiện E xảy ra 17 lần. Nếu thử thêm 2 lần và cả hai đều có E, E xuất hiện tổng cộng bao nhiêu lần? (Chỉ nhập số.)",
+      "answer": "19",
+      "accepted": [
+        "19"
+      ],
+      "explain": "17+2 = 19."
+    }
+  ]
+}

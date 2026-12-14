@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk1-22",
+  "bank": "V2",
+  "term": 1,
+  "title": "Bài 22: Tớ là lê-gô",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTừ các mảnh ghép, Vy lắp một ngôi nhà nhỏ. Khi mái nhà bị lệch, em tháo hai mảnh rồi lắp lại. Ngôi nhà đứng vững, Vy hiểu rằng thử lại giúp mình làm tốt hơn.\nVy xử lí mái nhà lệch thế nào?",
+      "opts": [
+        "Tháo mảnh và lắp lại",
+        "Giấu mái nhà",
+        "Vứt hết mảnh"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Tháo mảnh và lắp lại. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTừ các mảnh ghép, Vy lắp một ngôi nhà nhỏ. Khi mái nhà bị lệch, em tháo hai mảnh rồi lắp lại. Ngôi nhà đứng vững, Vy hiểu rằng thử lại giúp mình làm tốt hơn.\nVì sao Vy làm tốt hơn?",
+      "opts": [
+        "Chỉ nhìn đồ chơi",
+        "Không thử lại",
+        "Kiên trì sửa lỗi"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Kiên trì sửa lỗi. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTừ các mảnh ghép, Vy lắp một ngôi nhà nhỏ. Khi mái nhà bị lệch, em tháo hai mảnh rồi lắp lại. Ngôi nhà đứng vững, Vy hiểu rằng thử lại giúp mình làm tốt hơn.\nKhi lắp xong, cách nào giúp lần sau dễ tìm đủ mảnh ghép?",
+      "opts": [
+        "Để mỗi mảnh ở một nơi khác nhau",
+        "Để các mảnh rải trên bàn",
+        "Phân loại và cất vào hộp"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Phân loại và cất vào hộp. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nêu đặc điểm nào phù hợp?",
+      "opts": [
+        "Vy lắp nhà.",
+        "Vy là học sinh.",
+        "Ngôi nhà nhỏ."
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Ngôi nhà nhỏ.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Tớ là lê-gô”.",
+      "opts": [
+        "nhỏ",
+        "mảnh ghép",
+        "lắp"
+      ],
+      "correct": 2,
+      "explain": "“lắp” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Tớ là lê-gô”.",
+      "opts": [
+        "nhỏ",
+        "lắp",
+        "mảnh ghép"
+      ],
+      "correct": 0,
+      "explain": "“nhỏ” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Vy … lại mảnh ghép bị lệch.",
+      "opts": [
+        "lấp",
+        "nắp",
+        "lắp"
+      ],
+      "correct": 2,
+      "explain": "Trong câu này, cách viết đúng là “lắp”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Từ các mảnh ghép, Vy lắp một ngôi nhà nhỏ.",
+        "từ các mảnh ghép, Vy lắp một ngôi nhà nhỏ.",
+        "Từ các mảnh ghép, Vy lắp một ngôi nhà nhỏ,"
+      ],
+      "correct": 0,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTừ các mảnh ghép, Vy lắp một ngôi nhà nhỏ. Khi mái nhà bị lệch, em tháo hai mảnh rồi lắp lại. Ngôi nhà đứng vững, Vy hiểu rằng thử lại giúp mình làm tốt hơn.\nVy lắp hình gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "ngôi nhà",
+      "accepted": [
+        "ngôi nhà"
+      ],
+      "explain": "Đáp án mẫu: ngôi nhà. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTừ các mảnh ghép, Vy lắp một ngôi nhà nhỏ. Khi mái nhà bị lệch, em tháo hai mảnh rồi lắp lại. Ngôi nhà đứng vững, Vy hiểu rằng thử lại giúp mình làm tốt hơn.\nVy tháo bao nhiêu mảnh? (Viết ngắn gọn, có dấu.)",
+      "answer": "hai",
+      "accepted": [
+        "hai",
+        "2",
+        "hai mảnh",
+        "2 mảnh"
+      ],
+      "explain": "Đáp án mẫu: hai. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

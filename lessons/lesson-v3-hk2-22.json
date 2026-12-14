@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk2-22",
+  "bank": "V3",
+  "term": 2,
+  "title": "Bài 22: Sự tích ông Đùng, bà Đùng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ kể chuyện dân gian, cô cho lớp tưởng tượng hai nhân vật khổng lồ cùng dời những tảng đá để mở lối qua vùng đồi. Cả hai chỉ thành công khi phối hợp nhịp nhàng. Cô nhắc rằng chi tiết khổng lồ thuộc tưởng tượng, còn câu chuyện gợi sức lao động của con người.\nChi tiết nào mang tính tưởng tượng?",
+      "opts": [
+        "Hai nhân vật khổng lồ dời tảng đá",
+        "Cô nhắc học sinh suy nghĩ",
+        "Lớp nghe cô kể chuyện"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Hai nhân vật khổng lồ dời tảng đá. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ kể chuyện dân gian, cô cho lớp tưởng tượng hai nhân vật khổng lồ cùng dời những tảng đá để mở lối qua vùng đồi. Cả hai chỉ thành công khi phối hợp nhịp nhàng. Cô nhắc rằng chi tiết khổng lồ thuộc tưởng tượng, còn câu chuyện gợi sức lao động của con người.\nVì sao hai nhân vật thành công?",
+      "opts": [
+        "Mỗi người làm ngược hướng nhau",
+        "Chỉ đứng nhìn tảng đá",
+        "Biết phối hợp công sức"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Biết phối hợp công sức. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ kể chuyện dân gian, cô cho lớp tưởng tượng hai nhân vật khổng lồ cùng dời những tảng đá để mở lối qua vùng đồi. Cả hai chỉ thành công khi phối hợp nhịp nhàng. Cô nhắc rằng chi tiết khổng lồ thuộc tưởng tượng, còn câu chuyện gợi sức lao động của con người.\nĐọc truyện dân gian cần phân biệt điều gì?",
+      "opts": [
+        "Mọi chi tiết đều là sự kiện lịch sử chính xác",
+        "Chỉ nhớ tên nhân vật, không cần hiểu nội dung",
+        "Chi tiết tưởng tượng và ý nghĩa được gửi gắm"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Chi tiết tưởng tượng và ý nghĩa được gửi gắm. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Dấu ngoặc kép trong câu “Cô gọi họ là “những người khổng lồ”.” có tác dụng gì?",
+      "opts": [
+        "Thay cho dấu chấm cuối câu",
+        "Đánh dấu cụm từ được dùng để gọi nhân vật",
+        "Nối hai tiếng của một từ"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Đánh dấu cụm từ được dùng để gọi nhân vật. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Sự tích ông Đùng, bà Đùng”, từ ngữ nào chỉ đặc điểm?",
+      "opts": [
+        "tảng đá",
+        "khổng lồ",
+        "phối hợp"
+      ],
+      "correct": 1,
+      "explain": "“khổng lồ” là từ ngữ chỉ đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – hoạt động?",
+      "opts": [
+        "khổng lồ – tảng đá",
+        "tảng đá – phối hợp",
+        "phối hợp – khổng lồ"
+      ],
+      "correct": 1,
+      "explain": "“tảng đá – phối hợp” lần lượt chỉ sự vật – hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Hai nhân vật phối hợp … nhàng.",
+      "opts": [
+        "nhịm",
+        "nhịch",
+        "nhịp"
+      ],
+      "correct": 2,
+      "explain": "Cách viết phù hợp trong câu là “nhịp”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Trong giờ kể chuyện dân gian, cô cho lớp tưởng tượng hai nhân vật khổng lồ cùng dời những tảng đá để mở lối qua vùng đồi,",
+        "Trong giờ kể chuyện dân gian, cô cho lớp tưởng tượng hai nhân vật khổng lồ cùng dời những tảng đá để mở lối qua vùng đồi.",
+        "trong giờ kể chuyện dân gian, cô cho lớp tưởng tượng hai nhân vật khổng lồ cùng dời những tảng đá để mở lối qua vùng đồi."
+      ],
+      "correct": 1,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ kể chuyện dân gian, cô cho lớp tưởng tượng hai nhân vật khổng lồ cùng dời những tảng đá để mở lối qua vùng đồi. Cả hai chỉ thành công khi phối hợp nhịp nhàng. Cô nhắc rằng chi tiết khổng lồ thuộc tưởng tượng, còn câu chuyện gợi sức lao động của con người.\nHai nhân vật mở lối qua đâu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "vùng đồi",
+      "accepted": [
+        "vùng đồi",
+        "đồi"
+      ],
+      "explain": "Đáp án mẫu: vùng đồi. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ kể chuyện dân gian, cô cho lớp tưởng tượng hai nhân vật khổng lồ cùng dời những tảng đá để mở lối qua vùng đồi. Cả hai chỉ thành công khi phối hợp nhịp nhàng. Cô nhắc rằng chi tiết khổng lồ thuộc tưởng tượng, còn câu chuyện gợi sức lao động của con người.\nHai nhân vật cùng dời vật gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "tảng đá",
+      "accepted": [
+        "tảng đá",
+        "những tảng đá"
+      ],
+      "explain": "Đáp án mẫu: tảng đá. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

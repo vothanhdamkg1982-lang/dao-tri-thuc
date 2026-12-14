@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk1-02",
+  "bank": "V2",
+  "term": 1,
+  "title": "Bài 2: Ngày hôm qua đâu rồi?",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTối thứ hai, Nam ghi vào sổ: hôm nay em đã đọc hết truyện. Sáng thứ ba, Nam mở sổ và nhớ việc đã làm hôm qua. Chiếc sổ nhỏ giúp Nam nhớ những việc có ích đã làm.\nViệc đọc truyện diễn ra ngày nào?",
+      "opts": [
+        "Thứ hai",
+        "Thứ ba",
+        "Thứ tư"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Thứ hai. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTối thứ hai, Nam ghi vào sổ: hôm nay em đã đọc hết truyện. Sáng thứ ba, Nam mở sổ và nhớ việc đã làm hôm qua. Chiếc sổ nhỏ giúp Nam nhớ những việc có ích đã làm.\nChiếc sổ giúp Nam điều gì?",
+      "opts": [
+        "Nhớ việc đã làm",
+        "Đọc thay Nam",
+        "Quay lại thời gian"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Nhớ việc đã làm. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTối thứ hai, Nam ghi vào sổ: hôm nay em đã đọc hết truyện. Sáng thứ ba, Nam mở sổ và nhớ việc đã làm hôm qua. Chiếc sổ nhỏ giúp Nam nhớ những việc có ích đã làm.\nNếu hôm nay là thứ sáu, hôm qua là ngày nào?",
+      "opts": [
+        "Thứ bảy",
+        "Chủ nhật",
+        "Thứ năm"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Thứ năm. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào kể việc đã qua rõ nhất?",
+      "opts": [
+        "Em sẽ tưới cây.",
+        "Hôm qua em tưới cây.",
+        "Ngày mai em tưới cây."
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Hôm qua em tưới cây.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Ngày hôm qua đâu rồi?”.",
+      "opts": [
+        "nhỏ",
+        "sổ",
+        "đọc"
+      ],
+      "correct": 2,
+      "explain": "“đọc” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Ngày hôm qua đâu rồi?”.",
+      "opts": [
+        "sổ",
+        "nhỏ",
+        "đọc"
+      ],
+      "correct": 1,
+      "explain": "“nhỏ” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Nam ghi lại việc đã làm vào cuốn … tay.",
+      "opts": [
+        "sỗ",
+        "xổ",
+        "sổ"
+      ],
+      "correct": 2,
+      "explain": "Trong câu này, cách viết đúng là “sổ”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "tối thứ hai, Nam ghi vào sổ: hôm nay em đã đọc hết truyện.",
+        "Tối thứ hai, Nam ghi vào sổ: hôm nay em đã đọc hết truyện,",
+        "Tối thứ hai, Nam ghi vào sổ: hôm nay em đã đọc hết truyện."
+      ],
+      "correct": 2,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTối thứ hai, Nam ghi vào sổ: hôm nay em đã đọc hết truyện. Sáng thứ ba, Nam mở sổ và nhớ việc đã làm hôm qua. Chiếc sổ nhỏ giúp Nam nhớ những việc có ích đã làm.\nNam mở sổ vào buổi nào của thứ ba? (Viết ngắn gọn, có dấu.)",
+      "answer": "sáng",
+      "accepted": [
+        "sáng",
+        "buổi sáng"
+      ],
+      "explain": "Đáp án mẫu: sáng. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTối thứ hai, Nam ghi vào sổ: hôm nay em đã đọc hết truyện. Sáng thứ ba, Nam mở sổ và nhớ việc đã làm hôm qua. Chiếc sổ nhỏ giúp Nam nhớ những việc có ích đã làm.\nNam đã đọc hết gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "truyện",
+      "accepted": [
+        "truyện",
+        "quyển truyện",
+        "cuốn truyện"
+      ],
+      "explain": "Đáp án mẫu: truyện. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

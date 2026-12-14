@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m4-28",
+  "bank": "M4",
+  "term": 1,
+  "title": "Bài 28: Thực hành vẽ hai đường thẳng vuông góc",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật LYBG, cạnh LY vuông góc cạnh nào?",
+      "opts": [
+        "BG",
+        "YB",
+        "LY"
+      ],
+      "correct": 1,
+      "explain": "Hai đường thẳng vuông góc tạo thành góc vuông; ê ke hỗ trợ vẽ góc vuông."
+    },
+    {
+      "type": "mc",
+      "q": "Hình vuông RHJL, cạnh HJ vuông góc cạnh nào?",
+      "opts": [
+        "JL",
+        "HJ",
+        "RL"
+      ],
+      "correct": 0,
+      "explain": "Hai đường thẳng vuông góc tạo thành góc vuông; ê ke hỗ trợ vẽ góc vuông."
+    },
+    {
+      "type": "mc",
+      "q": "Hai đường thẳng SR và NU cắt nhau tạo góc vuông. Quan hệ của chúng?",
+      "opts": [
+        "Trùng nhau",
+        "Song song",
+        "Vuông góc"
+      ],
+      "correct": 2,
+      "explain": "Hai đường thẳng vuông góc tạo thành góc vuông; ê ke hỗ trợ vẽ góc vuông."
+    },
+    {
+      "type": "mc",
+      "q": "Để vẽ đường thẳng vuông góc AX qua E, dụng cụ nào phù hợp nhất?",
+      "opts": [
+        "Cân",
+        "Đồng hồ",
+        "Ê ke"
+      ],
+      "correct": 2,
+      "explain": "Hai đường thẳng vuông góc tạo thành góc vuông; ê ke hỗ trợ vẽ góc vuông."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật ZEMY, đường thẳng chứa hai cạnh kề ZE và EM tạo góc bao nhiêu?",
+      "opts": [
+        "90°",
+        "45°",
+        "180°"
+      ],
+      "correct": 0,
+      "explain": "Hai đường thẳng vuông góc tạo thành góc vuông; ê ke hỗ trợ vẽ góc vuông."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật XSUG, cạnh XS vuông góc cạnh nào?",
+      "opts": [
+        "XS",
+        "SU",
+        "UG"
+      ],
+      "correct": 1,
+      "explain": "Hai đường thẳng vuông góc tạo thành góc vuông; ê ke hỗ trợ vẽ góc vuông."
+    },
+    {
+      "type": "mc",
+      "q": "Hình vuông YCAH, cạnh CA vuông góc cạnh nào?",
+      "opts": [
+        "YH",
+        "AH",
+        "CA"
+      ],
+      "correct": 1,
+      "explain": "Hai đường thẳng vuông góc tạo thành góc vuông; ê ke hỗ trợ vẽ góc vuông."
+    },
+    {
+      "type": "mc",
+      "q": "Hai đường thẳng SL và QA cắt nhau tạo góc vuông. Quan hệ của chúng?",
+      "opts": [
+        "Song song",
+        "Trùng nhau",
+        "Vuông góc"
+      ],
+      "correct": 2,
+      "explain": "Hai đường thẳng vuông góc tạo thành góc vuông; ê ke hỗ trợ vẽ góc vuông."
+    },
+    {
+      "type": "tl",
+      "q": "Để vẽ đường thẳng vuông góc DL qua X, dụng cụ nào phù hợp nhất?",
+      "answer": "Ê ke",
+      "accepted": [
+        "Ê ke"
+      ],
+      "explain": "Hai đường thẳng vuông góc tạo thành góc vuông; ê ke hỗ trợ vẽ góc vuông."
+    },
+    {
+      "type": "tl",
+      "q": "Hình chữ nhật YDRZ, đường thẳng chứa hai cạnh kề YD và DR tạo góc bao nhiêu?",
+      "answer": "90°",
+      "accepted": [
+        "90°",
+        "90"
+      ],
+      "explain": "Hai đường thẳng vuông góc tạo thành góc vuông; ê ke hỗ trợ vẽ góc vuông."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m4-57",
+  "bank": "M4",
+  "term": 2,
+  "title": "Bài 57: Quy đồng mẫu số các phân số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Quy đồng 6/9 và 7/12 với mẫu chung nhỏ nhất 36. Tử số của phân số thứ nhất sau quy đồng?",
+      "opts": [
+        "23",
+        "24",
+        "25"
+      ],
+      "correct": 1,
+      "explain": "Nhân tử và mẫu phân số thứ nhất với 4."
+    },
+    {
+      "type": "mc",
+      "q": "Quy đồng 2/8 và 4/13 với mẫu chung nhỏ nhất 104. Tử số của phân số thứ nhất sau quy đồng?",
+      "opts": [
+        "27",
+        "25",
+        "26"
+      ],
+      "correct": 2,
+      "explain": "Nhân tử và mẫu phân số thứ nhất với 13."
+    },
+    {
+      "type": "mc",
+      "q": "Quy đồng 10/11 và 5/14 với mẫu chung nhỏ nhất 154. Tử số của phân số thứ nhất sau quy đồng?",
+      "opts": [
+        "139",
+        "140",
+        "141"
+      ],
+      "correct": 1,
+      "explain": "Nhân tử và mẫu phân số thứ nhất với 14."
+    },
+    {
+      "type": "mc",
+      "q": "Quy đồng 3/12 và 7/15 với mẫu chung nhỏ nhất 60. Tử số của phân số thứ nhất sau quy đồng?",
+      "opts": [
+        "15",
+        "14",
+        "16"
+      ],
+      "correct": 0,
+      "explain": "Nhân tử và mẫu phân số thứ nhất với 5."
+    },
+    {
+      "type": "mc",
+      "q": "Quy đồng 2/5 và 4/10 với mẫu chung nhỏ nhất 10. Tử số của phân số thứ nhất sau quy đồng?",
+      "opts": [
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": 1,
+      "explain": "Nhân tử và mẫu phân số thứ nhất với 2."
+    },
+    {
+      "type": "mc",
+      "q": "Quy đồng 3/6 và 9/11 với mẫu chung nhỏ nhất 66. Tử số của phân số thứ nhất sau quy đồng?",
+      "opts": [
+        "34",
+        "32",
+        "33"
+      ],
+      "correct": 2,
+      "explain": "Nhân tử và mẫu phân số thứ nhất với 11."
+    },
+    {
+      "type": "mc",
+      "q": "Quy đồng 2/9 và 8/13 với mẫu chung nhỏ nhất 117. Tử số của phân số thứ nhất sau quy đồng?",
+      "opts": [
+        "27",
+        "26",
+        "25"
+      ],
+      "correct": 1,
+      "explain": "Nhân tử và mẫu phân số thứ nhất với 13."
+    },
+    {
+      "type": "mc",
+      "q": "Quy đồng 6/9 và 5/12 với mẫu chung nhỏ nhất 36. Tử số của phân số thứ nhất sau quy đồng?",
+      "opts": [
+        "23",
+        "24",
+        "25"
+      ],
+      "correct": 1,
+      "explain": "Nhân tử và mẫu phân số thứ nhất với 4."
+    },
+    {
+      "type": "tl",
+      "q": "Quy đồng 2/12 và 3/13 với mẫu chung nhỏ nhất 156. Tử số của phân số thứ nhất sau quy đồng? (Chỉ nhập số.)",
+      "answer": "26",
+      "accepted": [
+        "26"
+      ],
+      "explain": "Nhân tử và mẫu phân số thứ nhất với 13."
+    },
+    {
+      "type": "tl",
+      "q": "Quy đồng 2/11 và 13/15 với mẫu chung nhỏ nhất 165. Tử số của phân số thứ nhất sau quy đồng? (Chỉ nhập số.)",
+      "answer": "30",
+      "accepted": [
+        "30"
+      ],
+      "explain": "Nhân tử và mẫu phân số thứ nhất với 15."
+    }
+  ]
+}

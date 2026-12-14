@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk1-27",
+  "bank": "V2",
+  "term": 1,
+  "title": "Bài 27: Mẹ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nĐêm nóng, mẹ ngồi quạt cho bé ngủ. Sáng hôm sau, bé tự gấp chăn gọn gàng để mẹ bớt việc. Bé thì thầm cảm ơn mẹ trước khi đi học.\nViệc mẹ làm cho bé thể hiện gì?",
+      "opts": [
+        "Muốn bé thức cả đêm",
+        "Không quan tâm",
+        "Chăm sóc, yêu thương"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Chăm sóc, yêu thương. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nĐêm nóng, mẹ ngồi quạt cho bé ngủ. Sáng hôm sau, bé tự gấp chăn gọn gàng để mẹ bớt việc. Bé thì thầm cảm ơn mẹ trước khi đi học.\nVì sao bé tự gấp chăn?",
+      "opts": [
+        "Để không đi học",
+        "Để làm mẹ bận thêm",
+        "Để mẹ bớt việc"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Để mẹ bớt việc. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nĐêm nóng, mẹ ngồi quạt cho bé ngủ. Sáng hôm sau, bé tự gấp chăn gọn gàng để mẹ bớt việc. Bé thì thầm cảm ơn mẹ trước khi đi học.\nViệc nào phù hợp để giúp mẹ?",
+      "opts": [
+        "Cất đồ cá nhân đúng chỗ",
+        "Vứt quần áo ra sàn",
+        "Đợi mẹ làm hết"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Cất đồ cá nhân đúng chỗ. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Lời nói nào thể hiện lòng biết ơn?",
+      "opts": [
+        "Con không cần mẹ.",
+        "Mẹ phải quạt mãi!",
+        "Con cảm ơn mẹ ạ."
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Con cảm ơn mẹ ạ.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Mẹ”.",
+      "opts": [
+        "gấp",
+        "nóng",
+        "chăn"
+      ],
+      "correct": 0,
+      "explain": "“gấp” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ sự vật (người, vật, nơi chốn) trong nhóm từ của chủ đề “Mẹ”.",
+      "opts": [
+        "gấp",
+        "chăn",
+        "nóng"
+      ],
+      "correct": 1,
+      "explain": "“chăn” gọi tên sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Bé gấp … gọn gàng sau khi ngủ dậy.",
+      "opts": [
+        "trăn",
+        "chăn",
+        "chăng"
+      ],
+      "correct": 1,
+      "explain": "Trong câu này, cách viết đúng là “chăn”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Đêm nóng, mẹ ngồi quạt cho bé ngủ,",
+        "Đêm nóng, mẹ ngồi quạt cho bé ngủ.",
+        "đêm nóng, mẹ ngồi quạt cho bé ngủ."
+      ],
+      "correct": 1,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nĐêm nóng, mẹ ngồi quạt cho bé ngủ. Sáng hôm sau, bé tự gấp chăn gọn gàng để mẹ bớt việc. Bé thì thầm cảm ơn mẹ trước khi đi học.\nMẹ làm gì để bé ngủ? (Viết ngắn gọn, có dấu.)",
+      "answer": "quạt",
+      "accepted": [
+        "quạt"
+      ],
+      "explain": "Đáp án mẫu: quạt. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nĐêm nóng, mẹ ngồi quạt cho bé ngủ. Sáng hôm sau, bé tự gấp chăn gọn gàng để mẹ bớt việc. Bé thì thầm cảm ơn mẹ trước khi đi học.\nBé gấp gì vào sáng hôm sau? (Viết ngắn gọn, có dấu.)",
+      "answer": "chăn",
+      "accepted": [
+        "chăn",
+        "chiếc chăn"
+      ],
+      "explain": "Đáp án mẫu: chăn. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

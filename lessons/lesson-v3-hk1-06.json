@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk1-06",
+  "bank": "V3",
+  "term": 1,
+  "title": "Bài 6: Tập nấu ăn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLan học làm món trứng hấp cùng mẹ. Em chuẩn bị bát, đánh trứng và thêm nước theo hướng dẫn. Mẹ đảm nhận việc dùng bếp nóng. Khi món ăn chín, Lan ghi lại các bước vì muốn lần sau chuẩn bị chủ động hơn.\nVì sao Lan ghi lại các bước?",
+      "opts": [
+        "Để nhớ trình tự và chuẩn bị tốt lần sau",
+        "Để không cần mẹ hướng dẫn",
+        "Để đổi tên món ăn"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Để nhớ trình tự và chuẩn bị tốt lần sau. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLan học làm món trứng hấp cùng mẹ. Em chuẩn bị bát, đánh trứng và thêm nước theo hướng dẫn. Mẹ đảm nhận việc dùng bếp nóng. Khi món ăn chín, Lan ghi lại các bước vì muốn lần sau chuẩn bị chủ động hơn.\nViệc mẹ đảm nhận bếp nóng có ý nghĩa gì?",
+      "opts": [
+        "Làm Lan không được tham gia gì",
+        "Làm bát trứng nguội đi",
+        "Bảo đảm an toàn khi trẻ tập nấu"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Bảo đảm an toàn khi trẻ tập nấu. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLan học làm món trứng hấp cùng mẹ. Em chuẩn bị bát, đánh trứng và thêm nước theo hướng dẫn. Mẹ đảm nhận việc dùng bếp nóng. Khi món ăn chín, Lan ghi lại các bước vì muốn lần sau chuẩn bị chủ động hơn.\nTrình tự nào đúng với đoạn?",
+      "opts": [
+        "Đánh trứng, hấp trứng, chuẩn bị bát",
+        "Hấp trứng, đánh trứng, chuẩn bị bát",
+        "Chuẩn bị bát, đánh trứng, hấp trứng"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Chuẩn bị bát, đánh trứng, hấp trứng. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Khi hướng dẫn làm món ăn, câu nào nêu bước thực hiện rõ nhất?",
+      "opts": [
+        "Chiếc bát này đẹp quá!",
+        "Trứng là một loại thức ăn.",
+        "Trước hết, đánh trứng trong bát."
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Trước hết, đánh trứng trong bát.. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Tập nấu ăn”, từ ngữ nào chỉ đặc điểm?",
+      "opts": [
+        "chín",
+        "đánh trứng",
+        "bát"
+      ],
+      "correct": 0,
+      "explain": "“chín” là từ ngữ chỉ đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – hoạt động?",
+      "opts": [
+        "đánh trứng – chín",
+        "chín – bát",
+        "bát – đánh trứng"
+      ],
+      "correct": 2,
+      "explain": "“bát – đánh trứng” lần lượt chỉ sự vật – hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Lan chuẩn bị món trứng …",
+      "opts": [
+        "hắp",
+        "hấp",
+        "hập"
+      ],
+      "correct": 1,
+      "explain": "Cách viết phù hợp trong câu là “hấp”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Lan học làm món trứng hấp cùng mẹ,",
+        "Lan học làm món trứng hấp cùng mẹ.",
+        "lan học làm món trứng hấp cùng mẹ."
+      ],
+      "correct": 1,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLan học làm món trứng hấp cùng mẹ. Em chuẩn bị bát, đánh trứng và thêm nước theo hướng dẫn. Mẹ đảm nhận việc dùng bếp nóng. Khi món ăn chín, Lan ghi lại các bước vì muốn lần sau chuẩn bị chủ động hơn.\nLan học nấu ăn cùng ai? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "mẹ",
+      "accepted": [
+        "mẹ"
+      ],
+      "explain": "Đáp án mẫu: mẹ. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLan học làm món trứng hấp cùng mẹ. Em chuẩn bị bát, đánh trứng và thêm nước theo hướng dẫn. Mẹ đảm nhận việc dùng bếp nóng. Khi món ăn chín, Lan ghi lại các bước vì muốn lần sau chuẩn bị chủ động hơn.\nAi sử dụng bếp nóng? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "mẹ",
+      "accepted": [
+        "mẹ"
+      ],
+      "explain": "Đáp án mẫu: mẹ. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

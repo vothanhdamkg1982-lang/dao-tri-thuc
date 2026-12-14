@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m5-10",
+  "bank": "M5",
+  "term": 1,
+  "title": "Bài 10: Khái niệm số thập phân",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Số gồm 62 đơn vị và 1 phần trăm viết thế nào?",
+      "opts": [
+        "63",
+        "62,1",
+        "62,01"
+      ],
+      "correct": 2,
+      "explain": "Chữ số hàng phần trăm đứng ở vị trí thứ hai sau dấu phẩy."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ số ở hàng phần trăm của số 6,43 là bao nhiêu?",
+      "opts": [
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": 1,
+      "explain": "Hàng phần trăm là chữ số thứ hai sau dấu phẩy."
+    },
+    {
+      "type": "mc",
+      "q": "Số gồm 82 đơn vị và 5 phần trăm viết thế nào?",
+      "opts": [
+        "82,05",
+        "82,5",
+        "87"
+      ],
+      "correct": 0,
+      "explain": "Chữ số hàng phần trăm đứng ở vị trí thứ hai sau dấu phẩy."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ số ở hàng phần trăm của số 1,02 là bao nhiêu?",
+      "opts": [
+        "3",
+        "1",
+        "2"
+      ],
+      "correct": 2,
+      "explain": "Hàng phần trăm là chữ số thứ hai sau dấu phẩy."
+    },
+    {
+      "type": "mc",
+      "q": "Số gồm 69 đơn vị và 7 phần trăm viết thế nào?",
+      "opts": [
+        "69,07",
+        "76",
+        "69,7"
+      ],
+      "correct": 0,
+      "explain": "Chữ số hàng phần trăm đứng ở vị trí thứ hai sau dấu phẩy."
+    },
+    {
+      "type": "mc",
+      "q": "Số gồm 11 đơn vị và 8 phần trăm viết thế nào?",
+      "opts": [
+        "11,08",
+        "11,8",
+        "19"
+      ],
+      "correct": 0,
+      "explain": "Chữ số hàng phần trăm đứng ở vị trí thứ hai sau dấu phẩy."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ số ở hàng phần trăm của số 6,78 là bao nhiêu?",
+      "opts": [
+        "9",
+        "7",
+        "8"
+      ],
+      "correct": 2,
+      "explain": "Hàng phần trăm là chữ số thứ hai sau dấu phẩy."
+    },
+    {
+      "type": "mc",
+      "q": "Số gồm 47 đơn vị và 5 phần trăm viết thế nào?",
+      "opts": [
+        "47,05",
+        "47,5",
+        "52"
+      ],
+      "correct": 0,
+      "explain": "Chữ số hàng phần trăm đứng ở vị trí thứ hai sau dấu phẩy."
+    },
+    {
+      "type": "tl",
+      "q": "Chữ số ở hàng phần trăm của số 8,73 là bao nhiêu? (Chỉ nhập số.)",
+      "answer": "3",
+      "accepted": [
+        "3"
+      ],
+      "explain": "Hàng phần trăm là chữ số thứ hai sau dấu phẩy."
+    },
+    {
+      "type": "tl",
+      "q": "Số gồm 77 đơn vị và 8 phần trăm viết thế nào? (Chỉ nhập số; dùng dấu phẩy cho phần thập phân.)",
+      "answer": "77,08",
+      "accepted": [
+        "77,08",
+        "77.08"
+      ],
+      "explain": "Chữ số hàng phần trăm đứng ở vị trí thứ hai sau dấu phẩy."
+    }
+  ]
+}

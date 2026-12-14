@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk2-04",
+  "bank": "V2",
+  "term": 2,
+  "title": "Bài 4: Tết đến rồi",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrước Tết, cả nhà cùng lau dọn phòng khách. Bà cắm bình hoa tươi, Nam viết thiệp chúc ông bà khỏe mạnh. Sáng đầu năm, mọi người vui vẻ chào nhau.\nNam chuẩn bị gì cho ông bà?",
+      "opts": [
+        "Thiệp chúc Tết",
+        "Chiếc cặp sách",
+        "Một bài toán"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Thiệp chúc Tết. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrước Tết, cả nhà cùng lau dọn phòng khách. Bà cắm bình hoa tươi, Nam viết thiệp chúc ông bà khỏe mạnh. Sáng đầu năm, mọi người vui vẻ chào nhau.\nViệc làm nào thể hiện sự sum họp?",
+      "opts": [
+        "Mỗi người bỏ đi một nơi",
+        "Nam giấu thiệp",
+        "Cả nhà cùng dọn nhà và chào năm mới"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Cả nhà cùng dọn nhà và chào năm mới. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrước Tết, cả nhà cùng lau dọn phòng khách. Bà cắm bình hoa tươi, Nam viết thiệp chúc ông bà khỏe mạnh. Sáng đầu năm, mọi người vui vẻ chào nhau.\nLời chúc nào thích hợp với ông bà?",
+      "opts": [
+        "Cháu chúc ông bà mạnh khỏe!",
+        "Ông bà đừng đến nhà!",
+        "Ông bà hãy làm bài tập!"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Cháu chúc ông bà mạnh khỏe!. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào viết đúng lời reo vui khi Tết đến?",
+      "opts": [
+        "Tết đến rồi!",
+        "tết đến rồi!",
+        "Tết đến rồi,"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Tết đến rồi!. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Tết đến rồi”.",
+      "opts": [
+        "cắm",
+        "thiệp",
+        "tươi"
+      ],
+      "correct": 0,
+      "explain": "“cắm” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Tết đến rồi”.",
+      "opts": [
+        "cắm",
+        "tươi",
+        "thiệp"
+      ],
+      "correct": 1,
+      "explain": "“tươi” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Nam viết thiệp … Tết ông bà.",
+      "opts": [
+        "chúc",
+        "trúc",
+        "chút"
+      ],
+      "correct": 0,
+      "explain": "Trong câu này, cách viết đúng là “chúc”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "trước Tết, cả nhà cùng lau dọn phòng khách.",
+        "Trước Tết, cả nhà cùng lau dọn phòng khách.",
+        "Trước Tết, cả nhà cùng lau dọn phòng khách,"
+      ],
+      "correct": 1,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrước Tết, cả nhà cùng lau dọn phòng khách. Bà cắm bình hoa tươi, Nam viết thiệp chúc ông bà khỏe mạnh. Sáng đầu năm, mọi người vui vẻ chào nhau.\nBà cắm vật gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "bình hoa",
+      "accepted": [
+        "bình hoa",
+        "lọ hoa"
+      ],
+      "explain": "Đáp án mẫu: bình hoa. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrước Tết, cả nhà cùng lau dọn phòng khách. Bà cắm bình hoa tươi, Nam viết thiệp chúc ông bà khỏe mạnh. Sáng đầu năm, mọi người vui vẻ chào nhau.\nNam chúc ông bà điều gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "khỏe mạnh",
+      "accepted": [
+        "khỏe mạnh",
+        "mạnh khỏe",
+        "sức khỏe tốt"
+      ],
+      "explain": "Đáp án mẫu: khỏe mạnh. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

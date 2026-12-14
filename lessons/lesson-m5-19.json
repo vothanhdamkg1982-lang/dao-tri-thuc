@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m5-19",
+  "bank": "M5",
+  "term": 1,
+  "title": "Bài 19: Phép cộng số thập phân",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tính 7,46 + 0,26.",
+      "opts": [
+        "7,72",
+        "7,62",
+        "7,82"
+      ],
+      "correct": 0,
+      "explain": "7,46 + 0,26 = 7,72."
+    },
+    {
+      "type": "mc",
+      "q": "Bình thứ nhất 2,32 lít, bình thứ hai 0,38 lít. Tổng bao nhiêu lít?",
+      "opts": [
+        "2,7",
+        "2,8",
+        "2,6"
+      ],
+      "correct": 0,
+      "explain": "2,32 + 0,38 = 2,7."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 1,41 + 0,26.",
+      "opts": [
+        "1,67",
+        "1,57",
+        "1,77"
+      ],
+      "correct": 0,
+      "explain": "1,41 + 0,26 = 1,67."
+    },
+    {
+      "type": "mc",
+      "q": "Bình thứ nhất 1,77 lít, bình thứ hai 0,63 lít. Tổng bao nhiêu lít?",
+      "opts": [
+        "2,3",
+        "2,5",
+        "2,4"
+      ],
+      "correct": 2,
+      "explain": "1,77 + 0,63 = 2,4."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 3,92 + 0,12.",
+      "opts": [
+        "3,94",
+        "4,04",
+        "4,14"
+      ],
+      "correct": 1,
+      "explain": "3,92 + 0,12 = 4,04."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 1,75 + 0,49.",
+      "opts": [
+        "2,24",
+        "2,34",
+        "2,14"
+      ],
+      "correct": 0,
+      "explain": "1,75 + 0,49 = 2,24."
+    },
+    {
+      "type": "mc",
+      "q": "Bình thứ nhất 8,12 lít, bình thứ hai 0,87 lít. Tổng bao nhiêu lít?",
+      "opts": [
+        "8,99",
+        "9,09",
+        "8,89"
+      ],
+      "correct": 0,
+      "explain": "8,12 + 0,87 = 8,99."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 9,61 + 0,25.",
+      "opts": [
+        "9,96",
+        "9,76",
+        "9,86"
+      ],
+      "correct": 2,
+      "explain": "9,61 + 0,25 = 9,86."
+    },
+    {
+      "type": "tl",
+      "q": "Bình thứ nhất 5,51 lít, bình thứ hai 0,56 lít. Tổng bao nhiêu lít? (Chỉ nhập số; dùng dấu phẩy cho phần thập phân.)",
+      "answer": "6,07",
+      "accepted": [
+        "6,07",
+        "6.07"
+      ],
+      "explain": "5,51 + 0,56 = 6,07."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 8,48 + 0,73. (Chỉ nhập số; dùng dấu phẩy cho phần thập phân.)",
+      "answer": "9,21",
+      "accepted": [
+        "9,21",
+        "9.21"
+      ],
+      "explain": "8,48 + 0,73 = 9,21."
+    }
+  ]
+}

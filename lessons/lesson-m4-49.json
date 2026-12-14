@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m4-49",
+  "bank": "M4",
+  "term": 2,
+  "title": "Bài 49: Dãy số liệu thống kê",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 23, lớp B 26, lớp C 16. Cả ba lớp trồng bao nhiêu cây?",
+      "opts": [
+        "66",
+        "64",
+        "65"
+      ],
+      "correct": 2,
+      "explain": "23+26+16 = 65."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 21, lớp B 29, lớp C 13. Lớp B hơn lớp C bao nhiêu cây?",
+      "opts": [
+        "16",
+        "15",
+        "17"
+      ],
+      "correct": 0,
+      "explain": "29-13 = 16."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 16, lớp B 20, lớp C 9. Lớp nào trồng nhiều nhất?",
+      "opts": [
+        "Lớp A",
+        "Lớp B",
+        "Lớp C"
+      ],
+      "correct": 1,
+      "explain": "20 là số lớn nhất."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 18, lớp B 24, lớp C 13. Nếu lớp C trồng thêm 6 cây thì lớp C có bao nhiêu?",
+      "opts": [
+        "18",
+        "20",
+        "19"
+      ],
+      "correct": 2,
+      "explain": "13+6 = 19."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 13, lớp B 18, lớp C 11. Hai lớp A và C trồng bao nhiêu cây?",
+      "opts": [
+        "23",
+        "25",
+        "24"
+      ],
+      "correct": 2,
+      "explain": "13+11 = 24."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 23, lớp B 31, lớp C 20. Cả ba lớp trồng bao nhiêu cây?",
+      "opts": [
+        "74",
+        "75",
+        "73"
+      ],
+      "correct": 0,
+      "explain": "23+31+20 = 74."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 19, lớp B 25, lớp C 13. Lớp B hơn lớp C bao nhiêu cây?",
+      "opts": [
+        "12",
+        "13",
+        "11"
+      ],
+      "correct": 0,
+      "explain": "25-13 = 12."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 14, lớp B 23, lớp C 9. Lớp nào trồng nhiều nhất?",
+      "opts": [
+        "Lớp B",
+        "Lớp A",
+        "Lớp C"
+      ],
+      "correct": 0,
+      "explain": "23 là số lớn nhất."
+    },
+    {
+      "type": "tl",
+      "q": "Bảng số cây: lớp A 25, lớp B 29, lớp C 21. Nếu lớp C trồng thêm 5 cây thì lớp C có bao nhiêu? (Chỉ nhập số.)",
+      "answer": "26",
+      "accepted": [
+        "26"
+      ],
+      "explain": "21+5 = 26."
+    },
+    {
+      "type": "tl",
+      "q": "Bảng số cây: lớp A 15, lớp B 21, lớp C 9. Hai lớp A và C trồng bao nhiêu cây? (Chỉ nhập số.)",
+      "answer": "24",
+      "accepted": [
+        "24"
+      ],
+      "explain": "15+9 = 24."
+    }
+  ]
+}

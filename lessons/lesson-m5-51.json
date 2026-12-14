@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m5-51",
+  "bank": "M5",
+  "term": 2,
+  "title": "Bài 51: Diện tích xung quanh và diện tích toàn phần của hình lập phương",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hình lập phương cạnh 9 cm. Diện tích xung quanh bao nhiêu cm²?",
+      "opts": [
+        "323",
+        "324",
+        "325"
+      ],
+      "correct": 1,
+      "explain": "4 × 9 × 9 = 324."
+    },
+    {
+      "type": "mc",
+      "q": "Hình lập phương cạnh 7 cm. Diện tích toàn phần bao nhiêu cm²?",
+      "opts": [
+        "294",
+        "293",
+        "295"
+      ],
+      "correct": 0,
+      "explain": "6 × 7 × 7 = 294."
+    },
+    {
+      "type": "mc",
+      "q": "Hình lập phương cạnh 7 cm. Diện tích xung quanh bao nhiêu cm²?",
+      "opts": [
+        "195",
+        "196",
+        "197"
+      ],
+      "correct": 1,
+      "explain": "4 × 7 × 7 = 196."
+    },
+    {
+      "type": "mc",
+      "q": "Hình lập phương cạnh 3 cm. Diện tích toàn phần bao nhiêu cm²?",
+      "opts": [
+        "54",
+        "55",
+        "53"
+      ],
+      "correct": 0,
+      "explain": "6 × 3 × 3 = 54."
+    },
+    {
+      "type": "mc",
+      "q": "Hình lập phương cạnh 4 cm. Diện tích xung quanh bao nhiêu cm²?",
+      "opts": [
+        "63",
+        "65",
+        "64"
+      ],
+      "correct": 2,
+      "explain": "4 × 4 × 4 = 64."
+    },
+    {
+      "type": "mc",
+      "q": "Hình lập phương cạnh 8 cm. Diện tích xung quanh bao nhiêu cm²?",
+      "opts": [
+        "256",
+        "257",
+        "255"
+      ],
+      "correct": 0,
+      "explain": "4 × 8 × 8 = 256."
+    },
+    {
+      "type": "mc",
+      "q": "Hình lập phương cạnh 5 cm. Diện tích toàn phần bao nhiêu cm²?",
+      "opts": [
+        "149",
+        "151",
+        "150"
+      ],
+      "correct": 2,
+      "explain": "6 × 5 × 5 = 150."
+    },
+    {
+      "type": "mc",
+      "q": "Hình lập phương cạnh 5 cm. Diện tích xung quanh bao nhiêu cm²?",
+      "opts": [
+        "100",
+        "99",
+        "101"
+      ],
+      "correct": 0,
+      "explain": "4 × 5 × 5 = 100."
+    },
+    {
+      "type": "tl",
+      "q": "Hình lập phương cạnh 4 cm. Diện tích toàn phần bao nhiêu cm²? (Chỉ nhập số.)",
+      "answer": "96",
+      "accepted": [
+        "96"
+      ],
+      "explain": "6 × 4 × 4 = 96."
+    },
+    {
+      "type": "tl",
+      "q": "Hình lập phương cạnh 3 cm. Diện tích xung quanh bao nhiêu cm²? (Chỉ nhập số.)",
+      "answer": "36",
+      "accepted": [
+        "36"
+      ],
+      "explain": "4 × 3 × 3 = 36."
+    }
+  ]
+}

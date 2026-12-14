@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m3-07",
+  "bank": "M3",
+  "term": 1,
+  "title": "Bài 7: Ôn tập hình học và đo lường",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Một hình chữ nhật không phải hình vuông có đặc điểm nào?",
+      "opts": [
+        "Ba cạnh bằng nhau.",
+        "Chỉ có ba đỉnh.",
+        "Hai cạnh dài bằng nhau, hai cạnh ngắn bằng nhau."
+      ],
+      "correct": 2,
+      "explain": "Các cạnh đối diện bằng nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Hai hình tam giác rời nhau có bao nhiêu cạnh?",
+      "opts": [
+        "6",
+        "7",
+        "5"
+      ],
+      "correct": 0,
+      "explain": "3 + 3 = 6."
+    },
+    {
+      "type": "mc",
+      "q": "Vật nào có dạng khối cầu?",
+      "opts": [
+        "Hộp bút chữ nhật",
+        "Quả bóng tròn",
+        "Viên xúc xắc"
+      ],
+      "correct": 1,
+      "explain": "Quả bóng tròn có dạng khối cầu."
+    },
+    {
+      "type": "mc",
+      "q": "Đường gấp khúc gồm hai đoạn dài 22 cm và 6 cm. Độ dài cả đường?",
+      "opts": [
+        "29",
+        "27",
+        "28"
+      ],
+      "correct": 2,
+      "explain": "22 + 6 = 28."
+    },
+    {
+      "type": "mc",
+      "q": "Dây dài 1 m, cắt 22 cm. Còn bao nhiêu cm?",
+      "opts": [
+        "79",
+        "77",
+        "78"
+      ],
+      "correct": 2,
+      "explain": "100 - 22 = 78."
+    },
+    {
+      "type": "mc",
+      "q": "Hai bao nặng 22 kg và 6 kg. Tổng khối lượng?",
+      "opts": [
+        "27",
+        "29",
+        "28"
+      ],
+      "correct": 2,
+      "explain": "22 + 6 = 28."
+    },
+    {
+      "type": "mc",
+      "q": "Can có 22 lít nước, rót ra 6 lít. Còn bao nhiêu lít?",
+      "opts": [
+        "17",
+        "16",
+        "15"
+      ],
+      "correct": 1,
+      "explain": "22 - 6 = 16."
+    },
+    {
+      "type": "mc",
+      "q": "Để đo chiều dài sân trường, chọn đơn vị nào thuận tiện nhất?",
+      "opts": [
+        "Xăng-ti-mét",
+        "Mét",
+        "Ki-lô-gam"
+      ],
+      "correct": 1,
+      "explain": "Chiều dài sân phù hợp đo bằng mét."
+    },
+    {
+      "type": "tl",
+      "q": "Đường gấp khúc gồm ba đoạn 22, 6, 5 cm. Tính độ dài đường (Chỉ nhập số.)",
+      "answer": "33",
+      "accepted": [
+        "33",
+        "33 cm",
+        "33cm"
+      ],
+      "explain": "22 + 6 + 5 = 33."
+    },
+    {
+      "type": "tl",
+      "q": "Hai dây dài 22 dm và 6 dm. Dây dài hơn bao nhiêu dm? (Chỉ nhập số.)",
+      "answer": "16",
+      "accepted": [
+        "16",
+        "16 dm",
+        "16dm"
+      ],
+      "explain": "22 - 6 = 16."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m5-27",
+  "bank": "M5",
+  "term": 1,
+  "title": "Bài 27: Đường tròn. Chu vi và diện tích hình tròn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hình tròn có bán kính 5 cm. Chu vi bao nhiêu cm (lấy 3,14)?",
+      "opts": [
+        "31,4",
+        "31,5",
+        "31,3"
+      ],
+      "correct": 0,
+      "explain": "2 × 5 × 314 : 100 = 31,4."
+    },
+    {
+      "type": "mc",
+      "q": "Hình tròn có bán kính 4 cm. Diện tích bao nhiêu cm² (lấy 3,14)?",
+      "opts": [
+        "50,34",
+        "50,24",
+        "50,14"
+      ],
+      "correct": 1,
+      "explain": "4 × 4 × 314 : 100 = 50,24."
+    },
+    {
+      "type": "mc",
+      "q": "Đường kính hình tròn dài 18 cm. Chu vi bao nhiêu cm (lấy 3,14)?",
+      "opts": [
+        "56,52",
+        "56,42",
+        "56,62"
+      ],
+      "correct": 0,
+      "explain": "18 × 314 : 100 = 56,52."
+    },
+    {
+      "type": "mc",
+      "q": "Đường tròn chu vi 50,24 cm. Bán kính bao nhiêu cm (lấy 3,14)?",
+      "opts": [
+        "9",
+        "8",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "(1256 : 25) : (2 × 314 : 100) = 8."
+    },
+    {
+      "type": "mc",
+      "q": "Hình tròn có bán kính 3 cm; tăng bán kính gấp đôi. Diện tích mới gấp mấy lần cũ?",
+      "opts": [
+        "2",
+        "4",
+        "8"
+      ],
+      "correct": 1,
+      "explain": "4 = 4."
+    },
+    {
+      "type": "mc",
+      "q": "Hình tròn có bán kính 4 cm. Chu vi bao nhiêu cm (lấy 3,14)?",
+      "opts": [
+        "25,12",
+        "25,22",
+        "25,02"
+      ],
+      "correct": 0,
+      "explain": "2 × 4 × 314 : 100 = 25,12."
+    },
+    {
+      "type": "mc",
+      "q": "Hình tròn có bán kính 5 cm. Diện tích bao nhiêu cm² (lấy 3,14)?",
+      "opts": [
+        "78,5",
+        "78,4",
+        "78,6"
+      ],
+      "correct": 0,
+      "explain": "5 × 5 × 314 : 100 = 78,5."
+    },
+    {
+      "type": "mc",
+      "q": "Đường kính hình tròn dài 16 cm. Chu vi bao nhiêu cm (lấy 3,14)?",
+      "opts": [
+        "50,34",
+        "50,24",
+        "50,14"
+      ],
+      "correct": 1,
+      "explain": "16 × 314 : 100 = 50,24."
+    },
+    {
+      "type": "tl",
+      "q": "Đường tròn chu vi 25,12 cm. Bán kính bao nhiêu cm (lấy 3,14)? (Chỉ nhập số.)",
+      "answer": "4",
+      "accepted": [
+        "4"
+      ],
+      "explain": "(628 : 25) : (2 × 314 : 100) = 4."
+    },
+    {
+      "type": "tl",
+      "q": "Hình tròn có bán kính 4 cm; tăng bán kính gấp đôi. Diện tích mới gấp mấy lần cũ? (Chỉ nhập số.)",
+      "answer": "4",
+      "accepted": [
+        "4"
+      ],
+      "explain": "4 = 4."
+    }
+  ]
+}

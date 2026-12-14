@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m3-27",
+  "bank": "M3",
+  "term": 1,
+  "title": "Bài 27: Giảm một số đi một số lần",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Giảm 30 đi 2 lần được số nào?",
+      "opts": [
+        "16",
+        "14",
+        "15"
+      ],
+      "correct": 2,
+      "explain": "30 : 2 = 15."
+    },
+    {
+      "type": "mc",
+      "q": "Dây dài 32 cm, dây ngắn bằng dây dài giảm 2 lần. Dây ngắn dài bao nhiêu?",
+      "opts": [
+        "17",
+        "16",
+        "15"
+      ],
+      "correct": 1,
+      "explain": "32 : 2 = 16."
+    },
+    {
+      "type": "mc",
+      "q": "Giảm 30 đi 2 lần dùng phép tính nào?",
+      "opts": [
+        "30 - 2",
+        "30 + 2",
+        "30 : 2"
+      ],
+      "correct": 2,
+      "explain": "Giảm một số đi một số lần dùng phép chia."
+    },
+    {
+      "type": "mc",
+      "q": "Giảm 34 đi 2 lần.",
+      "opts": [
+        "17",
+        "18",
+        "16"
+      ],
+      "correct": 0,
+      "explain": "34 : 2 = 17."
+    },
+    {
+      "type": "mc",
+      "q": "Hộp lớn có 36 bút, hộp nhỏ có số bút bằng hộp lớn giảm 2 lần. Hộp nhỏ có bao nhiêu?",
+      "opts": [
+        "18",
+        "19",
+        "17"
+      ],
+      "correct": 0,
+      "explain": "36 : 2 = 18."
+    },
+    {
+      "type": "mc",
+      "q": "Giảm 24 đi 4 lần và giảm 24 đi 4 đơn vị, kết quả lần lượt là?",
+      "opts": [
+        "6 và 6",
+        "6 và 20",
+        "20 và 6"
+      ],
+      "correct": 1,
+      "explain": "24 : 4 = 6; 24 - 4 = 20."
+    },
+    {
+      "type": "mc",
+      "q": "Giảm 28 đi 2 lần.",
+      "opts": [
+        "14",
+        "15",
+        "13"
+      ],
+      "correct": 0,
+      "explain": "28 : 2 = 14."
+    },
+    {
+      "type": "mc",
+      "q": "Giảm 38 đi 2 lần.",
+      "opts": [
+        "20",
+        "19",
+        "18"
+      ],
+      "correct": 1,
+      "explain": "38 : 2 = 19."
+    },
+    {
+      "type": "tl",
+      "q": "Giảm 40 đi 2 lần (Chỉ nhập số.)",
+      "answer": "20",
+      "accepted": [
+        "20"
+      ],
+      "explain": "40 : 2 = 20."
+    },
+    {
+      "type": "tl",
+      "q": "Có 42 quả, số quả còn lại bằng ban đầu giảm 2 lần. Còn bao nhiêu? (Chỉ nhập số.)",
+      "answer": "21",
+      "accepted": [
+        "21"
+      ],
+      "explain": "42 : 2 = 21."
+    }
+  ]
+}

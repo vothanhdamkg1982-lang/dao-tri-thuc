@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m5-08",
+  "bank": "M5",
+  "term": 1,
+  "title": "Bài 8: Ôn tập hình học và đo lường",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật dài 18 cm, rộng 5 cm. Chu vi?",
+      "opts": [
+        "46",
+        "47",
+        "45"
+      ],
+      "correct": 0,
+      "explain": "2 × (18+5) = 46."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn đo được góc M là 180°. M là góc gì?",
+      "opts": [
+        "Góc vuông",
+        "Góc nhọn",
+        "Góc bẹt"
+      ],
+      "correct": 2,
+      "explain": "Góc nhọn bé hơn 90°, góc vuông bằng 90°, góc tù giữa 90° và 180°, góc bẹt bằng 180°."
+    },
+    {
+      "type": "mc",
+      "q": "30 kg bằng bao nhiêu yến?",
+      "opts": [
+        "3",
+        "2",
+        "4"
+      ],
+      "correct": 0,
+      "explain": "30 : 10 = 3."
+    },
+    {
+      "type": "mc",
+      "q": "2 cm² hơn 197 mm² bao nhiêu mm²?",
+      "opts": [
+        "3",
+        "4",
+        "2"
+      ],
+      "correct": 0,
+      "explain": "2 × 100-197 = 3."
+    },
+    {
+      "type": "mc",
+      "q": "Năm 1177 thuộc thế kỉ thứ mấy (viết bằng số tự nhiên)?",
+      "opts": [
+        "12",
+        "11",
+        "13"
+      ],
+      "correct": 0,
+      "explain": "Thế kỉ n gồm các năm từ (n−1)×100+1 đến n×100."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật dài 9 cm, rộng 6 cm. Chu vi?",
+      "opts": [
+        "29",
+        "30",
+        "31"
+      ],
+      "correct": 1,
+      "explain": "2 × (9+6) = 30."
+    },
+    {
+      "type": "mc",
+      "q": "Bạn đo được góc M là 90°. M là góc gì?",
+      "opts": [
+        "Góc nhọn",
+        "Góc tù",
+        "Góc vuông"
+      ],
+      "correct": 2,
+      "explain": "Góc nhọn bé hơn 90°, góc vuông bằng 90°, góc tù giữa 90° và 180°, góc bẹt bằng 180°."
+    },
+    {
+      "type": "mc",
+      "q": "4000 kg bằng bao nhiêu tấn?",
+      "opts": [
+        "4",
+        "5",
+        "3"
+      ],
+      "correct": 0,
+      "explain": "4000 : 1000 = 4."
+    },
+    {
+      "type": "tl",
+      "q": "11 cm² hơn 1093 mm² bao nhiêu mm²? (Chỉ nhập số.)",
+      "answer": "7",
+      "accepted": [
+        "7",
+        "7 mm²",
+        "7mm²",
+        "7 mm2",
+        "7mm2"
+      ],
+      "explain": "11 × 100-1093 = 7."
+    },
+    {
+      "type": "tl",
+      "q": "Năm 2059 thuộc thế kỉ thứ mấy (viết bằng số tự nhiên)? (Chỉ nhập số.)",
+      "answer": "21",
+      "accepted": [
+        "21"
+      ],
+      "explain": "Thế kỉ n gồm các năm từ (n−1)×100+1 đến n×100."
+    }
+  ]
+}

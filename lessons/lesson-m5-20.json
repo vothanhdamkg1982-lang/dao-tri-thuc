@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m5-20",
+  "bank": "M5",
+  "term": 1,
+  "title": "Bài 20: Phép trừ số thập phân",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tính 4,38 − 0,78.",
+      "opts": [
+        "3,5",
+        "3,7",
+        "3,6"
+      ],
+      "correct": 2,
+      "explain": "4,38 − 0,78 = 3,6."
+    },
+    {
+      "type": "mc",
+      "q": "Có 6,44 m dây, cắt 0,61 m. Còn bao nhiêu mét?",
+      "opts": [
+        "5,73",
+        "5,83",
+        "5,93"
+      ],
+      "correct": 1,
+      "explain": "6,44 − 0,61 = 5,83."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 6,76 − 0,33.",
+      "opts": [
+        "6,33",
+        "6,53",
+        "6,43"
+      ],
+      "correct": 2,
+      "explain": "6,76 − 0,33 = 6,43."
+    },
+    {
+      "type": "mc",
+      "q": "Có 3,73 m dây, cắt 0,91 m. Còn bao nhiêu mét?",
+      "opts": [
+        "2,82",
+        "2,72",
+        "2,92"
+      ],
+      "correct": 0,
+      "explain": "3,73 − 0,91 = 2,82."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 4,79 − 0,4.",
+      "opts": [
+        "4,29",
+        "4,39",
+        "4,49"
+      ],
+      "correct": 1,
+      "explain": "4,79 − 0,4 = 4,39."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 6,01 − 0,12.",
+      "opts": [
+        "5,99",
+        "5,79",
+        "5,89"
+      ],
+      "correct": 2,
+      "explain": "6,01 − 0,12 = 5,89."
+    },
+    {
+      "type": "mc",
+      "q": "Có 3,85 m dây, cắt 0,2 m. Còn bao nhiêu mét?",
+      "opts": [
+        "3,75",
+        "3,55",
+        "3,65"
+      ],
+      "correct": 2,
+      "explain": "3,85 − 0,2 = 3,65."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 4,94 − 0,47.",
+      "opts": [
+        "4,57",
+        "4,47",
+        "4,37"
+      ],
+      "correct": 1,
+      "explain": "4,94 − 0,47 = 4,47."
+    },
+    {
+      "type": "tl",
+      "q": "Có 6,1 m dây, cắt 0,53 m. Còn bao nhiêu mét? (Chỉ nhập số; dùng dấu phẩy cho phần thập phân.)",
+      "answer": "5,57",
+      "accepted": [
+        "5,57",
+        "5.57"
+      ],
+      "explain": "6,1 − 0,53 = 5,57."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 4,74 − 0,91. (Chỉ nhập số; dùng dấu phẩy cho phần thập phân.)",
+      "answer": "3,83",
+      "accepted": [
+        "3,83",
+        "3.83"
+      ],
+      "explain": "4,74 − 0,91 = 3,83."
+    }
+  ]
+}

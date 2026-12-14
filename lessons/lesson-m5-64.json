@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m5-64",
+  "bank": "M5",
+  "term": 2,
+  "title": "Bài 64: Biểu đồ hình quạt tròn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Biểu đồ hình quạt: cam 30%, xoài 20%, mận 50%. Tổng số phiếu 400. Số phiếu chọn cam?",
+      "opts": [
+        "119",
+        "121",
+        "120"
+      ],
+      "correct": 2,
+      "explain": "30 × 400 : 100 = 120."
+    },
+    {
+      "type": "mc",
+      "q": "Biểu đồ hình quạt: chuối 30%, cam 10%, mận 60%. Tổng số phiếu 600. Số phiếu chọn cam?",
+      "opts": [
+        "59",
+        "61",
+        "60"
+      ],
+      "correct": 2,
+      "explain": "10 × 600 : 100 = 60."
+    },
+    {
+      "type": "mc",
+      "q": "Biểu đồ hình quạt: mận 20%, xoài 20%, ổi 60%. Tổng số phiếu 600. Số phiếu chọn ổi?",
+      "opts": [
+        "360",
+        "361",
+        "359"
+      ],
+      "correct": 0,
+      "explain": "60 × 600 : 100 = 360."
+    },
+    {
+      "type": "mc",
+      "q": "Biểu đồ hình quạt: mận 40%, xoài 20%, cam 40%. Tổng số phiếu 700. Tỉ lệ chọn mận hoặc xoài là bao nhiêu phần trăm?",
+      "opts": [
+        "59",
+        "60",
+        "61"
+      ],
+      "correct": 1,
+      "explain": "40+20 = 60."
+    },
+    {
+      "type": "mc",
+      "q": "Biểu đồ hình quạt: xoài 40%, chuối 10%, mận 50%. Tổng số phiếu 400. Chọn xoài và chuối tổng cộng bao nhiêu phiếu?",
+      "opts": [
+        "199",
+        "201",
+        "200"
+      ],
+      "correct": 2,
+      "explain": "(40+10) × 400 : 100 = 200."
+    },
+    {
+      "type": "mc",
+      "q": "Biểu đồ hình quạt: xoài 20%, mận 30%, cam 50%. Tổng số phiếu 700. Số phiếu chọn xoài?",
+      "opts": [
+        "140",
+        "139",
+        "141"
+      ],
+      "correct": 0,
+      "explain": "20 × 700 : 100 = 140."
+    },
+    {
+      "type": "mc",
+      "q": "Biểu đồ hình quạt: chuối 20%, xoài 10%, ổi 70%. Tổng số phiếu 300. Số phiếu chọn xoài?",
+      "opts": [
+        "30",
+        "31",
+        "29"
+      ],
+      "correct": 0,
+      "explain": "10 × 300 : 100 = 30."
+    },
+    {
+      "type": "mc",
+      "q": "Biểu đồ hình quạt: xoài 30%, ổi 20%, mận 50%. Tổng số phiếu 700. Số phiếu chọn mận?",
+      "opts": [
+        "350",
+        "349",
+        "351"
+      ],
+      "correct": 0,
+      "explain": "50 × 700 : 100 = 350."
+    },
+    {
+      "type": "tl",
+      "q": "Biểu đồ hình quạt: cam 50%, mận 20%, ổi 30%. Tổng số phiếu 500. Tỉ lệ chọn cam hoặc mận là bao nhiêu phần trăm? (Chỉ nhập số.)",
+      "answer": "70",
+      "accepted": [
+        "70",
+        "70 %",
+        "70%"
+      ],
+      "explain": "50+20 = 70."
+    },
+    {
+      "type": "tl",
+      "q": "Biểu đồ hình quạt: mận 40%, ổi 30%, chuối 30%. Tổng số phiếu 300. Chọn mận và ổi tổng cộng bao nhiêu phiếu? (Chỉ nhập số.)",
+      "answer": "210",
+      "accepted": [
+        "210"
+      ],
+      "explain": "(40+30) × 300 : 100 = 210."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-review-v2-hk1",
+  "bank": "V2",
+  "term": 1,
+  "title": "Ôn tập cuối học kỳ I",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNgày đầu năm học, Lan thấy một bạn mới đứng lặng ở cửa lớp. Lan mỉm cười, dẫn bạn đến chỗ ngồi trống. Bạn vui vẻ lấy sách ra cùng Lan.\nVì sao Lan dẫn bạn đến chỗ ngồi?",
+      "opts": [
+        "Muốn đổi chỗ ngồi với bạn",
+        "Muốn mượn sách của bạn",
+        "Giúp bạn mới hòa nhập"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Giúp bạn mới hòa nhập. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSáng sớm, mẹ chuẩn bị bữa ăn. Tú lau chiếc bàn sạch sẽ rồi xếp bát. Nhờ mỗi người góp một việc, cả nhà ăn sáng đúng giờ.\nTú làm việc nào để giúp mẹ?",
+      "opts": [
+        "Đọc sách và ngủ",
+        "Lau bàn và xếp bát",
+        "Nấu cơm và đi chợ"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Lau bàn và xếp bát. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nĐội bóng của lớp có một bạn dự bị tên Quân. Quân vẫn chăm chỉ tập chuyền bóng. Khi đồng đội bị mệt, Quân vào sân và chuyền bóng cho bạn ghi bàn.\nBài học nào phù hợp?",
+      "opts": [
+        "Chỉ người ghi bàn mới quan trọng",
+        "Mọi thành viên đều có thể góp sức",
+        "Không cần tập nếu dự bị"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Mọi thành viên đều có thể góp sức. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu đặc điểm?",
+      "opts": [
+        "Sân trường rộng.",
+        "Các bạn xếp hàng.",
+        "Trống báo giờ."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Sân trường rộng.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Cuốn sách của em”.",
+      "opts": [
+        "đọc",
+        "đỏ",
+        "sách"
+      ],
+      "correct": 0,
+      "explain": "“đọc” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Tớ nhớ cậu”.",
+      "opts": [
+        "nhỏ",
+        "thiệp",
+        "viết"
+      ],
+      "correct": 0,
+      "explain": "“nhỏ” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Vy … lại mảnh ghép bị lệch.",
+      "opts": [
+        "lấp",
+        "nắp",
+        "lắp"
+      ],
+      "correct": 2,
+      "explain": "Trong câu này, cách viết đúng là “lắp”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "trong vườn có hai khóm hoa hồng nhỏ mọc cạnh nhau.",
+        "Trong vườn có hai khóm hoa hồng nhỏ mọc cạnh nhau.",
+        "Trong vườn có hai khóm hoa hồng nhỏ mọc cạnh nhau,"
+      ],
+      "correct": 1,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMỗi sáng, bà thường mở cánh cửa gỗ cho nắng ấm vào nhà. Khi bà đi thăm họ hàng, Nga vẫn mở cửa và tưới chậu hoa của bà. Nga mong bà sớm về.\nBà mở cửa cho gì vào nhà? (Viết ngắn gọn, có dấu.)",
+      "answer": "nắng",
+      "accepted": [
+        "nắng",
+        "ánh nắng",
+        "nắng ấm"
+      ],
+      "explain": "Đáp án mẫu: nắng. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHai anh em gấp chong chóng bằng giấy màu. Gió thổi, chong chóng quay nhanh. Em làm rơi một chiếc, anh nhặt lên và đưa lại để cùng chơi tiếp.\nAi nhặt chong chóng? (Viết ngắn gọn, có dấu.)",
+      "answer": "anh",
+      "accepted": [
+        "anh",
+        "người anh",
+        "anh trai"
+      ],
+      "explain": "Đáp án mẫu: anh. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

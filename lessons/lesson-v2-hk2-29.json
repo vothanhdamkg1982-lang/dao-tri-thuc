@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk2-29",
+  "bank": "V2",
+  "term": 2,
+  "title": "Bài 29: Hồ Gươm",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong chuyến tham quan cùng gia đình, Hà nhìn mặt hồ xanh và cây cầu đỏ. Bà kể truyền thuyết về tên Hồ Gươm. Hà đi đúng lối, không vứt rác để giữ cảnh đẹp.\nBà kể chuyện gì?",
+      "opts": [
+        "Truyền thuyết về tên Hồ Gươm",
+        "Cách nấu cơm",
+        "Một trận bóng"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Truyền thuyết về tên Hồ Gươm. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong chuyến tham quan cùng gia đình, Hà nhìn mặt hồ xanh và cây cầu đỏ. Bà kể truyền thuyết về tên Hồ Gươm. Hà đi đúng lối, không vứt rác để giữ cảnh đẹp.\nViệc làm nào thể hiện giữ gìn cảnh đẹp?",
+      "opts": [
+        "Vứt giấy xuống hồ",
+        "Bẻ cành",
+        "Đi đúng lối, không xả rác"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Đi đúng lối, không xả rác. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong chuyến tham quan cùng gia đình, Hà nhìn mặt hồ xanh và cây cầu đỏ. Bà kể truyền thuyết về tên Hồ Gươm. Hà đi đúng lối, không vứt rác để giữ cảnh đẹp.\nNếu kể lại truyền thuyết, nên giới thiệu thế nào?",
+      "opts": [
+        "Đó là bản dự báo thời tiết",
+        "Đó là câu chuyện dân gian được lưu truyền",
+        "Đó là điều mình vừa tận mắt thấy"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Đó là câu chuyện dân gian được lưu truyền. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Tên địa danh nào viết đúng?",
+      "opts": [
+        "Hồ Gươm",
+        "Hồ gươm",
+        "hồ gươm"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Hồ Gươm. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Hồ Gươm”.",
+      "opts": [
+        "kể",
+        "cầu",
+        "đỏ"
+      ],
+      "correct": 0,
+      "explain": "“kể” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ sự vật (người, vật, nơi chốn) trong nhóm từ của chủ đề “Hồ Gươm”.",
+      "opts": [
+        "cầu",
+        "kể",
+        "đỏ"
+      ],
+      "correct": 0,
+      "explain": "“cầu” gọi tên sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Hà tham quan Hồ … cùng bà.",
+      "opts": [
+        "Gưom",
+        "Gươm",
+        "Gương"
+      ],
+      "correct": 1,
+      "explain": "Trong câu này, cách viết đúng là “Gươm”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Trong chuyến tham quan cùng gia đình, Hà nhìn mặt hồ xanh và cây cầu đỏ,",
+        "trong chuyến tham quan cùng gia đình, Hà nhìn mặt hồ xanh và cây cầu đỏ.",
+        "Trong chuyến tham quan cùng gia đình, Hà nhìn mặt hồ xanh và cây cầu đỏ."
+      ],
+      "correct": 2,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong chuyến tham quan cùng gia đình, Hà nhìn mặt hồ xanh và cây cầu đỏ. Bà kể truyền thuyết về tên Hồ Gươm. Hà đi đúng lối, không vứt rác để giữ cảnh đẹp.\nHà nhìn mặt hồ màu gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "xanh",
+      "accepted": [
+        "xanh",
+        "màu xanh"
+      ],
+      "explain": "Đáp án mẫu: xanh. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong chuyến tham quan cùng gia đình, Hà nhìn mặt hồ xanh và cây cầu đỏ. Bà kể truyền thuyết về tên Hồ Gươm. Hà đi đúng lối, không vứt rác để giữ cảnh đẹp.\nAi kể truyền thuyết cho Hà? (Viết ngắn gọn, có dấu.)",
+      "answer": "bà",
+      "accepted": [
+        "bà",
+        "người bà"
+      ],
+      "explain": "Đáp án mẫu: bà. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

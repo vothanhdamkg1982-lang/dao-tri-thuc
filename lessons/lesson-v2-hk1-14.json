@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk1-14",
+  "bank": "V2",
+  "term": 1,
+  "title": "Bài 14: Em học vẽ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nPhúc vẽ một bức tranh biển. Em tô nước biển xanh, mặt trời vàng rồi thêm thuyền nhỏ. Nhìn tranh, bạn đoán ngay đó là buổi sáng trên biển.\nChi tiết nào giúp nhận ra cảnh biển?",
+      "opts": [
+        "Cặp sách và bàn",
+        "Núi tuyết và xe",
+        "Nước biển và thuyền"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Nước biển và thuyền. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nPhúc vẽ một bức tranh biển. Em tô nước biển xanh, mặt trời vàng rồi thêm thuyền nhỏ. Nhìn tranh, bạn đoán ngay đó là buổi sáng trên biển.\nPhúc chọn màu gì cho mặt trời?",
+      "opts": [
+        "Vàng",
+        "Tím",
+        "Xanh"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Vàng. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nPhúc vẽ một bức tranh biển. Em tô nước biển xanh, mặt trời vàng rồi thêm thuyền nhỏ. Nhìn tranh, bạn đoán ngay đó là buổi sáng trên biển.\nMuốn tranh có thêm chim biển, em nên làm gì?",
+      "opts": [
+        "Xóa toàn bộ nước biển",
+        "Chỉ đổi tên tranh",
+        "Vẽ chim trên bầu trời"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Vẽ chim trên bầu trời. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu đặc điểm của thuyền?",
+      "opts": [
+        "Chiếc thuyền nhỏ.",
+        "Thuyền đang đi.",
+        "Phúc vẽ thuyền."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Chiếc thuyền nhỏ.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Em học vẽ”.",
+      "opts": [
+        "vàng",
+        "thuyền",
+        "vẽ"
+      ],
+      "correct": 2,
+      "explain": "“vẽ” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Em học vẽ”.",
+      "opts": [
+        "thuyền",
+        "vàng",
+        "vẽ"
+      ],
+      "correct": 1,
+      "explain": "“vàng” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Phúc tô màu cho bức … biển.",
+      "opts": [
+        "trăng",
+        "chanh",
+        "tranh"
+      ],
+      "correct": 2,
+      "explain": "Trong câu này, cách viết đúng là “tranh”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "phúc vẽ một bức tranh biển.",
+        "Phúc vẽ một bức tranh biển,",
+        "Phúc vẽ một bức tranh biển."
+      ],
+      "correct": 2,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nPhúc vẽ một bức tranh biển. Em tô nước biển xanh, mặt trời vàng rồi thêm thuyền nhỏ. Nhìn tranh, bạn đoán ngay đó là buổi sáng trên biển.\nPhúc tô nước biển màu gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "xanh",
+      "accepted": [
+        "xanh",
+        "màu xanh"
+      ],
+      "explain": "Đáp án mẫu: xanh. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nPhúc vẽ một bức tranh biển. Em tô nước biển xanh, mặt trời vàng rồi thêm thuyền nhỏ. Nhìn tranh, bạn đoán ngay đó là buổi sáng trên biển.\nBạn đoán tranh là buổi nào? (Viết ngắn gọn, có dấu.)",
+      "answer": "buổi sáng",
+      "accepted": [
+        "buổi sáng"
+      ],
+      "explain": "Đáp án mẫu: buổi sáng. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

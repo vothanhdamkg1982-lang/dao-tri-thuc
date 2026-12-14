@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk2-01",
+  "bank": "V2",
+  "term": 2,
+  "title": "Bài 1: Chuyện bốn mùa",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMùa xuân, vườn có chồi non. Mùa hè, bóng cây che mát sân. Mùa thu, vài chiếc lá vàng rơi. Mùa đông, gió lạnh thổi qua vườn. Mỗi mùa đều có nét riêng.\nChi tiết nào giúp nhận ra mùa xuân?",
+      "opts": [
+        "Gió lạnh",
+        "Chồi non",
+        "Lá vàng rơi"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Chồi non. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMùa xuân, vườn có chồi non. Mùa hè, bóng cây che mát sân. Mùa thu, vài chiếc lá vàng rơi. Mùa đông, gió lạnh thổi qua vườn. Mỗi mùa đều có nét riêng.\nMùa nào có bóng cây che mát sân theo đoạn?",
+      "opts": [
+        "Mùa hè",
+        "Mùa thu",
+        "Mùa đông"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Mùa hè. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMùa xuân, vườn có chồi non. Mùa hè, bóng cây che mát sân. Mùa thu, vài chiếc lá vàng rơi. Mùa đông, gió lạnh thổi qua vườn. Mỗi mùa đều có nét riêng.\nÝ chính của đoạn là gì?",
+      "opts": [
+        "Mỗi mùa có vẻ đẹp riêng",
+        "Mùa nào cũng giống nhau",
+        "Chỉ có mùa hè đẹp"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Mỗi mùa có vẻ đẹp riêng. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu đặc điểm thời tiết?",
+      "opts": [
+        "Lá vàng rơi.",
+        "Em tưới vườn.",
+        "Gió mùa đông lạnh."
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Gió mùa đông lạnh.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Chuyện bốn mùa”.",
+      "opts": [
+        "thổi",
+        "lạnh",
+        "lá"
+      ],
+      "correct": 0,
+      "explain": "“thổi” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ sự vật (người, vật, nơi chốn) trong nhóm từ của chủ đề “Chuyện bốn mùa”.",
+      "opts": [
+        "lá",
+        "thổi",
+        "lạnh"
+      ],
+      "correct": 0,
+      "explain": "“lá” gọi tên sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Mùa xuân, cây bắt đầu nảy … non.",
+      "opts": [
+        "trồi",
+        "chồi",
+        "chòi"
+      ],
+      "correct": 1,
+      "explain": "Trong câu này, cách viết đúng là “chồi”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Mùa xuân, vườn có chồi non,",
+        "mùa xuân, vườn có chồi non.",
+        "Mùa xuân, vườn có chồi non."
+      ],
+      "correct": 2,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMùa xuân, vườn có chồi non. Mùa hè, bóng cây che mát sân. Mùa thu, vài chiếc lá vàng rơi. Mùa đông, gió lạnh thổi qua vườn. Mỗi mùa đều có nét riêng.\nMùa nào trong đoạn có lá vàng rơi? (Viết ngắn gọn, có dấu.)",
+      "answer": "mùa thu",
+      "accepted": [
+        "mùa thu"
+      ],
+      "explain": "Đáp án mẫu: mùa thu. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMùa xuân, vườn có chồi non. Mùa hè, bóng cây che mát sân. Mùa thu, vài chiếc lá vàng rơi. Mùa đông, gió lạnh thổi qua vườn. Mỗi mùa đều có nét riêng.\nMùa đông có gió như thế nào? (Viết ngắn gọn, có dấu.)",
+      "answer": "lạnh",
+      "accepted": [
+        "lạnh"
+      ],
+      "explain": "Đáp án mẫu: lạnh. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

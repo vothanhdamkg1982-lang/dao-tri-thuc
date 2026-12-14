@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk1-08",
+  "bank": "V2",
+  "term": 1,
+  "title": "Bài 8: Cầu thủ dự bị",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nĐội bóng của lớp có một bạn dự bị tên Quân. Quân vẫn chăm chỉ tập chuyền bóng. Khi đồng đội bị mệt, Quân vào sân và chuyền bóng cho bạn ghi bàn.\nVì sao Quân chơi tốt khi vào sân?",
+      "opts": [
+        "Vẫn chăm chỉ luyện tập",
+        "Chưa từng tập",
+        "Chỉ đứng xem"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Vẫn chăm chỉ luyện tập. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nĐội bóng của lớp có một bạn dự bị tên Quân. Quân vẫn chăm chỉ tập chuyền bóng. Khi đồng đội bị mệt, Quân vào sân và chuyền bóng cho bạn ghi bàn.\nQuân đóng góp cho đội bằng cách nào?",
+      "opts": [
+        "Rời sân",
+        "Chuyền bóng cho bạn",
+        "Giữ bóng không chuyền"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Chuyền bóng cho bạn. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nĐội bóng của lớp có một bạn dự bị tên Quân. Quân vẫn chăm chỉ tập chuyền bóng. Khi đồng đội bị mệt, Quân vào sân và chuyền bóng cho bạn ghi bàn.\nBài học nào phù hợp?",
+      "opts": [
+        "Chỉ người ghi bàn mới quan trọng",
+        "Mọi thành viên đều có thể góp sức",
+        "Không cần tập nếu dự bị"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Mọi thành viên đều có thể góp sức. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu hoạt động của Quân?",
+      "opts": [
+        "Quân rất chăm chỉ.",
+        "Quân tập chuyền bóng.",
+        "Quân là cầu thủ dự bị."
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Quân tập chuyền bóng.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Cầu thủ dự bị”.",
+      "opts": [
+        "bóng",
+        "chăm chỉ",
+        "chuyền"
+      ],
+      "correct": 2,
+      "explain": "“chuyền” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Cầu thủ dự bị”.",
+      "opts": [
+        "chuyền",
+        "chăm chỉ",
+        "bóng"
+      ],
+      "correct": 1,
+      "explain": "“chăm chỉ” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Quân tập … bóng mỗi buổi chiều.",
+      "opts": [
+        "chuyềnn",
+        "chuyền",
+        "chiền"
+      ],
+      "correct": 1,
+      "explain": "Trong câu này, cách viết đúng là “chuyền”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "đội bóng của lớp có một bạn dự bị tên Quân.",
+        "Đội bóng của lớp có một bạn dự bị tên Quân.",
+        "Đội bóng của lớp có một bạn dự bị tên Quân,"
+      ],
+      "correct": 1,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nĐội bóng của lớp có một bạn dự bị tên Quân. Quân vẫn chăm chỉ tập chuyền bóng. Khi đồng đội bị mệt, Quân vào sân và chuyền bóng cho bạn ghi bàn.\nTên bạn dự bị là gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "Quân",
+      "accepted": [
+        "Quân"
+      ],
+      "explain": "Đáp án mẫu: Quân. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nĐội bóng của lớp có một bạn dự bị tên Quân. Quân vẫn chăm chỉ tập chuyền bóng. Khi đồng đội bị mệt, Quân vào sân và chuyền bóng cho bạn ghi bàn.\nQuân vào sân khi đồng đội thế nào? (Viết ngắn gọn, có dấu.)",
+      "answer": "mệt",
+      "accepted": [
+        "mệt",
+        "bị mệt"
+      ],
+      "explain": "Đáp án mẫu: mệt. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

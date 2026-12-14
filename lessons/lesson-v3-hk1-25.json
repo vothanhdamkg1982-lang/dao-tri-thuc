@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk1-25",
+  "bank": "V3",
+  "term": 1,
+  "title": "Bài 25: Những bậc đá chạm mây",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nCon đường lên đồi của bản rất khó đi khi trời mưa. Người dân cùng đặt những bậc đá chắc chắn ở chỗ dốc. Mỗi người góp một phần công sức. Khi đường hoàn thành, trẻ em đến lớp dễ hơn và người lớn vận chuyển đồ thuận lợi hơn.\nVì sao dân bản làm bậc đá?",
+      "opts": [
+        "Để ngăn trẻ đến lớp",
+        "Để đường khó đi hơn",
+        "Giúp đi lại trên dốc an toàn hơn"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Giúp đi lại trên dốc an toàn hơn. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nCon đường lên đồi của bản rất khó đi khi trời mưa. Người dân cùng đặt những bậc đá chắc chắn ở chỗ dốc. Mỗi người góp một phần công sức. Khi đường hoàn thành, trẻ em đến lớp dễ hơn và người lớn vận chuyển đồ thuận lợi hơn.\nAi được hưởng lợi từ con đường?",
+      "opts": [
+        "Chỉ người đặt viên đá đầu tiên",
+        "Cả trẻ em và người lớn",
+        "Chỉ khách đến tham quan"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Cả trẻ em và người lớn. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nCon đường lên đồi của bản rất khó đi khi trời mưa. Người dân cùng đặt những bậc đá chắc chắn ở chỗ dốc. Mỗi người góp một phần công sức. Khi đường hoàn thành, trẻ em đến lớp dễ hơn và người lớn vận chuyển đồ thuận lợi hơn.\nBài học phù hợp với câu chuyện là gì?",
+      "opts": [
+        "Chờ một người làm mọi việc",
+        "Chỉ làm việc có lợi riêng",
+        "Cùng góp sức giải quyết khó khăn chung"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Cùng góp sức giải quyết khó khăn chung. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Lời nào động viên nhóm bạn cùng làm một việc khó?",
+      "opts": [
+        "Việc này chỉ một bạn làm thôi.",
+        "Ai xong trước cứ bỏ về.",
+        "Chúng mình chia việc rồi cùng cố gắng nhé!"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Chúng mình chia việc rồi cùng cố gắng nhé!. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Những bậc đá chạm mây”, từ ngữ nào chỉ sự vật?",
+      "opts": [
+        "vận chuyển",
+        "chắc chắn",
+        "bậc đá"
+      ],
+      "correct": 2,
+      "explain": "“bậc đá” là từ ngữ chỉ sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: hoạt động – đặc điểm?",
+      "opts": [
+        "bậc đá – vận chuyển",
+        "chắc chắn – bậc đá",
+        "vận chuyển – chắc chắn"
+      ],
+      "correct": 2,
+      "explain": "“vận chuyển – chắc chắn” lần lượt chỉ hoạt động – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Con đường có nhiều … đá.",
+      "opts": [
+        "bậc",
+        "bật",
+        "bặc"
+      ],
+      "correct": 0,
+      "explain": "Cách viết phù hợp trong câu là “bậc”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Con đường lên đồi của bản rất khó đi khi trời mưa.",
+        "Con đường lên đồi của bản rất khó đi khi trời mưa,",
+        "con đường lên đồi của bản rất khó đi khi trời mưa."
+      ],
+      "correct": 0,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nCon đường lên đồi của bản rất khó đi khi trời mưa. Người dân cùng đặt những bậc đá chắc chắn ở chỗ dốc. Mỗi người góp một phần công sức. Khi đường hoàn thành, trẻ em đến lớp dễ hơn và người lớn vận chuyển đồ thuận lợi hơn.\nBậc đá đặt ở chỗ nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "chỗ dốc",
+      "accepted": [
+        "chỗ dốc",
+        "đoạn dốc"
+      ],
+      "explain": "Đáp án mẫu: chỗ dốc. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nCon đường lên đồi của bản rất khó đi khi trời mưa. Người dân cùng đặt những bậc đá chắc chắn ở chỗ dốc. Mỗi người góp một phần công sức. Khi đường hoàn thành, trẻ em đến lớp dễ hơn và người lớn vận chuyển đồ thuận lợi hơn.\nTrẻ em đến đâu dễ hơn? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "lớp",
+      "accepted": [
+        "lớp",
+        "trường"
+      ],
+      "explain": "Đáp án mẫu: lớp. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

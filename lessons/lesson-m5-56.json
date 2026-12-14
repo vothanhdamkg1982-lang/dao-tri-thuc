@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m5-56",
+  "bank": "M5",
+  "term": 2,
+  "title": "Bài 56: Các đơn vị đo thời gian",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "7 ngày bằng bao nhiêu giờ?",
+      "opts": [
+        "169",
+        "167",
+        "168"
+      ],
+      "correct": 2,
+      "explain": "7 × 24 = 168."
+    },
+    {
+      "type": "mc",
+      "q": "4 giờ 7 phút bằng bao nhiêu phút?",
+      "opts": [
+        "246",
+        "248",
+        "247"
+      ],
+      "correct": 2,
+      "explain": "4 × 60+7 = 247."
+    },
+    {
+      "type": "mc",
+      "q": "240 giờ bằng bao nhiêu ngày?",
+      "opts": [
+        "9",
+        "11",
+        "10"
+      ],
+      "correct": 2,
+      "explain": "240 : 24 = 10."
+    },
+    {
+      "type": "mc",
+      "q": "12 giờ hơn 714 phút bao nhiêu phút?",
+      "opts": [
+        "7",
+        "6",
+        "5"
+      ],
+      "correct": 1,
+      "explain": "12 × 60-714 = 6."
+    },
+    {
+      "type": "mc",
+      "q": "Cần thêm bao nhiêu giây vào 724 giây để đủ 13 phút?",
+      "opts": [
+        "55",
+        "56",
+        "57"
+      ],
+      "correct": 1,
+      "explain": "(12+1) × 60-724 = 56."
+    },
+    {
+      "type": "mc",
+      "q": "8 giờ bằng bao nhiêu phút?",
+      "opts": [
+        "479",
+        "480",
+        "481"
+      ],
+      "correct": 1,
+      "explain": "8 × 60 = 480."
+    },
+    {
+      "type": "mc",
+      "q": "4 giờ 1 phút bằng bao nhiêu phút?",
+      "opts": [
+        "242",
+        "241",
+        "240"
+      ],
+      "correct": 1,
+      "explain": "4 × 60+1 = 241."
+    },
+    {
+      "type": "mc",
+      "q": "600 phút bằng bao nhiêu giờ?",
+      "opts": [
+        "10",
+        "11",
+        "9"
+      ],
+      "correct": 0,
+      "explain": "600 : 60 = 10."
+    },
+    {
+      "type": "tl",
+      "q": "6 giờ hơn 351 phút bao nhiêu phút? (Chỉ nhập số.)",
+      "answer": "9",
+      "accepted": [
+        "9",
+        "9 phút",
+        "9phút"
+      ],
+      "explain": "6 × 60-351 = 9."
+    },
+    {
+      "type": "tl",
+      "q": "Cần thêm bao nhiêu giờ vào 218 giờ để đủ 10 ngày? (Chỉ nhập số.)",
+      "answer": "22",
+      "accepted": [
+        "22",
+        "22 giờ",
+        "22giờ"
+      ],
+      "explain": "(9+1) × 24-218 = 22."
+    }
+  ]
+}

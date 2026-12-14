@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk2-17",
+  "bank": "V2",
+  "term": 2,
+  "title": "Bài 17: Những cách chào độc đáo",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ buổi giao lưu, Lan chào cô giáo bằng lời lễ phép. Một bạn vẫy tay với người quen, bạn khác cúi nhẹ đầu. Dù cách chào khác nhau, mọi người đều thể hiện sự tôn trọng.\nĐiểm chung của các cách chào là gì?",
+      "opts": [
+        "Đều không dùng lời",
+        "Luôn phải giống nhau",
+        "Thể hiện sự tôn trọng"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Thể hiện sự tôn trọng. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ buổi giao lưu, Lan chào cô giáo bằng lời lễ phép. Một bạn vẫy tay với người quen, bạn khác cúi nhẹ đầu. Dù cách chào khác nhau, mọi người đều thể hiện sự tôn trọng.\nLan chào cô bằng cách nào?",
+      "opts": [
+        "Chạy qua không chào",
+        "Quay lưng đi",
+        "Lời lễ phép"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Lời lễ phép. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ buổi giao lưu, Lan chào cô giáo bằng lời lễ phép. Một bạn vẫy tay với người quen, bạn khác cúi nhẹ đầu. Dù cách chào khác nhau, mọi người đều thể hiện sự tôn trọng.\nKhi gặp người lớn, em nên làm gì?",
+      "opts": [
+        "Đẩy bạn sang bên",
+        "Chào phù hợp, lễ phép",
+        "Cười chê cách chào của họ"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Chào phù hợp, lễ phép. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu chào nào phù hợp với cô giáo?",
+      "opts": [
+        "Em chào cô ạ!",
+        "Này, lại đây!",
+        "Cô đi đi!"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Em chào cô ạ!. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Những cách chào độc đáo”.",
+      "opts": [
+        "cô giáo",
+        "vẫy",
+        "lễ phép"
+      ],
+      "correct": 1,
+      "explain": "“vẫy” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ sự vật (người, vật, nơi chốn) trong nhóm từ của chủ đề “Những cách chào độc đáo”.",
+      "opts": [
+        "lễ phép",
+        "cô giáo",
+        "vẫy"
+      ],
+      "correct": 1,
+      "explain": "“cô giáo” gọi tên sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Lan … cô giáo bằng lời lễ phép.",
+      "opts": [
+        "chàu",
+        "trào",
+        "chào"
+      ],
+      "correct": 2,
+      "explain": "Trong câu này, cách viết đúng là “chào”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Ở buổi giao lưu, Lan chào cô giáo bằng lời lễ phép,",
+        "ở buổi giao lưu, Lan chào cô giáo bằng lời lễ phép.",
+        "Ở buổi giao lưu, Lan chào cô giáo bằng lời lễ phép."
+      ],
+      "correct": 2,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ buổi giao lưu, Lan chào cô giáo bằng lời lễ phép. Một bạn vẫy tay với người quen, bạn khác cúi nhẹ đầu. Dù cách chào khác nhau, mọi người đều thể hiện sự tôn trọng.\nMột bạn làm động tác gì bằng tay? (Viết ngắn gọn, có dấu.)",
+      "answer": "vẫy tay",
+      "accepted": [
+        "vẫy tay"
+      ],
+      "explain": "Đáp án mẫu: vẫy tay. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ buổi giao lưu, Lan chào cô giáo bằng lời lễ phép. Một bạn vẫy tay với người quen, bạn khác cúi nhẹ đầu. Dù cách chào khác nhau, mọi người đều thể hiện sự tôn trọng.\nMột bạn khác làm gì với đầu? (Viết ngắn gọn, có dấu.)",
+      "answer": "cúi nhẹ đầu",
+      "accepted": [
+        "cúi nhẹ đầu"
+      ],
+      "explain": "Đáp án mẫu: cúi nhẹ đầu. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

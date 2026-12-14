@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m4-63",
+  "bank": "M4",
+  "term": 2,
+  "title": "Bài 63: Phép nhân phân số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tính 3/11 × 10/15; viết kết quả tối giản.",
+      "opts": [
+        "1/11",
+        "3/11",
+        "2/11"
+      ],
+      "correct": 2,
+      "explain": "Nhân tử với tử, mẫu với mẫu rồi rút gọn. Kết quả 2/11."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật dài 5/8 m, rộng 7/10 m. Diện tích bao nhiêu m² (viết phân số tối giản)?",
+      "opts": [
+        "3/8",
+        "7/16",
+        "1/2"
+      ],
+      "correct": 1,
+      "explain": "Nhân tử với tử, mẫu với mẫu rồi rút gọn. Kết quả 7/16."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 7/8 × 9/13; viết kết quả tối giản.",
+      "opts": [
+        "63/104",
+        "8/13",
+        "31/52"
+      ],
+      "correct": 0,
+      "explain": "Nhân tử với tử, mẫu với mẫu rồi rút gọn. Kết quả 63/104."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 6/9 × 2/14; viết kết quả tối giản.",
+      "opts": [
+        "1/7",
+        "2/21",
+        "1/21"
+      ],
+      "correct": 1,
+      "explain": "Nhân tử với tử, mẫu với mẫu rồi rút gọn. Kết quả 2/21."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 8/9 × 1/10; viết kết quả tối giản.",
+      "opts": [
+        "4/45",
+        "1/9",
+        "1/15"
+      ],
+      "correct": 0,
+      "explain": "Nhân tử với tử, mẫu với mẫu rồi rút gọn. Kết quả 4/45."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 6/11 × 5/14; viết kết quả tối giản.",
+      "opts": [
+        "16/77",
+        "2/11",
+        "15/77"
+      ],
+      "correct": 2,
+      "explain": "Nhân tử với tử, mẫu với mẫu rồi rút gọn. Kết quả 15/77."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật dài 6/11 m, rộng 8/12 m. Diện tích bao nhiêu m² (viết phân số tối giản)?",
+      "opts": [
+        "3/11",
+        "5/11",
+        "4/11"
+      ],
+      "correct": 2,
+      "explain": "Nhân tử với tử, mẫu với mẫu rồi rút gọn. Kết quả 4/11."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 2/5 × 6/10; viết kết quả tối giản.",
+      "opts": [
+        "1/5",
+        "6/25",
+        "7/25"
+      ],
+      "correct": 1,
+      "explain": "Nhân tử với tử, mẫu với mẫu rồi rút gọn. Kết quả 6/25."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 2/8 × 1/11; viết kết quả tối giản.",
+      "answer": "1/44",
+      "accepted": [
+        "1/44"
+      ],
+      "explain": "Nhân tử với tử, mẫu với mẫu rồi rút gọn. Kết quả 1/44."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 8/12 × 11/13; viết kết quả tối giản.",
+      "answer": "22/39",
+      "accepted": [
+        "22/39"
+      ],
+      "explain": "Nhân tử với tử, mẫu với mẫu rồi rút gọn. Kết quả 22/39."
+    }
+  ]
+}

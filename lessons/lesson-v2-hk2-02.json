@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk2-02",
+  "bank": "V2",
+  "term": 2,
+  "title": "Bài 2: Mùa nước nổi",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi nước dâng, cánh đồng làng Bình phủ một màu nước rộng. Người lớn dùng xuồng đi lại ở nơi phù hợp. Bình quan sát từ bờ an toàn và thấy nhiều bông súng nở.\nVì sao có người đi bằng xuồng?",
+      "opts": [
+        "Trời không có nước",
+        "Nước phủ nhiều nơi",
+        "Đường khô ráo"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Nước phủ nhiều nơi. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi nước dâng, cánh đồng làng Bình phủ một màu nước rộng. Người lớn dùng xuồng đi lại ở nơi phù hợp. Bình quan sát từ bờ an toàn và thấy nhiều bông súng nở.\nBình quan sát từ đâu?",
+      "opts": [
+        "Trên xuồng một mình",
+        "Bờ an toàn",
+        "Giữa dòng nước"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Bờ an toàn. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi nước dâng, cánh đồng làng Bình phủ một màu nước rộng. Người lớn dùng xuồng đi lại ở nơi phù hợp. Bình quan sát từ bờ an toàn và thấy nhiều bông súng nở.\nViệc nào phù hợp khi nước dâng?",
+      "opts": [
+        "Đùa nghịch gần bờ trơn",
+        "Chỉ đến gần nước khi có người lớn hướng dẫn",
+        "Tự bơi qua dòng nước"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Chỉ đến gần nước khi có người lớn hướng dẫn. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu hỏi nào hỏi về mùa nước nổi?",
+      "opts": [
+        "Khi nào nước dâng?",
+        "Cánh đồng rộng.",
+        "Nước dâng vào mùa mưa."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Khi nào nước dâng?. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Mùa nước nổi”.",
+      "opts": [
+        "dâng",
+        "rộng",
+        "xuồng"
+      ],
+      "correct": 0,
+      "explain": "“dâng” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Mùa nước nổi”.",
+      "opts": [
+        "rộng",
+        "xuồng",
+        "dâng"
+      ],
+      "correct": 0,
+      "explain": "“rộng” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Người lớn dùng … để đi lại trên vùng ngập nước.",
+      "opts": [
+        "xuồn",
+        "xuồng",
+        "suồng"
+      ],
+      "correct": 1,
+      "explain": "Trong câu này, cách viết đúng là “xuồng”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Khi nước dâng, cánh đồng làng Bình phủ một màu nước rộng,",
+        "Khi nước dâng, cánh đồng làng Bình phủ một màu nước rộng.",
+        "khi nước dâng, cánh đồng làng Bình phủ một màu nước rộng."
+      ],
+      "correct": 1,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi nước dâng, cánh đồng làng Bình phủ một màu nước rộng. Người lớn dùng xuồng đi lại ở nơi phù hợp. Bình quan sát từ bờ an toàn và thấy nhiều bông súng nở.\nBình thấy hoa gì nở? (Viết ngắn gọn, có dấu.)",
+      "answer": "bông súng",
+      "accepted": [
+        "bông súng",
+        "hoa súng",
+        "bông hoa súng"
+      ],
+      "explain": "Đáp án mẫu: bông súng. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi nước dâng, cánh đồng làng Bình phủ một màu nước rộng. Người lớn dùng xuồng đi lại ở nơi phù hợp. Bình quan sát từ bờ an toàn và thấy nhiều bông súng nở.\nNgười lớn dùng phương tiện gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "xuồng",
+      "accepted": [
+        "xuồng"
+      ],
+      "explain": "Đáp án mẫu: xuồng. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

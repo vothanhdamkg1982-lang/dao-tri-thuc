@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m5-34",
+  "bank": "M5",
+  "term": 1,
+  "title": "Bài 34: Ôn tập đo lường",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "3 kg 5 g bằng bao nhiêu kg (dạng thập phân)?",
+      "opts": [
+        "2,905",
+        "3,105",
+        "3,005"
+      ],
+      "correct": 2,
+      "explain": "5 g = 0,005 kg; cộng với 3 kg được 3,005 kg."
+    },
+    {
+      "type": "mc",
+      "q": "5 km² 4 m² bằng bao nhiêu m²?",
+      "opts": [
+        "5000004",
+        "5000003",
+        "5000005"
+      ],
+      "correct": 0,
+      "explain": "5 × 1000000+4 = 5000004."
+    },
+    {
+      "type": "mc",
+      "q": "5 m² 9 dm² bằng bao nhiêu m² (dạng thập phân)?",
+      "opts": [
+        "5,19",
+        "4,99",
+        "5,09"
+      ],
+      "correct": 2,
+      "explain": "9 dm² = 0,09 m²; cộng với 5 m² được 5,09 m²."
+    },
+    {
+      "type": "mc",
+      "q": "12 yến hơn 114 kg bao nhiêu kg?",
+      "opts": [
+        "7",
+        "6",
+        "5"
+      ],
+      "correct": 1,
+      "explain": "12 × 10-114 = 6."
+    },
+    {
+      "type": "mc",
+      "q": "Năm 1521 thuộc thế kỉ thứ mấy (viết bằng số tự nhiên)?",
+      "opts": [
+        "15",
+        "16",
+        "17"
+      ],
+      "correct": 1,
+      "explain": "Thế kỉ n gồm các năm từ (n−1)×100+1 đến n×100."
+    },
+    {
+      "type": "mc",
+      "q": "2 m 9 cm bằng bao nhiêu m (dạng thập phân)?",
+      "opts": [
+        "2,19",
+        "2,09",
+        "1,99"
+      ],
+      "correct": 1,
+      "explain": "9 cm = 0,09 m; cộng với 2 m được 2,09 m."
+    },
+    {
+      "type": "mc",
+      "q": "9 km² 6 ha bằng bao nhiêu ha?",
+      "opts": [
+        "906",
+        "907",
+        "905"
+      ],
+      "correct": 0,
+      "explain": "9 × 100+6 = 906."
+    },
+    {
+      "type": "mc",
+      "q": "11 ha 8 m² bằng bao nhiêu ha (dạng thập phân)?",
+      "opts": [
+        "10,9008",
+        "11,1008",
+        "11,0008"
+      ],
+      "correct": 2,
+      "explain": "8 m² = 0,0008 ha; cộng với 11 ha được 11,0008 ha."
+    },
+    {
+      "type": "tl",
+      "q": "12 tấn hơn 11991 kg bao nhiêu kg? (Chỉ nhập số.)",
+      "answer": "9",
+      "accepted": [
+        "9",
+        "9 kg",
+        "9kg"
+      ],
+      "explain": "12 × 1000-11991 = 9."
+    },
+    {
+      "type": "tl",
+      "q": "Năm 1525 thuộc thế kỉ thứ mấy (viết bằng số tự nhiên)? (Chỉ nhập số.)",
+      "answer": "16",
+      "accepted": [
+        "16"
+      ],
+      "explain": "Thế kỉ n gồm các năm từ (n−1)×100+1 đến n×100."
+    }
+  ]
+}

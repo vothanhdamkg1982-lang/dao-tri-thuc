@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m3-18",
+  "bank": "M3",
+  "term": 1,
+  "title": "Bài 18: Góc, góc vuông, góc không vuông",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Dụng cụ nào giúp kiểm tra góc vuông?",
+      "opts": [
+        "Ê ke",
+        "Compa",
+        "Cân"
+      ],
+      "correct": 0,
+      "explain": "Đặt đỉnh và hai cạnh của góc vuông ê ke trùng góc cần kiểm tra."
+    },
+    {
+      "type": "mc",
+      "q": "Kim đồng hồ chỉ đúng 3 giờ tạo góc nhỏ là góc gì?",
+      "opts": [
+        "Góc vuông",
+        "Không tạo góc",
+        "Góc không vuông"
+      ],
+      "correct": 0,
+      "explain": "Kim phút ở 12, kim giờ ở 3."
+    },
+    {
+      "type": "mc",
+      "q": "Kim đồng hồ chỉ đúng 2 giờ tạo góc nhỏ là góc gì?",
+      "opts": [
+        "Góc không vuông",
+        "Góc vuông",
+        "Không tạo góc"
+      ],
+      "correct": 0,
+      "explain": "Góc nhỏ hẹp hơn góc vuông."
+    },
+    {
+      "type": "mc",
+      "q": "Góc AOB có đỉnh nào?",
+      "opts": [
+        "B",
+        "O",
+        "A"
+      ],
+      "correct": 1,
+      "explain": "Hai cạnh OA và OB có chung đỉnh O."
+    },
+    {
+      "type": "mc",
+      "q": "Hai cạnh của góc AOB là?",
+      "opts": [
+        "OA và OB",
+        "OA và AB",
+        "AB và BA"
+      ],
+      "correct": 0,
+      "explain": "Hai cạnh xuất phát từ O."
+    },
+    {
+      "type": "mc",
+      "q": "Khi đặt ê ke, nếu một cạnh trùng nhưng cạnh kia không trùng cạnh góc, ta kết luận gì?",
+      "opts": [
+        "Góc không vuông",
+        "Góc vuông",
+        "Mọi góc đều vuông"
+      ],
+      "correct": 0,
+      "explain": "Với đỉnh đặt đúng, cả hai cạnh phải trùng mới vuông."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật có bao nhiêu góc vuông?",
+      "opts": [
+        "4",
+        "3",
+        "5"
+      ],
+      "correct": 0,
+      "explain": "Bốn góc đều vuông."
+    },
+    {
+      "type": "mc",
+      "q": "Một hình vuông cắt dọc theo đường nối trung điểm hai cạnh đối diện được hai hình chữ nhật. Hai hình có tất cả mấy góc vuông?",
+      "opts": [
+        "7",
+        "9",
+        "8"
+      ],
+      "correct": 2,
+      "explain": "Mỗi hình chữ nhật có 4 góc vuông."
+    },
+    {
+      "type": "tl",
+      "q": "Đồng hồ chỉ đúng 9 giờ. Góc nhỏ giữa hai kim là góc gì?",
+      "answer": "Góc vuông",
+      "accepted": [
+        "Góc vuông",
+        "vuông"
+      ],
+      "explain": "Hai kim vuông góc."
+    },
+    {
+      "type": "tl",
+      "q": "Hai hình vuông rời nhau có tổng bao nhiêu góc vuông? (Chỉ nhập số.)",
+      "answer": "8",
+      "accepted": [
+        "8"
+      ],
+      "explain": "4 + 4 = 8."
+    }
+  ]
+}

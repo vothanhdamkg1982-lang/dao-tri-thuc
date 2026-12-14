@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m3-06",
+  "bank": "M3",
+  "term": 1,
+  "title": "Bài 6: Bảng nhân 4, bảng chia 4",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Mỗi hộp có 4 bút. 7 hộp có bao nhiêu bút?",
+      "opts": [
+        "32",
+        "28",
+        "24"
+      ],
+      "correct": 1,
+      "explain": "4 × 7 = 28."
+    },
+    {
+      "type": "mc",
+      "q": "Có 28 quả chia đều vào 4 rổ. Mỗi rổ có mấy quả?",
+      "opts": [
+        "8",
+        "7",
+        "6"
+      ],
+      "correct": 1,
+      "explain": "28 : 4 = 7."
+    },
+    {
+      "type": "mc",
+      "q": "Điền số: 4 × ? = 20.",
+      "opts": [
+        "5",
+        "4",
+        "6"
+      ],
+      "correct": 0,
+      "explain": "20 : 4 = 5."
+    },
+    {
+      "type": "mc",
+      "q": "Có 7 nhóm, mỗi nhóm 4 bạn. Thêm một nhóm như vậy thì có bao nhiêu bạn?",
+      "opts": [
+        "32",
+        "28",
+        "24"
+      ],
+      "correct": 0,
+      "explain": "4 × 8 = 32."
+    },
+    {
+      "type": "mc",
+      "q": "Tích 4 × 7 lớn hơn tích 4 × 6 bao nhiêu?",
+      "opts": [
+        "5",
+        "7",
+        "4"
+      ],
+      "correct": 2,
+      "explain": "Hai tích hơn kém nhau 4."
+    },
+    {
+      "type": "mc",
+      "q": "Có 20 nhãn vở, mỗi bạn nhận 4 nhãn. Có bao nhiêu bạn nhận?",
+      "opts": [
+        "6",
+        "5",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "20 : 4 = 5."
+    },
+    {
+      "type": "mc",
+      "q": "Phép tính nào có kết quả bằng 4 × 7?",
+      "opts": [
+        "28 + 4",
+        "32 - 4",
+        "28 - 4"
+      ],
+      "correct": 1,
+      "explain": "Thêm rồi bớt 4 được 28."
+    },
+    {
+      "type": "mc",
+      "q": "Thương của 28 và 7 là bao nhiêu?",
+      "opts": [
+        "7",
+        "4",
+        "5"
+      ],
+      "correct": 1,
+      "explain": "28 : 7 = 4."
+    },
+    {
+      "type": "tl",
+      "q": "Mỗi khay có 4 bánh. Có 6 khay, ăn hết một khay. Còn bao nhiêu bánh? (Nhập số.)",
+      "answer": "20",
+      "accepted": [
+        "20",
+        "20 bánh",
+        "20bánh"
+      ],
+      "explain": "Còn 5 khay; 4 × 5 = 20."
+    },
+    {
+      "type": "tl",
+      "q": "Có 28 ghế, mỗi hàng 4 ghế. Bớt một hàng thì còn mấy hàng? (Nhập số.)",
+      "answer": "6",
+      "accepted": [
+        "6",
+        "6 hàng",
+        "6hàng"
+      ],
+      "explain": "28 : 4 = 7; 7 - 1 = 6."
+    }
+  ]
+}

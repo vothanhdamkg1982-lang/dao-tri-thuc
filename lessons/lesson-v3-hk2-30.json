@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk2-30",
+  "bank": "V3",
+  "term": 2,
+  "title": "Bài 30: Một mái nhà chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm bạn làm tranh về Trái Đất với biển, rừng, thành phố và nhiều loài vật. Mỗi bạn vẽ một phần rồi ghép thành bức tranh lớn. Các bạn đặt tên là Mái nhà chung, bởi con người và các sinh vật cùng cần môi trường sống phù hợp.\nVì sao đặt tên Mái nhà chung?",
+      "opts": [
+        "Trái Đất chỉ có thành phố",
+        "Mọi người sống trong cùng một căn nhà xây bằng gạch",
+        "Trái Đất là nơi sống chung của nhiều sinh vật"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Trái Đất là nơi sống chung của nhiều sinh vật. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm bạn làm tranh về Trái Đất với biển, rừng, thành phố và nhiều loài vật. Mỗi bạn vẽ một phần rồi ghép thành bức tranh lớn. Các bạn đặt tên là Mái nhà chung, bởi con người và các sinh vật cùng cần môi trường sống phù hợp.\nViệc ghép tranh của các bạn gợi điều gì?",
+      "opts": [
+        "Mỗi phần khác nhau đều góp vào bức tranh chung",
+        "Chỉ một phần tranh là quan trọng",
+        "Các bạn phải vẽ mọi phần giống nhau"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Mỗi phần khác nhau đều góp vào bức tranh chung. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm bạn làm tranh về Trái Đất với biển, rừng, thành phố và nhiều loài vật. Mỗi bạn vẽ một phần rồi ghép thành bức tranh lớn. Các bạn đặt tên là Mái nhà chung, bởi con người và các sinh vật cùng cần môi trường sống phù hợp.\nCách nào góp phần giữ mái nhà chung?",
+      "opts": [
+        "Giữ sạch môi trường và bảo vệ nơi sống của sinh vật",
+        "Chỉ chăm nơi mình ở và bỏ mặc nơi khác",
+        "Dọn rác bằng cách đổ ra biển"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Giữ sạch môi trường và bảo vệ nơi sống của sinh vật. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “Trái Đất giống như mái nhà chung của muôn loài”, hình ảnh so sánh nhấn mạnh điều gì?",
+      "opts": [
+        "Nơi sống chung cần được giữ gìn",
+        "Trái Đất có hình giống mái nhà",
+        "Mọi loài cùng ở dưới một mái ngói"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Nơi sống chung cần được giữ gìn. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Một mái nhà chung”, từ ngữ nào chỉ hoạt động?",
+      "opts": [
+        "ghép",
+        "môi trường",
+        "phù hợp"
+      ],
+      "correct": 0,
+      "explain": "“ghép” là từ ngữ chỉ hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – đặc điểm?",
+      "opts": [
+        "môi trường – phù hợp",
+        "phù hợp – ghép",
+        "ghép – môi trường"
+      ],
+      "correct": 0,
+      "explain": "“môi trường – phù hợp” lần lượt chỉ sự vật – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Trái Đất là mái nhà … của nhiều loài.",
+      "opts": [
+        "trung",
+        "chun",
+        "chung"
+      ],
+      "correct": 2,
+      "explain": "Cách viết phù hợp trong câu là “chung”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Nhóm bạn làm tranh về Trái Đất với biển, rừng, thành phố và nhiều loài vật.",
+        "nhóm bạn làm tranh về Trái Đất với biển, rừng, thành phố và nhiều loài vật.",
+        "Nhóm bạn làm tranh về Trái Đất với biển, rừng, thành phố và nhiều loài vật,"
+      ],
+      "correct": 0,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm bạn làm tranh về Trái Đất với biển, rừng, thành phố và nhiều loài vật. Mỗi bạn vẽ một phần rồi ghép thành bức tranh lớn. Các bạn đặt tên là Mái nhà chung, bởi con người và các sinh vật cùng cần môi trường sống phù hợp.\nCác bạn đặt tên bức tranh là gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "Mái nhà chung",
+      "accepted": [
+        "Mái nhà chung",
+        "Một mái nhà chung"
+      ],
+      "explain": "Đáp án mẫu: Mái nhà chung. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm bạn làm tranh về Trái Đất với biển, rừng, thành phố và nhiều loài vật. Mỗi bạn vẽ một phần rồi ghép thành bức tranh lớn. Các bạn đặt tên là Mái nhà chung, bởi con người và các sinh vật cùng cần môi trường sống phù hợp.\nCác bạn làm gì với những phần tranh? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "ghép lại",
+      "accepted": [
+        "ghép lại",
+        "ghép thành bức tranh lớn",
+        "ghép"
+      ],
+      "explain": "Đáp án mẫu: ghép lại. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

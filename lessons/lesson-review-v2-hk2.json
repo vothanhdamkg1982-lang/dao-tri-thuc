@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-review-v2-hk2",
+  "bank": "V2",
+  "term": 2,
+  "title": "Ôn tập cuối học kỳ II",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMùa xuân, vườn có chồi non. Mùa hè, bóng cây che mát sân. Mùa thu, vài chiếc lá vàng rơi. Mùa đông, gió lạnh thổi qua vườn. Mỗi mùa đều có nét riêng.\nChi tiết nào giúp nhận ra mùa xuân?",
+      "opts": [
+        "Gió lạnh",
+        "Chồi non",
+        "Lá vàng rơi"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Chồi non. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrước Tết, cả nhà cùng lau dọn phòng khách. Bà cắm bình hoa tươi, Nam viết thiệp chúc ông bà khỏe mạnh. Sáng đầu năm, mọi người vui vẻ chào nhau.\nViệc làm nào thể hiện sự sum họp?",
+      "opts": [
+        "Mỗi người bỏ đi một nơi",
+        "Nam giấu thiệp",
+        "Cả nhà cùng dọn nhà và chào năm mới"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Cả nhà cùng dọn nhà và chào năm mới. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nAn ngâm vài hạt thóc với sự hướng dẫn của bà rồi gieo vào đất ẩm. Mấy ngày sau, những mầm xanh nhú lên. An đặt chậu nơi đủ sáng và chăm sóc mỗi ngày.\nCách chăm sóc phù hợp là gì?",
+      "opts": [
+        "Đổ nước ngập mãi",
+        "Bẻ mầm mỗi ngày",
+        "Giữ ẩm vừa phải, quan sát cây"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Giữ ẩm vừa phải, quan sát cây. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Từ nào chỉ đặc điểm của mùi lá?",
+      "opts": [
+        "Hái",
+        "Thơm",
+        "Luống"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Thơm. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Cỏ non cười rồi”.",
+      "opts": [
+        "xanh",
+        "tưới",
+        "biển"
+      ],
+      "correct": 1,
+      "explain": "“tưới” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ sự vật (người, vật, nơi chốn) trong nhóm từ của chủ đề “Những cách chào độc đáo”.",
+      "opts": [
+        "lễ phép",
+        "cô giáo",
+        "vẫy"
+      ],
+      "correct": 1,
+      "explain": "“cô giáo” gọi tên sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Mẹ gửi … nhắn cho người thân qua mạng.",
+      "opts": [
+        "tin",
+        "tinh",
+        "tinn"
+      ],
+      "correct": 0,
+      "explain": "Trong câu này, cách viết đúng là “tin”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Trong sân có một cành cây uốn cong,",
+        "Trong sân có một cành cây uốn cong.",
+        "trong sân có một cành cây uốn cong."
+      ],
+      "correct": 1,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ lớp, các bạn nghe một truyện dân gian kể về nguồn gốc các dân tộc. Sau đó, cô nhắc mọi người đều đáng được tôn trọng, dù tiếng nói hay trang phục có khác. Các bạn cùng làm một bức tranh đoàn kết.\nCác bạn nghe loại truyện gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "truyện dân gian",
+      "accepted": [
+        "truyện dân gian"
+      ],
+      "explain": "Đáp án mẫu: truyện dân gian. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSáng sớm, cánh đồng xanh trải rộng. Bác nông dân dẫn nước vào ruộng rồi kiểm tra cây lúa. Chiều về, Mai kể cho bạn về công việc chăm chỉ của bác và vẻ đẹp quê mình.\nMai kể chuyện cho ai? (Viết ngắn gọn, có dấu.)",
+      "answer": "bạn",
+      "accepted": [
+        "bạn",
+        "các bạn",
+        "bạn học"
+      ],
+      "explain": "Đáp án mẫu: bạn. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

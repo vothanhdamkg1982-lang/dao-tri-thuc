@@ -1,0 +1,123 @@
+{
+  "v": 1,
+  "id": "lesson-m4-18",
+  "bank": "M4",
+  "term": 1,
+  "title": "Bài 18: Đề-xi-mét vuông, mét vuông, mi-li-mét vuông",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "2 dm² bằng bao nhiêu cm²?",
+      "opts": [
+        "201",
+        "199",
+        "200"
+      ],
+      "correct": 2,
+      "explain": "2 × 100 = 200."
+    },
+    {
+      "type": "mc",
+      "q": "12 dm² 1 cm² bằng bao nhiêu cm²?",
+      "opts": [
+        "1201",
+        "1202",
+        "1200"
+      ],
+      "correct": 0,
+      "explain": "12 × 100+1 = 1201."
+    },
+    {
+      "type": "mc",
+      "q": "400 dm² bằng bao nhiêu m²?",
+      "opts": [
+        "4",
+        "3",
+        "5"
+      ],
+      "correct": 0,
+      "explain": "400 : 100 = 4."
+    },
+    {
+      "type": "mc",
+      "q": "8 dm² hơn 794 cm² bao nhiêu cm²?",
+      "opts": [
+        "6",
+        "7",
+        "5"
+      ],
+      "correct": 0,
+      "explain": "8 × 100-794 = 6."
+    },
+    {
+      "type": "mc",
+      "q": "Cần thêm bao nhiêu cm² vào 1008 cm² để đủ 11 dm²?",
+      "opts": [
+        "91",
+        "92",
+        "93"
+      ],
+      "correct": 1,
+      "explain": "(10+1) × 100-1008 = 92."
+    },
+    {
+      "type": "mc",
+      "q": "9 cm² bằng bao nhiêu mm²?",
+      "opts": [
+        "900",
+        "899",
+        "901"
+      ],
+      "correct": 0,
+      "explain": "9 × 100 = 900."
+    },
+    {
+      "type": "mc",
+      "q": "7 cm² 6 mm² bằng bao nhiêu mm²?",
+      "opts": [
+        "705",
+        "706",
+        "707"
+      ],
+      "correct": 1,
+      "explain": "7 × 100+6 = 706."
+    },
+    {
+      "type": "mc",
+      "q": "300 dm² bằng bao nhiêu m²?",
+      "opts": [
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": 1,
+      "explain": "300 : 100 = 3."
+    },
+    {
+      "type": "tl",
+      "q": "9 cm² hơn 899 mm² bao nhiêu mm²? (Chỉ nhập số.)",
+      "answer": "1",
+      "accepted": [
+        "1",
+        "1 mm²",
+        "1mm²",
+        "1 mm2",
+        "1mm2"
+      ],
+      "explain": "9 × 100-899 = 1."
+    },
+    {
+      "type": "tl",
+      "q": "Cần thêm bao nhiêu mm² vào 807 mm² để đủ 9 cm²? (Chỉ nhập số.)",
+      "answer": "93",
+      "accepted": [
+        "93",
+        "93 mm²",
+        "93mm²",
+        "93 mm2",
+        "93mm2"
+      ],
+      "explain": "(8+1) × 100-807 = 93."
+    }
+  ]
+}

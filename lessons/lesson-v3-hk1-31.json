@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk1-31",
+  "bank": "V3",
+  "term": 1,
+  "title": "Bài 31: Người làm đồ chơi",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nChú Lâm làm đồ chơi bằng gỗ thừa đã được mài nhẵn. Một bé muốn chiếc xe nhỏ có bánh quay được, chú thử lắp rồi sửa trục bánh đến khi vừa. Bé cảm ơn chú. Qua việc ấy, Linh hiểu sản phẩm đẹp còn cần dùng được và an toàn.\nVì sao chú sửa trục bánh?",
+      "opts": [
+        "Để gỗ bị xước nhiều hơn",
+        "Để bánh xe quay đúng ý muốn",
+        "Để chiếc xe không có bánh"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Để bánh xe quay đúng ý muốn. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nChú Lâm làm đồ chơi bằng gỗ thừa đã được mài nhẵn. Một bé muốn chiếc xe nhỏ có bánh quay được, chú thử lắp rồi sửa trục bánh đến khi vừa. Bé cảm ơn chú. Qua việc ấy, Linh hiểu sản phẩm đẹp còn cần dùng được và an toàn.\nViệc mài gỗ nhẵn có ý nghĩa gì?",
+      "opts": [
+        "Giúp đồ chơi an toàn hơn khi cầm",
+        "Làm xe không chuyển động được",
+        "Làm mất hết hình dạng gỗ"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Giúp đồ chơi an toàn hơn khi cầm. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nChú Lâm làm đồ chơi bằng gỗ thừa đã được mài nhẵn. Một bé muốn chiếc xe nhỏ có bánh quay được, chú thử lắp rồi sửa trục bánh đến khi vừa. Bé cảm ơn chú. Qua việc ấy, Linh hiểu sản phẩm đẹp còn cần dùng được và an toàn.\nLinh rút ra tiêu chí nào?",
+      "opts": [
+        "Chỉ cần làm thật nhanh",
+        "Đồ chơi cần đẹp, dùng được và an toàn",
+        "Chỉ cần màu sắc đẹp"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Đồ chơi cần đẹp, dùng được và an toàn. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu lí do thích sản phẩm của chú Lâm một cách cụ thể?",
+      "opts": [
+        "Em thích nhiều đồ chơi.",
+        "Chiếc xe nằm trên bàn.",
+        "Em thích chiếc xe vì bánh quay được và gỗ được mài nhẵn."
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Em thích chiếc xe vì bánh quay được và gỗ được mài nhẵn.. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Người làm đồ chơi”, từ ngữ nào chỉ sự vật?",
+      "opts": [
+        "mài",
+        "nhẵn",
+        "trục bánh"
+      ],
+      "correct": 2,
+      "explain": "“trục bánh” là từ ngữ chỉ sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: hoạt động – đặc điểm?",
+      "opts": [
+        "mài – nhẵn",
+        "nhẵn – trục bánh",
+        "trục bánh – mài"
+      ],
+      "correct": 0,
+      "explain": "“mài – nhẵn” lần lượt chỉ hoạt động – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Chú mài gỗ thật …",
+      "opts": [
+        "nhẳn",
+        "nhặn",
+        "nhẵn"
+      ],
+      "correct": 2,
+      "explain": "Cách viết phù hợp trong câu là “nhẵn”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Chú Lâm làm đồ chơi bằng gỗ thừa đã được mài nhẵn,",
+        "chú Lâm làm đồ chơi bằng gỗ thừa đã được mài nhẵn.",
+        "Chú Lâm làm đồ chơi bằng gỗ thừa đã được mài nhẵn."
+      ],
+      "correct": 2,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nChú Lâm làm đồ chơi bằng gỗ thừa đã được mài nhẵn. Một bé muốn chiếc xe nhỏ có bánh quay được, chú thử lắp rồi sửa trục bánh đến khi vừa. Bé cảm ơn chú. Qua việc ấy, Linh hiểu sản phẩm đẹp còn cần dùng được và an toàn.\nChú dùng vật liệu gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "gỗ thừa",
+      "accepted": [
+        "gỗ thừa",
+        "gỗ"
+      ],
+      "explain": "Đáp án mẫu: gỗ thừa. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nChú Lâm làm đồ chơi bằng gỗ thừa đã được mài nhẵn. Một bé muốn chiếc xe nhỏ có bánh quay được, chú thử lắp rồi sửa trục bánh đến khi vừa. Bé cảm ơn chú. Qua việc ấy, Linh hiểu sản phẩm đẹp còn cần dùng được và an toàn.\nBé muốn chiếc xe có bộ phận nào quay được? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bánh xe",
+      "accepted": [
+        "bánh xe",
+        "bánh"
+      ],
+      "explain": "Đáp án mẫu: bánh xe. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

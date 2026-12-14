@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk2-05",
+  "bank": "V3",
+  "term": 2,
+  "title": "Bài 5: Ngày hội rừng xanh",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong câu chuyện tưởng tượng, các con vật mở hội ở bìa rừng. Chim góp tiếng hót, thỏ phụ trang trí, sóc chuẩn bị hạt. Khi hội kết thúc, tất cả dọn nơi tổ chức để rừng vẫn sạch. Mỗi con có một việc khác nhau nhưng đều góp phần vào niềm vui chung.\nVì sao ngày hội thành công?",
+      "opts": [
+        "Mỗi con vật góp phần phù hợp",
+        "Chỉ có chim làm mọi việc",
+        "Các con vật thi xem ai được nghỉ"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Mỗi con vật góp phần phù hợp. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong câu chuyện tưởng tượng, các con vật mở hội ở bìa rừng. Chim góp tiếng hót, thỏ phụ trang trí, sóc chuẩn bị hạt. Khi hội kết thúc, tất cả dọn nơi tổ chức để rừng vẫn sạch. Mỗi con có một việc khác nhau nhưng đều góp phần vào niềm vui chung.\nViệc dọn nơi tổ chức thể hiện điều gì?",
+      "opts": [
+        "Không thích ngày hội",
+        "Muốn xóa dấu vết của các bạn",
+        "Trách nhiệm với môi trường sau cuộc vui"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Trách nhiệm với môi trường sau cuộc vui. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong câu chuyện tưởng tượng, các con vật mở hội ở bìa rừng. Chim góp tiếng hót, thỏ phụ trang trí, sóc chuẩn bị hạt. Khi hội kết thúc, tất cả dọn nơi tổ chức để rừng vẫn sạch. Mỗi con có một việc khác nhau nhưng đều góp phần vào niềm vui chung.\nTình huống nào giống tinh thần ngày hội?",
+      "opts": [
+        "Một bạn phải làm hết phần việc",
+        "Mọi người bỏ rác lại sau cuộc vui",
+        "Cả lớp phân việc rồi cùng dọn sau buổi sinh hoạt"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Cả lớp phân việc rồi cùng dọn sau buổi sinh hoạt. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu rõ phần việc của sóc trong ngày hội?",
+      "opts": [
+        "Ngày hội được mở ở bìa rừng.",
+        "Sóc là con vật nhỏ.",
+        "Sóc chuẩn bị hạt cho các bạn."
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Sóc chuẩn bị hạt cho các bạn.. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Ngày hội rừng xanh”, từ ngữ nào chỉ sự vật?",
+      "opts": [
+        "trang trí",
+        "sạch",
+        "bìa rừng"
+      ],
+      "correct": 2,
+      "explain": "“bìa rừng” là từ ngữ chỉ sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: hoạt động – đặc điểm?",
+      "opts": [
+        "trang trí – sạch",
+        "sạch – bìa rừng",
+        "bìa rừng – trang trí"
+      ],
+      "correct": 0,
+      "explain": "“trang trí – sạch” lần lượt chỉ hoạt động – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Thỏ giúp … trí ngày hội.",
+      "opts": [
+        "trăng",
+        "trang",
+        "chang"
+      ],
+      "correct": 1,
+      "explain": "Cách viết phù hợp trong câu là “trang”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Trong câu chuyện tưởng tượng, các con vật mở hội ở bìa rừng.",
+        "trong câu chuyện tưởng tượng, các con vật mở hội ở bìa rừng.",
+        "Trong câu chuyện tưởng tượng, các con vật mở hội ở bìa rừng,"
+      ],
+      "correct": 0,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong câu chuyện tưởng tượng, các con vật mở hội ở bìa rừng. Chim góp tiếng hót, thỏ phụ trang trí, sóc chuẩn bị hạt. Khi hội kết thúc, tất cả dọn nơi tổ chức để rừng vẫn sạch. Mỗi con có một việc khác nhau nhưng đều góp phần vào niềm vui chung.\nCon vật nào chuẩn bị hạt? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "sóc",
+      "accepted": [
+        "sóc",
+        "con sóc"
+      ],
+      "explain": "Đáp án mẫu: sóc. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong câu chuyện tưởng tượng, các con vật mở hội ở bìa rừng. Chim góp tiếng hót, thỏ phụ trang trí, sóc chuẩn bị hạt. Khi hội kết thúc, tất cả dọn nơi tổ chức để rừng vẫn sạch. Mỗi con có một việc khác nhau nhưng đều góp phần vào niềm vui chung.\nChim góp gì cho ngày hội? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "tiếng hót",
+      "accepted": [
+        "tiếng hót"
+      ],
+      "explain": "Đáp án mẫu: tiếng hót. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

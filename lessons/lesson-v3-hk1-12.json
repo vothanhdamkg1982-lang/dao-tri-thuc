@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk1-12",
+  "bank": "V3",
+  "term": 1,
+  "title": "Bài 12: Bài tập làm văn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nĐề văn yêu cầu kể một việc em đã làm giúp gia đình. Vy định viết về việc lớn lao chưa từng làm, nhưng nhớ lời cô dặn nên kể thật về lần gấp quần áo cùng bà. Em thêm chi tiết bà chỉ cách gấp tay áo và cảm xúc lúc làm xong.\nVì sao Vy chọn kể việc gấp quần áo?",
+      "opts": [
+        "Vì đây là việc khó nhất thế giới",
+        "Vì không cần nhớ chi tiết",
+        "Đó là trải nghiệm thật của em"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Đó là trải nghiệm thật của em. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nĐề văn yêu cầu kể một việc em đã làm giúp gia đình. Vy định viết về việc lớn lao chưa từng làm, nhưng nhớ lời cô dặn nên kể thật về lần gấp quần áo cùng bà. Em thêm chi tiết bà chỉ cách gấp tay áo và cảm xúc lúc làm xong.\nChi tiết nào làm bài văn sinh động hơn?",
+      "opts": [
+        "Bà chỉ cách gấp tay áo",
+        "Chỉ ghi số trang vở",
+        "Chỉ ghi tên đề bài"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Bà chỉ cách gấp tay áo. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nĐề văn yêu cầu kể một việc em đã làm giúp gia đình. Vy định viết về việc lớn lao chưa từng làm, nhưng nhớ lời cô dặn nên kể thật về lần gấp quần áo cùng bà. Em thêm chi tiết bà chỉ cách gấp tay áo và cảm xúc lúc làm xong.\nLời khuyên nào phù hợp khi viết đoạn kể việc thật?",
+      "opts": [
+        "Kể theo trình tự và nêu cảm xúc",
+        "Thêm nhiều việc chưa từng xảy ra",
+        "Bỏ hết chi tiết cụ thể"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Kể theo trình tự và nêu cảm xúc. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Khi muốn xin tham gia câu lạc bộ, câu nào phù hợp nhất trong đơn?",
+      "opts": [
+        "Bạn nhớ mang sách nhé!",
+        "Em làm đơn này xin được tham gia câu lạc bộ đọc sách.",
+        "Em thích nhiều thứ lắm."
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Em làm đơn này xin được tham gia câu lạc bộ đọc sách.. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Bài tập làm văn”, từ ngữ nào chỉ đặc điểm?",
+      "opts": [
+        "gọn gàng",
+        "gấp",
+        "quần áo"
+      ],
+      "correct": 0,
+      "explain": "“gọn gàng” là từ ngữ chỉ đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – hoạt động?",
+      "opts": [
+        "gấp – gọn gàng",
+        "quần áo – gấp",
+        "gọn gàng – quần áo"
+      ],
+      "correct": 1,
+      "explain": "“quần áo – gấp” lần lượt chỉ sự vật – hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Vy kể việc đã …",
+      "opts": [
+        "nàm",
+        "làm",
+        "lầm"
+      ],
+      "correct": 1,
+      "explain": "Cách viết phù hợp trong câu là “làm”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Đề văn yêu cầu kể một việc em đã làm giúp gia đình.",
+        "Đề văn yêu cầu kể một việc em đã làm giúp gia đình,",
+        "đề văn yêu cầu kể một việc em đã làm giúp gia đình."
+      ],
+      "correct": 0,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nĐề văn yêu cầu kể một việc em đã làm giúp gia đình. Vy định viết về việc lớn lao chưa từng làm, nhưng nhớ lời cô dặn nên kể thật về lần gấp quần áo cùng bà. Em thêm chi tiết bà chỉ cách gấp tay áo và cảm xúc lúc làm xong.\nVy gấp quần áo cùng ai? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bà",
+      "accepted": [
+        "bà"
+      ],
+      "explain": "Đáp án mẫu: bà. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nĐề văn yêu cầu kể một việc em đã làm giúp gia đình. Vy định viết về việc lớn lao chưa từng làm, nhưng nhớ lời cô dặn nên kể thật về lần gấp quần áo cùng bà. Em thêm chi tiết bà chỉ cách gấp tay áo và cảm xúc lúc làm xong.\nBà chỉ cách gấp bộ phận nào của áo? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "tay áo",
+      "accepted": [
+        "tay áo"
+      ],
+      "explain": "Đáp án mẫu: tay áo. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

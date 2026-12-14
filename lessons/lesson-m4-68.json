@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m4-68",
+  "bank": "M4",
+  "term": 2,
+  "title": "Bài 68: Ôn tập phép tính với số tự nhiên",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tính 25525 + 4087.",
+      "opts": [
+        "29613",
+        "29611",
+        "29612"
+      ],
+      "correct": 2,
+      "explain": "25525+4087 = 29612."
+    },
+    {
+      "type": "mc",
+      "q": "Tổng 50992 kg, xuất 2042 kg. Còn bao nhiêu kg?",
+      "opts": [
+        "48949",
+        "48951",
+        "48950"
+      ],
+      "correct": 2,
+      "explain": "50992-2042 = 48950."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm □: □ : 23 = 1423 (phép chia hết).",
+      "opts": [
+        "32729",
+        "32730",
+        "32728"
+      ],
+      "correct": 0,
+      "explain": "1423 × 23 = 32729."
+    },
+    {
+      "type": "mc",
+      "q": "Có 66329 sản phẩm, đóng mỗi thùng 13. Đóng được tối đa bao nhiêu thùng đầy?",
+      "opts": [
+        "5103",
+        "5101",
+        "5102"
+      ],
+      "correct": 2,
+      "explain": "66326 : 13 = 5102."
+    },
+    {
+      "type": "mc",
+      "q": "Tính thuận tiện 42 × 9 + 42 × 2.",
+      "opts": [
+        "461",
+        "463",
+        "462"
+      ],
+      "correct": 2,
+      "explain": "Đặt thừa số chung: 42 × (9 + 2) = 462."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 77504 + 3559.",
+      "opts": [
+        "81062",
+        "81063",
+        "81064"
+      ],
+      "correct": 1,
+      "explain": "77504+3559 = 81063."
+    },
+    {
+      "type": "mc",
+      "q": "Tổng 32947 kg, xuất 3762 kg. Còn bao nhiêu kg?",
+      "opts": [
+        "29186",
+        "29184",
+        "29185"
+      ],
+      "correct": 2,
+      "explain": "32947-3762 = 29185."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm □: □ : 24 = 4614 (phép chia hết).",
+      "opts": [
+        "110736",
+        "110735",
+        "110737"
+      ],
+      "correct": 0,
+      "explain": "4614 × 24 = 110736."
+    },
+    {
+      "type": "tl",
+      "q": "Có 289262 sản phẩm, đóng mỗi thùng 35. Đóng được tối đa bao nhiêu thùng đầy? (Chỉ nhập số.)",
+      "answer": "8264",
+      "accepted": [
+        "8264",
+        "8 264"
+      ],
+      "explain": "289240 : 35 = 8264."
+    },
+    {
+      "type": "tl",
+      "q": "Tính thuận tiện 27 × 8 + 27 × 7. (Chỉ nhập số.)",
+      "answer": "405",
+      "accepted": [
+        "405"
+      ],
+      "explain": "Đặt thừa số chung: 27 × (8 + 7) = 405."
+    }
+  ]
+}

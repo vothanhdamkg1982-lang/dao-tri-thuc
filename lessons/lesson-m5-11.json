@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m5-11",
+  "bank": "M5",
+  "term": 1,
+  "title": "Bài 11: So sánh các số thập phân",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền dấu: 3,8 … 3,81.",
+      "opts": [
+        ">",
+        "=",
+        "<"
+      ],
+      "correct": 2,
+      "explain": "So sánh phần nguyên rồi từng hàng thập phân, thêm chữ số 0 cuối phần thập phân nếu cần."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 9,9 … 9,89.",
+      "opts": [
+        ">",
+        "<",
+        "="
+      ],
+      "correct": 0,
+      "explain": "So sánh phần nguyên rồi từng hàng thập phân, thêm chữ số 0 cuối phần thập phân nếu cần."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 3,9 … 3,91.",
+      "opts": [
+        ">",
+        "<",
+        "="
+      ],
+      "correct": 1,
+      "explain": "So sánh phần nguyên rồi từng hàng thập phân, thêm chữ số 0 cuối phần thập phân nếu cần."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 2 … 2,01.",
+      "opts": [
+        "<",
+        ">",
+        "="
+      ],
+      "correct": 0,
+      "explain": "So sánh phần nguyên rồi từng hàng thập phân, thêm chữ số 0 cuối phần thập phân nếu cần."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 9,7 … 9,7.",
+      "opts": [
+        ">",
+        "<",
+        "="
+      ],
+      "correct": 2,
+      "explain": "So sánh phần nguyên rồi từng hàng thập phân, thêm chữ số 0 cuối phần thập phân nếu cần."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 2,6 … 2,6.",
+      "opts": [
+        ">",
+        "=",
+        "<"
+      ],
+      "correct": 1,
+      "explain": "So sánh phần nguyên rồi từng hàng thập phân, thêm chữ số 0 cuối phần thập phân nếu cần."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 6,3 … 6,31.",
+      "opts": [
+        "=",
+        ">",
+        "<"
+      ],
+      "correct": 2,
+      "explain": "So sánh phần nguyên rồi từng hàng thập phân, thêm chữ số 0 cuối phần thập phân nếu cần."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 4,8 … 4,79.",
+      "opts": [
+        ">",
+        "<",
+        "="
+      ],
+      "correct": 0,
+      "explain": "So sánh phần nguyên rồi từng hàng thập phân, thêm chữ số 0 cuối phần thập phân nếu cần."
+    },
+    {
+      "type": "tl",
+      "q": "Điền dấu: 1,7 … 1,7.",
+      "answer": "=",
+      "accepted": [
+        "="
+      ],
+      "explain": "So sánh phần nguyên rồi từng hàng thập phân, thêm chữ số 0 cuối phần thập phân nếu cần."
+    },
+    {
+      "type": "tl",
+      "q": "Điền dấu: 9,8 … 9,8.",
+      "answer": "=",
+      "accepted": [
+        "="
+      ],
+      "explain": "So sánh phần nguyên rồi từng hàng thập phân, thêm chữ số 0 cuối phần thập phân nếu cần."
+    }
+  ]
+}

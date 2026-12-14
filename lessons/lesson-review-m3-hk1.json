@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-review-m3-hk1",
+  "bank": "M3",
+  "term": 1,
+  "title": "Ôn tập cuối học kỳ I",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Số gồm 7 nhóm 100 và 26 đơn vị là?",
+      "opts": [
+        "716",
+        "726",
+        "736"
+      ],
+      "correct": 1,
+      "explain": "700 + 26 = 726."
+    },
+    {
+      "type": "mc",
+      "q": "7 × ? = 28.",
+      "opts": [
+        "3",
+        "5",
+        "4"
+      ],
+      "correct": 2,
+      "explain": "28 : 7 = 4."
+    },
+    {
+      "type": "mc",
+      "q": "Hình gồm 3 ô vuông bằng nhau, tô 1 ô. Phần tô màu?",
+      "opts": [
+        "1/3",
+        "1/4",
+        "1/2"
+      ],
+      "correct": 0,
+      "explain": "Tô một phần trong các phần bằng nhau."
+    },
+    {
+      "type": "mc",
+      "q": "AB đi qua tâm O, A và B nằm trên đường tròn. AB là gì?",
+      "opts": [
+        "Bán kính",
+        "Đường kính",
+        "Tâm"
+      ],
+      "correct": 1,
+      "explain": "Đoạn thẳng nối hai điểm trên đường tròn và qua tâm."
+    },
+    {
+      "type": "mc",
+      "q": "Có 54 bánh, mỗi hộp 7 bánh. Đóng được bao nhiêu hộp đầy?",
+      "opts": [
+        "7",
+        "6",
+        "8"
+      ],
+      "correct": 0,
+      "explain": "54 : 7 được 7, dư 5."
+    },
+    {
+      "type": "mc",
+      "q": "Có 36 nhãn, chia đều 3 nhóm. Mỗi nhóm tặng đi 4 nhãn. Mỗi nhóm còn bao nhiêu?",
+      "opts": [
+        "7",
+        "8",
+        "9"
+      ],
+      "correct": 1,
+      "explain": "36 : 3 = 12; 12 - 4 = 8."
+    },
+    {
+      "type": "mc",
+      "q": "Để đo nhiệt độ nước, chọn dụng cụ nào?",
+      "opts": [
+        "Thước dây",
+        "Nhiệt kế phù hợp để đo nước",
+        "Cốc đong"
+      ],
+      "correct": 1,
+      "explain": "Dùng dụng cụ đúng chức năng, có người lớn hướng dẫn."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 18 × 2 - 5.",
+      "opts": [
+        "32",
+        "30",
+        "31"
+      ],
+      "correct": 2,
+      "explain": "18 × 2 = 36; 36 - 5 = 31."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 138 × 4. (Nhập số.)",
+      "answer": "552",
+      "accepted": [
+        "552"
+      ],
+      "explain": "138 × 4 = 552."
+    },
+    {
+      "type": "tl",
+      "q": "Có 138 tấm thẻ, chia đều cho 2 nhóm. Mỗi nhóm có mấy thẻ? (Chỉ nhập số.)",
+      "answer": "69",
+      "accepted": [
+        "69",
+        "69 thẻ",
+        "69thẻ"
+      ],
+      "explain": "138 : 2 = 69."
+    }
+  ]
+}

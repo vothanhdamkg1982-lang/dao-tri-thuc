@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk2-27",
+  "bank": "V3",
+  "term": 2,
+  "title": "Bài 27: Thư của ông Trái Đất gửi các bạn nhỏ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong một lá thư tưởng tượng, Trái Đất nhờ các bạn nhỏ dùng nước vừa đủ, giữ sạch nơi sống và chăm cây. Người viết không mong một bạn làm tất cả mà mong nhiều bạn cùng làm đều đặn. Lớp Linh chọn một việc nhỏ để thực hiện mỗi ngày.\nVì sao lá thư mong nhiều bạn cùng làm?",
+      "opts": [
+        "Để chỉ một bạn phải chịu trách nhiệm",
+        "Để không ai cần làm việc cụ thể",
+        "Những việc nhỏ đều đặn có thể tạo thay đổi chung"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Những việc nhỏ đều đặn có thể tạo thay đổi chung. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong một lá thư tưởng tượng, Trái Đất nhờ các bạn nhỏ dùng nước vừa đủ, giữ sạch nơi sống và chăm cây. Người viết không mong một bạn làm tất cả mà mong nhiều bạn cùng làm đều đặn. Lớp Linh chọn một việc nhỏ để thực hiện mỗi ngày.\nCách đáp lại lá thư nào phù hợp?",
+      "opts": [
+        "Dùng bình nước cá nhân và tiết kiệm nước",
+        "Vứt rác ở nơi khác để lớp sạch",
+        "Chỉ hứa mà không thay đổi thói quen"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Dùng bình nước cá nhân và tiết kiệm nước. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong một lá thư tưởng tượng, Trái Đất nhờ các bạn nhỏ dùng nước vừa đủ, giữ sạch nơi sống và chăm cây. Người viết không mong một bạn làm tất cả mà mong nhiều bạn cùng làm đều đặn. Lớp Linh chọn một việc nhỏ để thực hiện mỗi ngày.\nChi tiết nào là tưởng tượng?",
+      "opts": [
+        "Trái Đất viết thư nhờ các bạn nhỏ",
+        "Học sinh dùng nước vừa đủ",
+        "Học sinh chăm cây"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Trái Đất viết thư nhờ các bạn nhỏ. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Phần kết của lá thư gửi các bạn nhỏ nên chọn cách nào?",
+      "opts": [
+        "Bỏ lời chào và kết thúc đột ngột.",
+        "Chỉ ghi tên loài cây.",
+        "Chúc các bạn luôn khỏe và cùng giữ gìn môi trường."
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Chúc các bạn luôn khỏe và cùng giữ gìn môi trường.. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Thư của ông Trái Đất gửi các bạn nhỏ”, từ ngữ nào chỉ hoạt động?",
+      "opts": [
+        "tiết kiệm",
+        "lá thư",
+        "sạch"
+      ],
+      "correct": 0,
+      "explain": "“tiết kiệm” là từ ngữ chỉ hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – đặc điểm?",
+      "opts": [
+        "sạch – tiết kiệm",
+        "lá thư – sạch",
+        "tiết kiệm – lá thư"
+      ],
+      "correct": 1,
+      "explain": "“lá thư – sạch” lần lượt chỉ sự vật – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Các bạn cần … kiệm nước.",
+      "opts": [
+        "tiệt",
+        "tiết",
+        "tiếc"
+      ],
+      "correct": 1,
+      "explain": "Cách viết phù hợp trong câu là “tiết”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Trong một lá thư tưởng tượng, Trái Đất nhờ các bạn nhỏ dùng nước vừa đủ, giữ sạch nơi sống và chăm cây,",
+        "Trong một lá thư tưởng tượng, Trái Đất nhờ các bạn nhỏ dùng nước vừa đủ, giữ sạch nơi sống và chăm cây.",
+        "trong một lá thư tưởng tượng, Trái Đất nhờ các bạn nhỏ dùng nước vừa đủ, giữ sạch nơi sống và chăm cây."
+      ],
+      "correct": 1,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong một lá thư tưởng tượng, Trái Đất nhờ các bạn nhỏ dùng nước vừa đủ, giữ sạch nơi sống và chăm cây. Người viết không mong một bạn làm tất cả mà mong nhiều bạn cùng làm đều đặn. Lớp Linh chọn một việc nhỏ để thực hiện mỗi ngày.\nAi là người gửi thư trong tưởng tượng? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "Trái Đất",
+      "accepted": [
+        "Trái Đất",
+        "ông Trái Đất"
+      ],
+      "explain": "Đáp án mẫu: Trái Đất. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong một lá thư tưởng tượng, Trái Đất nhờ các bạn nhỏ dùng nước vừa đủ, giữ sạch nơi sống và chăm cây. Người viết không mong một bạn làm tất cả mà mong nhiều bạn cùng làm đều đặn. Lớp Linh chọn một việc nhỏ để thực hiện mỗi ngày.\nLớp Linh chọn thực hiện bao lâu một lần? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "mỗi ngày",
+      "accepted": [
+        "mỗi ngày",
+        "hằng ngày"
+      ],
+      "explain": "Đáp án mẫu: mỗi ngày. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

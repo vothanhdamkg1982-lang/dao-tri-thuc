@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk1-32",
+  "bank": "V3",
+  "term": 1,
+  "title": "Bài 32: Cây bút thần",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong câu chuyện tưởng tượng của Hòa, chiếc bút có thể làm hình vẽ thành đồ vật thật. Khi thấy một vườn cây khô, nhân vật dùng bút vẽ dụng cụ tưới nước cho người làm vườn. Những cây được chăm sóc dần xanh tốt. Hòa kết thúc truyện bằng lời nhắc dùng khả năng của mình để làm việc có ích.\nNhân vật dùng bút để làm gì?",
+      "opts": [
+        "Giúp người làm vườn có dụng cụ tưới cây",
+        "Vẽ đồ chơi chỉ cho riêng mình",
+        "Làm vườn cây khô nhanh hơn"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Giúp người làm vườn có dụng cụ tưới cây. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong câu chuyện tưởng tượng của Hòa, chiếc bút có thể làm hình vẽ thành đồ vật thật. Khi thấy một vườn cây khô, nhân vật dùng bút vẽ dụng cụ tưới nước cho người làm vườn. Những cây được chăm sóc dần xanh tốt. Hòa kết thúc truyện bằng lời nhắc dùng khả năng của mình để làm việc có ích.\nChi tiết nào thuộc yếu tố tưởng tượng?",
+      "opts": [
+        "Hình vẽ biến thành đồ vật thật",
+        "Người làm vườn tưới cây",
+        "Cây được chăm sóc"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Hình vẽ biến thành đồ vật thật. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong câu chuyện tưởng tượng của Hòa, chiếc bút có thể làm hình vẽ thành đồ vật thật. Khi thấy một vườn cây khô, nhân vật dùng bút vẽ dụng cụ tưới nước cho người làm vườn. Những cây được chăm sóc dần xanh tốt. Hòa kết thúc truyện bằng lời nhắc dùng khả năng của mình để làm việc có ích.\nThông điệp nào phù hợp nhất?",
+      "opts": [
+        "Dùng khả năng của mình giúp ích cho người khác",
+        "Chỉ trông chờ vào phép màu",
+        "Giữ mọi khả năng cho riêng mình"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Dùng khả năng của mình giúp ích cho người khác. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào có hình ảnh so sánh?",
+      "opts": [
+        "Chiếc bút lấp lánh như một ngôi sao nhỏ.",
+        "Hòa vẽ cây bút.",
+        "Chiếc bút nằm trên bàn."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Chiếc bút lấp lánh như một ngôi sao nhỏ.. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Cây bút thần”, từ ngữ nào chỉ hoạt động?",
+      "opts": [
+        "tưới nước",
+        "cây bút",
+        "xanh tốt"
+      ],
+      "correct": 0,
+      "explain": "“tưới nước” là từ ngữ chỉ hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – đặc điểm?",
+      "opts": [
+        "cây bút – xanh tốt",
+        "tưới nước – cây bút",
+        "xanh tốt – tưới nước"
+      ],
+      "correct": 0,
+      "explain": "“cây bút – xanh tốt” lần lượt chỉ sự vật – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Chiếc bút trong truyện có phép …",
+      "opts": [
+        "thần",
+        "thầng",
+        "thẩn"
+      ],
+      "correct": 0,
+      "explain": "Cách viết phù hợp trong câu là “thần”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Trong câu chuyện tưởng tượng của Hòa, chiếc bút có thể làm hình vẽ thành đồ vật thật.",
+        "trong câu chuyện tưởng tượng của Hòa, chiếc bút có thể làm hình vẽ thành đồ vật thật.",
+        "Trong câu chuyện tưởng tượng của Hòa, chiếc bút có thể làm hình vẽ thành đồ vật thật,"
+      ],
+      "correct": 0,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong câu chuyện tưởng tượng của Hòa, chiếc bút có thể làm hình vẽ thành đồ vật thật. Khi thấy một vườn cây khô, nhân vật dùng bút vẽ dụng cụ tưới nước cho người làm vườn. Những cây được chăm sóc dần xanh tốt. Hòa kết thúc truyện bằng lời nhắc dùng khả năng của mình để làm việc có ích.\nNhân vật giúp ai? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "người làm vườn",
+      "accepted": [
+        "người làm vườn"
+      ],
+      "explain": "Đáp án mẫu: người làm vườn. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong câu chuyện tưởng tượng của Hòa, chiếc bút có thể làm hình vẽ thành đồ vật thật. Khi thấy một vườn cây khô, nhân vật dùng bút vẽ dụng cụ tưới nước cho người làm vườn. Những cây được chăm sóc dần xanh tốt. Hòa kết thúc truyện bằng lời nhắc dùng khả năng của mình để làm việc có ích.\nVườn cây lúc đầu thế nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "khô",
+      "accepted": [
+        "khô",
+        "khô héo"
+      ],
+      "explain": "Đáp án mẫu: khô. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

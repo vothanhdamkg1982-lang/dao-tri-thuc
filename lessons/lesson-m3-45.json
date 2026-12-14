@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m3-45",
+  "bank": "M3",
+  "term": 2,
+  "title": "Bài 45: Các số có bốn chữ số. Số 10 000",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Số gồm 6 nhóm 1000 và 371 đơn vị là?",
+      "opts": [
+        "6371",
+        "6361",
+        "6381"
+      ],
+      "correct": 0,
+      "explain": "6000 + 371 = 6371."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ số hàng nghìn của 6371 là?",
+      "opts": [
+        "7",
+        "6",
+        "5"
+      ],
+      "correct": 1,
+      "explain": "Giá trị hàng đó là 6000."
+    },
+    {
+      "type": "mc",
+      "q": "Giá trị chữ số đầu tiên của 6371 là?",
+      "opts": [
+        "6",
+        "6100",
+        "6000"
+      ],
+      "correct": 2,
+      "explain": "6 × 1000 = 6000."
+    },
+    {
+      "type": "mc",
+      "q": "Số liền trước 6371 là?",
+      "opts": [
+        "6372",
+        "6370",
+        "6371"
+      ],
+      "correct": 1,
+      "explain": "6371 - 1 = 6370."
+    },
+    {
+      "type": "mc",
+      "q": "Số liền sau 6371 là?",
+      "opts": [
+        "6371",
+        "6372",
+        "6370"
+      ],
+      "correct": 1,
+      "explain": "6371 + 1 = 6372."
+    },
+    {
+      "type": "mc",
+      "q": "6371 = 6370 + ?",
+      "opts": [
+        "1",
+        "3",
+        "2"
+      ],
+      "correct": 0,
+      "explain": "Phần còn thiếu là chữ số hàng đơn vị."
+    },
+    {
+      "type": "mc",
+      "q": "Có 6371 quyển vở, thêm 10 quyển. Có bao nhiêu quyển?",
+      "opts": [
+        "6381",
+        "6372",
+        "6471"
+      ],
+      "correct": 0,
+      "explain": "6371 + 10 = 6381."
+    },
+    {
+      "type": "mc",
+      "q": "Số tròn chục ngay trước 6371 là?",
+      "opts": [
+        "6360",
+        "6380",
+        "6370"
+      ],
+      "correct": 2,
+      "explain": "Thay chữ số hàng đơn vị bằng 0."
+    },
+    {
+      "type": "tl",
+      "q": "Viết số có giá trị bằng 6370 cộng 1 (Chỉ nhập số.)",
+      "answer": "6371",
+      "accepted": [
+        "6371",
+        "6 371"
+      ],
+      "explain": "6370 + 1 = 6371."
+    },
+    {
+      "type": "tl",
+      "q": "Điền số vào dãy: 6369; 6370; …; 6372 (Chỉ nhập số.)",
+      "answer": "6371",
+      "accepted": [
+        "6371",
+        "6 371"
+      ],
+      "explain": "Mỗi số sau tăng 1 đơn vị."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m3-48",
+  "bank": "M3",
+  "term": 2,
+  "title": "Bài 48: Làm tròn số đến hàng chục, hàng trăm",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Làm tròn số 8934 đến hàng chục, được số nào?",
+      "opts": [
+        "8940",
+        "8930",
+        "8920"
+      ],
+      "correct": 1,
+      "explain": "8934 cách 8930 là 4, cách 8940 là 6. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 4120 đến hàng trăm, được số nào?",
+      "opts": [
+        "4100",
+        "4110",
+        "4200"
+      ],
+      "correct": 0,
+      "explain": "4120 cách 4100 là 20, cách 4200 là 80. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 6275 đến hàng chục, được số nào?",
+      "opts": [
+        "6270",
+        "6280",
+        "6290"
+      ],
+      "correct": 1,
+      "explain": "6275 cách 6270 là 5, cách 6280 là 5. Ở đúng giữa nên làm tròn lên."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 3437 đến hàng trăm, được số nào?",
+      "opts": [
+        "3410",
+        "3400",
+        "3500"
+      ],
+      "correct": 1,
+      "explain": "3437 cách 3400 là 37, cách 3500 là 63. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 5013 đến hàng chục, được số nào?",
+      "opts": [
+        "5010",
+        "5000",
+        "5020"
+      ],
+      "correct": 0,
+      "explain": "5013 cách 5010 là 3, cách 5020 là 7. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 630 đến hàng trăm, được số nào?",
+      "opts": [
+        "700",
+        "610",
+        "600"
+      ],
+      "correct": 2,
+      "explain": "630 cách 600 là 30, cách 700 là 70. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 7529 đến hàng chục, được số nào?",
+      "opts": [
+        "7540",
+        "7520",
+        "7530"
+      ],
+      "correct": 2,
+      "explain": "7529 cách 7520 là 9, cách 7530 là 1. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 3595 đến hàng trăm, được số nào?",
+      "opts": [
+        "3600",
+        "3700",
+        "3500"
+      ],
+      "correct": 0,
+      "explain": "3595 cách 3500 là 95, cách 3600 là 5. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "tl",
+      "q": "Làm tròn số 619 đến hàng chục, được số nào? (Chỉ nhập số.)",
+      "answer": "620",
+      "accepted": [
+        "620"
+      ],
+      "explain": "619 cách 610 là 9, cách 620 là 1. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "tl",
+      "q": "Làm tròn số 3644 đến hàng trăm, được số nào? (Chỉ nhập số.)",
+      "answer": "3600",
+      "accepted": [
+        "3600",
+        "3 600"
+      ],
+      "explain": "3644 cách 3600 là 44, cách 3700 là 56. Chọn số tròn gần hơn."
+    }
+  ]
+}

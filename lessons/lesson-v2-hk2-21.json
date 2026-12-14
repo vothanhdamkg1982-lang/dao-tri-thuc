@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk2-21",
+  "bank": "V2",
+  "term": 2,
+  "title": "Bài 21: Mai An Tiêm",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên mảnh đất cát, một gia đình gieo hạt dưa và chăm từng cây. Có hôm nắng gắt, họ mang nước tưới vừa đủ. Đến mùa quả, gia đình thu hoạch những quả dưa xanh và chia cho hàng xóm.\nĐiều gì giúp gia đình có quả dưa?",
+      "opts": [
+        "Chờ dưa tự xuất hiện",
+        "Gieo trồng và chăm sóc kiên trì",
+        "Không cần tưới"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Gieo trồng và chăm sóc kiên trì. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên mảnh đất cát, một gia đình gieo hạt dưa và chăm từng cây. Có hôm nắng gắt, họ mang nước tưới vừa đủ. Đến mùa quả, gia đình thu hoạch những quả dưa xanh và chia cho hàng xóm.\nKhi nắng gắt, gia đình làm gì?",
+      "opts": [
+        "Mang nước tưới vừa đủ",
+        "Bỏ mặc cây",
+        "Nhổ cây"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Mang nước tưới vừa đủ. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên mảnh đất cát, một gia đình gieo hạt dưa và chăm từng cây. Có hôm nắng gắt, họ mang nước tưới vừa đủ. Đến mùa quả, gia đình thu hoạch những quả dưa xanh và chia cho hàng xóm.\nBài học phù hợp với đoạn là gì?",
+      "opts": [
+        "Chỉ chờ may mắn",
+        "Không giúp ai",
+        "Chăm chỉ và biết chia sẻ"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Chăm chỉ và biết chia sẻ. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu đặc điểm quả dưa?",
+      "opts": [
+        "Gia đình gieo hạt.",
+        "Họ mang nước.",
+        "Quả dưa xanh."
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Quả dưa xanh.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Mai An Tiêm”.",
+      "opts": [
+        "gắt",
+        "dưa",
+        "gieo"
+      ],
+      "correct": 2,
+      "explain": "“gieo” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ sự vật (người, vật, nơi chốn) trong nhóm từ của chủ đề “Mai An Tiêm”.",
+      "opts": [
+        "dưa",
+        "gắt",
+        "gieo"
+      ],
+      "correct": 0,
+      "explain": "“dưa” gọi tên sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Gia đình gieo hạt … trên đất cát.",
+      "opts": [
+        "rưa",
+        "dưa",
+        "giưa"
+      ],
+      "correct": 1,
+      "explain": "Trong câu này, cách viết đúng là “dưa”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "trên mảnh đất cát, một gia đình gieo hạt dưa và chăm từng cây.",
+        "Trên mảnh đất cát, một gia đình gieo hạt dưa và chăm từng cây,",
+        "Trên mảnh đất cát, một gia đình gieo hạt dưa và chăm từng cây."
+      ],
+      "correct": 2,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên mảnh đất cát, một gia đình gieo hạt dưa và chăm từng cây. Có hôm nắng gắt, họ mang nước tưới vừa đủ. Đến mùa quả, gia đình thu hoạch những quả dưa xanh và chia cho hàng xóm.\nGia đình trồng cây gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "dưa",
+      "accepted": [
+        "dưa",
+        "dưa hấu",
+        "cây dưa"
+      ],
+      "explain": "Đáp án mẫu: dưa. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên mảnh đất cát, một gia đình gieo hạt dưa và chăm từng cây. Có hôm nắng gắt, họ mang nước tưới vừa đủ. Đến mùa quả, gia đình thu hoạch những quả dưa xanh và chia cho hàng xóm.\nHọ chia quả cho ai? (Viết ngắn gọn, có dấu.)",
+      "answer": "hàng xóm",
+      "accepted": [
+        "hàng xóm"
+      ],
+      "explain": "Đáp án mẫu: hàng xóm. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

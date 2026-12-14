@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk2-18",
+  "bank": "V3",
+  "term": 2,
+  "title": "Bài 18: Núi quê tôi",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nDãy núi sau làng hiện lên rõ vào những ngày trời trong. Mỗi lần đi xa, Ly nhớ màu xanh của sườn núi và lối mòn dẫn về nhà. Ly cùng nhóm bạn nhặt rác ở đoạn đường an toàn gần chân núi, mong cảnh quen thuộc luôn đẹp.\nDãy núi gợi cho Ly điều gì?",
+      "opts": [
+        "Mong muốn bỏ quê đi mãi",
+        "Kỉ niệm và tình cảm với quê hương",
+        "Cách chọn đồ dùng học tập"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Kỉ niệm và tình cảm với quê hương. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nDãy núi sau làng hiện lên rõ vào những ngày trời trong. Mỗi lần đi xa, Ly nhớ màu xanh của sườn núi và lối mòn dẫn về nhà. Ly cùng nhóm bạn nhặt rác ở đoạn đường an toàn gần chân núi, mong cảnh quen thuộc luôn đẹp.\nViệc nhặt rác thể hiện tình yêu quê thế nào?",
+      "opts": [
+        "Làm lối mòn khó đi hơn",
+        "Biến tình cảm thành hành động giữ gìn cảnh quan",
+        "Chỉ nói về cảnh đẹp mà không làm gì"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Biến tình cảm thành hành động giữ gìn cảnh quan. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nDãy núi sau làng hiện lên rõ vào những ngày trời trong. Mỗi lần đi xa, Ly nhớ màu xanh của sườn núi và lối mòn dẫn về nhà. Ly cùng nhóm bạn nhặt rác ở đoạn đường an toàn gần chân núi, mong cảnh quen thuộc luôn đẹp.\nNhan đề nào hợp với đoạn?",
+      "opts": [
+        "Ngọn núi trong nỗi nhớ quê",
+        "Đồ chơi ở phố",
+        "Một ngày sửa bàn học"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Ngọn núi trong nỗi nhớ quê. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Từ nào có nghĩa gần với “quê hương”?",
+      "opts": [
+        "đường phố",
+        "quê nhà",
+        "chân núi"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: quê nhà. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Núi quê tôi”, từ ngữ nào chỉ hoạt động?",
+      "opts": [
+        "sườn núi",
+        "xanh",
+        "nhặt rác"
+      ],
+      "correct": 2,
+      "explain": "“nhặt rác” là từ ngữ chỉ hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – đặc điểm?",
+      "opts": [
+        "sườn núi – xanh",
+        "xanh – nhặt rác",
+        "nhặt rác – sườn núi"
+      ],
+      "correct": 0,
+      "explain": "“sườn núi – xanh” lần lượt chỉ sự vật – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Lối … dẫn Ly về nhà.",
+      "opts": [
+        "mòn",
+        "mọn",
+        "mồng"
+      ],
+      "correct": 0,
+      "explain": "Cách viết phù hợp trong câu là “mòn”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Dãy núi sau làng hiện lên rõ vào những ngày trời trong,",
+        "dãy núi sau làng hiện lên rõ vào những ngày trời trong.",
+        "Dãy núi sau làng hiện lên rõ vào những ngày trời trong."
+      ],
+      "correct": 2,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nDãy núi sau làng hiện lên rõ vào những ngày trời trong. Mỗi lần đi xa, Ly nhớ màu xanh của sườn núi và lối mòn dẫn về nhà. Ly cùng nhóm bạn nhặt rác ở đoạn đường an toàn gần chân núi, mong cảnh quen thuộc luôn đẹp.\nLy nhặt rác gần nơi nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "chân núi",
+      "accepted": [
+        "chân núi"
+      ],
+      "explain": "Đáp án mẫu: chân núi. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nDãy núi sau làng hiện lên rõ vào những ngày trời trong. Mỗi lần đi xa, Ly nhớ màu xanh của sườn núi và lối mòn dẫn về nhà. Ly cùng nhóm bạn nhặt rác ở đoạn đường an toàn gần chân núi, mong cảnh quen thuộc luôn đẹp.\nKhi đi xa Ly nhớ màu gì của sườn núi? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "xanh",
+      "accepted": [
+        "xanh",
+        "màu xanh"
+      ],
+      "explain": "Đáp án mẫu: xanh. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

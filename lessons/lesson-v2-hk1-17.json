@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk1-17",
+  "bank": "V2",
+  "term": 1,
+  "title": "Bài 17: Gọi bạn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ ra chơi, Sơn không thấy người bạn thường đá cầu cùng mình. Em hỏi cô trực sân và biết bạn đang ở phòng y tế. Sơn ghé thăm, hỏi bạn có khỏe không.\nVì sao Sơn tìm bạn?",
+      "opts": [
+        "Muốn lấy đồ chơi",
+        "Quan tâm khi không thấy bạn",
+        "Muốn trốn học"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Quan tâm khi không thấy bạn. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ ra chơi, Sơn không thấy người bạn thường đá cầu cùng mình. Em hỏi cô trực sân và biết bạn đang ở phòng y tế. Sơn ghé thăm, hỏi bạn có khỏe không.\nSơn hỏi ai trước?",
+      "opts": [
+        "Cô trực sân",
+        "Người bán hàng",
+        "Bạn ở phòng y tế"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Cô trực sân. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ ra chơi, Sơn không thấy người bạn thường đá cầu cùng mình. Em hỏi cô trực sân và biết bạn đang ở phòng y tế. Sơn ghé thăm, hỏi bạn có khỏe không.\nLời hỏi thăm nào phù hợp?",
+      "opts": [
+        "Bạn đừng nói chuyện!",
+        "Bạn ra chơi ngay!",
+        "Bạn thấy khỏe hơn chưa?"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Bạn thấy khỏe hơn chưa?. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào thể hiện tình bạn?",
+      "opts": [
+        "Mình sẽ giúp bạn chép bài.",
+        "Bạn tự lo đi.",
+        "Mình không cần bạn."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Mình sẽ giúp bạn chép bài.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Gọi bạn”.",
+      "opts": [
+        "hỏi",
+        "khỏe",
+        "cô"
+      ],
+      "correct": 0,
+      "explain": "“hỏi” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ sự vật (người, vật, nơi chốn) trong nhóm từ của chủ đề “Gọi bạn”.",
+      "opts": [
+        "cô",
+        "khỏe",
+        "hỏi"
+      ],
+      "correct": 0,
+      "explain": "“cô” gọi tên sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Sơn đến phòng … tế thăm bạn.",
+      "opts": [
+        "i",
+        "uy",
+        "y"
+      ],
+      "correct": 2,
+      "explain": "Trong câu này, cách viết đúng là “y”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Trong giờ ra chơi, Sơn không thấy người bạn thường đá cầu cùng mình,",
+        "trong giờ ra chơi, Sơn không thấy người bạn thường đá cầu cùng mình.",
+        "Trong giờ ra chơi, Sơn không thấy người bạn thường đá cầu cùng mình."
+      ],
+      "correct": 2,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ ra chơi, Sơn không thấy người bạn thường đá cầu cùng mình. Em hỏi cô trực sân và biết bạn đang ở phòng y tế. Sơn ghé thăm, hỏi bạn có khỏe không.\nBạn của Sơn ở đâu? (Viết ngắn gọn, có dấu.)",
+      "answer": "phòng y tế",
+      "accepted": [
+        "phòng y tế",
+        "ở phòng y tế",
+        "trong phòng y tế"
+      ],
+      "explain": "Đáp án mẫu: phòng y tế. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ ra chơi, Sơn không thấy người bạn thường đá cầu cùng mình. Em hỏi cô trực sân và biết bạn đang ở phòng y tế. Sơn ghé thăm, hỏi bạn có khỏe không.\nSơn thường chơi gì cùng bạn? (Viết ngắn gọn, có dấu.)",
+      "answer": "đá cầu",
+      "accepted": [
+        "đá cầu"
+      ],
+      "explain": "Đáp án mẫu: đá cầu. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk2-22",
+  "bank": "V2",
+  "term": 2,
+  "title": "Bài 22: Thư gửi bố ngoài đảo",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBố của An làm nhiệm vụ ngoài đảo. An viết thư kể mình chăm học và phụ mẹ gấp quần áo. Cuối thư, em chúc bố khỏe và mong bố sớm về thăm nhà.\nAn muốn bố yên tâm bằng cách nào?",
+      "opts": [
+        "Kể rằng em bỏ học",
+        "Yêu cầu bố về ngay",
+        "Kể việc chăm học và giúp mẹ"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Kể việc chăm học và giúp mẹ. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBố của An làm nhiệm vụ ngoài đảo. An viết thư kể mình chăm học và phụ mẹ gấp quần áo. Cuối thư, em chúc bố khỏe và mong bố sớm về thăm nhà.\nLời chúc ở cuối thư thể hiện gì?",
+      "opts": [
+        "Chỉ muốn nhận quà",
+        "Giận dỗi với bố",
+        "Yêu thương và mong bố khỏe"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Yêu thương và mong bố khỏe. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBố của An làm nhiệm vụ ngoài đảo. An viết thư kể mình chăm học và phụ mẹ gấp quần áo. Cuối thư, em chúc bố khỏe và mong bố sớm về thăm nhà.\nLời mở thư nào phù hợp?",
+      "opts": [
+        "Bố phải đọc ngay!",
+        "Bố kính yêu!",
+        "Kính gửi người xa lạ!"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Bố kính yêu!. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Từ nào là tên một nghề?",
+      "opts": [
+        "Hòn đảo",
+        "Quần áo",
+        "Giáo viên"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Giáo viên. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Thư gửi bố ngoài đảo”.",
+      "opts": [
+        "gấp",
+        "khỏe",
+        "thư"
+      ],
+      "correct": 0,
+      "explain": "“gấp” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Thư gửi bố ngoài đảo”.",
+      "opts": [
+        "thư",
+        "gấp",
+        "khỏe"
+      ],
+      "correct": 2,
+      "explain": "“khỏe” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: An viết … gửi bố ngoài đảo.",
+      "opts": [
+        "thừ",
+        "thứ",
+        "thư"
+      ],
+      "correct": 2,
+      "explain": "Trong câu này, cách viết đúng là “thư”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Bố của An làm nhiệm vụ ngoài đảo,",
+        "bố của An làm nhiệm vụ ngoài đảo.",
+        "Bố của An làm nhiệm vụ ngoài đảo."
+      ],
+      "correct": 2,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBố của An làm nhiệm vụ ngoài đảo. An viết thư kể mình chăm học và phụ mẹ gấp quần áo. Cuối thư, em chúc bố khỏe và mong bố sớm về thăm nhà.\nBố An làm nhiệm vụ ở đâu? (Viết ngắn gọn, có dấu.)",
+      "answer": "ngoài đảo",
+      "accepted": [
+        "ngoài đảo",
+        "đảo",
+        "ở ngoài đảo"
+      ],
+      "explain": "Đáp án mẫu: ngoài đảo. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBố của An làm nhiệm vụ ngoài đảo. An viết thư kể mình chăm học và phụ mẹ gấp quần áo. Cuối thư, em chúc bố khỏe và mong bố sớm về thăm nhà.\nAn phụ mẹ gấp gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "quần áo",
+      "accepted": [
+        "quần áo"
+      ],
+      "explain": "Đáp án mẫu: quần áo. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

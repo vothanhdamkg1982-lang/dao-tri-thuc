@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m3-44",
+  "bank": "M3",
+  "term": 1,
+  "title": "Bài 44: Ôn tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Số gồm 2 nhóm 100 và 44 đơn vị là?",
+      "opts": [
+        "244",
+        "254",
+        "234"
+      ],
+      "correct": 0,
+      "explain": "200 + 44 = 244."
+    },
+    {
+      "type": "mc",
+      "q": "179 + ? = 470.",
+      "opts": [
+        "291",
+        "301",
+        "281"
+      ],
+      "correct": 0,
+      "explain": "470 - 179 = 291."
+    },
+    {
+      "type": "mc",
+      "q": "? : 2 = 6.",
+      "opts": [
+        "12",
+        "13",
+        "11"
+      ],
+      "correct": 0,
+      "explain": "6 × 2 = 12."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn lấy một phần ba chiếc bánh, cần chia bánh như thế nào?",
+      "opts": [
+        "3 phần bất kì, lấy 1 phần.",
+        "3 phần bằng nhau, lấy 1 phần.",
+        "2 phần bằng nhau, lấy 1 phần."
+      ],
+      "correct": 1,
+      "explain": "Các phần phải bằng nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Hai bán kính của cùng một hình tròn có độ dài thế nào?",
+      "opts": [
+        "Luôn khác nhau",
+        "Một dài gấp đôi một",
+        "Bằng nhau"
+      ],
+      "correct": 2,
+      "explain": "Mọi bán kính của cùng hình tròn bằng nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi nhóm được 18 thẻ, 2 nhóm có bao nhiêu thẻ?",
+      "opts": [
+        "36",
+        "31",
+        "26"
+      ],
+      "correct": 0,
+      "explain": "18 × 2 = 36."
+    },
+    {
+      "type": "mc",
+      "q": "Thêm ít nhất bao nhiêu quả vào 14 quả để chia hết cho 4?",
+      "opts": [
+        "3",
+        "2",
+        "1"
+      ],
+      "correct": 1,
+      "explain": "4 - 2 = 2."
+    },
+    {
+      "type": "mc",
+      "q": "Có 15 thùng, mỗi thùng 2 chai. Nhập thêm 5 chai. Có tất cả bao nhiêu?",
+      "opts": [
+        "34",
+        "36",
+        "35"
+      ],
+      "correct": 2,
+      "explain": "15 × 2 = 30; 30 + 5 = 35."
+    },
+    {
+      "type": "tl",
+      "q": "6 cm bằng bao nhiêu mm? (Chỉ nhập số.)",
+      "answer": "60",
+      "accepted": [
+        "60",
+        "60 mm",
+        "60mm"
+      ],
+      "explain": "6 × 10 = 60."
+    },
+    {
+      "type": "tl",
+      "q": "2 kho có cùng 159 bao mỗi kho. Tất cả bao nhiêu bao? (Chỉ nhập số.)",
+      "answer": "318",
+      "accepted": [
+        "318",
+        "318 bao",
+        "318bao"
+      ],
+      "explain": "159 × 2 = 318."
+    }
+  ]
+}

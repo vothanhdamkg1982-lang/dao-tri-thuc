@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m5-24",
+  "bank": "M5",
+  "term": 1,
+  "title": "Bài 24: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tính 9,81 + 0,7.",
+      "opts": [
+        "10,61",
+        "10,41",
+        "10,51"
+      ],
+      "correct": 2,
+      "explain": "9,81 + 0,7 = 10,51."
+    },
+    {
+      "type": "mc",
+      "q": "Có 3,5 m dây, cắt 0,12 m. Còn bao nhiêu mét?",
+      "opts": [
+        "3,38",
+        "3,28",
+        "3,48"
+      ],
+      "correct": 0,
+      "explain": "3,5 − 0,12 = 3,38."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 9,15 × 0,46.",
+      "opts": [
+        "4,309",
+        "4,209",
+        "4,109"
+      ],
+      "correct": 1,
+      "explain": "9,15 × 0,46 = 4,209."
+    },
+    {
+      "type": "mc",
+      "q": "Có 2,904 kg gạo. Mỗi túi chứa 0,66 kg. Khối lượng gạo bằng bao nhiêu lần khối lượng mỗi túi?",
+      "opts": [
+        "4,5",
+        "4,3",
+        "4,4"
+      ],
+      "correct": 2,
+      "explain": "2,904 : 0,66 = 4,4."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 1,26 × 100.",
+      "opts": [
+        "125",
+        "126",
+        "127"
+      ],
+      "correct": 1,
+      "explain": "Dịch dấu phẩy theo quy tắc nhân hoặc chia với lũy thừa của 10. Kết quả 126."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 9,8 + 0,59.",
+      "opts": [
+        "10,49",
+        "10,39",
+        "10,29"
+      ],
+      "correct": 1,
+      "explain": "9,8 + 0,59 = 10,39."
+    },
+    {
+      "type": "mc",
+      "q": "Có 7,7 m dây, cắt 0,37 m. Còn bao nhiêu mét?",
+      "opts": [
+        "7,33",
+        "7,23",
+        "7,43"
+      ],
+      "correct": 0,
+      "explain": "7,7 − 0,37 = 7,33."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 2,7 × 0,76.",
+      "opts": [
+        "2,152",
+        "1,952",
+        "2,052"
+      ],
+      "correct": 2,
+      "explain": "2,7 × 0,76 = 2,052."
+    },
+    {
+      "type": "tl",
+      "q": "Có 1,032 kg gạo. Mỗi túi chứa 0,43 kg. Khối lượng gạo bằng bao nhiêu lần khối lượng mỗi túi? (Chỉ nhập số; dùng dấu phẩy cho phần thập phân.)",
+      "answer": "2,4",
+      "accepted": [
+        "2,4",
+        "2.4"
+      ],
+      "explain": "1,032 : 0,43 = 2,4."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 4,92 × 0,1. (Chỉ nhập số; dùng dấu phẩy cho phần thập phân.)",
+      "answer": "0,492",
+      "accepted": [
+        "0,492",
+        "0.492"
+      ],
+      "explain": "Dịch dấu phẩy theo quy tắc nhân hoặc chia với lũy thừa của 10. Kết quả 0,492."
+    }
+  ]
+}

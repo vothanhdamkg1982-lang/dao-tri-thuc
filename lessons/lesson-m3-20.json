@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "id": "lesson-m3-20",
+  "bank": "M3",
+  "term": 1,
+  "title": "Bài 20: Thực hành vẽ góc vuông, vẽ đường tròn, hình vuông, hình chữ nhật và vẽ trang trí",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Để vẽ hình tròn có bán kính cho trước, em dùng dụng cụ nào?",
+      "opts": [
+        "Chỉ ê ke",
+        "Compa và thước",
+        "Cân và đồng hồ"
+      ],
+      "correct": 1,
+      "explain": "Dùng thước đặt độ mở compa."
+    },
+    {
+      "type": "mc",
+      "q": "Khi vẽ hình tròn bằng compa, điều gì cần giữ nguyên?",
+      "opts": [
+        "Vị trí đầu bút chì",
+        "Hướng của tờ giấy",
+        "Độ mở compa"
+      ],
+      "correct": 2,
+      "explain": "Giữ nguyên bán kính trong lúc quay."
+    },
+    {
+      "type": "mc",
+      "q": "Để vẽ góc vuông tại A, đặt đỉnh góc vuông ê ke vào đâu?",
+      "opts": [
+        "Điểm bất kì",
+        "Giữa cạnh thước",
+        "Điểm A"
+      ],
+      "correct": 2,
+      "explain": "Đỉnh góc trùng điểm A."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn vẽ hình vuông, cần kiểm tra điều gì?",
+      "opts": [
+        "Bốn cạnh bằng nhau và bốn góc vuông.",
+        "Chỉ cần bốn cạnh.",
+        "Chỉ cần hai góc vuông."
+      ],
+      "correct": 0,
+      "explain": "Đây là các điều kiện cần."
+    },
+    {
+      "type": "mc",
+      "q": "Để vẽ hình tròn đường kính 12 cm, mở compa bao nhiêu cm?",
+      "opts": [
+        "5",
+        "7",
+        "6"
+      ],
+      "correct": 2,
+      "explain": "12 : 2 = 6."
+    },
+    {
+      "type": "mc",
+      "q": "Hình trang trí gồm tròn, vuông, tròn, vuông. Hình tiếp theo?",
+      "opts": [
+        "Hình tam giác",
+        "Hình vuông",
+        "Hình tròn"
+      ],
+      "correct": 2,
+      "explain": "Hai hình lặp luân phiên."
+    },
+    {
+      "type": "mc",
+      "q": "Muốn vẽ hai đường tròn cùng tâm nhưng khác bán kính, cần làm gì?",
+      "opts": [
+        "Giữ tâm, thay đổi độ mở compa.",
+        "Đổi cả tâm và độ mở.",
+        "Đổi tâm, giữ độ mở."
+      ],
+      "correct": 0,
+      "explain": "Tâm không đổi, bán kính thay đổi."
+    },
+    {
+      "type": "mc",
+      "q": "Để kiểm tra góc của hình chữ nhật vừa vẽ, dùng gì?",
+      "opts": [
+        "Compa",
+        "Nhiệt kế",
+        "Ê ke"
+      ],
+      "correct": 2,
+      "explain": "Ê ke giúp kiểm tra góc vuông."
+    },
+    {
+      "type": "tl",
+      "q": "Vẽ hình tròn bán kính 3 cm. Đường kính dài bao nhiêu? (Chỉ nhập số.)",
+      "answer": "6",
+      "accepted": [
+        "6",
+        "6 cm",
+        "6cm"
+      ],
+      "explain": "3 × 2 = 6."
+    },
+    {
+      "type": "tl",
+      "q": "Dụng cụ để kiểm tra một góc có vuông không?",
+      "answer": "Ê ke",
+      "accepted": [
+        "Ê ke",
+        "eke",
+        "ê-ke",
+        "e ke"
+      ],
+      "explain": "Dùng góc vuông của ê ke."
+    }
+  ]
+}

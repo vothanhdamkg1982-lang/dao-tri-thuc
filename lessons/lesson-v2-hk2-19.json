@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk2-19",
+  "bank": "V2",
+  "term": 2,
+  "title": "Bài 19: Cảm ơn anh hà mã",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên đường đi học, Tâm đánh rơi hộp bút. Một bạn nhặt được, chạy đến trả lại. Tâm nói lời cảm ơn và cất hộp cẩn thận hơn.\nVì sao Tâm cảm ơn bạn?",
+      "opts": [
+        "Bạn lấy mất bút",
+        "Bạn cho Tâm bài tập",
+        "Bạn trả lại hộp bút"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Bạn trả lại hộp bút. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên đường đi học, Tâm đánh rơi hộp bút. Một bạn nhặt được, chạy đến trả lại. Tâm nói lời cảm ơn và cất hộp cẩn thận hơn.\nSau khi nhận lại hộp, Tâm làm gì?",
+      "opts": [
+        "Đánh rơi lần nữa cố ý",
+        "Cất cẩn thận hơn",
+        "Ném hộp đi"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Cất cẩn thận hơn. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên đường đi học, Tâm đánh rơi hộp bút. Một bạn nhặt được, chạy đến trả lại. Tâm nói lời cảm ơn và cất hộp cẩn thận hơn.\nNếu nhặt được đồ không rõ chủ, em nên làm gì?",
+      "opts": [
+        "Giấu đồ",
+        "Giữ luôn",
+        "Báo giáo viên để tìm người mất"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Báo giáo viên để tìm người mất. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Lời cảm ơn nào phù hợp?",
+      "opts": [
+        "Mình không cần cảm ơn.",
+        "Cảm ơn bạn đã trả hộp bút cho mình!",
+        "Bạn phải tìm hộp khác cho mình!"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Cảm ơn bạn đã trả hộp bút cho mình!. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Cảm ơn anh hà mã”.",
+      "opts": [
+        "cẩn thận",
+        "hộp bút",
+        "nhặt"
+      ],
+      "correct": 2,
+      "explain": "“nhặt” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ sự vật (người, vật, nơi chốn) trong nhóm từ của chủ đề “Cảm ơn anh hà mã”.",
+      "opts": [
+        "hộp bút",
+        "cẩn thận",
+        "nhặt"
+      ],
+      "correct": 0,
+      "explain": "“hộp bút” gọi tên sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Tâm … ơn bạn đã trả hộp bút.",
+      "opts": [
+        "cãm",
+        "cạm",
+        "cảm"
+      ],
+      "correct": 2,
+      "explain": "Trong câu này, cách viết đúng là “cảm”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Trên đường đi học, Tâm đánh rơi hộp bút.",
+        "trên đường đi học, Tâm đánh rơi hộp bút.",
+        "Trên đường đi học, Tâm đánh rơi hộp bút,"
+      ],
+      "correct": 0,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên đường đi học, Tâm đánh rơi hộp bút. Một bạn nhặt được, chạy đến trả lại. Tâm nói lời cảm ơn và cất hộp cẩn thận hơn.\nTâm làm rơi vật gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "hộp bút",
+      "accepted": [
+        "hộp bút"
+      ],
+      "explain": "Đáp án mẫu: hộp bút. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên đường đi học, Tâm đánh rơi hộp bút. Một bạn nhặt được, chạy đến trả lại. Tâm nói lời cảm ơn và cất hộp cẩn thận hơn.\nBạn làm gì sau khi nhặt được? (Viết ngắn gọn, có dấu.)",
+      "answer": "trả lại",
+      "accepted": [
+        "trả lại",
+        "trả lại hộp bút",
+        "đem trả lại"
+      ],
+      "explain": "Đáp án mẫu: trả lại. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

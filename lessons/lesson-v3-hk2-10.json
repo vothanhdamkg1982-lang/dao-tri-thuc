@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk2-10",
+  "bank": "V3",
+  "term": 2,
+  "title": "Bài 10: Quả hồng của thỏ con",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong truyện mới, thỏ tìm được một quả hồng chín. Thỏ định ăn ngay nhưng thấy bạn nhím đang tìm thức ăn nên chia một nửa. Hôm sau, nhím mang đến vài hạt đã tìm được. Cả hai vui vì có thể giúp nhau mà không cần tính xem ai được nhiều hơn.\nVì sao thỏ chia quả hồng?",
+      "opts": [
+        "Muốn nhím phải trả nhiều hơn",
+        "Thấy bạn nhím đang cần thức ăn",
+        "Vì quả hồng chưa chín"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Thấy bạn nhím đang cần thức ăn. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong truyện mới, thỏ tìm được một quả hồng chín. Thỏ định ăn ngay nhưng thấy bạn nhím đang tìm thức ăn nên chia một nửa. Hôm sau, nhím mang đến vài hạt đã tìm được. Cả hai vui vì có thể giúp nhau mà không cần tính xem ai được nhiều hơn.\nViệc nhím mang hạt hôm sau thể hiện gì?",
+      "opts": [
+        "Muốn lấy lại phần của thỏ",
+        "Biết quan tâm và đáp lại sự sẻ chia",
+        "Không thích chơi với thỏ"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Biết quan tâm và đáp lại sự sẻ chia. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong truyện mới, thỏ tìm được một quả hồng chín. Thỏ định ăn ngay nhưng thấy bạn nhím đang tìm thức ăn nên chia một nửa. Hôm sau, nhím mang đến vài hạt đã tìm được. Cả hai vui vì có thể giúp nhau mà không cần tính xem ai được nhiều hơn.\nÝ nghĩa của câu chuyện là gì?",
+      "opts": [
+        "Sẻ chia chân thành làm tình bạn tốt đẹp",
+        "Giúp bạn chỉ để nhận quà nhiều hơn",
+        "Giữ thức ăn cho riêng mình mới có lợi"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Sẻ chia chân thành làm tình bạn tốt đẹp. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Từ nào có nghĩa gần với “chia sẻ” trong việc chia thức ăn cho bạn?",
+      "opts": [
+        "chiếm lấy",
+        "cất giữ",
+        "sẻ chia"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: sẻ chia. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Quả hồng của thỏ con”, từ ngữ nào chỉ đặc điểm?",
+      "opts": [
+        "quả hồng",
+        "chín",
+        "chia sẻ"
+      ],
+      "correct": 1,
+      "explain": "“chín” là từ ngữ chỉ đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – hoạt động?",
+      "opts": [
+        "quả hồng – chia sẻ",
+        "chín – quả hồng",
+        "chia sẻ – chín"
+      ],
+      "correct": 0,
+      "explain": "“quả hồng – chia sẻ” lần lượt chỉ sự vật – hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Thỏ biết … sẻ với bạn.",
+      "opts": [
+        "chiâ",
+        "tria",
+        "chia"
+      ],
+      "correct": 2,
+      "explain": "Cách viết phù hợp trong câu là “chia”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Trong truyện mới, thỏ tìm được một quả hồng chín,",
+        "trong truyện mới, thỏ tìm được một quả hồng chín.",
+        "Trong truyện mới, thỏ tìm được một quả hồng chín."
+      ],
+      "correct": 2,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong truyện mới, thỏ tìm được một quả hồng chín. Thỏ định ăn ngay nhưng thấy bạn nhím đang tìm thức ăn nên chia một nửa. Hôm sau, nhím mang đến vài hạt đã tìm được. Cả hai vui vì có thể giúp nhau mà không cần tính xem ai được nhiều hơn.\nThỏ chia phần nào của quả hồng cho nhím? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "một nửa",
+      "accepted": [
+        "một nửa",
+        "nửa quả",
+        "1/2"
+      ],
+      "explain": "Đáp án mẫu: một nửa. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong truyện mới, thỏ tìm được một quả hồng chín. Thỏ định ăn ngay nhưng thấy bạn nhím đang tìm thức ăn nên chia một nửa. Hôm sau, nhím mang đến vài hạt đã tìm được. Cả hai vui vì có thể giúp nhau mà không cần tính xem ai được nhiều hơn.\nNhím mang gì đến hôm sau? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "vài hạt",
+      "accepted": [
+        "vài hạt",
+        "hạt"
+      ],
+      "explain": "Đáp án mẫu: vài hạt. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk1-03",
+  "bank": "V3",
+  "term": 1,
+  "title": "Bài 3: Cánh rừng trong nắng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBuổi sáng, ánh nắng lọt qua tán lá rừng thành từng vệt sáng. Hân nghe tiếng chim, thấy một mầm cây mọc cạnh gốc mục. Em không hái mầm mà ghi vào sổ, bởi mỗi cây non đều có thể góp phần làm rừng xanh hơn.\nVì sao Hân ghi chép thay vì hái mầm?",
+      "opts": [
+        "Để quan sát mà không làm hại cây",
+        "Để làm gốc cây sáng hơn",
+        "Để tránh phải mang sổ về"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Để quan sát mà không làm hại cây. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBuổi sáng, ánh nắng lọt qua tán lá rừng thành từng vệt sáng. Hân nghe tiếng chim, thấy một mầm cây mọc cạnh gốc mục. Em không hái mầm mà ghi vào sổ, bởi mỗi cây non đều có thể góp phần làm rừng xanh hơn.\nChi tiết nào gợi sự sống mới trong rừng?",
+      "opts": [
+        "Vệt nắng trên lối đi",
+        "Mầm cây mọc cạnh gốc mục",
+        "Cuốn sổ trong tay Hân"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Mầm cây mọc cạnh gốc mục. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBuổi sáng, ánh nắng lọt qua tán lá rừng thành từng vệt sáng. Hân nghe tiếng chim, thấy một mầm cây mọc cạnh gốc mục. Em không hái mầm mà ghi vào sổ, bởi mỗi cây non đều có thể góp phần làm rừng xanh hơn.\nNhan đề nào phù hợp nhất?",
+      "opts": [
+        "Chiếc sổ bị thất lạc",
+        "Cách đốt gỗ khô",
+        "Một buổi quan sát rừng"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Một buổi quan sát rừng. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Cách ghi nào giúp Hân kể lại chuyến quan sát rừng rõ nhất?",
+      "opts": [
+        "Ghi thời điểm, những điều thấy được và cảm xúc.",
+        "Ghi mọi màu yêu thích dù không quan sát.",
+        "Chỉ ghi tên mình rồi đóng sổ."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Ghi thời điểm, những điều thấy được và cảm xúc.. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Cánh rừng trong nắng”, từ ngữ nào chỉ đặc điểm?",
+      "opts": [
+        "quan sát",
+        "xanh mướt",
+        "tán lá"
+      ],
+      "correct": 1,
+      "explain": "“xanh mướt” là từ ngữ chỉ đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – hoạt động?",
+      "opts": [
+        "quan sát – xanh mướt",
+        "tán lá – quan sát",
+        "xanh mướt – tán lá"
+      ],
+      "correct": 1,
+      "explain": "“tán lá – quan sát” lần lượt chỉ sự vật – hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Ánh nắng … qua tán lá.",
+      "opts": [
+        "nọt",
+        "lọt",
+        "lột"
+      ],
+      "correct": 1,
+      "explain": "Cách viết phù hợp trong câu là “lọt”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "buổi sáng, ánh nắng lọt qua tán lá rừng thành từng vệt sáng.",
+        "Buổi sáng, ánh nắng lọt qua tán lá rừng thành từng vệt sáng.",
+        "Buổi sáng, ánh nắng lọt qua tán lá rừng thành từng vệt sáng,"
+      ],
+      "correct": 1,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBuổi sáng, ánh nắng lọt qua tán lá rừng thành từng vệt sáng. Hân nghe tiếng chim, thấy một mầm cây mọc cạnh gốc mục. Em không hái mầm mà ghi vào sổ, bởi mỗi cây non đều có thể góp phần làm rừng xanh hơn.\nHân nghe tiếng gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "tiếng chim",
+      "accepted": [
+        "tiếng chim"
+      ],
+      "explain": "Đáp án mẫu: tiếng chim. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBuổi sáng, ánh nắng lọt qua tán lá rừng thành từng vệt sáng. Hân nghe tiếng chim, thấy một mầm cây mọc cạnh gốc mục. Em không hái mầm mà ghi vào sổ, bởi mỗi cây non đều có thể góp phần làm rừng xanh hơn.\nHân ghi điều quan sát vào đâu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "sổ",
+      "accepted": [
+        "sổ",
+        "cuốn sổ",
+        "vào sổ",
+        "vào cuốn sổ"
+      ],
+      "explain": "Đáp án mẫu: sổ. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

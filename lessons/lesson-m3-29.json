@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m3-29",
+  "bank": "M3",
+  "term": 1,
+  "title": "Bài 29: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Mỗi thùng có 12 gói. 2 thùng có bao nhiêu gói?",
+      "opts": [
+        "36",
+        "24",
+        "12"
+      ],
+      "correct": 1,
+      "explain": "12 × 2 = 24."
+    },
+    {
+      "type": "mc",
+      "q": "Gấp 18 lên 2 lần được?",
+      "opts": [
+        "37",
+        "36",
+        "35"
+      ],
+      "correct": 1,
+      "explain": "18 × 2 = 36."
+    },
+    {
+      "type": "mc",
+      "q": "Trong ba phép chia sau, phép nào chia hết?",
+      "opts": [
+        "12 : 4",
+        "14 : 4",
+        "13 : 4"
+      ],
+      "correct": 0,
+      "explain": "Số bị chia là bội của số chia."
+    },
+    {
+      "type": "mc",
+      "q": "Có 16 viên bi, xếp mỗi túi 3 viên. Xếp được bao nhiêu túi đầy?",
+      "opts": [
+        "5",
+        "4",
+        "6"
+      ],
+      "correct": 0,
+      "explain": "16 : 3 được 5, dư 1."
+    },
+    {
+      "type": "mc",
+      "q": "Hộp lớn có 60 bút, hộp nhỏ có số bút bằng hộp lớn giảm 3 lần. Hộp nhỏ có bao nhiêu?",
+      "opts": [
+        "21",
+        "20",
+        "19"
+      ],
+      "correct": 1,
+      "explain": "60 : 3 = 20."
+    },
+    {
+      "type": "mc",
+      "q": "Có 24 nhãn, chia đều 2 nhóm. Mỗi nhóm tặng đi 6 nhãn. Mỗi nhóm còn bao nhiêu?",
+      "opts": [
+        "6",
+        "5",
+        "7"
+      ],
+      "correct": 0,
+      "explain": "24 : 2 = 12; 12 - 6 = 6."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 15 × 2.",
+      "opts": [
+        "27",
+        "30",
+        "24"
+      ],
+      "correct": 1,
+      "explain": "15 × 2 = 30."
+    },
+    {
+      "type": "mc",
+      "q": "Gấp 22 lên 2 lần.",
+      "opts": [
+        "45",
+        "43",
+        "44"
+      ],
+      "correct": 2,
+      "explain": "22 × 2 = 44."
+    },
+    {
+      "type": "tl",
+      "q": "Có 27 que, mỗi bó 6 que. Còn thừa bao nhiêu que? (Chỉ nhập số.)",
+      "answer": "3",
+      "accepted": [
+        "3",
+        "3 que",
+        "3que"
+      ],
+      "explain": "27 = 6 × 4 + 3."
+    },
+    {
+      "type": "tl",
+      "q": "Chia đều 16 quyển vở cho 2 lớp. Mỗi lớp được bao nhiêu? (Chỉ nhập số.)",
+      "answer": "8",
+      "accepted": [
+        "8",
+        "8 quyển",
+        "8quyển"
+      ],
+      "explain": "16 : 2 = 8."
+    }
+  ]
+}

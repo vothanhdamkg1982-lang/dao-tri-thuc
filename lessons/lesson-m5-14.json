@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m5-14",
+  "bank": "M5",
+  "term": 1,
+  "title": "Bài 14: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Số gồm 91 đơn vị và 9 phần trăm viết thế nào?",
+      "opts": [
+        "91,09",
+        "91,9",
+        "100"
+      ],
+      "correct": 0,
+      "explain": "Chữ số hàng phần trăm đứng ở vị trí thứ hai sau dấu phẩy."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 6 … 5,99.",
+      "opts": [
+        "<",
+        ">",
+        "="
+      ],
+      "correct": 1,
+      "explain": "So sánh phần nguyên rồi từng hàng thập phân, thêm chữ số 0 cuối phần thập phân nếu cần."
+    },
+    {
+      "type": "mc",
+      "q": "11 m 9 cm bằng bao nhiêu m (dạng thập phân)?",
+      "opts": [
+        "11,19",
+        "11,09",
+        "10,99"
+      ],
+      "correct": 1,
+      "explain": "9 cm = 0,09 m; cộng với 11 m được 11,09 m."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn 8,18 đến hàng đơn vị.",
+      "opts": [
+        "9",
+        "7",
+        "8"
+      ],
+      "correct": 2,
+      "explain": "Xem chữ số ngay bên phải hàng làm tròn; từ 5 trở lên thì tăng 1."
+    },
+    {
+      "type": "mc",
+      "q": "Số gồm 66 đơn vị và 2 phần trăm viết thế nào?",
+      "opts": [
+        "66,2",
+        "68",
+        "66,02"
+      ],
+      "correct": 2,
+      "explain": "Chữ số hàng phần trăm đứng ở vị trí thứ hai sau dấu phẩy."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 5,7 … 5,69.",
+      "opts": [
+        "<",
+        ">",
+        "="
+      ],
+      "correct": 1,
+      "explain": "So sánh phần nguyên rồi từng hàng thập phân, thêm chữ số 0 cuối phần thập phân nếu cần."
+    },
+    {
+      "type": "mc",
+      "q": "4,07 m bằng bao nhiêu cm?",
+      "opts": [
+        "408",
+        "407",
+        "406"
+      ],
+      "correct": 1,
+      "explain": "(4+7 : 100) × 100 = 407."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn 6,24 đến hàng đơn vị.",
+      "opts": [
+        "5",
+        "7",
+        "6"
+      ],
+      "correct": 2,
+      "explain": "Xem chữ số ngay bên phải hàng làm tròn; từ 5 trở lên thì tăng 1."
+    },
+    {
+      "type": "tl",
+      "q": "Chữ số ở hàng phần trăm của số 1,33 là bao nhiêu? (Chỉ nhập số.)",
+      "answer": "3",
+      "accepted": [
+        "3"
+      ],
+      "explain": "Hàng phần trăm là chữ số thứ hai sau dấu phẩy."
+    },
+    {
+      "type": "tl",
+      "q": "Điền dấu: 6,3 … 6,39.",
+      "answer": "<",
+      "accepted": [
+        "<"
+      ],
+      "explain": "So sánh phần nguyên rồi từng hàng thập phân, thêm chữ số 0 cuối phần thập phân nếu cần."
+    }
+  ]
+}

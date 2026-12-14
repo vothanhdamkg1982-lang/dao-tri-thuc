@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m4-21",
+  "bank": "M4",
+  "term": 1,
+  "title": "Bài 21: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "11 tấn bằng bao nhiêu kg?",
+      "opts": [
+        "11000",
+        "10999",
+        "11001"
+      ],
+      "correct": 0,
+      "explain": "11 × 1000 = 11000."
+    },
+    {
+      "type": "mc",
+      "q": "4 cm² 5 mm² bằng bao nhiêu mm²?",
+      "opts": [
+        "405",
+        "404",
+        "406"
+      ],
+      "correct": 0,
+      "explain": "4 × 100+5 = 405."
+    },
+    {
+      "type": "mc",
+      "q": "300 giây bằng bao nhiêu phút?",
+      "opts": [
+        "4",
+        "5",
+        "6"
+      ],
+      "correct": 1,
+      "explain": "300 : 60 = 5."
+    },
+    {
+      "type": "mc",
+      "q": "4 tấn hơn 3993 kg bao nhiêu kg?",
+      "opts": [
+        "6",
+        "7",
+        "8"
+      ],
+      "correct": 1,
+      "explain": "4 × 1000-3993 = 7."
+    },
+    {
+      "type": "mc",
+      "q": "Cần thêm bao nhiêu mm² vào 207 mm² để đủ 3 cm²?",
+      "opts": [
+        "93",
+        "94",
+        "92"
+      ],
+      "correct": 0,
+      "explain": "(2+1) × 100-207 = 93."
+    },
+    {
+      "type": "mc",
+      "q": "8 phút bằng bao nhiêu giây?",
+      "opts": [
+        "479",
+        "480",
+        "481"
+      ],
+      "correct": 1,
+      "explain": "8 × 60 = 480."
+    },
+    {
+      "type": "mc",
+      "q": "12 yến 8 kg bằng bao nhiêu kg?",
+      "opts": [
+        "127",
+        "129",
+        "128"
+      ],
+      "correct": 2,
+      "explain": "12 × 10+8 = 128."
+    },
+    {
+      "type": "mc",
+      "q": "1000 mm² bằng bao nhiêu cm²?",
+      "opts": [
+        "9",
+        "11",
+        "10"
+      ],
+      "correct": 2,
+      "explain": "1000 : 100 = 10."
+    },
+    {
+      "type": "tl",
+      "q": "6 phút hơn 359 giây bao nhiêu giây? (Chỉ nhập số.)",
+      "answer": "1",
+      "accepted": [
+        "1",
+        "1 giây",
+        "1giây"
+      ],
+      "explain": "6 × 60-359 = 1."
+    },
+    {
+      "type": "tl",
+      "q": "Cần thêm bao nhiêu kg vào 75 kg để đủ 8 yến? (Chỉ nhập số.)",
+      "answer": "5",
+      "accepted": [
+        "5",
+        "5 kg",
+        "5kg"
+      ],
+      "explain": "(7+1) × 10-75 = 5."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m3-62",
+  "bank": "M3",
+  "term": 2,
+  "title": "Bài 62: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Số gồm 7 nhóm 10000 và 2088 đơn vị là?",
+      "opts": [
+        "72098",
+        "72088",
+        "72078"
+      ],
+      "correct": 1,
+      "explain": "70000 + 2088 = 72088."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 44074 … 44064.",
+      "opts": [
+        "=",
+        "<",
+        ">"
+      ],
+      "correct": 2,
+      "explain": "Số bên trái lớn hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 31202 đến hàng nghìn, được số nào?",
+      "opts": [
+        "31000",
+        "31010",
+        "32000"
+      ],
+      "correct": 0,
+      "explain": "31202 cách 31000 là 202, cách 32000 là 798. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Số liền sau 86027 là?",
+      "opts": [
+        "86028",
+        "86027",
+        "86026"
+      ],
+      "correct": 0,
+      "explain": "86027 + 1 = 86028."
+    },
+    {
+      "type": "mc",
+      "q": "Số nằm giữa 68087 và 68089 là?",
+      "opts": [
+        "68089",
+        "68087",
+        "68088"
+      ],
+      "correct": 2,
+      "explain": "Hai số liền kề với 68088."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 85677 đến hàng nghìn, được số nào?",
+      "opts": [
+        "87000",
+        "85000",
+        "86000"
+      ],
+      "correct": 2,
+      "explain": "85677 cách 85000 là 677, cách 86000 là 323. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Viết số có giá trị bằng 67020 cộng 2.",
+      "opts": [
+        "67012",
+        "67032",
+        "67022"
+      ],
+      "correct": 2,
+      "explain": "67020 + 2 = 67022."
+    },
+    {
+      "type": "mc",
+      "q": "Số bé hơn 25071 đúng 1 đơn vị?",
+      "opts": [
+        "25070",
+        "25060",
+        "25080"
+      ],
+      "correct": 0,
+      "explain": "25071 - 1 = 25070."
+    },
+    {
+      "type": "tl",
+      "q": "Làm tròn số 49791 đến hàng nghìn, được số nào? (Chỉ nhập số.)",
+      "answer": "50000",
+      "accepted": [
+        "50000",
+        "50 000"
+      ],
+      "explain": "49791 cách 49000 là 791, cách 50000 là 209. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "tl",
+      "q": "Giá trị chữ số đầu tiên của 66054 là? (Chỉ nhập số.)",
+      "answer": "60000",
+      "accepted": [
+        "60000",
+        "60 000"
+      ],
+      "explain": "6 × 10000 = 60000."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m5-39",
+  "bank": "M5",
+  "term": 2,
+  "title": "Bài 39: Tìm hai số khi biết hiệu và tỉ số của hai số đó",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hai số có hiệu 9, tỉ số số bé và số lớn là 2/3. Tìm số lớn.",
+      "opts": [
+        "27",
+        "18",
+        "9"
+      ],
+      "correct": 0,
+      "explain": "Hiệu số phần là 1; một phần bằng 9; số cần tìm bằng 9 × 3 = 27."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có hiệu 51, tỉ số số bé và số lớn là 1/4. Tìm số bé.",
+      "opts": [
+        "68",
+        "51",
+        "17"
+      ],
+      "correct": 2,
+      "explain": "Hiệu số phần là 3; một phần bằng 17; số cần tìm bằng 17 × 1 = 17."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có hiệu 50, tỉ số số bé và số lớn là 2/4. Tìm số lớn.",
+      "opts": [
+        "101",
+        "50",
+        "100"
+      ],
+      "correct": 2,
+      "explain": "Hiệu số phần là 2; một phần bằng 25; số cần tìm bằng 25 × 4 = 100."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có hiệu 10, tỉ số số bé và số lớn là 4/5. Tìm số bé.",
+      "opts": [
+        "40",
+        "10",
+        "50"
+      ],
+      "correct": 0,
+      "explain": "Hiệu số phần là 1; một phần bằng 10; số cần tìm bằng 10 × 4 = 40."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có hiệu 15, tỉ số số bé và số lớn là 2/3. Tìm số lớn.",
+      "opts": [
+        "45",
+        "15",
+        "30"
+      ],
+      "correct": 0,
+      "explain": "Hiệu số phần là 1; một phần bằng 15; số cần tìm bằng 15 × 3 = 45."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có hiệu 88, tỉ số số bé và số lớn là 4/8. Tìm số lớn.",
+      "opts": [
+        "177",
+        "88",
+        "176"
+      ],
+      "correct": 2,
+      "explain": "Hiệu số phần là 4; một phần bằng 22; số cần tìm bằng 22 × 8 = 176."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có hiệu 22, tỉ số số bé và số lớn là 1/2. Tìm số bé.",
+      "opts": [
+        "44",
+        "23",
+        "22"
+      ],
+      "correct": 2,
+      "explain": "Hiệu số phần là 1; một phần bằng 22; số cần tìm bằng 22 × 1 = 22."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có hiệu 16, tỉ số số bé và số lớn là 4/5. Tìm số lớn.",
+      "opts": [
+        "16",
+        "80",
+        "64"
+      ],
+      "correct": 1,
+      "explain": "Hiệu số phần là 1; một phần bằng 16; số cần tìm bằng 16 × 5 = 80."
+    },
+    {
+      "type": "tl",
+      "q": "Hai số có hiệu 6, tỉ số số bé và số lớn là 3/4. Tìm số bé. (Chỉ nhập số.)",
+      "answer": "18",
+      "accepted": [
+        "18"
+      ],
+      "explain": "Hiệu số phần là 1; một phần bằng 6; số cần tìm bằng 6 × 3 = 18."
+    },
+    {
+      "type": "tl",
+      "q": "Hai số có hiệu 20, tỉ số số bé và số lớn là 4/5. Tìm số lớn. (Chỉ nhập số.)",
+      "answer": "100",
+      "accepted": [
+        "100"
+      ],
+      "explain": "Hiệu số phần là 1; một phần bằng 20; số cần tìm bằng 20 × 5 = 100."
+    }
+  ]
+}

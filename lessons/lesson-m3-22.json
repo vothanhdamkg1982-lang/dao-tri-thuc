@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m3-22",
+  "bank": "M3",
+  "term": 1,
+  "title": "Bài 22: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "M là trung điểm AB dài 26 cm. AM dài bao nhiêu cm?",
+      "opts": [
+        "14",
+        "12",
+        "13"
+      ],
+      "correct": 2,
+      "explain": "26 : 2 = 13."
+    },
+    {
+      "type": "mc",
+      "q": "Đường kính hình tròn dài 8 cm. Bán kính dài bao nhiêu?",
+      "opts": [
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": 1,
+      "explain": "8 : 2 = 4."
+    },
+    {
+      "type": "mc",
+      "q": "Kim đồng hồ chỉ đúng 2 giờ tạo góc nhỏ là góc gì?",
+      "opts": [
+        "Góc vuông",
+        "Không tạo góc",
+        "Góc không vuông"
+      ],
+      "correct": 2,
+      "explain": "Góc nhỏ hẹp hơn góc vuông."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật ABCD có AB = 17 cm, BC = 7 cm. CD dài bao nhiêu?",
+      "opts": [
+        "17",
+        "18",
+        "16"
+      ],
+      "correct": 0,
+      "explain": "AB và CD là hai cạnh đối diện."
+    },
+    {
+      "type": "mc",
+      "q": "Để vẽ hình tròn đường kính 18 cm, mở compa bao nhiêu cm?",
+      "opts": [
+        "10",
+        "8",
+        "9"
+      ],
+      "correct": 2,
+      "explain": "18 : 2 = 9."
+    },
+    {
+      "type": "mc",
+      "q": "Khối lập phương khác khối hộp chữ nhật không lập phương ở điểm nào?",
+      "opts": [
+        "Chỉ có 4 mặt.",
+        "Không có đỉnh.",
+        "Cả sáu mặt đều là hình vuông."
+      ],
+      "correct": 2,
+      "explain": "Các mặt của khối lập phương đều là hình vuông bằng nhau."
+    },
+    {
+      "type": "mc",
+      "q": "AB dài 56 cm, M là trung điểm. MB dài bao nhiêu?",
+      "opts": [
+        "27",
+        "29",
+        "28"
+      ],
+      "correct": 2,
+      "explain": "56 : 2 = 28."
+    },
+    {
+      "type": "mc",
+      "q": "Mở compa 9 cm để vẽ hình tròn. Đường kính dài bao nhiêu?",
+      "opts": [
+        "17",
+        "19",
+        "18"
+      ],
+      "correct": 2,
+      "explain": "9 × 2 = 18."
+    },
+    {
+      "type": "tl",
+      "q": "Hai hình vuông rời nhau có tổng bao nhiêu góc vuông? (Chỉ nhập số.)",
+      "answer": "8",
+      "accepted": [
+        "8"
+      ],
+      "explain": "4 + 4 = 8."
+    },
+    {
+      "type": "tl",
+      "q": "Hình nào luôn có bốn góc vuông và bốn cạnh bằng nhau?",
+      "answer": "Hình vuông",
+      "accepted": [
+        "Hình vuông"
+      ],
+      "explain": "Đó là hai đặc điểm của hình vuông."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-review-v3-hk1",
+  "bank": "V3",
+  "term": 1,
+  "title": "Ôn tập cuối học kỳ I",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSau kì nghỉ hè, Mai mang một cuốn sổ nhỏ đến lớp. Thấy bạn mới đứng lúng túng ở cửa, Mai cất sổ, dẫn bạn đến bàn rồi giới thiệu với cả nhóm. Khi trống reo, bạn đã mỉm cười và cùng mọi người chuẩn bị sách vở.\nVì sao Mai cất cuốn sổ?",
+      "opts": [
+        "Để không phải kể chuyện hè",
+        "Để rảnh tay giúp bạn mới",
+        "Để tránh làm mất sổ"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Để rảnh tay giúp bạn mới. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLần đầu đến bãi biển, Phúc chỉ chú ý những con sóng lớn. Chị chỉ cho em vỏ ốc nhỏ và vệt chân chim trên cát. Khi rời bãi, hai chị em gom chai nhựa bỏ vào thùng rác để bãi biển sạch cho người đến sau.\nVì sao hai chị em gom chai nhựa?",
+      "opts": [
+        "Để làm sóng mạnh hơn",
+        "Để tìm dấu chân chim",
+        "Giữ bãi biển sạch cho mọi người"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Giữ bãi biển sạch cho mọi người. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNgày cuối hè, Ngọc cùng nhóm bạn mở hộp lưu giữ kỉ niệm. Trong hộp có ảnh chuyến đi và những tấm thiệp tự làm. Các bạn chọn mỗi người một tấm, hẹn năm học mới sẽ kể thêm nhiều câu chuyện. Ngọc không buồn lâu vì biết một hành trình khác đang bắt đầu.\nCảm xúc chủ đạo của đoạn là gì?",
+      "opts": [
+        "Thờ ơ và sợ hãi",
+        "Giận dữ và thất vọng",
+        "Lưu luyến nhưng háo hức"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Lưu luyến nhưng háo hức. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào giải thích rõ vì sao em thích cách làm của Tùng?",
+      "opts": [
+        "Em thích vì cách xếp thẻ giúp nhìn rõ các nhóm bằng nhau.",
+        "Bạn Tùng có thẻ giấy.",
+        "Em thích bạn Tùng."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Em thích vì cách xếp thẻ giúp nhìn rõ các nhóm bằng nhau.. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Thư viện”, từ ngữ nào chỉ đặc điểm?",
+      "opts": [
+        "ngăn nắp",
+        "mượn",
+        "thư viện"
+      ],
+      "correct": 0,
+      "explain": "“ngăn nắp” là từ ngữ chỉ đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – hoạt động?",
+      "opts": [
+        "bức tranh – cảm ơn",
+        "cảm ơn – quý giá",
+        "quý giá – bức tranh"
+      ],
+      "correct": 0,
+      "explain": "“bức tranh – cảm ơn” lần lượt chỉ sự vật – hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Hải … tay ông qua lối đông.",
+      "opts": [
+        "nấm",
+        "nắm",
+        "lắm"
+      ],
+      "correct": 1,
+      "explain": "Cách viết phù hợp trong câu là “nắm”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Con đường lên đồi của bản rất khó đi khi trời mưa.",
+        "Con đường lên đồi của bản rất khó đi khi trời mưa,",
+        "con đường lên đồi của bản rất khó đi khi trời mưa."
+      ],
+      "correct": 0,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong khu vườn, Vy thấy một đàn kiến đi thành hàng về khe đất dưới bụi cỏ. Em định nhấc bụi cỏ để xem nhưng dừng lại khi nghĩ đến nơi ở của kiến. Vy quan sát từ xa và vẽ lại đường đi của chúng.\nKiến đi về đâu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "khe đất dưới bụi cỏ",
+      "accepted": [
+        "khe đất dưới bụi cỏ",
+        "khe đất"
+      ],
+      "explain": "Đáp án mẫu: khe đất dưới bụi cỏ. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong câu chuyện tưởng tượng của Hòa, chiếc bút có thể làm hình vẽ thành đồ vật thật. Khi thấy một vườn cây khô, nhân vật dùng bút vẽ dụng cụ tưới nước cho người làm vườn. Những cây được chăm sóc dần xanh tốt. Hòa kết thúc truyện bằng lời nhắc dùng khả năng của mình để làm việc có ích.\nVườn cây lúc đầu thế nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "khô",
+      "accepted": [
+        "khô",
+        "khô héo"
+      ],
+      "explain": "Đáp án mẫu: khô. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

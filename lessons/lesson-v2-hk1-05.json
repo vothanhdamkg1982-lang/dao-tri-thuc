@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk1-05",
+  "bank": "V2",
+  "term": 1,
+  "title": "Bài 5: Em có xinh không?",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMai chọn chiếc áo xanh để dự sinh nhật bạn. Khi đến nơi, em thấy một bạn làm rơi quà nên nhặt lên giúp. Bạn cảm ơn. Mai thấy vui vì mình đã làm một việc tốt.\nĐiều làm Mai vui nhất được nêu trong đoạn là gì?",
+      "opts": [
+        "Được dự sinh nhật bạn",
+        "Đã giúp bạn nhặt quà",
+        "Chọn được chiếc áo xanh"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Đã giúp bạn nhặt quà. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMai chọn chiếc áo xanh để dự sinh nhật bạn. Khi đến nơi, em thấy một bạn làm rơi quà nên nhặt lên giúp. Bạn cảm ơn. Mai thấy vui vì mình đã làm một việc tốt.\nHành động nào cho thấy Mai đáng mến?",
+      "opts": [
+        "Đến dự tiệc",
+        "Nhặt quà giúp bạn",
+        "Chọn áo xanh"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Nhặt quà giúp bạn. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMai chọn chiếc áo xanh để dự sinh nhật bạn. Khi đến nơi, em thấy một bạn làm rơi quà nên nhặt lên giúp. Bạn cảm ơn. Mai thấy vui vì mình đã làm một việc tốt.\nMuốn được bạn quý, điều quan trọng là gì?",
+      "opts": [
+        "Cư xử tử tế",
+        "So sánh vẻ ngoài",
+        "Luôn mặc áo mới"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Cư xử tử tế. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu đặc điểm?",
+      "opts": [
+        "Mai là bạn em.",
+        "Chiếc áo màu xanh.",
+        "Mai nhặt quà."
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Chiếc áo màu xanh.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Em có xinh không?”.",
+      "opts": [
+        "xanh",
+        "nhặt",
+        "áo"
+      ],
+      "correct": 1,
+      "explain": "“nhặt” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ sự vật (người, vật, nơi chốn) trong nhóm từ của chủ đề “Em có xinh không?”.",
+      "opts": [
+        "nhặt",
+        "xanh",
+        "áo"
+      ],
+      "correct": 2,
+      "explain": "“áo” gọi tên sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Mai nhặt món … bị rơi giúp bạn.",
+      "opts": [
+        "cùa",
+        "qùa",
+        "quà"
+      ],
+      "correct": 2,
+      "explain": "Trong câu này, cách viết đúng là “quà”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Mai chọn chiếc áo xanh để dự sinh nhật bạn.",
+        "Mai chọn chiếc áo xanh để dự sinh nhật bạn,",
+        "mai chọn chiếc áo xanh để dự sinh nhật bạn."
+      ],
+      "correct": 0,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMai chọn chiếc áo xanh để dự sinh nhật bạn. Khi đến nơi, em thấy một bạn làm rơi quà nên nhặt lên giúp. Bạn cảm ơn. Mai thấy vui vì mình đã làm một việc tốt.\nMai đến dự dịp gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "sinh nhật",
+      "accepted": [
+        "sinh nhật"
+      ],
+      "explain": "Đáp án mẫu: sinh nhật. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMai chọn chiếc áo xanh để dự sinh nhật bạn. Khi đến nơi, em thấy một bạn làm rơi quà nên nhặt lên giúp. Bạn cảm ơn. Mai thấy vui vì mình đã làm một việc tốt.\nBạn làm rơi vật gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "quà",
+      "accepted": [
+        "quà",
+        "món quà"
+      ],
+      "explain": "Đáp án mẫu: quà. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

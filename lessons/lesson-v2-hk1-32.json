@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk1-32",
+  "bank": "V2",
+  "term": 1,
+  "title": "Bài 32: Chơi chong chóng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHai anh em gấp chong chóng bằng giấy màu. Gió thổi, chong chóng quay nhanh. Em làm rơi một chiếc, anh nhặt lên và đưa lại để cùng chơi tiếp.\nVì sao chong chóng quay?",
+      "opts": [
+        "Anh đổi màu giấy",
+        "Giấy tự nóng lên",
+        "Gió thổi vào cánh"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Gió thổi vào cánh. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHai anh em gấp chong chóng bằng giấy màu. Gió thổi, chong chóng quay nhanh. Em làm rơi một chiếc, anh nhặt lên và đưa lại để cùng chơi tiếp.\nAnh làm gì khi em làm rơi đồ chơi?",
+      "opts": [
+        "Chê em",
+        "Nhặt và đưa lại",
+        "Giấu đi"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Nhặt và đưa lại. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHai anh em gấp chong chóng bằng giấy màu. Gió thổi, chong chóng quay nhanh. Em làm rơi một chiếc, anh nhặt lên và đưa lại để cùng chơi tiếp.\nLời nhắn nào phù hợp nếu muốn rủ anh chơi?",
+      "opts": [
+        "Anh đừng về nhà.",
+        "Anh ơi, chiều mình chơi chong chóng nhé!",
+        "Anh phải cho em hết đồ chơi."
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Anh ơi, chiều mình chơi chong chóng nhé!. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào có dấu phẩy đúng?",
+      "opts": [
+        "Hai anh em chuẩn bị giấy, que và hồ dán.",
+        "Hai anh, em chuẩn bị giấy que và hồ dán.",
+        "Hai anh em, chuẩn bị giấy que và hồ dán."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Hai anh em chuẩn bị giấy, que và hồ dán.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Chơi chong chóng”.",
+      "opts": [
+        "gấp",
+        "nhanh",
+        "giấy"
+      ],
+      "correct": 0,
+      "explain": "“gấp” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Chơi chong chóng”.",
+      "opts": [
+        "nhanh",
+        "giấy",
+        "gấp"
+      ],
+      "correct": 0,
+      "explain": "“nhanh” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Hai anh em gấp … bằng giấy màu.",
+      "opts": [
+        "trong tróng",
+        "chông chống",
+        "chong chóng"
+      ],
+      "correct": 2,
+      "explain": "Trong câu này, cách viết đúng là “chong chóng”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Hai anh em gấp chong chóng bằng giấy màu.",
+        "hai anh em gấp chong chóng bằng giấy màu.",
+        "Hai anh em gấp chong chóng bằng giấy màu,"
+      ],
+      "correct": 0,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHai anh em gấp chong chóng bằng giấy màu. Gió thổi, chong chóng quay nhanh. Em làm rơi một chiếc, anh nhặt lên và đưa lại để cùng chơi tiếp.\nChong chóng làm bằng gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "giấy",
+      "accepted": [
+        "giấy"
+      ],
+      "explain": "Đáp án mẫu: giấy. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHai anh em gấp chong chóng bằng giấy màu. Gió thổi, chong chóng quay nhanh. Em làm rơi một chiếc, anh nhặt lên và đưa lại để cùng chơi tiếp.\nAi nhặt chong chóng? (Viết ngắn gọn, có dấu.)",
+      "answer": "anh",
+      "accepted": [
+        "anh",
+        "người anh",
+        "anh trai"
+      ],
+      "explain": "Đáp án mẫu: anh. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

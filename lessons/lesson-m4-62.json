@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m4-62",
+  "bank": "M4",
+  "term": 2,
+  "title": "Bài 62: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tính 2/11 + 9/16; viết kết quả tối giản.",
+      "opts": [
+        "65/88",
+        "131/176",
+        "3/4"
+      ],
+      "correct": 1,
+      "explain": "Quy đồng mẫu số, cộng các tử số rồi rút gọn. Kết quả 131/176."
+    },
+    {
+      "type": "mc",
+      "q": "Có 2/9 m dây, cắt 1/11 m. Còn bao nhiêu mét (viết phân số tối giản)?",
+      "opts": [
+        "14/99",
+        "13/99",
+        "4/33"
+      ],
+      "correct": 1,
+      "explain": "Quy đồng mẫu số, trừ các tử số rồi rút gọn. Kết quả 13/99."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 10/11 + 6/13; viết kết quả tối giản.",
+      "opts": [
+        "196/143",
+        "197/143",
+        "15/11"
+      ],
+      "correct": 0,
+      "explain": "Quy đồng mẫu số, cộng các tử số rồi rút gọn. Kết quả 196/143."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 3/6 − 3/7; viết kết quả tối giản.",
+      "opts": [
+        "1/7",
+        "1/14",
+        "0"
+      ],
+      "correct": 1,
+      "explain": "Quy đồng mẫu số, trừ các tử số rồi rút gọn. Kết quả 1/14."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 4/5 + 3/7; viết kết quả tối giản.",
+      "opts": [
+        "43/35",
+        "44/35",
+        "6/5"
+      ],
+      "correct": 0,
+      "explain": "Quy đồng mẫu số, cộng các tử số rồi rút gọn. Kết quả 43/35."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 5/7 − 2/5; viết kết quả tối giản.",
+      "opts": [
+        "12/35",
+        "11/35",
+        "2/7"
+      ],
+      "correct": 1,
+      "explain": "Quy đồng mẫu số, trừ các tử số rồi rút gọn. Kết quả 11/35."
+    },
+    {
+      "type": "mc",
+      "q": "Bình có 5/10 lít nước, thêm 11/15 lít. Có bao nhiêu lít (viết phân số tối giản)?",
+      "opts": [
+        "6/5",
+        "19/15",
+        "37/30"
+      ],
+      "correct": 2,
+      "explain": "Quy đồng mẫu số, cộng các tử số rồi rút gọn. Kết quả 37/30."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 5/6 − 2/7; viết kết quả tối giản.",
+      "opts": [
+        "23/42",
+        "11/21",
+        "4/7"
+      ],
+      "correct": 0,
+      "explain": "Quy đồng mẫu số, trừ các tử số rồi rút gọn. Kết quả 23/42."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 4/5 + 7/9; viết kết quả tối giản.",
+      "answer": "71/45",
+      "accepted": [
+        "71/45"
+      ],
+      "explain": "Quy đồng mẫu số, cộng các tử số rồi rút gọn. Kết quả 71/45."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 16/17 − 3/12; viết kết quả tối giản.",
+      "answer": "47/68",
+      "accepted": [
+        "47/68"
+      ],
+      "explain": "Quy đồng mẫu số, trừ các tử số rồi rút gọn. Kết quả 47/68."
+    }
+  ]
+}

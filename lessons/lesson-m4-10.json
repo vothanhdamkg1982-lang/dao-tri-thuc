@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m4-10",
+  "bank": "M4",
+  "term": 1,
+  "title": "Bài 10: Số có sáu chữ số. Số 1 000 000",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trong số 583615, giá trị của chữ số ở hàng nghìn là bao nhiêu?",
+      "opts": [
+        "4000",
+        "3000",
+        "5000"
+      ],
+      "correct": 1,
+      "explain": "3 × 1000 = 3000."
+    },
+    {
+      "type": "mc",
+      "q": "Trong ba số 907044, 907074, 907045, số bé nhất là số nào?",
+      "opts": [
+        "907044",
+        "907045",
+        "907074"
+      ],
+      "correct": 0,
+      "explain": "So sánh các chữ số từ hàng cao nhất đến hàng thấp hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Số 140720 tăng thêm 100000 đơn vị thì thành số nào?",
+      "opts": [
+        "240720",
+        "40720",
+        "140721"
+      ],
+      "correct": 0,
+      "explain": "140720+100000 = 240720."
+    },
+    {
+      "type": "mc",
+      "q": "Số liền trước của 285985 là số nào?",
+      "opts": [
+        "285983",
+        "285986",
+        "285984"
+      ],
+      "correct": 2,
+      "explain": "285985-1 = 285984."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép 195 nghìn và 630 đơn vị được số nào?",
+      "opts": [
+        "196630",
+        "195630",
+        "825"
+      ],
+      "correct": 1,
+      "explain": "195 × 1000+630 = 195630."
+    },
+    {
+      "type": "mc",
+      "q": "Trong số 140721, giá trị của chữ số ở hàng nghìn là bao nhiêu?",
+      "opts": [
+        "2000",
+        "1000",
+        "0"
+      ],
+      "correct": 2,
+      "explain": "0 × 1000 = 0."
+    },
+    {
+      "type": "mc",
+      "q": "Trong ba số 558391, 558331, 558330, số bé nhất là số nào?",
+      "opts": [
+        "558331",
+        "558391",
+        "558330"
+      ],
+      "correct": 2,
+      "explain": "So sánh các chữ số từ hàng cao nhất đến hàng thấp hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Số 952176 tăng thêm 10000 đơn vị thì thành số nào?",
+      "opts": [
+        "962176",
+        "952177",
+        "942176"
+      ],
+      "correct": 0,
+      "explain": "952176+10000 = 962176."
+    },
+    {
+      "type": "tl",
+      "q": "Số liền trước của 265358 là số nào? (Chỉ nhập số.)",
+      "answer": "265357",
+      "accepted": [
+        "265357",
+        "265 357"
+      ],
+      "explain": "265358-1 = 265357."
+    },
+    {
+      "type": "tl",
+      "q": "Ghép 389 nghìn và 238 đơn vị được số nào? (Chỉ nhập số.)",
+      "answer": "389238",
+      "accepted": [
+        "389238",
+        "389 238"
+      ],
+      "explain": "389 × 1000+238 = 389238."
+    }
+  ]
+}

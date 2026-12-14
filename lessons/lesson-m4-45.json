@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m4-45",
+  "bank": "M4",
+  "term": 2,
+  "title": "Bài 45: Thực hành và trải nghiệm ước lượng trong tính toán",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Ước lượng 6975 × 7 bằng cách làm tròn thừa số thứ nhất đến hàng trăm. Kết quả ước lượng?",
+      "opts": [
+        "49000",
+        "49700",
+        "48300"
+      ],
+      "correct": 0,
+      "explain": "6975 làm tròn thành 7000; 7000 × 7 = 49000."
+    },
+    {
+      "type": "mc",
+      "q": "Ước lượng 1821 × 7 bằng cách làm tròn thừa số thứ nhất đến hàng trăm. Kết quả ước lượng?",
+      "opts": [
+        "11900",
+        "12600",
+        "13300"
+      ],
+      "correct": 1,
+      "explain": "1821 làm tròn thành 1800; 1800 × 7 = 12600."
+    },
+    {
+      "type": "mc",
+      "q": "Ước lượng 6294 × 7 bằng cách làm tròn thừa số thứ nhất đến hàng trăm. Kết quả ước lượng?",
+      "opts": [
+        "44100",
+        "44800",
+        "43400"
+      ],
+      "correct": 0,
+      "explain": "6294 làm tròn thành 6300; 6300 × 7 = 44100."
+    },
+    {
+      "type": "mc",
+      "q": "Ước lượng 3465 × 7 bằng cách làm tròn thừa số thứ nhất đến hàng trăm. Kết quả ước lượng?",
+      "opts": [
+        "24500",
+        "25200",
+        "23800"
+      ],
+      "correct": 0,
+      "explain": "3465 làm tròn thành 3500; 3500 × 7 = 24500."
+    },
+    {
+      "type": "mc",
+      "q": "Ước lượng 3390 × 7 bằng cách làm tròn thừa số thứ nhất đến hàng trăm. Kết quả ước lượng?",
+      "opts": [
+        "23800",
+        "24500",
+        "23100"
+      ],
+      "correct": 0,
+      "explain": "3390 làm tròn thành 3400; 3400 × 7 = 23800."
+    },
+    {
+      "type": "mc",
+      "q": "Ước lượng 7228 × 9 bằng cách làm tròn thừa số thứ nhất đến hàng trăm. Kết quả ước lượng?",
+      "opts": [
+        "64800",
+        "63900",
+        "65700"
+      ],
+      "correct": 0,
+      "explain": "7228 làm tròn thành 7200; 7200 × 9 = 64800."
+    },
+    {
+      "type": "mc",
+      "q": "Ước lượng 7523 × 3 bằng cách làm tròn thừa số thứ nhất đến hàng trăm. Kết quả ước lượng?",
+      "opts": [
+        "22800",
+        "22200",
+        "22500"
+      ],
+      "correct": 2,
+      "explain": "7523 làm tròn thành 7500; 7500 × 3 = 22500."
+    },
+    {
+      "type": "mc",
+      "q": "Ước lượng 3179 × 5 bằng cách làm tròn thừa số thứ nhất đến hàng trăm. Kết quả ước lượng?",
+      "opts": [
+        "16500",
+        "16000",
+        "15500"
+      ],
+      "correct": 1,
+      "explain": "3179 làm tròn thành 3200; 3200 × 5 = 16000."
+    },
+    {
+      "type": "tl",
+      "q": "Ước lượng 5931 × 4 bằng cách làm tròn thừa số thứ nhất đến hàng trăm. Kết quả ước lượng? (Chỉ nhập số.)",
+      "answer": "23600",
+      "accepted": [
+        "23600",
+        "23 600"
+      ],
+      "explain": "5931 làm tròn thành 5900; 5900 × 4 = 23600."
+    },
+    {
+      "type": "tl",
+      "q": "Ước lượng 5409 × 6 bằng cách làm tròn thừa số thứ nhất đến hàng trăm. Kết quả ước lượng? (Chỉ nhập số.)",
+      "answer": "32400",
+      "accepted": [
+        "32400",
+        "32 400"
+      ],
+      "explain": "5409 làm tròn thành 5400; 5400 × 6 = 32400."
+    }
+  ]
+}

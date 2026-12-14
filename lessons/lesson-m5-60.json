@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m5-60",
+  "bank": "M5",
+  "term": 2,
+  "title": "Bài 60: Quãng đường, thời gian của một chuyển động đều",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Xe đi đều với vận tốc 86 km/giờ trong 30 phút. Quãng đường bao nhiêu km?",
+      "opts": [
+        "44",
+        "43",
+        "42"
+      ],
+      "correct": 1,
+      "explain": "86 × 30 : 60 = 43."
+    },
+    {
+      "type": "mc",
+      "q": "Xe đi đều 38 km với vận tốc 38 km/giờ. Thời gian đi bao nhiêu phút?",
+      "opts": [
+        "59",
+        "60",
+        "61"
+      ],
+      "correct": 1,
+      "explain": "38 × 60 : 38 = 60."
+    },
+    {
+      "type": "mc",
+      "q": "Xe đi đều với vận tốc 88 km/giờ trong 60 phút. Quãng đường bao nhiêu km?",
+      "opts": [
+        "89",
+        "88",
+        "87"
+      ],
+      "correct": 1,
+      "explain": "88 × 60 : 60 = 88."
+    },
+    {
+      "type": "mc",
+      "q": "Xe đi đều 63 km với vận tốc 42 km/giờ. Thời gian đi bao nhiêu phút?",
+      "opts": [
+        "89",
+        "90",
+        "91"
+      ],
+      "correct": 1,
+      "explain": "63 × 60 : 42 = 90."
+    },
+    {
+      "type": "mc",
+      "q": "Xe đi đều với vận tốc 42 km/giờ trong 30 phút. Quãng đường bao nhiêu km?",
+      "opts": [
+        "21",
+        "20",
+        "22"
+      ],
+      "correct": 0,
+      "explain": "42 × 30 : 60 = 21."
+    },
+    {
+      "type": "mc",
+      "q": "Xe đi đều 34 km với vận tốc 34 km/giờ. Thời gian đi bao nhiêu phút?",
+      "opts": [
+        "61",
+        "59",
+        "60"
+      ],
+      "correct": 2,
+      "explain": "34 × 60 : 34 = 60."
+    },
+    {
+      "type": "mc",
+      "q": "Xe đi đều với vận tốc 56 km/giờ trong 120 phút. Quãng đường bao nhiêu km?",
+      "opts": [
+        "112",
+        "111",
+        "113"
+      ],
+      "correct": 0,
+      "explain": "56 × 120 : 60 = 112."
+    },
+    {
+      "type": "mc",
+      "q": "Xe đi đều 225 km với vận tốc 90 km/giờ. Thời gian đi bao nhiêu phút?",
+      "opts": [
+        "151",
+        "149",
+        "150"
+      ],
+      "correct": 2,
+      "explain": "225 × 60 : 90 = 150."
+    },
+    {
+      "type": "tl",
+      "q": "Xe đi đều với vận tốc 68 km/giờ trong 60 phút. Quãng đường bao nhiêu km? (Chỉ nhập số.)",
+      "answer": "68",
+      "accepted": [
+        "68",
+        "68 km",
+        "68km"
+      ],
+      "explain": "68 × 60 : 60 = 68."
+    },
+    {
+      "type": "tl",
+      "q": "Xe đi đều 188 km với vận tốc 94 km/giờ. Thời gian đi bao nhiêu phút? (Chỉ nhập số.)",
+      "answer": "120",
+      "accepted": [
+        "120",
+        "120 phút",
+        "120phút"
+      ],
+      "explain": "188 × 60 : 94 = 120."
+    }
+  ]
+}

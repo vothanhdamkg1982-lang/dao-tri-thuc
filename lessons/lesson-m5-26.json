@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m5-26",
+  "bank": "M5",
+  "term": 1,
+  "title": "Bài 26: Hình thang. Diện tích hình thang",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hình thang có hai đáy 3, 9 cm, chiều cao 5 cm. Diện tích bao nhiêu cm²?",
+      "opts": [
+        "31",
+        "30",
+        "29"
+      ],
+      "correct": 1,
+      "explain": "(3+9) × 5 : 2 = 30."
+    },
+    {
+      "type": "mc",
+      "q": "Hình thang diện tích 28,5 cm², hai đáy 8 và 11 cm. Chiều cao?",
+      "opts": [
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": 1,
+      "explain": "(57 : 2) × 2 : (8+11) = 3."
+    },
+    {
+      "type": "mc",
+      "q": "Hình thang diện tích 48 cm², chiều cao 8 cm. Tổng độ dài hai đáy?",
+      "opts": [
+        "11",
+        "13",
+        "12"
+      ],
+      "correct": 2,
+      "explain": "(48) × 2 : 8 = 12."
+    },
+    {
+      "type": "mc",
+      "q": "Hình thang có hai đáy 9 và 12 cm, chiều cao 5 cm. Nếu tăng mỗi đáy 1 cm, diện tích tăng bao nhiêu cm²?",
+      "opts": [
+        "6",
+        "5",
+        "4"
+      ],
+      "correct": 1,
+      "explain": "2 × 5 : 2 = 5."
+    },
+    {
+      "type": "mc",
+      "q": "Hình thang diện tích 37,5 cm², chiều cao 5 cm, đáy bé 6 cm. Đáy lớn?",
+      "opts": [
+        "9",
+        "8",
+        "10"
+      ],
+      "correct": 0,
+      "explain": "(75 : 2) × 2 : 5-6 = 9."
+    },
+    {
+      "type": "mc",
+      "q": "Hình thang có hai đáy 7, 13 cm, chiều cao 2 cm. Diện tích bao nhiêu cm²?",
+      "opts": [
+        "20",
+        "21",
+        "19"
+      ],
+      "correct": 0,
+      "explain": "(7+13) × 2 : 2 = 20."
+    },
+    {
+      "type": "mc",
+      "q": "Hình thang diện tích 35 cm², hai đáy 6 và 8 cm. Chiều cao?",
+      "opts": [
+        "5",
+        "6",
+        "4"
+      ],
+      "correct": 0,
+      "explain": "(35) × 2 : (6+8) = 5."
+    },
+    {
+      "type": "mc",
+      "q": "Hình thang diện tích 14 cm², chiều cao 2 cm. Tổng độ dài hai đáy?",
+      "opts": [
+        "15",
+        "14",
+        "13"
+      ],
+      "correct": 1,
+      "explain": "(14) × 2 : 2 = 14."
+    },
+    {
+      "type": "tl",
+      "q": "Hình thang có hai đáy 6 và 11 cm, chiều cao 8 cm. Nếu tăng mỗi đáy 1 cm, diện tích tăng bao nhiêu cm²? (Chỉ nhập số.)",
+      "answer": "8",
+      "accepted": [
+        "8"
+      ],
+      "explain": "2 × 8 : 2 = 8."
+    },
+    {
+      "type": "tl",
+      "q": "Hình thang diện tích 35 cm², chiều cao 5 cm, đáy bé 6 cm. Đáy lớn? (Chỉ nhập số.)",
+      "answer": "8",
+      "accepted": [
+        "8",
+        "8 cm",
+        "8cm"
+      ],
+      "explain": "(35) × 2 : 5-6 = 8."
+    }
+  ]
+}

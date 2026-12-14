@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk2-28",
+  "bank": "V3",
+  "term": 2,
+  "title": "Bài 28: Những điều nhỏ tớ làm cho Trái Đất",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTổ của Nhân muốn giảm rác nhựa trong giờ ra chơi. Các bạn đếm số cốc nhựa bỏ đi trong một tuần, sau đó chuyển sang bình cá nhân và đếm lại. Số cốc giảm rõ. Tổ ghi kết quả để biết việc làm nhỏ của mình có tác dụng.\nVì sao tổ đếm cốc trước và sau?",
+      "opts": [
+        "Để làm số cốc tăng lên",
+        "Để so sánh và đánh giá kết quả",
+        "Để chỉ ghi tên từng bạn"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Để so sánh và đánh giá kết quả. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTổ của Nhân muốn giảm rác nhựa trong giờ ra chơi. Các bạn đếm số cốc nhựa bỏ đi trong một tuần, sau đó chuyển sang bình cá nhân và đếm lại. Số cốc giảm rõ. Tổ ghi kết quả để biết việc làm nhỏ của mình có tác dụng.\nKết quả nào cho thấy việc làm có ích?",
+      "opts": [
+        "Số học sinh trong tổ không đổi",
+        "Bình cá nhân có nhiều màu",
+        "Số cốc nhựa bỏ đi giảm"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Số cốc nhựa bỏ đi giảm. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTổ của Nhân muốn giảm rác nhựa trong giờ ra chơi. Các bạn đếm số cốc nhựa bỏ đi trong một tuần, sau đó chuyển sang bình cá nhân và đếm lại. Số cốc giảm rõ. Tổ ghi kết quả để biết việc làm nhỏ của mình có tác dụng.\nViệc nào phù hợp với cách làm của tổ?",
+      "opts": [
+        "Đặt mục tiêu, thực hiện rồi kiểm tra kết quả",
+        "Chỉ đưa ra khẩu hiệu",
+        "Thay đổi mục tiêu mỗi ngày mà không theo dõi"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Đặt mục tiêu, thực hiện rồi kiểm tra kết quả. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu kết quả cụ thể của việc giảm rác?",
+      "opts": [
+        "Sau khi đổi sang bình cá nhân, số cốc nhựa bỏ đi đã giảm.",
+        "Nhóm thích giờ ra chơi.",
+        "Các bạn có nhiều bình nước màu đẹp."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Sau khi đổi sang bình cá nhân, số cốc nhựa bỏ đi đã giảm.. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Những điều nhỏ tớ làm cho Trái Đất”, từ ngữ nào chỉ đặc điểm?",
+      "opts": [
+        "cốc nhựa",
+        "theo dõi",
+        "đều đặn"
+      ],
+      "correct": 2,
+      "explain": "“đều đặn” là từ ngữ chỉ đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – hoạt động?",
+      "opts": [
+        "đều đặn – cốc nhựa",
+        "cốc nhựa – theo dõi",
+        "theo dõi – đều đặn"
+      ],
+      "correct": 1,
+      "explain": "“cốc nhựa – theo dõi” lần lượt chỉ sự vật – hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Tổ ghi … quả sau một tuần.",
+      "opts": [
+        "kếc",
+        "kếch",
+        "kết"
+      ],
+      "correct": 2,
+      "explain": "Cách viết phù hợp trong câu là “kết”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "tổ của Nhân muốn giảm rác nhựa trong giờ ra chơi.",
+        "Tổ của Nhân muốn giảm rác nhựa trong giờ ra chơi,",
+        "Tổ của Nhân muốn giảm rác nhựa trong giờ ra chơi."
+      ],
+      "correct": 2,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTổ của Nhân muốn giảm rác nhựa trong giờ ra chơi. Các bạn đếm số cốc nhựa bỏ đi trong một tuần, sau đó chuyển sang bình cá nhân và đếm lại. Số cốc giảm rõ. Tổ ghi kết quả để biết việc làm nhỏ của mình có tác dụng.\nTổ thay cốc bằng vật gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bình cá nhân",
+      "accepted": [
+        "bình cá nhân",
+        "bình nước cá nhân"
+      ],
+      "explain": "Đáp án mẫu: bình cá nhân. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTổ của Nhân muốn giảm rác nhựa trong giờ ra chơi. Các bạn đếm số cốc nhựa bỏ đi trong một tuần, sau đó chuyển sang bình cá nhân và đếm lại. Số cốc giảm rõ. Tổ ghi kết quả để biết việc làm nhỏ của mình có tác dụng.\nTổ đếm cốc trong bao lâu lúc đầu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "một tuần",
+      "accepted": [
+        "một tuần",
+        "1 tuần"
+      ],
+      "explain": "Đáp án mẫu: một tuần. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

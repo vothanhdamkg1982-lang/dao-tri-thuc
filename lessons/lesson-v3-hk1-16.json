@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk1-16",
+  "bank": "V3",
+  "term": 1,
+  "title": "Bài 16: Ngày em vào Đội",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi sinh hoạt Đội, Khôi đeo khăn quàng đỏ và nghe anh phụ trách nhắc về tinh thần giúp đỡ bạn. Sau buổi lễ, em cùng tổ sắp lại ghế, không chờ người khác nhắc. Khôi hiểu rằng niềm vui vào Đội đi cùng trách nhiệm mỗi ngày.\nHành động nào cho thấy Khôi hiểu lời nhắc?",
+      "opts": [
+        "Chủ động sắp ghế cùng tổ",
+        "Chờ người khác làm hết",
+        "Chỉ nhìn khăn quàng đỏ"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Chủ động sắp ghế cùng tổ. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi sinh hoạt Đội, Khôi đeo khăn quàng đỏ và nghe anh phụ trách nhắc về tinh thần giúp đỡ bạn. Sau buổi lễ, em cùng tổ sắp lại ghế, không chờ người khác nhắc. Khôi hiểu rằng niềm vui vào Đội đi cùng trách nhiệm mỗi ngày.\nKhôi hiểu thêm điều gì?",
+      "opts": [
+        "Vào Đội chỉ để dự lễ",
+        "Niềm tự hào cần đi cùng trách nhiệm",
+        "Chỉ cần làm việc khi được khen"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Niềm tự hào cần đi cùng trách nhiệm. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi sinh hoạt Đội, Khôi đeo khăn quàng đỏ và nghe anh phụ trách nhắc về tinh thần giúp đỡ bạn. Sau buổi lễ, em cùng tổ sắp lại ghế, không chờ người khác nhắc. Khôi hiểu rằng niềm vui vào Đội đi cùng trách nhiệm mỗi ngày.\nTình huống nào phù hợp với tinh thần của đoạn?",
+      "opts": [
+        "Giấu đồ dùng của bạn để trêu",
+        "Giúp bạn nhặt sách rơi dù không ai nhờ",
+        "Để bạn làm hết việc chung"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Giúp bạn nhặt sách rơi dù không ai nhờ. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Dòng nào phù hợp cho thông báo sinh hoạt Đội?",
+      "opts": [
+        "Lúc nào đó ở trường nhé!",
+        "Hôm nay em rất vui.",
+        "Thời gian: 7 giờ thứ hai; địa điểm: sân trường."
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Thời gian: 7 giờ thứ hai; địa điểm: sân trường.. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Ngày em vào Đội”, từ ngữ nào chỉ sự vật?",
+      "opts": [
+        "sắp xếp",
+        "khăn quàng",
+        "tự hào"
+      ],
+      "correct": 1,
+      "explain": "“khăn quàng” là từ ngữ chỉ sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: hoạt động – đặc điểm?",
+      "opts": [
+        "tự hào – khăn quàng",
+        "khăn quàng – sắp xếp",
+        "sắp xếp – tự hào"
+      ],
+      "correct": 2,
+      "explain": "“sắp xếp – tự hào” lần lượt chỉ hoạt động – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Khôi đeo khăn … đỏ.",
+      "opts": [
+        "quảng",
+        "quàng",
+        "quàn"
+      ],
+      "correct": 1,
+      "explain": "Cách viết phù hợp trong câu là “quàng”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Trong buổi sinh hoạt Đội, Khôi đeo khăn quàng đỏ và nghe anh phụ trách nhắc về tinh thần giúp đỡ bạn,",
+        "Trong buổi sinh hoạt Đội, Khôi đeo khăn quàng đỏ và nghe anh phụ trách nhắc về tinh thần giúp đỡ bạn.",
+        "trong buổi sinh hoạt Đội, Khôi đeo khăn quàng đỏ và nghe anh phụ trách nhắc về tinh thần giúp đỡ bạn."
+      ],
+      "correct": 1,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi sinh hoạt Đội, Khôi đeo khăn quàng đỏ và nghe anh phụ trách nhắc về tinh thần giúp đỡ bạn. Sau buổi lễ, em cùng tổ sắp lại ghế, không chờ người khác nhắc. Khôi hiểu rằng niềm vui vào Đội đi cùng trách nhiệm mỗi ngày.\nAi nhắc về tinh thần giúp bạn? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "anh phụ trách",
+      "accepted": [
+        "anh phụ trách",
+        "người phụ trách"
+      ],
+      "explain": "Đáp án mẫu: anh phụ trách. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi sinh hoạt Đội, Khôi đeo khăn quàng đỏ và nghe anh phụ trách nhắc về tinh thần giúp đỡ bạn. Sau buổi lễ, em cùng tổ sắp lại ghế, không chờ người khác nhắc. Khôi hiểu rằng niềm vui vào Đội đi cùng trách nhiệm mỗi ngày.\nKhôi cùng tổ sắp lại gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "ghế",
+      "accepted": [
+        "ghế"
+      ],
+      "explain": "Đáp án mẫu: ghế. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

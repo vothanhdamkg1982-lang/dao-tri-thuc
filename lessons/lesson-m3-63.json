@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m3-63",
+  "bank": "M3",
+  "term": 2,
+  "title": "Bài 63: Phép cộng trong phạm vi 100 000",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Kho có 29765 kg gạo, nhập thêm 15423 kg. Kho có bao nhiêu kg?",
+      "opts": [
+        "45188",
+        "45088",
+        "45288"
+      ],
+      "correct": 0,
+      "explain": "29765 + 15423 = 45188."
+    },
+    {
+      "type": "mc",
+      "q": "Tổng của 29765 và 15423 là?",
+      "opts": [
+        "45198",
+        "45188",
+        "14342"
+      ],
+      "correct": 1,
+      "explain": "29765 + 15423 = 45188."
+    },
+    {
+      "type": "mc",
+      "q": "Hai thùng lần lượt có 29766 và 15425 chai. Cả hai có bao nhiêu chai?",
+      "opts": [
+        "45190",
+        "45188",
+        "45191"
+      ],
+      "correct": 2,
+      "explain": "29766 + 15425 = 45191."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu số hạng thứ hai của 29765 + 15423 tăng 10, tổng mới là?",
+      "opts": [
+        "45198",
+        "45288",
+        "45188"
+      ],
+      "correct": 0,
+      "explain": "29765 + 15433 = 45198."
+    },
+    {
+      "type": "mc",
+      "q": "Phép cộng nào có cùng tổng với 29765 + 15423?",
+      "opts": [
+        "15423 + 29765",
+        "15423 + 29755",
+        "15423 + 29775"
+      ],
+      "correct": 0,
+      "explain": "Đổi chỗ hai số hạng thì tổng không đổi."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 29775 + 15413.",
+      "opts": [
+        "45188",
+        "45168",
+        "45208"
+      ],
+      "correct": 0,
+      "explain": "Một số hạng tăng 10, số kia giảm 10 nên tổng không đổi."
+    },
+    {
+      "type": "mc",
+      "q": "Buổi sáng thu 29765 kg giấy, buổi chiều thu 15443 kg. Cả ngày thu?",
+      "opts": [
+        "45208",
+        "45198",
+        "45188"
+      ],
+      "correct": 0,
+      "explain": "29765 + 15443 = 45208."
+    },
+    {
+      "type": "mc",
+      "q": "Cộng 29767 với 15424.",
+      "opts": [
+        "45189",
+        "45191",
+        "45190"
+      ],
+      "correct": 1,
+      "explain": "29767 + 15424 = 45191."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 29772 + 15427. (Nhập số.)",
+      "answer": "45199",
+      "accepted": [
+        "45199",
+        "45 199"
+      ],
+      "explain": "29772 + 15427 = 45199."
+    },
+    {
+      "type": "tl",
+      "q": "Cửa hàng nhận 29785 quyển sách và 15453 quyển nữa. Tổng số sách? (Chỉ nhập số.)",
+      "answer": "45238",
+      "accepted": [
+        "45238",
+        "45238 quyển",
+        "45238quyển",
+        "45 238"
+      ],
+      "explain": "29785 + 15453 = 45238."
+    }
+  ]
+}

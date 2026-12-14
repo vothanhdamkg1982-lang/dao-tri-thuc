@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk2-16",
+  "bank": "V2",
+  "term": 2,
+  "title": "Bài 16: Tạm biệt cánh cam",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột con cánh cam bò trên bệ cửa sổ. Huy nhìn một lúc rồi mở cửa để nó tự bay ra vườn. Em vui vì con vật nhỏ được trở về nơi sống của nó.\nVì sao Huy mở cửa?",
+      "opts": [
+        "Để nhốt cánh cam",
+        "Để lấy đồ chơi",
+        "Để cánh cam tự ra ngoài"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Để cánh cam tự ra ngoài. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột con cánh cam bò trên bệ cửa sổ. Huy nhìn một lúc rồi mở cửa để nó tự bay ra vườn. Em vui vì con vật nhỏ được trở về nơi sống của nó.\nHành động của Huy thể hiện điều gì?",
+      "opts": [
+        "Biết tôn trọng sự sống",
+        "Không quan tâm",
+        "Thích làm hại vật"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Biết tôn trọng sự sống. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột con cánh cam bò trên bệ cửa sổ. Huy nhìn một lúc rồi mở cửa để nó tự bay ra vườn. Em vui vì con vật nhỏ được trở về nơi sống của nó.\nNếu gặp côn trùng lạ, em nên làm gì?",
+      "opts": [
+        "Quan sát an toàn, hỏi người lớn",
+        "Cho vào hộp kín lâu ngày",
+        "Bắt bằng tay ngay"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Quan sát an toàn, hỏi người lớn. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu hỏi nào viết đúng?",
+      "opts": [
+        "Cánh cam bay đi đâu!",
+        "Cánh cam bay đi đâu?",
+        "Cánh cam bay đi đâu."
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Cánh cam bay đi đâu?. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Tạm biệt cánh cam”.",
+      "opts": [
+        "bò",
+        "nhỏ",
+        "cửa sổ"
+      ],
+      "correct": 0,
+      "explain": "“bò” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Tạm biệt cánh cam”.",
+      "opts": [
+        "bò",
+        "cửa sổ",
+        "nhỏ"
+      ],
+      "correct": 2,
+      "explain": "“nhỏ” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Con cánh cam … trên bệ cửa sổ.",
+      "opts": [
+        "bò",
+        "bỏ",
+        "bõ"
+      ],
+      "correct": 0,
+      "explain": "Trong câu này, cách viết đúng là “bò”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Một con cánh cam bò trên bệ cửa sổ.",
+        "một con cánh cam bò trên bệ cửa sổ.",
+        "Một con cánh cam bò trên bệ cửa sổ,"
+      ],
+      "correct": 0,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột con cánh cam bò trên bệ cửa sổ. Huy nhìn một lúc rồi mở cửa để nó tự bay ra vườn. Em vui vì con vật nhỏ được trở về nơi sống của nó.\nCánh cam bò trên đâu? (Viết ngắn gọn, có dấu.)",
+      "answer": "bệ cửa sổ",
+      "accepted": [
+        "bệ cửa sổ"
+      ],
+      "explain": "Đáp án mẫu: bệ cửa sổ. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nMột con cánh cam bò trên bệ cửa sổ. Huy nhìn một lúc rồi mở cửa để nó tự bay ra vườn. Em vui vì con vật nhỏ được trở về nơi sống của nó.\nCánh cam bay ra đâu? (Viết ngắn gọn, có dấu.)",
+      "answer": "vườn",
+      "accepted": [
+        "vườn"
+      ],
+      "explain": "Đáp án mẫu: vườn. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk1-09",
+  "bank": "V3",
+  "term": 1,
+  "title": "Bài 9: Đi học vui sao",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSáng nay, Linh đến trường sớm để cùng bạn tưới cây trước lớp. Trong giờ học, em mạnh dạn hỏi khi chưa hiểu bài. Tan học, Linh thấy ngày của mình thật vui vì vừa học thêm điều mới vừa làm được việc có ích.\nNiềm vui của Linh đến từ đâu?",
+      "opts": [
+        "Không phải trả lời câu hỏi",
+        "Được về nhà sớm hơn mọi ngày",
+        "Học hỏi và góp sức cho lớp"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Học hỏi và góp sức cho lớp. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSáng nay, Linh đến trường sớm để cùng bạn tưới cây trước lớp. Trong giờ học, em mạnh dạn hỏi khi chưa hiểu bài. Tan học, Linh thấy ngày của mình thật vui vì vừa học thêm điều mới vừa làm được việc có ích.\nChi tiết nào cho thấy Linh chủ động học tập?",
+      "opts": [
+        "Tan học rồi về nhà",
+        "Đến trường sớm để tưới cây",
+        "Mạnh dạn hỏi khi chưa hiểu"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Mạnh dạn hỏi khi chưa hiểu. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSáng nay, Linh đến trường sớm để cùng bạn tưới cây trước lớp. Trong giờ học, em mạnh dạn hỏi khi chưa hiểu bài. Tan học, Linh thấy ngày của mình thật vui vì vừa học thêm điều mới vừa làm được việc có ích.\nNếu đặt tên khác cho đoạn, tên nào hợp nhất?",
+      "opts": [
+        "Kì nghỉ dài của Linh",
+        "Bữa cơm ở nhà",
+        "Một ngày đến trường có ích"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Một ngày đến trường có ích. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào kết hợp kể việc làm và nêu cảm xúc phù hợp?",
+      "opts": [
+        "Em cùng bạn tưới cây, thấy rất vui vì đã giúp lớp.",
+        "Em có một bình tưới.",
+        "Cây ở trước lớp."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Em cùng bạn tưới cây, thấy rất vui vì đã giúp lớp.. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Đi học vui sao”, từ ngữ nào chỉ đặc điểm?",
+      "opts": [
+        "mạnh dạn",
+        "tưới",
+        "cây"
+      ],
+      "correct": 0,
+      "explain": "“mạnh dạn” là từ ngữ chỉ đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – hoạt động?",
+      "opts": [
+        "tưới – mạnh dạn",
+        "mạnh dạn – cây",
+        "cây – tưới"
+      ],
+      "correct": 2,
+      "explain": "“cây – tưới” lần lượt chỉ sự vật – hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Linh … cây trước lớp.",
+      "opts": [
+        "tưới",
+        "tới",
+        "tứi"
+      ],
+      "correct": 0,
+      "explain": "Cách viết phù hợp trong câu là “tưới”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Sáng nay, Linh đến trường sớm để cùng bạn tưới cây trước lớp,",
+        "Sáng nay, Linh đến trường sớm để cùng bạn tưới cây trước lớp.",
+        "sáng nay, Linh đến trường sớm để cùng bạn tưới cây trước lớp."
+      ],
+      "correct": 1,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSáng nay, Linh đến trường sớm để cùng bạn tưới cây trước lớp. Trong giờ học, em mạnh dạn hỏi khi chưa hiểu bài. Tan học, Linh thấy ngày của mình thật vui vì vừa học thêm điều mới vừa làm được việc có ích.\nLinh làm việc gì cùng bạn trước giờ học? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "tưới cây",
+      "accepted": [
+        "tưới cây"
+      ],
+      "explain": "Đáp án mẫu: tưới cây. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSáng nay, Linh đến trường sớm để cùng bạn tưới cây trước lớp. Trong giờ học, em mạnh dạn hỏi khi chưa hiểu bài. Tan học, Linh thấy ngày của mình thật vui vì vừa học thêm điều mới vừa làm được việc có ích.\nLinh hỏi bài khi nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "khi chưa hiểu bài",
+      "accepted": [
+        "khi chưa hiểu bài",
+        "khi chưa hiểu"
+      ],
+      "explain": "Đáp án mẫu: khi chưa hiểu bài. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk2-08",
+  "bank": "V2",
+  "term": 2,
+  "title": "Bài 8: Lũy tre",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBên con đường làng, hàng tre cao nghiêng theo gió. Trưa nắng, bóng tre phủ một đoạn đường. Các bạn đi dưới bóng mát, không bẻ măng non.\nHàng tre có ích gì trong đoạn?",
+      "opts": [
+        "Che hết lối đi",
+        "Làm đường nóng hơn",
+        "Tạo bóng mát"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Tạo bóng mát. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBên con đường làng, hàng tre cao nghiêng theo gió. Trưa nắng, bóng tre phủ một đoạn đường. Các bạn đi dưới bóng mát, không bẻ măng non.\nVì sao các bạn không bẻ măng non?",
+      "opts": [
+        "Để tre không có lá",
+        "Để đường bị bẩn",
+        "Để cây tiếp tục lớn"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Để cây tiếp tục lớn. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBên con đường làng, hàng tre cao nghiêng theo gió. Trưa nắng, bóng tre phủ một đoạn đường. Các bạn đi dưới bóng mát, không bẻ măng non.\nChi tiết nào cho thấy tre chuyển động theo gió?",
+      "opts": [
+        "Các bạn đi bộ",
+        "Bóng tre phủ đường",
+        "Hàng tre nghiêng"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Hàng tre nghiêng. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nêu đặc điểm nào đúng?",
+      "opts": [
+        "Hàng tre cao.",
+        "Các bạn đi bộ.",
+        "Gió thổi."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Hàng tre cao.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Lũy tre”.",
+      "opts": [
+        "nghiêng",
+        "cao",
+        "tre"
+      ],
+      "correct": 0,
+      "explain": "“nghiêng” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Lũy tre”.",
+      "opts": [
+        "cao",
+        "tre",
+        "nghiêng"
+      ],
+      "correct": 0,
+      "explain": "“cao” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Hàng … xanh tạo bóng mát bên đường làng.",
+      "opts": [
+        "tre",
+        "che",
+        "chê"
+      ],
+      "correct": 0,
+      "explain": "Trong câu này, cách viết đúng là “tre”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "bên con đường làng, hàng tre cao nghiêng theo gió.",
+        "Bên con đường làng, hàng tre cao nghiêng theo gió.",
+        "Bên con đường làng, hàng tre cao nghiêng theo gió,"
+      ],
+      "correct": 1,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBên con đường làng, hàng tre cao nghiêng theo gió. Trưa nắng, bóng tre phủ một đoạn đường. Các bạn đi dưới bóng mát, không bẻ măng non.\nBóng tre phủ một đoạn gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "đường",
+      "accepted": [
+        "đường"
+      ],
+      "explain": "Đáp án mẫu: đường. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBên con đường làng, hàng tre cao nghiêng theo gió. Trưa nắng, bóng tre phủ một đoạn đường. Các bạn đi dưới bóng mát, không bẻ măng non.\nCác bạn không bẻ gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "măng non",
+      "accepted": [
+        "măng non",
+        "măng"
+      ],
+      "explain": "Đáp án mẫu: măng non. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

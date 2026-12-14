@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk2-02",
+  "bank": "V3",
+  "term": 2,
+  "title": "Bài 2: Mưa",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nCơn mưa đến khi tổ của Vy đang chăm vườn rau. Các bạn thu dụng cụ, vào nơi trú an toàn và nhìn nước ngấm dần vào đất. Sáng hôm sau, rau tươi hơn. Vy hiểu mưa có ích cho cây nhưng con người cần chọn cách ứng xử phù hợp khi mưa lớn.\nVì sao các bạn thu dụng cụ và trú mưa?",
+      "opts": [
+        "Để rau không nhận được nước",
+        "Để bảo đảm an toàn khi trời mưa",
+        "Để đất khô nhanh hơn"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Để bảo đảm an toàn khi trời mưa. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nCơn mưa đến khi tổ của Vy đang chăm vườn rau. Các bạn thu dụng cụ, vào nơi trú an toàn và nhìn nước ngấm dần vào đất. Sáng hôm sau, rau tươi hơn. Vy hiểu mưa có ích cho cây nhưng con người cần chọn cách ứng xử phù hợp khi mưa lớn.\nChi tiết nào cho thấy ích lợi của mưa?",
+      "opts": [
+        "Các bạn vào nơi trú",
+        "Dụng cụ đã được cất",
+        "Rau tươi hơn vào sáng hôm sau"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Rau tươi hơn vào sáng hôm sau. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nCơn mưa đến khi tổ của Vy đang chăm vườn rau. Các bạn thu dụng cụ, vào nơi trú an toàn và nhìn nước ngấm dần vào đất. Sáng hôm sau, rau tươi hơn. Vy hiểu mưa có ích cho cây nhưng con người cần chọn cách ứng xử phù hợp khi mưa lớn.\nNhận xét nào phù hợp với đoạn?",
+      "opts": [
+        "Mưa luôn gây hại cho mọi cây",
+        "Mưa không ảnh hưởng đến đất",
+        "Mưa có ích nhưng cần chú ý an toàn"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Mưa có ích nhưng cần chú ý an toàn. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào bộc lộ cảm xúc trước cơn mưa?",
+      "opts": [
+        "Các bạn hãy cất dụng cụ.",
+        "Ôi, những chiếc lá tươi quá!",
+        "Mưa rơi xuống đất."
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Ôi, những chiếc lá tươi quá!. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Mưa”, từ ngữ nào chỉ sự vật?",
+      "opts": [
+        "tươi",
+        "vườn rau",
+        "thu dọn"
+      ],
+      "correct": 1,
+      "explain": "“vườn rau” là từ ngữ chỉ sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: hoạt động – đặc điểm?",
+      "opts": [
+        "thu dọn – tươi",
+        "tươi – vườn rau",
+        "vườn rau – thu dọn"
+      ],
+      "correct": 0,
+      "explain": "“thu dọn – tươi” lần lượt chỉ hoạt động – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Nước mưa … vào đất.",
+      "opts": [
+        "ngẫm",
+        "ngắm",
+        "ngấm"
+      ],
+      "correct": 2,
+      "explain": "Cách viết phù hợp trong câu là “ngấm”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Cơn mưa đến khi tổ của Vy đang chăm vườn rau,",
+        "cơn mưa đến khi tổ của Vy đang chăm vườn rau.",
+        "Cơn mưa đến khi tổ của Vy đang chăm vườn rau."
+      ],
+      "correct": 2,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nCơn mưa đến khi tổ của Vy đang chăm vườn rau. Các bạn thu dụng cụ, vào nơi trú an toàn và nhìn nước ngấm dần vào đất. Sáng hôm sau, rau tươi hơn. Vy hiểu mưa có ích cho cây nhưng con người cần chọn cách ứng xử phù hợp khi mưa lớn.\nTổ của Vy đang chăm gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "vườn rau",
+      "accepted": [
+        "vườn rau",
+        "rau"
+      ],
+      "explain": "Đáp án mẫu: vườn rau. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nCơn mưa đến khi tổ của Vy đang chăm vườn rau. Các bạn thu dụng cụ, vào nơi trú an toàn và nhìn nước ngấm dần vào đất. Sáng hôm sau, rau tươi hơn. Vy hiểu mưa có ích cho cây nhưng con người cần chọn cách ứng xử phù hợp khi mưa lớn.\nRau tươi hơn vào lúc nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "sáng hôm sau",
+      "accepted": [
+        "sáng hôm sau"
+      ],
+      "explain": "Đáp án mẫu: sáng hôm sau. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

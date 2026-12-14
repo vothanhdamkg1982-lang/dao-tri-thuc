@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m3-25",
+  "bank": "M3",
+  "term": 1,
+  "title": "Bài 25: Phép chia hết, phép chia có dư",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "54 chia 7 có số dư là bao nhiêu?",
+      "opts": [
+        "7",
+        "0",
+        "5"
+      ],
+      "correct": 2,
+      "explain": "54 = 7 × 7 + 5."
+    },
+    {
+      "type": "mc",
+      "q": "54 chia 7 có thương là bao nhiêu?",
+      "opts": [
+        "7",
+        "8",
+        "6"
+      ],
+      "correct": 0,
+      "explain": "54 = 7 × 7 + 5."
+    },
+    {
+      "type": "mc",
+      "q": "Trong ba phép chia sau, phép nào chia hết?",
+      "opts": [
+        "49 : 7",
+        "50 : 7",
+        "51 : 7"
+      ],
+      "correct": 0,
+      "explain": "Số bị chia là bội của số chia."
+    },
+    {
+      "type": "mc",
+      "q": "Số dư lớn nhất có thể có khi chia cho 7?",
+      "opts": [
+        "5",
+        "6",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "Số dư luôn bé hơn số chia."
+    },
+    {
+      "type": "mc",
+      "q": "Có 54 bánh, mỗi hộp 7 bánh. Đóng được bao nhiêu hộp đầy?",
+      "opts": [
+        "7",
+        "6",
+        "8"
+      ],
+      "correct": 0,
+      "explain": "54 : 7 được 7, dư 5."
+    },
+    {
+      "type": "mc",
+      "q": "Có 54 bạn, mỗi xe chở tối đa 7 bạn. Cần ít nhất bao nhiêu xe?",
+      "opts": [
+        "7",
+        "8",
+        "9"
+      ],
+      "correct": 1,
+      "explain": "Cần 7 xe đầy và 1 xe chở 5 bạn còn lại."
+    },
+    {
+      "type": "mc",
+      "q": "Thêm ít nhất bao nhiêu quả vào 54 quả để chia hết cho 7?",
+      "opts": [
+        "1",
+        "3",
+        "2"
+      ],
+      "correct": 2,
+      "explain": "7 - 5 = 2."
+    },
+    {
+      "type": "mc",
+      "q": "Khi chia cho 7, số dư nào không thể xảy ra?",
+      "opts": [
+        "0",
+        "6",
+        "7"
+      ],
+      "correct": 2,
+      "explain": "Số dư phải nhỏ hơn số chia."
+    },
+    {
+      "type": "tl",
+      "q": "Bớt ít nhất bao nhiêu viên trong 54 viên để chia hết cho 7? (Chỉ nhập số.)",
+      "answer": "5",
+      "accepted": [
+        "5"
+      ],
+      "explain": "Bớt số dư 5."
+    },
+    {
+      "type": "tl",
+      "q": "Có 54 que, mỗi bó 7 que. Còn thừa bao nhiêu que? (Chỉ nhập số.)",
+      "answer": "5",
+      "accepted": [
+        "5",
+        "5 que",
+        "5que"
+      ],
+      "explain": "54 = 7 × 7 + 5."
+    }
+  ]
+}

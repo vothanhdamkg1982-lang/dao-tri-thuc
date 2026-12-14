@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m4-51",
+  "bank": "M4",
+  "term": 2,
+  "title": "Bài 51: Số lần xuất hiện của một sự kiện",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tung đồng xu 54 lần, mặt sấp xuất hiện 23 lần. Mặt ngửa xuất hiện bao nhiêu lần?",
+      "opts": [
+        "31",
+        "30",
+        "32"
+      ],
+      "correct": 0,
+      "explain": "54-23 = 31."
+    },
+    {
+      "type": "mc",
+      "q": "Gieo xúc xắc 67 lần: mặt 6 chấm xuất hiện 20 lần. Có bao nhiêu lần không xuất hiện 6 chấm?",
+      "opts": [
+        "48",
+        "47",
+        "46"
+      ],
+      "correct": 1,
+      "explain": "67-20 = 47."
+    },
+    {
+      "type": "mc",
+      "q": "Rút thẻ rồi hoàn lại: đỏ 17 lần, xanh 21 lần, vàng 15 lần. Tổng số lượt?",
+      "opts": [
+        "53",
+        "52",
+        "54"
+      ],
+      "correct": 0,
+      "explain": "17+21+15 = 53."
+    },
+    {
+      "type": "mc",
+      "q": "Tung xu 59 lần, sấp 25, ngửa 34. Mặt nào xuất hiện nhiều hơn?",
+      "opts": [
+        "Hai mặt bằng nhau",
+        "Mặt ngửa",
+        "Mặt sấp"
+      ],
+      "correct": 1,
+      "explain": "34 lớn hơn 25."
+    },
+    {
+      "type": "mc",
+      "q": "Trong 63 lần thử, sự kiện E xảy ra 22 lần. Nếu thử thêm 2 lần và cả hai đều có E, E xuất hiện tổng cộng bao nhiêu lần?",
+      "opts": [
+        "24",
+        "25",
+        "23"
+      ],
+      "correct": 0,
+      "explain": "22+2 = 24."
+    },
+    {
+      "type": "mc",
+      "q": "Tung đồng xu 32 lần, mặt sấp xuất hiện 12 lần. Mặt ngửa xuất hiện bao nhiêu lần?",
+      "opts": [
+        "20",
+        "19",
+        "21"
+      ],
+      "correct": 0,
+      "explain": "32-12 = 20."
+    },
+    {
+      "type": "mc",
+      "q": "Gieo xúc xắc 62 lần: mặt 6 chấm xuất hiện 16 lần. Có bao nhiêu lần không xuất hiện 6 chấm?",
+      "opts": [
+        "47",
+        "45",
+        "46"
+      ],
+      "correct": 2,
+      "explain": "62-16 = 46."
+    },
+    {
+      "type": "mc",
+      "q": "Rút thẻ rồi hoàn lại: đỏ 12 lần, xanh 18 lần, vàng 6 lần. Tổng số lượt?",
+      "opts": [
+        "37",
+        "35",
+        "36"
+      ],
+      "correct": 2,
+      "explain": "12+18+6 = 36."
+    },
+    {
+      "type": "tl",
+      "q": "Tung xu 32 lần, sấp 14, ngửa 18. Mặt nào xuất hiện nhiều hơn?",
+      "answer": "Mặt ngửa",
+      "accepted": [
+        "Mặt ngửa",
+        "ngửa"
+      ],
+      "explain": "18 lớn hơn 14."
+    },
+    {
+      "type": "tl",
+      "q": "Trong 45 lần thử, sự kiện E xảy ra 13 lần. Nếu thử thêm 2 lần và cả hai đều có E, E xuất hiện tổng cộng bao nhiêu lần? (Chỉ nhập số.)",
+      "answer": "15",
+      "accepted": [
+        "15"
+      ],
+      "explain": "13+2 = 15."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk2-24",
+  "bank": "V2",
+  "term": 2,
+  "title": "Bài 24: Chiếc rễ đa tròn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong sân có một cành cây uốn cong. Cô giáo kể rằng người chăm vườn đã nhẹ nhàng tạo hình cho cây khi còn nhỏ. Các bạn ngắm cây, đi theo lối và không bẻ cành.\nVì sao không bẻ cành?",
+      "opts": [
+        "Để cây chết",
+        "Để cây tiếp tục phát triển",
+        "Để thay cây bằng đồ nhựa"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Để cây tiếp tục phát triển. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong sân có một cành cây uốn cong. Cô giáo kể rằng người chăm vườn đã nhẹ nhàng tạo hình cho cây khi còn nhỏ. Các bạn ngắm cây, đi theo lối và không bẻ cành.\nNgười chăm vườn tạo hình khi nào?",
+      "opts": [
+        "Khi cây đã khô",
+        "Khi cây còn nhỏ",
+        "Khi không có cây"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Khi cây còn nhỏ. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong sân có một cành cây uốn cong. Cô giáo kể rằng người chăm vườn đã nhẹ nhàng tạo hình cho cây khi còn nhỏ. Các bạn ngắm cây, đi theo lối và không bẻ cành.\nCách giữ gìn vườn trường phù hợp?",
+      "opts": [
+        "Trèo và bẻ cành",
+        "Đi theo lối, không phá cây",
+        "Giẫm lên gốc"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Đi theo lối, không phá cây. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu đặc điểm của cành?",
+      "opts": [
+        "Cành cây cong.",
+        "Cô giáo kể chuyện.",
+        "Các bạn ngắm cây."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Cành cây cong.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Chiếc rễ đa tròn”.",
+      "opts": [
+        "uốn",
+        "cành",
+        "cong"
+      ],
+      "correct": 0,
+      "explain": "“uốn” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Chiếc rễ đa tròn”.",
+      "opts": [
+        "uốn",
+        "cong",
+        "cành"
+      ],
+      "correct": 1,
+      "explain": "“cong” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Cành cây được tạo hình uốn … khi còn nhỏ.",
+      "opts": [
+        "con",
+        "công",
+        "cong"
+      ],
+      "correct": 2,
+      "explain": "Trong câu này, cách viết đúng là “cong”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Trong sân có một cành cây uốn cong,",
+        "Trong sân có một cành cây uốn cong.",
+        "trong sân có một cành cây uốn cong."
+      ],
+      "correct": 1,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong sân có một cành cây uốn cong. Cô giáo kể rằng người chăm vườn đã nhẹ nhàng tạo hình cho cây khi còn nhỏ. Các bạn ngắm cây, đi theo lối và không bẻ cành.\nCành cây nằm ở đâu? (Viết ngắn gọn, có dấu.)",
+      "answer": "trong sân",
+      "accepted": [
+        "trong sân"
+      ],
+      "explain": "Đáp án mẫu: trong sân. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong sân có một cành cây uốn cong. Cô giáo kể rằng người chăm vườn đã nhẹ nhàng tạo hình cho cây khi còn nhỏ. Các bạn ngắm cây, đi theo lối và không bẻ cành.\nAi kể chuyện cho các bạn? (Viết ngắn gọn, có dấu.)",
+      "answer": "cô giáo",
+      "accepted": [
+        "cô giáo"
+      ],
+      "explain": "Đáp án mẫu: cô giáo. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

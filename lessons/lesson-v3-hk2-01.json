@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk2-01",
+  "bank": "V3",
+  "term": 2,
+  "title": "Bài 1: Bầu trời",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBa buổi sáng liên tiếp, Minh vẽ màu trời vào sổ. Ngày đầu trời xanh, ngày thứ hai có nhiều mây xám, ngày thứ ba mây trắng trôi trên nền xanh. Minh nhận ra bầu trời quen thuộc vẫn có nhiều thay đổi đáng quan sát.\nVì sao Minh quan sát trong ba ngày?",
+      "opts": [
+        "Để nhận ra sự thay đổi của bầu trời",
+        "Để giữ màu trời luôn giống nhau",
+        "Để đếm số trang sổ"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Để nhận ra sự thay đổi của bầu trời. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBa buổi sáng liên tiếp, Minh vẽ màu trời vào sổ. Ngày đầu trời xanh, ngày thứ hai có nhiều mây xám, ngày thứ ba mây trắng trôi trên nền xanh. Minh nhận ra bầu trời quen thuộc vẫn có nhiều thay đổi đáng quan sát.\nChi tiết nào chứng minh bầu trời thay đổi?",
+      "opts": [
+        "Minh quan sát vào buổi sáng",
+        "Minh dùng một cuốn sổ",
+        "Màu và lượng mây khác nhau qua các ngày"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Màu và lượng mây khác nhau qua các ngày. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBa buổi sáng liên tiếp, Minh vẽ màu trời vào sổ. Ngày đầu trời xanh, ngày thứ hai có nhiều mây xám, ngày thứ ba mây trắng trôi trên nền xanh. Minh nhận ra bầu trời quen thuộc vẫn có nhiều thay đổi đáng quan sát.\nCách nào giúp Minh tiếp tục tìm hiểu?",
+      "opts": [
+        "Chỉ vẽ lại hình của ngày đầu",
+        "Chọn màu theo ý thích mà không nhìn trời",
+        "Ghi thêm thời điểm và đặc điểm trời mỗi ngày"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Ghi thêm thời điểm và đặc điểm trời mỗi ngày. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào diễn tả sự thay đổi của bầu trời rõ nhất?",
+      "opts": [
+        "Bầu trời ở trên cao.",
+        "Sáng trời xanh, đến trưa mây xám kéo đến.",
+        "Em có một cuốn sổ."
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Sáng trời xanh, đến trưa mây xám kéo đến.. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Bầu trời”, từ ngữ nào chỉ đặc điểm?",
+      "opts": [
+        "bầu trời",
+        "quan sát",
+        "xanh"
+      ],
+      "correct": 2,
+      "explain": "“xanh” là từ ngữ chỉ đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – hoạt động?",
+      "opts": [
+        "bầu trời – quan sát",
+        "xanh – bầu trời",
+        "quan sát – xanh"
+      ],
+      "correct": 0,
+      "explain": "“bầu trời – quan sát” lần lượt chỉ sự vật – hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Mây trắng … trên nền trời.",
+      "opts": [
+        "trôi",
+        "chôi",
+        "trồi"
+      ],
+      "correct": 0,
+      "explain": "Cách viết phù hợp trong câu là “trôi”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Ba buổi sáng liên tiếp, Minh vẽ màu trời vào sổ,",
+        "ba buổi sáng liên tiếp, Minh vẽ màu trời vào sổ.",
+        "Ba buổi sáng liên tiếp, Minh vẽ màu trời vào sổ."
+      ],
+      "correct": 2,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBa buổi sáng liên tiếp, Minh vẽ màu trời vào sổ. Ngày đầu trời xanh, ngày thứ hai có nhiều mây xám, ngày thứ ba mây trắng trôi trên nền xanh. Minh nhận ra bầu trời quen thuộc vẫn có nhiều thay đổi đáng quan sát.\nMinh quan sát trong mấy ngày? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "ba",
+      "accepted": [
+        "ba",
+        "3",
+        "ba ngày",
+        "3 ngày"
+      ],
+      "explain": "Đáp án mẫu: ba. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBa buổi sáng liên tiếp, Minh vẽ màu trời vào sổ. Ngày đầu trời xanh, ngày thứ hai có nhiều mây xám, ngày thứ ba mây trắng trôi trên nền xanh. Minh nhận ra bầu trời quen thuộc vẫn có nhiều thay đổi đáng quan sát.\nNgày thứ hai mây có màu gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "xám",
+      "accepted": [
+        "xám"
+      ],
+      "explain": "Đáp án mẫu: xám. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

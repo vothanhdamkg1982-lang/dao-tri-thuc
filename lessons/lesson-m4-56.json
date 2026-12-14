@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m4-56",
+  "bank": "M4",
+  "term": 2,
+  "title": "Bài 56: Rút gọn phân số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Rút gọn 2/8 đến tối giản.",
+      "opts": [
+        "1/2",
+        "0",
+        "1/4"
+      ],
+      "correct": 2,
+      "explain": "Chia cả tử và mẫu cho 2, được 1/4."
+    },
+    {
+      "type": "mc",
+      "q": "Rút gọn 30/35 đến tối giản.",
+      "opts": [
+        "1",
+        "6/7",
+        "5/7"
+      ],
+      "correct": 1,
+      "explain": "Chia cả tử và mẫu cho 5, được 6/7."
+    },
+    {
+      "type": "mc",
+      "q": "Rút gọn 4/10 đến tối giản.",
+      "opts": [
+        "2/5",
+        "3/5",
+        "1/5"
+      ],
+      "correct": 0,
+      "explain": "Chia cả tử và mẫu cho 2, được 2/5."
+    },
+    {
+      "type": "mc",
+      "q": "Rút gọn 6/15 đến tối giản.",
+      "opts": [
+        "3/5",
+        "1/5",
+        "2/5"
+      ],
+      "correct": 2,
+      "explain": "Chia cả tử và mẫu cho 3, được 2/5."
+    },
+    {
+      "type": "mc",
+      "q": "Rút gọn 10/12 đến tối giản.",
+      "opts": [
+        "2/3",
+        "5/6",
+        "1"
+      ],
+      "correct": 1,
+      "explain": "Chia cả tử và mẫu cho 2, được 5/6."
+    },
+    {
+      "type": "mc",
+      "q": "Rút gọn 15/35 đến tối giản.",
+      "opts": [
+        "2/7",
+        "4/7",
+        "3/7"
+      ],
+      "correct": 2,
+      "explain": "Chia cả tử và mẫu cho 5, được 3/7."
+    },
+    {
+      "type": "mc",
+      "q": "Rút gọn 12/18 đến tối giản.",
+      "opts": [
+        "2/3",
+        "1/3",
+        "1"
+      ],
+      "correct": 0,
+      "explain": "Chia cả tử và mẫu cho 6, được 2/3."
+    },
+    {
+      "type": "mc",
+      "q": "Rút gọn 36/45 đến tối giản.",
+      "opts": [
+        "4/5",
+        "1",
+        "3/5"
+      ],
+      "correct": 0,
+      "explain": "Chia cả tử và mẫu cho 9, được 4/5."
+    },
+    {
+      "type": "tl",
+      "q": "Rút gọn 18/99 đến tối giản.",
+      "answer": "2/11",
+      "accepted": [
+        "2/11"
+      ],
+      "explain": "Chia cả tử và mẫu cho 9, được 2/11."
+    },
+    {
+      "type": "tl",
+      "q": "Rút gọn 18/21 đến tối giản.",
+      "answer": "6/7",
+      "accepted": [
+        "6/7"
+      ],
+      "explain": "Chia cả tử và mẫu cho 3, được 6/7."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk1-06",
+  "bank": "V2",
+  "term": 1,
+  "title": "Bài 6: Một giờ học",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ kể chuyện, Huy nói rất nhỏ vì hồi hộp. Cô giáo gợi ý Huy nhìn các bạn và kể từng câu. Các bạn chăm chú lắng nghe, Huy dần tự tin.\nVì sao ban đầu Huy nói nhỏ?",
+      "opts": [
+        "Huy không nghe được",
+        "Huy quên đến lớp",
+        "Huy hồi hộp"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Huy hồi hộp. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ kể chuyện, Huy nói rất nhỏ vì hồi hộp. Cô giáo gợi ý Huy nhìn các bạn và kể từng câu. Các bạn chăm chú lắng nghe, Huy dần tự tin.\nĐiều gì giúp Huy tự tin hơn?",
+      "opts": [
+        "Các bạn cười chê",
+        "Cô hướng dẫn, bạn lắng nghe",
+        "Huy bỏ cuộc"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Cô hướng dẫn, bạn lắng nghe. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ kể chuyện, Huy nói rất nhỏ vì hồi hộp. Cô giáo gợi ý Huy nhìn các bạn và kể từng câu. Các bạn chăm chú lắng nghe, Huy dần tự tin.\nKhi bạn đang kể, em nên làm gì?",
+      "opts": [
+        "Nghe hết lời bạn",
+        "Quay đi trò chuyện",
+        "Nói chen vào"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Nghe hết lời bạn. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào phù hợp để động viên?",
+      "opts": [
+        "Bạn kể dở quá!",
+        "Bạn cứ kể từ từ nhé!",
+        "Bạn đừng kể nữa!"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Bạn cứ kể từ từ nhé!. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Một giờ học”.",
+      "opts": [
+        "lắng nghe",
+        "cô giáo",
+        "hồi hộp"
+      ],
+      "correct": 0,
+      "explain": "“lắng nghe” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Một giờ học”.",
+      "opts": [
+        "lắng nghe",
+        "hồi hộp",
+        "cô giáo"
+      ],
+      "correct": 1,
+      "explain": "“hồi hộp” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Huy dần tự … khi kể chuyện trước lớp.",
+      "opts": [
+        "tinn",
+        "tinh",
+        "tin"
+      ],
+      "correct": 2,
+      "explain": "Trong câu này, cách viết đúng là “tin”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "trong giờ kể chuyện, Huy nói rất nhỏ vì hồi hộp.",
+        "Trong giờ kể chuyện, Huy nói rất nhỏ vì hồi hộp.",
+        "Trong giờ kể chuyện, Huy nói rất nhỏ vì hồi hộp,"
+      ],
+      "correct": 1,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ kể chuyện, Huy nói rất nhỏ vì hồi hộp. Cô giáo gợi ý Huy nhìn các bạn và kể từng câu. Các bạn chăm chú lắng nghe, Huy dần tự tin.\nHuy làm gì trong giờ học? (Viết ngắn gọn, có dấu.)",
+      "answer": "kể chuyện",
+      "accepted": [
+        "kể chuyện"
+      ],
+      "explain": "Đáp án mẫu: kể chuyện. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ kể chuyện, Huy nói rất nhỏ vì hồi hộp. Cô giáo gợi ý Huy nhìn các bạn và kể từng câu. Các bạn chăm chú lắng nghe, Huy dần tự tin.\nCô gợi ý Huy nhìn ai? (Viết ngắn gọn, có dấu.)",
+      "answer": "các bạn",
+      "accepted": [
+        "các bạn"
+      ],
+      "explain": "Đáp án mẫu: các bạn. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

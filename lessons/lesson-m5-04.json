@@ -1,0 +1,124 @@
+{
+  "v": 1,
+  "id": "lesson-m5-04",
+  "bank": "M5",
+  "term": 1,
+  "title": "Bài 4: Phân số thập phân",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Phân số nào là phân số thập phân bằng 7/10 và có mẫu số 100?",
+      "opts": [
+        "70/10",
+        "70/100",
+        "7/100"
+      ],
+      "correct": 1,
+      "explain": "Nhân cả tử và mẫu với 10."
+    },
+    {
+      "type": "mc",
+      "q": "Phân số nào là phân số thập phân bằng 4/10 và có mẫu số 100?",
+      "opts": [
+        "4/100",
+        "40/10",
+        "40/100"
+      ],
+      "correct": 2,
+      "explain": "Nhân cả tử và mẫu với 10."
+    },
+    {
+      "type": "mc",
+      "q": "Phân số nào là phân số thập phân bằng 92/100 và có mẫu số 1000?",
+      "opts": [
+        "920/100",
+        "920/1000",
+        "92/1000"
+      ],
+      "correct": 1,
+      "explain": "Nhân cả tử và mẫu với 10."
+    },
+    {
+      "type": "mc",
+      "q": "Phân số nào là phân số thập phân bằng 656/1000 và có mẫu số 10000?",
+      "opts": [
+        "656/10000",
+        "6560/1000",
+        "6560/10000"
+      ],
+      "correct": 2,
+      "explain": "Nhân cả tử và mẫu với 10."
+    },
+    {
+      "type": "mc",
+      "q": "Phân số nào là phân số thập phân bằng 5/10 và có mẫu số 100?",
+      "opts": [
+        "50/100",
+        "50/10",
+        "5/100"
+      ],
+      "correct": 0,
+      "explain": "Nhân cả tử và mẫu với 10."
+    },
+    {
+      "type": "mc",
+      "q": "Phân số nào là phân số thập phân bằng 30/1000 và có mẫu số 10000?",
+      "opts": [
+        "300/10000",
+        "30/10000",
+        "300/1000"
+      ],
+      "correct": 0,
+      "explain": "Nhân cả tử và mẫu với 10."
+    },
+    {
+      "type": "mc",
+      "q": "Phân số nào là phân số thập phân bằng 91/100 và có mẫu số 1000?",
+      "opts": [
+        "910/1000",
+        "910/100",
+        "91/1000"
+      ],
+      "correct": 0,
+      "explain": "Nhân cả tử và mẫu với 10."
+    },
+    {
+      "type": "mc",
+      "q": "Phân số nào là phân số thập phân bằng 138/1000 và có mẫu số 10000?",
+      "opts": [
+        "1380/10000",
+        "138/10000",
+        "1380/1000"
+      ],
+      "correct": 0,
+      "explain": "Nhân cả tử và mẫu với 10."
+    },
+    {
+      "type": "tl",
+      "q": "Phân số nào là phân số thập phân bằng 47/100 và có mẫu số 1000?",
+      "answer": "470/1000",
+      "accepted": [
+        "470/1000",
+        "94/200",
+        "141/300",
+        "188/400",
+        "235/500"
+      ],
+      "explain": "Nhân cả tử và mẫu với 10."
+    },
+    {
+      "type": "tl",
+      "q": "Phân số nào là phân số thập phân bằng 8/10 và có mẫu số 100?",
+      "answer": "80/100",
+      "accepted": [
+        "80/100",
+        "8/10",
+        "12/15",
+        "16/20",
+        "20/25",
+        "40/50"
+      ],
+      "explain": "Nhân cả tử và mẫu với 10."
+    }
+  ]
+}

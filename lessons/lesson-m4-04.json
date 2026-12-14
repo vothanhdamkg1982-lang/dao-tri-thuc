@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m4-04",
+  "bank": "M4",
+  "term": 1,
+  "title": "Bài 4: Biểu thức chứa chữ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Với m = 47, n = 8, tính m × n + 7.",
+      "opts": [
+        "382",
+        "384",
+        "383"
+      ],
+      "correct": 2,
+      "explain": "47 × 8+7 = 383."
+    },
+    {
+      "type": "mc",
+      "q": "Với a = 41, b = 5, tính (a − b) × 6.",
+      "opts": [
+        "215",
+        "217",
+        "216"
+      ],
+      "correct": 2,
+      "explain": "(41-5) × 6 = 216."
+    },
+    {
+      "type": "mc",
+      "q": "Với x = 140, y = 4, tính x : y + 4.",
+      "opts": [
+        "38",
+        "40",
+        "39"
+      ],
+      "correct": 2,
+      "explain": "140 : 4+4 = 39."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật dài a = 39 cm, rộng b = 7 cm. Tính (a + b) × 2.",
+      "opts": [
+        "92",
+        "91",
+        "93"
+      ],
+      "correct": 0,
+      "explain": "(39+7) × 2 = 92."
+    },
+    {
+      "type": "mc",
+      "q": "Với m = 25, tính 5 × m − 6.",
+      "opts": [
+        "120",
+        "119",
+        "118"
+      ],
+      "correct": 1,
+      "explain": "5 × 25-6 = 119."
+    },
+    {
+      "type": "mc",
+      "q": "Với m = 46, n = 6, tính m × n + 6.",
+      "opts": [
+        "282",
+        "281",
+        "283"
+      ],
+      "correct": 0,
+      "explain": "46 × 6+6 = 282."
+    },
+    {
+      "type": "mc",
+      "q": "Với a = 26, b = 5, tính (a − b) × 7.",
+      "opts": [
+        "146",
+        "147",
+        "148"
+      ],
+      "correct": 1,
+      "explain": "(26-5) × 7 = 147."
+    },
+    {
+      "type": "mc",
+      "q": "Với x = 156, y = 4, tính x : y + 6.",
+      "opts": [
+        "44",
+        "46",
+        "45"
+      ],
+      "correct": 2,
+      "explain": "156 : 4+6 = 45."
+    },
+    {
+      "type": "tl",
+      "q": "Hình chữ nhật dài a = 30 cm, rộng b = 4 cm. Tính (a + b) × 2. (Chỉ nhập số.)",
+      "answer": "68",
+      "accepted": [
+        "68",
+        "68 cm",
+        "68cm"
+      ],
+      "explain": "(30+4) × 2 = 68."
+    },
+    {
+      "type": "tl",
+      "q": "Với m = 42, tính 3 × m − 7. (Chỉ nhập số.)",
+      "answer": "119",
+      "accepted": [
+        "119"
+      ],
+      "explain": "3 × 42-7 = 119."
+    }
+  ]
+}

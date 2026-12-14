@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m3-64",
+  "bank": "M3",
+  "term": 2,
+  "title": "Bài 64: Phép trừ trong phạm vi 100 000",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Kho có 28299 kg gạo, xuất 17248 kg. Còn bao nhiêu kg?",
+      "opts": [
+        "11051",
+        "11151",
+        "11041"
+      ],
+      "correct": 0,
+      "explain": "28299 - 17248 = 11051."
+    },
+    {
+      "type": "mc",
+      "q": "Hiệu của 28306 và 17248 là?",
+      "opts": [
+        "11051",
+        "11061",
+        "11058"
+      ],
+      "correct": 2,
+      "explain": "28306 - 17248 = 11058."
+    },
+    {
+      "type": "mc",
+      "q": "Đội một trồng 28299 cây, đội hai trồng 17248 cây. Đội một hơn bao nhiêu cây?",
+      "opts": [
+        "11061",
+        "11041",
+        "11051"
+      ],
+      "correct": 2,
+      "explain": "28299 - 17248 = 11051."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 28319 - 17268.",
+      "opts": [
+        "11051",
+        "11031",
+        "11071"
+      ],
+      "correct": 0,
+      "explain": "Hai số cùng tăng 20 nên hiệu không đổi."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu số bị trừ là 28299 và số trừ tăng từ 17248 lên 17258, hiệu mới là?",
+      "opts": [
+        "11051",
+        "11061",
+        "11041"
+      ],
+      "correct": 2,
+      "explain": "28299 - 17258 = 11041."
+    },
+    {
+      "type": "mc",
+      "q": "Phép tính nào kiểm tra đúng 28299 - 17248 = 11051?",
+      "opts": [
+        "11051 + 17248 = 28299",
+        "17248 - 11051 = 28299",
+        "28299 + 17248 = 11051"
+      ],
+      "correct": 0,
+      "explain": "Lấy hiệu cộng số trừ được số bị trừ."
+    },
+    {
+      "type": "mc",
+      "q": "Bể có 28309 lít, dùng 17251 lít. Còn bao nhiêu lít?",
+      "opts": [
+        "11058",
+        "11051",
+        "11064"
+      ],
+      "correct": 0,
+      "explain": "28309 - 17251 = 11058."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 28304 - 17243.",
+      "opts": [
+        "11061",
+        "11051",
+        "11056"
+      ],
+      "correct": 0,
+      "explain": "28304 - 17243 = 11061."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 28308 - 17252. (Nhập số.)",
+      "answer": "11056",
+      "accepted": [
+        "11056",
+        "11 056"
+      ],
+      "explain": "28308 - 17252 = 11056."
+    },
+    {
+      "type": "tl",
+      "q": "Quỹ có 28329 đồng, chi 17268 đồng. Còn bao nhiêu đồng? (Chỉ nhập số.)",
+      "answer": "11061",
+      "accepted": [
+        "11061",
+        "11061 đồng",
+        "11061đồng",
+        "11 061"
+      ],
+      "explain": "28329 - 17268 = 11061."
+    }
+  ]
+}

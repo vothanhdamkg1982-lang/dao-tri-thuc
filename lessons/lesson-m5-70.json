@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m5-70",
+  "bank": "M5",
+  "term": 2,
+  "title": "Bài 70: Ôn tập tỉ số, tỉ số phần trăm",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Có 72 bạn chọn cờ vua trong tổng 240 bạn. Tỉ số số bạn chọn cờ vua và tổng số bạn (phân số tối giản)?",
+      "opts": [
+        "3/10",
+        "1/5",
+        "2/5"
+      ],
+      "correct": 0,
+      "explain": "72 : 240 = 3/10."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 96, tỉ số số bé và số lớn là 2/6. Tìm số bé.",
+      "opts": [
+        "96",
+        "72",
+        "24"
+      ],
+      "correct": 2,
+      "explain": "Tổng số phần là 8; một phần bằng 12; số cần tìm bằng 12 × 2 = 24."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có hiệu 5, tỉ số số bé và số lớn là 3/4. Tìm số lớn.",
+      "opts": [
+        "5",
+        "20",
+        "15"
+      ],
+      "correct": 1,
+      "explain": "Hiệu số phần là 1; một phần bằng 5; số cần tìm bằng 5 × 4 = 20."
+    },
+    {
+      "type": "mc",
+      "q": "Trong 380 sản phẩm có 76 sản phẩm màu xanh. Chiếm bao nhiêu phần trăm?",
+      "opts": [
+        "21",
+        "20",
+        "19"
+      ],
+      "correct": 1,
+      "explain": "76 × 100 : 380 = 20."
+    },
+    {
+      "type": "mc",
+      "q": "Một thư viện có 360 sách, trong đó 30% là truyện. Có bao nhiêu truyện?",
+      "opts": [
+        "109",
+        "107",
+        "108"
+      ],
+      "correct": 2,
+      "explain": "360 × 30 : 100 = 108."
+    },
+    {
+      "type": "mc",
+      "q": "Có 30 bạn chọn cờ vua trong tổng 200 bạn. Tỉ số số bạn chọn cờ vua và tổng số bạn (phân số tối giản)?",
+      "opts": [
+        "1/5",
+        "3/20",
+        "1/10"
+      ],
+      "correct": 1,
+      "explain": "30 : 200 = 3/20."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 102, tỉ số số bé và số lớn là 1/5. Tìm số bé.",
+      "opts": [
+        "17",
+        "85",
+        "102"
+      ],
+      "correct": 0,
+      "explain": "Tổng số phần là 6; một phần bằng 17; số cần tìm bằng 17 × 1 = 17."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có hiệu 25, tỉ số số bé và số lớn là 3/4. Tìm số lớn.",
+      "opts": [
+        "25",
+        "75",
+        "100"
+      ],
+      "correct": 2,
+      "explain": "Hiệu số phần là 1; một phần bằng 25; số cần tìm bằng 25 × 4 = 100."
+    },
+    {
+      "type": "tl",
+      "q": "Trong 240 sản phẩm có 96 sản phẩm màu xanh. Chiếm bao nhiêu phần trăm? (Chỉ nhập số.)",
+      "answer": "40",
+      "accepted": [
+        "40",
+        "40 %",
+        "40%"
+      ],
+      "explain": "96 × 100 : 240 = 40."
+    },
+    {
+      "type": "tl",
+      "q": "Một thư viện có 40 sách, trong đó 20% là truyện. Có bao nhiêu truyện? (Chỉ nhập số.)",
+      "answer": "8",
+      "accepted": [
+        "8"
+      ],
+      "explain": "40 × 20 : 100 = 8."
+    }
+  ]
+}

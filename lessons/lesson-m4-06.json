@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m4-06",
+  "bank": "M4",
+  "term": 1,
+  "title": "Bài 6: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trong số 30248, giá trị của chữ số ở hàng chục nghìn là bao nhiêu?",
+      "opts": [
+        "50000",
+        "40000",
+        "30000"
+      ],
+      "correct": 2,
+      "explain": "3 × 10000 = 30000."
+    },
+    {
+      "type": "mc",
+      "q": "Tổng 86372 kg, xuất 5099 kg. Còn bao nhiêu kg?",
+      "opts": [
+        "81274",
+        "81273",
+        "81272"
+      ],
+      "correct": 1,
+      "explain": "86372-5099 = 81273."
+    },
+    {
+      "type": "mc",
+      "q": "Từ 46486 đến 46494, kể cả hai đầu, có bao nhiêu số chẵn?",
+      "opts": [
+        "6",
+        "4",
+        "5"
+      ],
+      "correct": 2,
+      "explain": "4+1 = 5."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật dài a = 16 cm, rộng b = 8 cm. Tính (a + b) × 2.",
+      "opts": [
+        "47",
+        "48",
+        "49"
+      ],
+      "correct": 1,
+      "explain": "(16+8) × 2 = 48."
+    },
+    {
+      "type": "mc",
+      "q": "Vườn có 15 cây cam, cây xoài gấp 7 lần cây cam, cây ổi ít hơn xoài 6 cây. Tổng số cây?",
+      "opts": [
+        "220",
+        "219",
+        "218"
+      ],
+      "correct": 1,
+      "explain": "15+15 × 7+(15 × 7-6) = 219."
+    },
+    {
+      "type": "mc",
+      "q": "Trong số 54418, giá trị của chữ số ở hàng chục nghìn là bao nhiêu?",
+      "opts": [
+        "50000",
+        "70000",
+        "60000"
+      ],
+      "correct": 0,
+      "explain": "5 × 10000 = 50000."
+    },
+    {
+      "type": "mc",
+      "q": "Tổng 79817 kg, xuất 8261 kg. Còn bao nhiêu kg?",
+      "opts": [
+        "71556",
+        "71557",
+        "71555"
+      ],
+      "correct": 0,
+      "explain": "79817-8261 = 71556."
+    },
+    {
+      "type": "mc",
+      "q": "Từ 94254 đến 94264, kể cả hai đầu, có bao nhiêu số chẵn?",
+      "opts": [
+        "5",
+        "6",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "5+1 = 6."
+    },
+    {
+      "type": "tl",
+      "q": "Hình chữ nhật dài a = 36 cm, rộng b = 9 cm. Tính (a + b) × 2. (Chỉ nhập số.)",
+      "answer": "90",
+      "accepted": [
+        "90",
+        "90 cm",
+        "90cm"
+      ],
+      "explain": "(36+9) × 2 = 90."
+    },
+    {
+      "type": "tl",
+      "q": "Vườn có 13 cây cam, cây xoài gấp 6 lần cây cam, cây ổi ít hơn xoài 6 cây. Tổng số cây? (Chỉ nhập số.)",
+      "answer": "163",
+      "accepted": [
+        "163"
+      ],
+      "explain": "13+13 × 6+(13 × 6-6) = 163."
+    }
+  ]
+}

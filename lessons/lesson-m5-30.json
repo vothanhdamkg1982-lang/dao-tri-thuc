@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m5-30",
+  "bank": "M5",
+  "term": 1,
+  "title": "Bài 30: Ôn tập số thập phân",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Số gồm 57 đơn vị và 9 phần trăm viết thế nào?",
+      "opts": [
+        "66",
+        "57,09",
+        "57,9"
+      ],
+      "correct": 1,
+      "explain": "Chữ số hàng phần trăm đứng ở vị trí thứ hai sau dấu phẩy."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 2,8 … 2,8.",
+      "opts": [
+        ">",
+        "=",
+        "<"
+      ],
+      "correct": 1,
+      "explain": "So sánh phần nguyên rồi từng hàng thập phân, thêm chữ số 0 cuối phần thập phân nếu cần."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn 1,05 đến hàng phần mười.",
+      "opts": [
+        "1,2",
+        "1",
+        "1,1"
+      ],
+      "correct": 2,
+      "explain": "Xem chữ số ngay bên phải hàng làm tròn; từ 5 trở lên thì tăng 1."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ số ở hàng phần trăm của số 2,07 là bao nhiêu?",
+      "opts": [
+        "6",
+        "8",
+        "7"
+      ],
+      "correct": 2,
+      "explain": "Hàng phần trăm là chữ số thứ hai sau dấu phẩy."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 3,6 … 3,51.",
+      "opts": [
+        "<",
+        "=",
+        ">"
+      ],
+      "correct": 2,
+      "explain": "So sánh phần nguyên rồi từng hàng thập phân, thêm chữ số 0 cuối phần thập phân nếu cần."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn 6,78 đến hàng phần mười.",
+      "opts": [
+        "6,8",
+        "6,9",
+        "6,7"
+      ],
+      "correct": 0,
+      "explain": "Xem chữ số ngay bên phải hàng làm tròn; từ 5 trở lên thì tăng 1."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ số ở hàng phần trăm của số 9,16 là bao nhiêu?",
+      "opts": [
+        "6",
+        "7",
+        "5"
+      ],
+      "correct": 0,
+      "explain": "Hàng phần trăm là chữ số thứ hai sau dấu phẩy."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 5,4 … 5,39.",
+      "opts": [
+        ">",
+        "=",
+        "<"
+      ],
+      "correct": 0,
+      "explain": "So sánh phần nguyên rồi từng hàng thập phân, thêm chữ số 0 cuối phần thập phân nếu cần."
+    },
+    {
+      "type": "tl",
+      "q": "Làm tròn 8,53 đến hàng đơn vị. (Chỉ nhập số.)",
+      "answer": "9",
+      "accepted": [
+        "9"
+      ],
+      "explain": "Xem chữ số ngay bên phải hàng làm tròn; từ 5 trở lên thì tăng 1."
+    },
+    {
+      "type": "tl",
+      "q": "Số gồm 11 đơn vị và 1 phần trăm viết thế nào? (Chỉ nhập số; dùng dấu phẩy cho phần thập phân.)",
+      "answer": "11,01",
+      "accepted": [
+        "11,01",
+        "11.01"
+      ],
+      "explain": "Chữ số hàng phần trăm đứng ở vị trí thứ hai sau dấu phẩy."
+    }
+  ]
+}

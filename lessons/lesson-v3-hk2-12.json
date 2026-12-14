@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk2-12",
+  "bank": "V3",
+  "term": 2,
+  "title": "Bài 12: Tay trái và tay phải",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi gấp hộp giấy, Đức dùng một tay giữ mép giấy, tay còn lại miết nếp gấp. Em thử chỉ dùng một tay và thấy việc khó hơn. Đức kể với bạn rằng mỗi tay có thể làm một nhiệm vụ khác nhau, phối hợp tốt giúp công việc dễ dàng.\nVì sao dùng hai tay dễ gấp hộp hơn?",
+      "opts": [
+        "Giấy tự gấp khi có hai tay",
+        "Hai tay làm giấy đổi màu",
+        "Hai tay phối hợp giữ giấy và miết nếp"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Hai tay phối hợp giữ giấy và miết nếp. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi gấp hộp giấy, Đức dùng một tay giữ mép giấy, tay còn lại miết nếp gấp. Em thử chỉ dùng một tay và thấy việc khó hơn. Đức kể với bạn rằng mỗi tay có thể làm một nhiệm vụ khác nhau, phối hợp tốt giúp công việc dễ dàng.\nViệc thử một tay giúp Đức hiểu gì?",
+      "opts": [
+        "Một tay luôn làm mọi việc nhanh hơn",
+        "Không cần thực hành để kiểm tra",
+        "Vai trò của sự phối hợp"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Vai trò của sự phối hợp. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi gấp hộp giấy, Đức dùng một tay giữ mép giấy, tay còn lại miết nếp gấp. Em thử chỉ dùng một tay và thấy việc khó hơn. Đức kể với bạn rằng mỗi tay có thể làm một nhiệm vụ khác nhau, phối hợp tốt giúp công việc dễ dàng.\nTình huống nào có ý nghĩa tương tự?",
+      "opts": [
+        "Hai bạn cùng giành một chiếc kéo",
+        "Hai bạn phân việc giữ và dán mô hình",
+        "Một bạn bỏ hết việc cho bạn khác"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Hai bạn phân việc giữ và dán mô hình. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Trong câu “Đức miết nếp gấp bằng tay”, cụm từ nào trả lời câu hỏi “Bằng gì?”?",
+      "opts": [
+        "Đức",
+        "bằng tay",
+        "nếp gấp"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: bằng tay. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Tay trái và tay phải”, từ ngữ nào chỉ hoạt động?",
+      "opts": [
+        "dễ dàng",
+        "mép giấy",
+        "miết"
+      ],
+      "correct": 2,
+      "explain": "“miết” là từ ngữ chỉ hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – đặc điểm?",
+      "opts": [
+        "miết – mép giấy",
+        "dễ dàng – miết",
+        "mép giấy – dễ dàng"
+      ],
+      "correct": 2,
+      "explain": "“mép giấy – dễ dàng” lần lượt chỉ sự vật – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Đức … nếp gấp bằng tay.",
+      "opts": [
+        "miếc",
+        "miệt",
+        "miết"
+      ],
+      "correct": 2,
+      "explain": "Cách viết phù hợp trong câu là “miết”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Khi gấp hộp giấy, Đức dùng một tay giữ mép giấy, tay còn lại miết nếp gấp,",
+        "Khi gấp hộp giấy, Đức dùng một tay giữ mép giấy, tay còn lại miết nếp gấp.",
+        "khi gấp hộp giấy, Đức dùng một tay giữ mép giấy, tay còn lại miết nếp gấp."
+      ],
+      "correct": 1,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi gấp hộp giấy, Đức dùng một tay giữ mép giấy, tay còn lại miết nếp gấp. Em thử chỉ dùng một tay và thấy việc khó hơn. Đức kể với bạn rằng mỗi tay có thể làm một nhiệm vụ khác nhau, phối hợp tốt giúp công việc dễ dàng.\nĐức đang làm vật gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "hộp giấy",
+      "accepted": [
+        "hộp giấy"
+      ],
+      "explain": "Đáp án mẫu: hộp giấy. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nKhi gấp hộp giấy, Đức dùng một tay giữ mép giấy, tay còn lại miết nếp gấp. Em thử chỉ dùng một tay và thấy việc khó hơn. Đức kể với bạn rằng mỗi tay có thể làm một nhiệm vụ khác nhau, phối hợp tốt giúp công việc dễ dàng.\nMột tay Đức làm gì với mép giấy? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "giữ",
+      "accepted": [
+        "giữ",
+        "giữ mép giấy"
+      ],
+      "explain": "Đáp án mẫu: giữ. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

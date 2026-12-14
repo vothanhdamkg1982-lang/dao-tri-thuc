@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk2-08",
+  "bank": "V3",
+  "term": 2,
+  "title": "Bài 8: Bầy voi rừng Trường Sơn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tìm hiểu thiên nhiên, cô cho học sinh xem hình đàn voi di chuyển theo nhóm trong rừng. Cô giải thích voi cần nơi sống rộng và nguồn nước, thức ăn. Các bạn đề nghị giữ rừng và không mua đồ làm từ ngà voi. Mỗi lựa chọn nhỏ đều có thể góp phần bảo vệ loài vật.\nVì sao cần giữ nơi sống rộng cho voi?",
+      "opts": [
+        "Voi chỉ ăn được trong chuồng nhỏ",
+        "Voi không cần nước",
+        "Voi cần di chuyển và tìm thức ăn, nước"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Voi cần di chuyển và tìm thức ăn, nước. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tìm hiểu thiên nhiên, cô cho học sinh xem hình đàn voi di chuyển theo nhóm trong rừng. Cô giải thích voi cần nơi sống rộng và nguồn nước, thức ăn. Các bạn đề nghị giữ rừng và không mua đồ làm từ ngà voi. Mỗi lựa chọn nhỏ đều có thể góp phần bảo vệ loài vật.\nViệc không mua đồ từ ngà voi góp phần gì?",
+      "opts": [
+        "Giúp người mua có thêm đồ trang trí",
+        "Làm ngà voi mọc nhanh hơn",
+        "Giảm nhu cầu đối với sản phẩm từ voi"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Giảm nhu cầu đối với sản phẩm từ voi. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tìm hiểu thiên nhiên, cô cho học sinh xem hình đàn voi di chuyển theo nhóm trong rừng. Cô giải thích voi cần nơi sống rộng và nguồn nước, thức ăn. Các bạn đề nghị giữ rừng và không mua đồ làm từ ngà voi. Mỗi lựa chọn nhỏ đều có thể góp phần bảo vệ loài vật.\nNội dung chính của đoạn là gì?",
+      "opts": [
+        "Hướng dẫn nuôi voi trong nhà",
+        "So sánh giá của các đồ trang sức",
+        "Hiểu nhu cầu sống của voi để góp phần bảo vệ chúng"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Hiểu nhu cầu sống của voi để góp phần bảo vệ chúng. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu hỏi nào giúp tìm thông tin về địa điểm sinh sống của voi?",
+      "opts": [
+        "Đàn voi di chuyển khi nào?",
+        "Đàn voi sống ở đâu?",
+        "Đàn voi ăn những gì?"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Đàn voi sống ở đâu?. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Bầy voi rừng Trường Sơn”, từ ngữ nào chỉ sự vật?",
+      "opts": [
+        "rộng",
+        "di chuyển",
+        "đàn voi"
+      ],
+      "correct": 2,
+      "explain": "“đàn voi” là từ ngữ chỉ sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: hoạt động – đặc điểm?",
+      "opts": [
+        "đàn voi – di chuyển",
+        "di chuyển – rộng",
+        "rộng – đàn voi"
+      ],
+      "correct": 1,
+      "explain": "“di chuyển – rộng” lần lượt chỉ hoạt động – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Đàn voi … chuyển trong rừng.",
+      "opts": [
+        "dì",
+        "gi",
+        "di"
+      ],
+      "correct": 2,
+      "explain": "Cách viết phù hợp trong câu là “di”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Trong buổi tìm hiểu thiên nhiên, cô cho học sinh xem hình đàn voi di chuyển theo nhóm trong rừng,",
+        "Trong buổi tìm hiểu thiên nhiên, cô cho học sinh xem hình đàn voi di chuyển theo nhóm trong rừng.",
+        "trong buổi tìm hiểu thiên nhiên, cô cho học sinh xem hình đàn voi di chuyển theo nhóm trong rừng."
+      ],
+      "correct": 1,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tìm hiểu thiên nhiên, cô cho học sinh xem hình đàn voi di chuyển theo nhóm trong rừng. Cô giải thích voi cần nơi sống rộng và nguồn nước, thức ăn. Các bạn đề nghị giữ rừng và không mua đồ làm từ ngà voi. Mỗi lựa chọn nhỏ đều có thể góp phần bảo vệ loài vật.\nVoi cần những nguồn gì ngoài nơi sống? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "nước và thức ăn",
+      "accepted": [
+        "nước và thức ăn",
+        "thức ăn và nước"
+      ],
+      "explain": "Đáp án mẫu: nước và thức ăn. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong buổi tìm hiểu thiên nhiên, cô cho học sinh xem hình đàn voi di chuyển theo nhóm trong rừng. Cô giải thích voi cần nơi sống rộng và nguồn nước, thức ăn. Các bạn đề nghị giữ rừng và không mua đồ làm từ ngà voi. Mỗi lựa chọn nhỏ đều có thể góp phần bảo vệ loài vật.\nCác bạn đề nghị giữ gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "rừng",
+      "accepted": [
+        "rừng"
+      ],
+      "explain": "Đáp án mẫu: rừng. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

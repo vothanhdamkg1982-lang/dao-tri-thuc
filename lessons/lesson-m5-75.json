@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m5-75",
+  "bank": "M5",
+  "term": 2,
+  "title": "Bài 75: Ôn tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tính 2,14 + 0,6.",
+      "opts": [
+        "2,64",
+        "2,84",
+        "2,74"
+      ],
+      "correct": 2,
+      "explain": "2,14 + 0,6 = 2,74."
+    },
+    {
+      "type": "mc",
+      "q": "Có 1,007 kg gạo. Mỗi túi chứa 0,53 kg. Khối lượng gạo bằng bao nhiêu lần khối lượng mỗi túi?",
+      "opts": [
+        "1,9",
+        "1,8",
+        "2"
+      ],
+      "correct": 0,
+      "explain": "1,007 : 0,53 = 1,9."
+    },
+    {
+      "type": "mc",
+      "q": "Một thư viện có 40 sách, trong đó 20% là truyện. Có bao nhiêu truyện?",
+      "opts": [
+        "9",
+        "8",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "40 × 20 : 100 = 8."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 90, tỉ số số bé và số lớn là 4/6. Tìm số bé.",
+      "opts": [
+        "36",
+        "54",
+        "90"
+      ],
+      "correct": 0,
+      "explain": "Tổng số phần là 10; một phần bằng 9; số cần tìm bằng 9 × 4 = 36."
+    },
+    {
+      "type": "mc",
+      "q": "Hai tam giác cùng đáy 19 cm, chiều cao lần lượt 2 và 4 cm. Diện tích hơn kém bao nhiêu cm²?",
+      "opts": [
+        "18",
+        "20",
+        "19"
+      ],
+      "correct": 2,
+      "explain": "19 × 2 : 2 = 19."
+    },
+    {
+      "type": "mc",
+      "q": "Hình tròn có bán kính 9 cm. Chu vi bao nhiêu cm (lấy 3,14)?",
+      "opts": [
+        "56,42",
+        "56,62",
+        "56,52"
+      ],
+      "correct": 2,
+      "explain": "2 × 9 × 314 : 100 = 56,52."
+    },
+    {
+      "type": "mc",
+      "q": "Hộp chữ nhật thể tích 380 cm³, đáy dài 19, rộng 5 cm. Chiều cao?",
+      "opts": [
+        "5",
+        "4",
+        "3"
+      ],
+      "correct": 1,
+      "explain": "380 : (19 × 5) = 4."
+    },
+    {
+      "type": "mc",
+      "q": "Xe đi đều 92 km trong 60 phút. Vận tốc bao nhiêu km/giờ?",
+      "opts": [
+        "93",
+        "92",
+        "91"
+      ],
+      "correct": 1,
+      "explain": "92 × 60 : 60 = 92."
+    },
+    {
+      "type": "tl",
+      "q": "Biểu đồ hình quạt: cam 50%, chuối 30%, xoài 20%. Tổng số phiếu 800. Tỉ lệ chọn cam hoặc chuối là bao nhiêu phần trăm? (Chỉ nhập số.)",
+      "answer": "80",
+      "accepted": [
+        "80",
+        "80 %",
+        "80%"
+      ],
+      "explain": "50+30 = 80."
+    },
+    {
+      "type": "tl",
+      "q": "Gieo xúc xắc 42 lần, mặt 6 xuất hiện 8 lần. Tỉ số số lần xuất hiện mặt 6 so với tổng số lần gieo (viết phân số tối giản)?",
+      "answer": "4/21",
+      "accepted": [
+        "4/21"
+      ],
+      "explain": "8 : 42 = 4/21."
+    }
+  ]
+}

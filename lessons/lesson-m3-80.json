@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m3-80",
+  "bank": "M3",
+  "term": 2,
+  "title": "Bài 80: Ôn tập bảng số liệu, khả năng xảy ra của một sự kiện",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 7, lớp B 11, lớp C 2. Cả ba lớp trồng bao nhiêu cây?",
+      "opts": [
+        "21",
+        "20",
+        "19"
+      ],
+      "correct": 1,
+      "explain": "7 + 11 + 2 = 20."
+    },
+    {
+      "type": "mc",
+      "q": "Hộp có 7 bi đỏ và 7 bi xanh. Lấy một bi đỏ?",
+      "opts": [
+        "Có thể",
+        "Chắc chắn",
+        "Không thể"
+      ],
+      "correct": 0,
+      "explain": "Có bi đỏ nhưng cũng có bi xanh."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 8, lớp B 14, lớp C 4. Lớp nào trồng ít nhất?",
+      "opts": [
+        "Lớp C",
+        "Lớp B",
+        "Lớp A"
+      ],
+      "correct": 0,
+      "explain": "Số của lớp C bé nhất."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 7, lớp B 11, lớp C 4. Lớp A và C có tổng bao nhiêu cây?",
+      "opts": [
+        "10",
+        "12",
+        "11"
+      ],
+      "correct": 2,
+      "explain": "7 + 4 = 11."
+    },
+    {
+      "type": "mc",
+      "q": "Túi chỉ có thẻ số 2, 4, 6. Rút được thẻ số lẻ?",
+      "opts": [
+        "Có thể",
+        "Chắc chắn",
+        "Không thể"
+      ],
+      "correct": 2,
+      "explain": "Tất cả thẻ là số chẵn."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 7, lớp B 14, lớp C 2. Nếu lớp C trồng thêm 3 cây, tổng số cây mới?",
+      "opts": [
+        "25",
+        "27",
+        "26"
+      ],
+      "correct": 2,
+      "explain": "23 + 3 = 26."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 7, lớp B 13, lớp C 3. Lớp B hơn lớp C bao nhiêu cây?",
+      "opts": [
+        "9",
+        "10",
+        "11"
+      ],
+      "correct": 1,
+      "explain": "13 - 3 = 10."
+    },
+    {
+      "type": "mc",
+      "q": "Túi có bóng xanh và đỏ. Rút một bóng xanh?",
+      "opts": [
+        "Có thể",
+        "Chắc chắn",
+        "Không thể"
+      ],
+      "correct": 0,
+      "explain": "Có bóng xanh nhưng không chắc chắn."
+    },
+    {
+      "type": "tl",
+      "q": "Bảng số cây: lớp A 9, lớp B 12, lớp C 4. Cả ba lớp trồng bao nhiêu cây? (Chỉ nhập số.)",
+      "answer": "25",
+      "accepted": [
+        "25"
+      ],
+      "explain": "9 + 12 + 4 = 25."
+    },
+    {
+      "type": "tl",
+      "q": "Bảng số cây: lớp A 9, lớp B 15, lớp C 2. Lớp nào trồng ít nhất?",
+      "answer": "Lớp C",
+      "accepted": [
+        "Lớp C"
+      ],
+      "explain": "Số của lớp C bé nhất."
+    }
+  ]
+}

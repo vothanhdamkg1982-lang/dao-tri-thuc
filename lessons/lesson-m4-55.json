@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m4-55",
+  "bank": "M4",
+  "term": 2,
+  "title": "Bài 55: Tính chất cơ bản của phân số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền tử số còn thiếu: 8/10 = □/80.",
+      "opts": [
+        "65",
+        "64",
+        "63"
+      ],
+      "correct": 1,
+      "explain": "Nhân cả tử và mẫu với cùng một số khác 0."
+    },
+    {
+      "type": "mc",
+      "q": "Điền tử số còn thiếu: 8/9 = □/45.",
+      "opts": [
+        "41",
+        "40",
+        "39"
+      ],
+      "correct": 1,
+      "explain": "Nhân cả tử và mẫu với cùng một số khác 0."
+    },
+    {
+      "type": "mc",
+      "q": "Điền tử số còn thiếu: 5/9 = □/63.",
+      "opts": [
+        "35",
+        "34",
+        "36"
+      ],
+      "correct": 0,
+      "explain": "Nhân cả tử và mẫu với cùng một số khác 0."
+    },
+    {
+      "type": "mc",
+      "q": "Điền tử số còn thiếu: 10/11 = □/66.",
+      "opts": [
+        "60",
+        "59",
+        "61"
+      ],
+      "correct": 0,
+      "explain": "Nhân cả tử và mẫu với cùng một số khác 0."
+    },
+    {
+      "type": "mc",
+      "q": "Điền tử số còn thiếu: 4/6 = □/12.",
+      "opts": [
+        "8",
+        "7",
+        "9"
+      ],
+      "correct": 0,
+      "explain": "Nhân cả tử và mẫu với cùng một số khác 0."
+    },
+    {
+      "type": "mc",
+      "q": "Điền tử số còn thiếu: 2/8 = □/64.",
+      "opts": [
+        "17",
+        "15",
+        "16"
+      ],
+      "correct": 2,
+      "explain": "Nhân cả tử và mẫu với cùng một số khác 0."
+    },
+    {
+      "type": "mc",
+      "q": "Điền tử số còn thiếu: 3/8 = □/56.",
+      "opts": [
+        "22",
+        "21",
+        "20"
+      ],
+      "correct": 1,
+      "explain": "Nhân cả tử và mẫu với cùng một số khác 0."
+    },
+    {
+      "type": "mc",
+      "q": "Điền tử số còn thiếu: 4/7 = □/42.",
+      "opts": [
+        "25",
+        "24",
+        "23"
+      ],
+      "correct": 1,
+      "explain": "Nhân cả tử và mẫu với cùng một số khác 0."
+    },
+    {
+      "type": "tl",
+      "q": "Điền tử số còn thiếu: 7/9 = □/27. (Chỉ nhập số.)",
+      "answer": "21",
+      "accepted": [
+        "21"
+      ],
+      "explain": "Nhân cả tử và mẫu với cùng một số khác 0."
+    },
+    {
+      "type": "tl",
+      "q": "Điền tử số còn thiếu: 3/5 = □/45. (Chỉ nhập số.)",
+      "answer": "27",
+      "accepted": [
+        "27"
+      ],
+      "explain": "Nhân cả tử và mẫu với cùng một số khác 0."
+    }
+  ]
+}

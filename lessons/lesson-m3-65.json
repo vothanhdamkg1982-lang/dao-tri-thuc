@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m3-65",
+  "bank": "M3",
+  "term": 2,
+  "title": "Bài 65: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Kho có 14162 kg gạo, nhập thêm 15329 kg. Kho có bao nhiêu kg?",
+      "opts": [
+        "29591",
+        "29391",
+        "29491"
+      ],
+      "correct": 2,
+      "explain": "14162 + 15329 = 29491."
+    },
+    {
+      "type": "mc",
+      "q": "Hiệu của 31094 và 16139 là?",
+      "opts": [
+        "14948",
+        "14955",
+        "14958"
+      ],
+      "correct": 1,
+      "explain": "31094 - 16139 = 14955."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu số hạng thứ hai của 26068 + 18998 tăng 10, tổng mới là?",
+      "opts": [
+        "45166",
+        "45076",
+        "45066"
+      ],
+      "correct": 1,
+      "explain": "26068 + 19008 = 45076."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu số bị trừ là 47857 và số trừ tăng từ 18981 lên 18991, hiệu mới là?",
+      "opts": [
+        "28886",
+        "28866",
+        "28876"
+      ],
+      "correct": 1,
+      "explain": "47857 - 18991 = 28866."
+    },
+    {
+      "type": "mc",
+      "q": "Buổi sáng thu 23733 kg giấy, buổi chiều thu 15009 kg. Cả ngày thu?",
+      "opts": [
+        "38732",
+        "38722",
+        "38742"
+      ],
+      "correct": 2,
+      "explain": "23733 + 15009 = 38742."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 33597 - 16431.",
+      "opts": [
+        "17166",
+        "17156",
+        "17161"
+      ],
+      "correct": 0,
+      "explain": "33597 - 16431 = 17166."
+    },
+    {
+      "type": "mc",
+      "q": "Cửa hàng nhận 15219 quyển sách và 17451 quyển nữa. Tổng số sách?",
+      "opts": [
+        "32660",
+        "32680",
+        "32670"
+      ],
+      "correct": 2,
+      "explain": "15219 + 17451 = 32670."
+    },
+    {
+      "type": "mc",
+      "q": "Kho có 33977 kg gạo, xuất 11500 kg. Còn bao nhiêu kg?",
+      "opts": [
+        "22577",
+        "22467",
+        "22477"
+      ],
+      "correct": 2,
+      "explain": "33977 - 11500 = 22477."
+    },
+    {
+      "type": "tl",
+      "q": "Hai thùng lần lượt có 27734 và 14585 chai. Cả hai có bao nhiêu chai? (Chỉ nhập số.)",
+      "answer": "42319",
+      "accepted": [
+        "42319",
+        "42319 chai",
+        "42319chai",
+        "42 319"
+      ],
+      "explain": "27734 + 14585 = 42319."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 38092 - 12562 (Chỉ nhập số.)",
+      "answer": "25530",
+      "accepted": [
+        "25530",
+        "25 530"
+      ],
+      "explain": "Hai số cùng tăng 20 nên hiệu không đổi."
+    }
+  ]
+}

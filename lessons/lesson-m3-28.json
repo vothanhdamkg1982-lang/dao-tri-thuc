@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m3-28",
+  "bank": "M3",
+  "term": 1,
+  "title": "Bài 28: Bài toán giải bằng hai bước tính",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "An có 12 viên bi, Bình nhiều hơn An 4 viên. Cả hai có bao nhiêu?",
+      "opts": [
+        "29",
+        "28",
+        "27"
+      ],
+      "correct": 1,
+      "explain": "12 + 4 = 16; 12 + 16 = 28."
+    },
+    {
+      "type": "mc",
+      "q": "Buổi sáng bán 12 kg, buổi chiều bán gấp 3 lần. Cả ngày bán bao nhiêu kg?",
+      "opts": [
+        "48",
+        "47",
+        "49"
+      ],
+      "correct": 0,
+      "explain": "12 × 3 = 36; 12 + 36 = 48."
+    },
+    {
+      "type": "mc",
+      "q": "Có 3 giỏ, mỗi giỏ 12 quả. Bán 4 quả. Còn bao nhiêu?",
+      "opts": [
+        "33",
+        "32",
+        "31"
+      ],
+      "correct": 1,
+      "explain": "12 × 3 = 36; 36 - 4 = 32."
+    },
+    {
+      "type": "mc",
+      "q": "Hộp có 12 bút xanh và 4 bút đỏ. Thêm 3 bút đỏ. Có bao nhiêu bút?",
+      "opts": [
+        "20",
+        "19",
+        "18"
+      ],
+      "correct": 1,
+      "explain": "12 + 4 = 16; 16 + 3 = 19."
+    },
+    {
+      "type": "mc",
+      "q": "Có 12 con gà, vịt nhiều hơn gà 4 con. Bán 3 con vịt. Còn bao nhiêu con vịt?",
+      "opts": [
+        "14",
+        "12",
+        "13"
+      ],
+      "correct": 2,
+      "explain": "12 + 4 = 16; 16 - 3 = 13."
+    },
+    {
+      "type": "mc",
+      "q": "Có 36 nhãn, chia đều 3 nhóm. Mỗi nhóm tặng đi 4 nhãn. Mỗi nhóm còn bao nhiêu?",
+      "opts": [
+        "7",
+        "8",
+        "9"
+      ],
+      "correct": 1,
+      "explain": "36 : 3 = 12; 12 - 4 = 8."
+    },
+    {
+      "type": "mc",
+      "q": "Đội A trồng 12 cây, đội B ít hơn 4 cây. Hai đội trồng bao nhiêu?",
+      "opts": [
+        "20",
+        "21",
+        "19"
+      ],
+      "correct": 0,
+      "explain": "12 - 4 = 8; 12 + 8 = 20."
+    },
+    {
+      "type": "mc",
+      "q": "Có 12 thùng, mỗi thùng 3 chai. Nhập thêm 4 chai. Có tất cả bao nhiêu?",
+      "opts": [
+        "41",
+        "40",
+        "39"
+      ],
+      "correct": 1,
+      "explain": "12 × 3 = 36; 36 + 4 = 40."
+    },
+    {
+      "type": "tl",
+      "q": "Có 12 bạn nam, nữ nhiều hơn nam 4 bạn. Cả nhóm có bao nhiêu bạn? (Chỉ nhập số.)",
+      "answer": "28",
+      "accepted": [
+        "28"
+      ],
+      "explain": "12 + 4 = 16; 16 + 12 = 28."
+    },
+    {
+      "type": "tl",
+      "q": "Mỗi túi có 12 quả, có 3 túi. Ăn hết 4 quả. Còn bao nhiêu? (Chỉ nhập số.)",
+      "answer": "32",
+      "accepted": [
+        "32"
+      ],
+      "explain": "12 × 3 = 36; 36 - 4 = 32."
+    }
+  ]
+}

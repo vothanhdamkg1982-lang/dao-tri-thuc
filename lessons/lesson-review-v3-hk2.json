@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-review-v3-hk2",
+  "bank": "V3",
+  "term": 2,
+  "title": "Ôn tập cuối học kỳ II",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBa buổi sáng liên tiếp, Minh vẽ màu trời vào sổ. Ngày đầu trời xanh, ngày thứ hai có nhiều mây xám, ngày thứ ba mây trắng trôi trên nền xanh. Minh nhận ra bầu trời quen thuộc vẫn có nhiều thay đổi đáng quan sát.\nVì sao Minh quan sát trong ba ngày?",
+      "opts": [
+        "Để nhận ra sự thay đổi của bầu trời",
+        "Để giữ màu trời luôn giống nhau",
+        "Để đếm số trang sổ"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Để nhận ra sự thay đổi của bầu trời. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLớp Lan đặt tên cho những chậu cây trong góc xanh. Chậu cây có lá tròn được gọi là Mắt Biếc, chậu lá dài mang tên Dải Lụa. Các nhóm ghi thêm tên loài cây trên nhãn để không nhầm lẫn khi chăm sóc. Những cái tên làm góc lớp thêm gần gũi.\nTên Dải Lụa gợi đặc điểm nào?",
+      "opts": [
+        "Lá dài",
+        "Hoa màu tím",
+        "Lá hình tròn"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Lá dài. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên đường về quê, Lộc nhìn những tán cọ xòe tròn như chiếc ô xanh. Dưới bóng cọ, em thấy mát hơn ngoài nắng. Lộc vẽ một bức tranh với những tán lá lớn và gọi đó là những mặt trời xanh của mình.\nHình ảnh tán lá như chiếc ô giúp người đọc làm gì?",
+      "opts": [
+        "Biết giá bán của chiếc ô",
+        "Hình dung dáng lá và bóng che",
+        "Tính được tuổi chính xác của cây"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Hình dung dáng lá và bóng che. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào thể hiện lời đề nghị không làm chim hoảng sợ?",
+      "opts": [
+        "Các bạn đã nhìn thấy chim chưa?",
+        "Con chim có lông màu nâu.",
+        "Các bạn hãy đứng xa cửa sổ một chút nhé!"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Các bạn hãy đứng xa cửa sổ một chút nhé!. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Học nghề”, từ ngữ nào chỉ sự vật?",
+      "opts": [
+        "nặn",
+        "kiên nhẫn",
+        "đất mềm"
+      ],
+      "correct": 2,
+      "explain": "“đất mềm” là từ ngữ chỉ sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: hoạt động – đặc điểm?",
+      "opts": [
+        "bản đồ – ghép",
+        "gần gũi – bản đồ",
+        "ghép – gần gũi"
+      ],
+      "correct": 2,
+      "explain": "“ghép – gần gũi” lần lượt chỉ hoạt động – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Nga … thích nghĩa của từ.",
+      "opts": [
+        "giãi",
+        "giải",
+        "dải"
+      ],
+      "correct": 1,
+      "explain": "Cách viết phù hợp trong câu là “giải”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Sau khi học bài về Bác Hồ, tổ của Bình kể một tình huống mới: khi qua đoạn đường trơn trong chuyến tham quan, các bạn không đi nhanh bỏ người phía sau.",
+        "Sau khi học bài về Bác Hồ, tổ của Bình kể một tình huống mới: khi qua đoạn đường trơn trong chuyến tham quan, các bạn không đi nhanh bỏ người phía sau,",
+        "sau khi học bài về Bác Hồ, tổ của Bình kể một tình huống mới: khi qua đoạn đường trơn trong chuyến tham quan, các bạn không đi nhanh bỏ người phía sau."
+      ],
+      "correct": 0,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong một lá thư tưởng tượng, Trái Đất nhờ các bạn nhỏ dùng nước vừa đủ, giữ sạch nơi sống và chăm cây. Người viết không mong một bạn làm tất cả mà mong nhiều bạn cùng làm đều đặn. Lớp Linh chọn một việc nhỏ để thực hiện mỗi ngày.\nAi là người gửi thư trong tưởng tượng? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "Trái Đất",
+      "accepted": [
+        "Trái Đất",
+        "ông Trái Đất"
+      ],
+      "explain": "Đáp án mẫu: Trái Đất. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nNhóm bạn làm tranh về Trái Đất với biển, rừng, thành phố và nhiều loài vật. Mỗi bạn vẽ một phần rồi ghép thành bức tranh lớn. Các bạn đặt tên là Mái nhà chung, bởi con người và các sinh vật cùng cần môi trường sống phù hợp.\nCác bạn làm gì với những phần tranh? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "ghép lại",
+      "accepted": [
+        "ghép lại",
+        "ghép thành bức tranh lớn",
+        "ghép"
+      ],
+      "explain": "Đáp án mẫu: ghép lại. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

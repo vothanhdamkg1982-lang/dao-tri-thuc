@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk2-09",
+  "bank": "V2",
+  "term": 2,
+  "title": "Bài 9: Vè chim",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nChim sẻ tìm hạt ở bãi cỏ. Chim gõ kiến gõ thân cây để tìm thức ăn. Chim bói cá đậu yên gần nước, chờ cá xuất hiện. Mỗi loài có cách kiếm ăn riêng.\nLoài nào chờ cá xuất hiện?",
+      "opts": [
+        "Chim sẻ",
+        "Chim bói cá",
+        "Chim gõ kiến"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Chim bói cá. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nChim sẻ tìm hạt ở bãi cỏ. Chim gõ kiến gõ thân cây để tìm thức ăn. Chim bói cá đậu yên gần nước, chờ cá xuất hiện. Mỗi loài có cách kiếm ăn riêng.\nĐiểm khác nhau giữa các loài trong đoạn là gì?",
+      "opts": [
+        "Cách kiếm thức ăn",
+        "Tất cả đều sống dưới nước",
+        "Tất cả cùng tìm hạt"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Cách kiếm thức ăn. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nChim sẻ tìm hạt ở bãi cỏ. Chim gõ kiến gõ thân cây để tìm thức ăn. Chim bói cá đậu yên gần nước, chờ cá xuất hiện. Mỗi loài có cách kiếm ăn riêng.\nNếu quan sát chim, việc nào phù hợp?",
+      "opts": [
+        "Giữ khoảng cách và yên lặng",
+        "Bắt chim về chơi",
+        "Phá tổ chim"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Giữ khoảng cách và yên lặng. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm nào chỉ tên các loài chim?",
+      "opts": [
+        "Sẻ, cá, mèo",
+        "Gõ kiến, chó, thỏ",
+        "Sẻ, bói cá, gõ kiến"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Sẻ, bói cá, gõ kiến. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Vè chim”.",
+      "opts": [
+        "gõ",
+        "hạt",
+        "yên"
+      ],
+      "correct": 0,
+      "explain": "“gõ” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ sự vật (người, vật, nơi chốn) trong nhóm từ của chủ đề “Vè chim”.",
+      "opts": [
+        "gõ",
+        "hạt",
+        "yên"
+      ],
+      "correct": 1,
+      "explain": "“hạt” gọi tên sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Chim gõ kiến tìm thức ăn trên … cây.",
+      "opts": [
+        "thăn",
+        "thân",
+        "thâng"
+      ],
+      "correct": 1,
+      "explain": "Trong câu này, cách viết đúng là “thân”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "chim sẻ tìm hạt ở bãi cỏ.",
+        "Chim sẻ tìm hạt ở bãi cỏ.",
+        "Chim sẻ tìm hạt ở bãi cỏ,"
+      ],
+      "correct": 1,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nChim sẻ tìm hạt ở bãi cỏ. Chim gõ kiến gõ thân cây để tìm thức ăn. Chim bói cá đậu yên gần nước, chờ cá xuất hiện. Mỗi loài có cách kiếm ăn riêng.\nChim sẻ tìm hạt ở đâu? (Viết ngắn gọn, có dấu.)",
+      "answer": "bãi cỏ",
+      "accepted": [
+        "bãi cỏ",
+        "trên bãi cỏ",
+        "ở bãi cỏ",
+        "bãi cỏ rộng"
+      ],
+      "explain": "Đáp án mẫu: bãi cỏ. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nChim sẻ tìm hạt ở bãi cỏ. Chim gõ kiến gõ thân cây để tìm thức ăn. Chim bói cá đậu yên gần nước, chờ cá xuất hiện. Mỗi loài có cách kiếm ăn riêng.\nChim gõ kiến gõ vào đâu? (Viết ngắn gọn, có dấu.)",
+      "answer": "thân cây",
+      "accepted": [
+        "thân cây"
+      ],
+      "explain": "Đáp án mẫu: thân cây. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

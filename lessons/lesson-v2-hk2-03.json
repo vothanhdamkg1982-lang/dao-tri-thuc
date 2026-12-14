@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk2-03",
+  "bank": "V2",
+  "term": 2,
+  "title": "Bài 3: Họa mi hót",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBuổi sớm, tiếng chim trong trẻo vang từ tán cây. Mai dừng lại nghe, không vỗ tay làm chim hoảng. Khi tiếng chim xa dần, em vẫn nhớ âm thanh dịu dàng ấy.\nVì sao Mai không vỗ tay?",
+      "opts": [
+        "Muốn chim bay mất",
+        "Không muốn nghe chim",
+        "Sợ làm chim hoảng"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Sợ làm chim hoảng. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBuổi sớm, tiếng chim trong trẻo vang từ tán cây. Mai dừng lại nghe, không vỗ tay làm chim hoảng. Khi tiếng chim xa dần, em vẫn nhớ âm thanh dịu dàng ấy.\nTừ nào gợi âm thanh dễ chịu?",
+      "opts": [
+        "Trong trẻo",
+        "Ồn ào",
+        "Nặng nề"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Trong trẻo. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBuổi sớm, tiếng chim trong trẻo vang từ tán cây. Mai dừng lại nghe, không vỗ tay làm chim hoảng. Khi tiếng chim xa dần, em vẫn nhớ âm thanh dịu dàng ấy.\nNếu muốn nghe chim lâu hơn, em nên làm gì?",
+      "opts": [
+        "Ném đá vào tán cây",
+        "Hét thật to",
+        "Đứng yên, lắng nghe"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Đứng yên, lắng nghe. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào tả tiếng chim?",
+      "opts": [
+        "Tiếng chim trong trẻo.",
+        "Mai dừng bước.",
+        "Chim đậu trên cây."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Tiếng chim trong trẻo.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Họa mi hót”.",
+      "opts": [
+        "dịu dàng",
+        "nghe",
+        "chim"
+      ],
+      "correct": 1,
+      "explain": "“nghe” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ sự vật (người, vật, nơi chốn) trong nhóm từ của chủ đề “Họa mi hót”.",
+      "opts": [
+        "dịu dàng",
+        "chim",
+        "nghe"
+      ],
+      "correct": 1,
+      "explain": "“chim” gọi tên sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Mai nghe tiếng chim trong … vào buổi sớm.",
+      "opts": [
+        "trẻo",
+        "chẻo",
+        "trẽo"
+      ],
+      "correct": 0,
+      "explain": "Trong câu này, cách viết đúng là “trẻo”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Buổi sớm, tiếng chim trong trẻo vang từ tán cây,",
+        "buổi sớm, tiếng chim trong trẻo vang từ tán cây.",
+        "Buổi sớm, tiếng chim trong trẻo vang từ tán cây."
+      ],
+      "correct": 2,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBuổi sớm, tiếng chim trong trẻo vang từ tán cây. Mai dừng lại nghe, không vỗ tay làm chim hoảng. Khi tiếng chim xa dần, em vẫn nhớ âm thanh dịu dàng ấy.\nTiếng chim vang từ đâu? (Viết ngắn gọn, có dấu.)",
+      "answer": "tán cây",
+      "accepted": [
+        "tán cây"
+      ],
+      "explain": "Đáp án mẫu: tán cây. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nBuổi sớm, tiếng chim trong trẻo vang từ tán cây. Mai dừng lại nghe, không vỗ tay làm chim hoảng. Khi tiếng chim xa dần, em vẫn nhớ âm thanh dịu dàng ấy.\nMai nghe chim vào buổi nào? (Viết ngắn gọn, có dấu.)",
+      "answer": "buổi sớm",
+      "accepted": [
+        "buổi sớm"
+      ],
+      "explain": "Đáp án mẫu: buổi sớm. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

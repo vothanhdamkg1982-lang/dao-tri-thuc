@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m3-40",
+  "bank": "M3",
+  "term": 1,
+  "title": "Bài 40: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Mỗi thùng có 168 gói. 4 thùng có bao nhiêu gói?",
+      "opts": [
+        "672",
+        "504",
+        "840"
+      ],
+      "correct": 0,
+      "explain": "168 × 4 = 672."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 192 : 3.",
+      "opts": [
+        "63",
+        "66",
+        "64"
+      ],
+      "correct": 2,
+      "explain": "192 : 3 = 64."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 15 - 6 + 3.",
+      "opts": [
+        "12",
+        "13",
+        "11"
+      ],
+      "correct": 0,
+      "explain": "15 - 6 = 9; 9 + 3 = 12."
+    },
+    {
+      "type": "mc",
+      "q": "Đoạn dây 75 cm dài gấp mấy lần dây 15 cm?",
+      "opts": [
+        "4",
+        "5",
+        "6"
+      ],
+      "correct": 1,
+      "explain": "75 : 15 = 5."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi nhóm được 122 thẻ, 2 nhóm có bao nhiêu thẻ?",
+      "opts": [
+        "239",
+        "234",
+        "244"
+      ],
+      "correct": 2,
+      "explain": "122 × 2 = 244."
+    },
+    {
+      "type": "mc",
+      "q": "Chia 118 kg gạo đều vào 2 bao. Mỗi bao bao nhiêu kg?",
+      "opts": [
+        "59",
+        "58",
+        "56"
+      ],
+      "correct": 0,
+      "explain": "118 : 2 = 59."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 19 × 4 - 5.",
+      "opts": [
+        "72",
+        "71",
+        "70"
+      ],
+      "correct": 1,
+      "explain": "19 × 4 = 76; 76 - 5 = 71."
+    },
+    {
+      "type": "mc",
+      "q": "76 gấp mấy lần 19?",
+      "opts": [
+        "5",
+        "4",
+        "3"
+      ],
+      "correct": 1,
+      "explain": "76 : 19 = 4."
+    },
+    {
+      "type": "tl",
+      "q": "Mỗi thùng có 152 gói. 3 thùng có bao nhiêu gói? (Chỉ nhập số.)",
+      "answer": "456",
+      "accepted": [
+        "456",
+        "456 gói",
+        "456gói"
+      ],
+      "explain": "152 × 3 = 456."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 189 : 3 (Chỉ nhập số.)",
+      "answer": "63",
+      "accepted": [
+        "63"
+      ],
+      "explain": "189 : 3 = 63."
+    }
+  ]
+}

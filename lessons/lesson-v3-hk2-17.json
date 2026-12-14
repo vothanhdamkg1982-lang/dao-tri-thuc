@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk2-17",
+  "bank": "V3",
+  "term": 2,
+  "title": "Bài 17: Đất nước là gì?",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ kể chuyện, mỗi bạn mang một bức ảnh về nơi mình sống. Có ảnh cánh đồng, phố nhỏ và bến cá. Cô ghép các bức ảnh lên tấm bản đồ Việt Nam. Các bạn hiểu rằng đất nước được cảm nhận từ những cảnh vật, con người và việc làm gần gũi mỗi ngày.\nVì sao cô ghép nhiều bức ảnh lên bản đồ?",
+      "opts": [
+        "Để mọi nơi trong nước giống hệt nhau",
+        "Giúp thấy đất nước gồm nhiều vùng và cảnh sống",
+        "Để chỉ giới thiệu riêng một bến cá"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Giúp thấy đất nước gồm nhiều vùng và cảnh sống. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ kể chuyện, mỗi bạn mang một bức ảnh về nơi mình sống. Có ảnh cánh đồng, phố nhỏ và bến cá. Cô ghép các bức ảnh lên tấm bản đồ Việt Nam. Các bạn hiểu rằng đất nước được cảm nhận từ những cảnh vật, con người và việc làm gần gũi mỗi ngày.\nChi tiết nào nói lên sự đa dạng của quê hương?",
+      "opts": [
+        "Cô dùng một tấm bản đồ",
+        "Mọi bạn đều đến lớp",
+        "Có cả cánh đồng, phố nhỏ và bến cá"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Có cả cánh đồng, phố nhỏ và bến cá. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ kể chuyện, mỗi bạn mang một bức ảnh về nơi mình sống. Có ảnh cánh đồng, phố nhỏ và bến cá. Cô ghép các bức ảnh lên tấm bản đồ Việt Nam. Các bạn hiểu rằng đất nước được cảm nhận từ những cảnh vật, con người và việc làm gần gũi mỗi ngày.\nViệc làm nào phù hợp với tình yêu đất nước?",
+      "opts": [
+        "Chê những cảnh khác quê mình",
+        "Chỉ quan tâm nơi mình ở",
+        "Giữ gìn nơi mình sống và tôn trọng các vùng khác"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Giữ gìn nơi mình sống và tôn trọng các vùng khác. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu tình cảm với đất nước bằng hành động cụ thể?",
+      "opts": [
+        "Em yêu quê hương nên cùng bạn giữ sạch bến cá.",
+        "Bến cá có nhiều thuyền.",
+        "Hôm nay em mang một bức ảnh."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Em yêu quê hương nên cùng bạn giữ sạch bến cá.. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Đất nước là gì?”, từ ngữ nào chỉ sự vật?",
+      "opts": [
+        "bản đồ",
+        "gần gũi",
+        "ghép"
+      ],
+      "correct": 0,
+      "explain": "“bản đồ” là từ ngữ chỉ sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: hoạt động – đặc điểm?",
+      "opts": [
+        "bản đồ – ghép",
+        "gần gũi – bản đồ",
+        "ghép – gần gũi"
+      ],
+      "correct": 2,
+      "explain": "“ghép – gần gũi” lần lượt chỉ hoạt động – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Cô ghép ảnh lên bản đồ …",
+      "opts": [
+        "việt Nam",
+        "Việt nam",
+        "Việt Nam"
+      ],
+      "correct": 2,
+      "explain": "Cách viết phù hợp trong câu là “Việt Nam”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "trong giờ kể chuyện, mỗi bạn mang một bức ảnh về nơi mình sống.",
+        "Trong giờ kể chuyện, mỗi bạn mang một bức ảnh về nơi mình sống,",
+        "Trong giờ kể chuyện, mỗi bạn mang một bức ảnh về nơi mình sống."
+      ],
+      "correct": 2,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ kể chuyện, mỗi bạn mang một bức ảnh về nơi mình sống. Có ảnh cánh đồng, phố nhỏ và bến cá. Cô ghép các bức ảnh lên tấm bản đồ Việt Nam. Các bạn hiểu rằng đất nước được cảm nhận từ những cảnh vật, con người và việc làm gần gũi mỗi ngày.\nMỗi bạn mang vật gì tới lớp? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bức ảnh",
+      "accepted": [
+        "bức ảnh",
+        "ảnh"
+      ],
+      "explain": "Đáp án mẫu: bức ảnh. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong giờ kể chuyện, mỗi bạn mang một bức ảnh về nơi mình sống. Có ảnh cánh đồng, phố nhỏ và bến cá. Cô ghép các bức ảnh lên tấm bản đồ Việt Nam. Các bạn hiểu rằng đất nước được cảm nhận từ những cảnh vật, con người và việc làm gần gũi mỗi ngày.\nCô ghép ảnh lên vật gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bản đồ",
+      "accepted": [
+        "bản đồ",
+        "tấm bản đồ Việt Nam"
+      ],
+      "explain": "Đáp án mẫu: bản đồ. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

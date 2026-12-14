@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m4-67",
+  "bank": "M4",
+  "term": 2,
+  "title": "Bài 67: Ôn tập số tự nhiên",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trong số 795354501, giá trị của chữ số ở hàng triệu là bao nhiêu?",
+      "opts": [
+        "7000000",
+        "5000000",
+        "6000000"
+      ],
+      "correct": 1,
+      "explain": "5 × 1000000 = 5000000."
+    },
+    {
+      "type": "mc",
+      "q": "Trong ba số 237929171, 237929073, 237929074, số bé nhất là số nào?",
+      "opts": [
+        "237929073",
+        "237929171",
+        "237929074"
+      ],
+      "correct": 0,
+      "explain": "So sánh các chữ số từ hàng cao nhất đến hàng thấp hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Trong ba số 179122437, 179122398, 179122397, số lớn nhất là số nào?",
+      "opts": [
+        "179122437",
+        "179122397",
+        "179122398"
+      ],
+      "correct": 0,
+      "explain": "So sánh các chữ số từ hàng cao nhất đến hàng thấp hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Dãy 80506, 80509, 80512, ... tiếp tục theo quy luật tăng đều. Số tiếp theo?",
+      "opts": [
+        "80512",
+        "80515",
+        "80518"
+      ],
+      "correct": 1,
+      "explain": "80506+3 × 3 = 80515."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn 5314305 đến hàng trăm nghìn, được số nào?",
+      "opts": [
+        "5300000",
+        "5200000",
+        "5400000"
+      ],
+      "correct": 0,
+      "explain": "Hai mốc tròn là 5300000 và 5400000; chọn mốc gần hơn (giữa hai mốc thì làm tròn lên)."
+    },
+    {
+      "type": "mc",
+      "q": "Trong số 932362653, giá trị của chữ số ở hàng triệu là bao nhiêu?",
+      "opts": [
+        "3000000",
+        "2000000",
+        "4000000"
+      ],
+      "correct": 1,
+      "explain": "2 × 1000000 = 2000000."
+    },
+    {
+      "type": "mc",
+      "q": "Trong ba số 422057165, 422057085, 422057086, số bé nhất là số nào?",
+      "opts": [
+        "422057086",
+        "422057165",
+        "422057085"
+      ],
+      "correct": 2,
+      "explain": "So sánh các chữ số từ hàng cao nhất đến hàng thấp hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Trong ba số 228988815, 228988729, 228988728, số lớn nhất là số nào?",
+      "opts": [
+        "228988729",
+        "228988815",
+        "228988728"
+      ],
+      "correct": 1,
+      "explain": "So sánh các chữ số từ hàng cao nhất đến hàng thấp hơn."
+    },
+    {
+      "type": "tl",
+      "q": "Dãy 55824, 55832, 55840, ... tiếp tục theo quy luật tăng đều. Số tiếp theo? (Chỉ nhập số.)",
+      "answer": "55848",
+      "accepted": [
+        "55848",
+        "55 848"
+      ],
+      "explain": "55824+3 × 8 = 55848."
+    },
+    {
+      "type": "tl",
+      "q": "Làm tròn 7837540 đến hàng trăm nghìn, được số nào? (Chỉ nhập số.)",
+      "answer": "7800000",
+      "accepted": [
+        "7800000",
+        "7 800 000"
+      ],
+      "explain": "Hai mốc tròn là 7800000 và 7900000; chọn mốc gần hơn (giữa hai mốc thì làm tròn lên)."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk1-03",
+  "bank": "V2",
+  "term": 1,
+  "title": "Bài 3: Niềm vui của Bi và Bống",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHai anh em dành tiền mua một chiếc diều. Thấy bạn ở xóm chưa có đồ chơi, hai em rủ bạn cùng thả diều. Buổi chiều, cả ba cười vui trên bãi cỏ rộng.\nVì sao buổi chơi vui hơn?",
+      "opts": [
+        "Bạn phải đứng xem",
+        "Cả ba cùng chơi",
+        "Hai anh em giấu diều"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Cả ba cùng chơi. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHai anh em dành tiền mua một chiếc diều. Thấy bạn ở xóm chưa có đồ chơi, hai em rủ bạn cùng thả diều. Buổi chiều, cả ba cười vui trên bãi cỏ rộng.\nHai em thể hiện tình cảm gì?",
+      "opts": [
+        "Chỉ thích chơi một mình",
+        "Biết chia sẻ",
+        "Hay tranh giành"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Biết chia sẻ. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHai anh em dành tiền mua một chiếc diều. Thấy bạn ở xóm chưa có đồ chơi, hai em rủ bạn cùng thả diều. Buổi chiều, cả ba cười vui trên bãi cỏ rộng.\nNếu diều rơi, cách xử lí phù hợp là gì?",
+      "opts": [
+        "Cùng tìm và giúp nhau",
+        "Đổ lỗi cho bạn",
+        "Bỏ bạn về trước"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Cùng tìm và giúp nhau. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Lời rủ bạn nào lịch sự?",
+      "opts": [
+        "Bạn thả diều cùng chúng mình nhé!",
+        "Bạn đứng xa ra!",
+        "Bạn phải đưa diều đây!"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Bạn thả diều cùng chúng mình nhé!. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Niềm vui của Bi và Bống”.",
+      "opts": [
+        "thả",
+        "rộng",
+        "diều"
+      ],
+      "correct": 0,
+      "explain": "“thả” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ sự vật (người, vật, nơi chốn) trong nhóm từ của chủ đề “Niềm vui của Bi và Bống”.",
+      "opts": [
+        "rộng",
+        "diều",
+        "thả"
+      ],
+      "correct": 1,
+      "explain": "“diều” gọi tên sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Hai anh em biết … sẻ đồ chơi với bạn.",
+      "opts": [
+        "chia",
+        "chya",
+        "tria"
+      ],
+      "correct": 0,
+      "explain": "Trong câu này, cách viết đúng là “chia”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Hai anh em dành tiền mua một chiếc diều,",
+        "Hai anh em dành tiền mua một chiếc diều.",
+        "hai anh em dành tiền mua một chiếc diều."
+      ],
+      "correct": 1,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHai anh em dành tiền mua một chiếc diều. Thấy bạn ở xóm chưa có đồ chơi, hai em rủ bạn cùng thả diều. Buổi chiều, cả ba cười vui trên bãi cỏ rộng.\nBa bạn chơi ở đâu? (Viết ngắn gọn, có dấu.)",
+      "answer": "bãi cỏ",
+      "accepted": [
+        "bãi cỏ",
+        "trên bãi cỏ",
+        "ở bãi cỏ",
+        "bãi cỏ rộng"
+      ],
+      "explain": "Đáp án mẫu: bãi cỏ. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nHai anh em dành tiền mua một chiếc diều. Thấy bạn ở xóm chưa có đồ chơi, hai em rủ bạn cùng thả diều. Buổi chiều, cả ba cười vui trên bãi cỏ rộng.\nHai anh em dành tiền mua gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "diều",
+      "accepted": [
+        "diều"
+      ],
+      "explain": "Đáp án mẫu: diều. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

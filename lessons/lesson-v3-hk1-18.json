@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk1-18",
+  "bank": "V3",
+  "term": 1,
+  "title": "Bài 18: Món quà đặc biệt",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSinh nhật bố, An không có nhiều tiền mua quà. Em vẽ một bức tranh gia đình và ghi lời cảm ơn bố đã đưa em đến trường mỗi sáng. Bố đặt bức tranh trên bàn làm việc. An hiểu rằng sự chân thành làm món quà trở nên quý giá.\nĐiều gì làm món quà đặc biệt?",
+      "opts": [
+        "Tình cảm và công sức của An",
+        "Bức tranh được mua ở cửa hàng lớn",
+        "Giá tiền rất cao"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Tình cảm và công sức của An. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSinh nhật bố, An không có nhiều tiền mua quà. Em vẽ một bức tranh gia đình và ghi lời cảm ơn bố đã đưa em đến trường mỗi sáng. Bố đặt bức tranh trên bàn làm việc. An hiểu rằng sự chân thành làm món quà trở nên quý giá.\nViệc bố đặt tranh trên bàn cho thấy điều gì?",
+      "opts": [
+        "Bố không thích tranh",
+        "Bố trân trọng món quà",
+        "Bố muốn giấu bức tranh"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Bố trân trọng món quà. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSinh nhật bố, An không có nhiều tiền mua quà. Em vẽ một bức tranh gia đình và ghi lời cảm ơn bố đã đưa em đến trường mỗi sáng. Bố đặt bức tranh trên bàn làm việc. An hiểu rằng sự chân thành làm món quà trở nên quý giá.\nNếu chọn món quà tương tự, việc nào phù hợp?",
+      "opts": [
+        "Nhờ bạn viết thay toàn bộ lời chúc",
+        "Chỉ chọn món đắt tiền nhất",
+        "Tự làm thiệp và viết lời cảm ơn chân thành"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Tự làm thiệp và viết lời cảm ơn chân thành. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào là lời đề nghị lịch sự?",
+      "opts": [
+        "Món quà có màu xanh.",
+        "Bố hãy mở món quà này giúp con nhé!",
+        "Bố đang mở món quà."
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Bố hãy mở món quà này giúp con nhé!. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Món quà đặc biệt”, từ ngữ nào chỉ đặc điểm?",
+      "opts": [
+        "quý giá",
+        "bức tranh",
+        "cảm ơn"
+      ],
+      "correct": 0,
+      "explain": "“quý giá” là từ ngữ chỉ đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – hoạt động?",
+      "opts": [
+        "bức tranh – cảm ơn",
+        "cảm ơn – quý giá",
+        "quý giá – bức tranh"
+      ],
+      "correct": 0,
+      "explain": "“bức tranh – cảm ơn” lần lượt chỉ sự vật – hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Bố … trọng tình cảm của An.",
+      "opts": [
+        "trần",
+        "chân",
+        "trân"
+      ],
+      "correct": 2,
+      "explain": "Cách viết phù hợp trong câu là “trân”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "sinh nhật bố, An không có nhiều tiền mua quà.",
+        "Sinh nhật bố, An không có nhiều tiền mua quà,",
+        "Sinh nhật bố, An không có nhiều tiền mua quà."
+      ],
+      "correct": 2,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSinh nhật bố, An không có nhiều tiền mua quà. Em vẽ một bức tranh gia đình và ghi lời cảm ơn bố đã đưa em đến trường mỗi sáng. Bố đặt bức tranh trên bàn làm việc. An hiểu rằng sự chân thành làm món quà trở nên quý giá.\nAn tặng bố vật gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bức tranh gia đình",
+      "accepted": [
+        "bức tranh gia đình",
+        "bức tranh"
+      ],
+      "explain": "Đáp án mẫu: bức tranh gia đình. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSinh nhật bố, An không có nhiều tiền mua quà. Em vẽ một bức tranh gia đình và ghi lời cảm ơn bố đã đưa em đến trường mỗi sáng. Bố đặt bức tranh trên bàn làm việc. An hiểu rằng sự chân thành làm món quà trở nên quý giá.\nBố đặt tranh ở đâu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bàn làm việc",
+      "accepted": [
+        "bàn làm việc",
+        "trên bàn làm việc"
+      ],
+      "explain": "Đáp án mẫu: bàn làm việc. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

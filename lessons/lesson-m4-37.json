@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m4-37",
+  "bank": "M4",
+  "term": 1,
+  "title": "Bài 37: Ôn tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trong số 651974016, giá trị của chữ số ở hàng trăm triệu là bao nhiêu?",
+      "opts": [
+        "700000000",
+        "800000000",
+        "600000000"
+      ],
+      "correct": 2,
+      "explain": "6 × 100000000 = 600000000."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 22 và hiệu 6. Tìm số bé.",
+      "opts": [
+        "8",
+        "28",
+        "16"
+      ],
+      "correct": 0,
+      "explain": "(22-6) : 2 = 8."
+    },
+    {
+      "type": "mc",
+      "q": "Mua 9 túi mỗi túi 33 quả và 3 túi mỗi túi 6 quả. Có tất cả bao nhiêu quả?",
+      "opts": [
+        "314",
+        "316",
+        "315"
+      ],
+      "correct": 2,
+      "explain": "9 × 33+3 × 6 = 315."
+    },
+    {
+      "type": "mc",
+      "q": "Trên thước đo góc, góc Q bằng 154°. Tên loại góc Q?",
+      "opts": [
+        "Góc nhọn",
+        "Góc tù",
+        "Góc vuông"
+      ],
+      "correct": 1,
+      "explain": "Góc nhọn bé hơn 90°, góc vuông bằng 90°, góc tù giữa 90° và 180°, góc bẹt bằng 180°."
+    },
+    {
+      "type": "mc",
+      "q": "Cần thêm bao nhiêu kg vào 1002 kg để đủ 11 tạ?",
+      "opts": [
+        "97",
+        "99",
+        "98"
+      ],
+      "correct": 2,
+      "explain": "(10+1) × 100-1002 = 98."
+    },
+    {
+      "type": "mc",
+      "q": "3 cm² bằng bao nhiêu mm²?",
+      "opts": [
+        "301",
+        "300",
+        "299"
+      ],
+      "correct": 1,
+      "explain": "3 × 100 = 300."
+    },
+    {
+      "type": "mc",
+      "q": "Hình vuông ZPML, cạnh PM vuông góc cạnh nào?",
+      "opts": [
+        "ZL",
+        "PM",
+        "ML"
+      ],
+      "correct": 2,
+      "explain": "Hai đường thẳng vuông góc tạo thành góc vuông; ê ke hỗ trợ vẽ góc vuông."
+    },
+    {
+      "type": "mc",
+      "q": "Số 710972003 tăng thêm 1000 đơn vị thì thành số nào?",
+      "opts": [
+        "710973003",
+        "710971003",
+        "710972004"
+      ],
+      "correct": 0,
+      "explain": "710972003+1000 = 710973003."
+    },
+    {
+      "type": "tl",
+      "q": "Hai số có tổng 44 và hiệu 26. Tìm số bé. (Chỉ nhập số.)",
+      "answer": "9",
+      "accepted": [
+        "9"
+      ],
+      "explain": "(44-26) : 2 = 9."
+    },
+    {
+      "type": "tl",
+      "q": "Vườn có 13 cây cam, cây xoài gấp 6 lần cây cam, cây ổi ít hơn xoài 8 cây. Tổng số cây? (Chỉ nhập số.)",
+      "answer": "161",
+      "accepted": [
+        "161"
+      ],
+      "explain": "13+13 × 6+(13 × 6-8) = 161."
+    }
+  ]
+}

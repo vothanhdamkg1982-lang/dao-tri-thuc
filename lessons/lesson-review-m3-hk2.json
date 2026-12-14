@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-review-m3-hk2",
+  "bank": "M3",
+  "term": 2,
+  "title": "Ôn tập cuối học kỳ II",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Số 5 viết bằng chữ số La Mã là?",
+      "opts": [
+        "IV",
+        "VI",
+        "V"
+      ],
+      "correct": 2,
+      "explain": "V biểu thị số 5."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 4120 đến hàng trăm, được số nào?",
+      "opts": [
+        "4100",
+        "4110",
+        "4200"
+      ],
+      "correct": 0,
+      "explain": "4120 cách 4100 là 20, cách 4200 là 80. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Tam giác có ba cạnh 8, 9, 10 cm. Chu vi?",
+      "opts": [
+        "26",
+        "28",
+        "27"
+      ],
+      "correct": 2,
+      "explain": "8 + 9 + 10 = 27."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật dài 9 cm, rộng 3 cm. Diện tích hơn hình dài 8 cm rộng 3 cm bao nhiêu?",
+      "opts": [
+        "4",
+        "3",
+        "2"
+      ],
+      "correct": 1,
+      "explain": "Tăng một cột gồm số ô bằng chiều rộng."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu số bị trừ là 2806 và số trừ tăng từ 1151 lên 1161, hiệu mới là?",
+      "opts": [
+        "1665",
+        "1655",
+        "1645"
+      ],
+      "correct": 2,
+      "explain": "2806 - 1161 = 1645."
+    },
+    {
+      "type": "mc",
+      "q": "Một buổi học bắt đầu 9 giờ 15 phút, kết thúc 9 giờ 45 phút. Kéo dài bao nhiêu phút?",
+      "opts": [
+        "29",
+        "31",
+        "30"
+      ],
+      "correct": 2,
+      "explain": "45 - 15 = 30."
+    },
+    {
+      "type": "mc",
+      "q": "Đổi một tờ 50 000 đồng thành các tờ 10 000 đồng. Được mấy tờ?",
+      "opts": [
+        "6",
+        "5",
+        "4"
+      ],
+      "correct": 1,
+      "explain": "50000 : 10000 = 5."
+    },
+    {
+      "type": "mc",
+      "q": "Tung đồng xu có hai mặt sấp và ngửa. Xuất hiện mặt ngửa?",
+      "opts": [
+        "Có thể",
+        "Không thể",
+        "Chắc chắn"
+      ],
+      "correct": 0,
+      "explain": "Có thể xuất hiện sấp hoặc ngửa."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 18520 × 2. (Nhập số.)",
+      "answer": "37040",
+      "accepted": [
+        "37040",
+        "37 040"
+      ],
+      "explain": "18520 × 2 = 37040."
+    },
+    {
+      "type": "tl",
+      "q": "Có 10070 tấm thẻ, chia đều cho 2 nhóm. Mỗi nhóm có mấy thẻ? (Chỉ nhập số.)",
+      "answer": "5035",
+      "accepted": [
+        "5035",
+        "5035 thẻ",
+        "5035thẻ",
+        "5 035"
+      ],
+      "explain": "10070 : 2 = 5035."
+    }
+  ]
+}

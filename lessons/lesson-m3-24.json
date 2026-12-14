@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m3-24",
+  "bank": "M3",
+  "term": 1,
+  "title": "Bài 24: Gấp một số lên một số lần",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "An có 18 viên bi, Bình có gấp 4 lần An. Bình có bao nhiêu?",
+      "opts": [
+        "72",
+        "71",
+        "73"
+      ],
+      "correct": 0,
+      "explain": "18 × 4 = 72."
+    },
+    {
+      "type": "mc",
+      "q": "Gấp 19 lên 4 lần được?",
+      "opts": [
+        "76",
+        "75",
+        "77"
+      ],
+      "correct": 0,
+      "explain": "19 × 4 = 76."
+    },
+    {
+      "type": "mc",
+      "q": "Gấp 18 lên 4 lần dùng phép tính nào?",
+      "opts": [
+        "18 - 4",
+        "18 × 4",
+        "18 + 4"
+      ],
+      "correct": 1,
+      "explain": "Gấp một số lên nhiều lần dùng phép nhân."
+    },
+    {
+      "type": "mc",
+      "q": "Dây A dài 18 cm, dây B dài gấp 4 lần. Dây B dài bao nhiêu?",
+      "opts": [
+        "73",
+        "71",
+        "72"
+      ],
+      "correct": 2,
+      "explain": "18 × 4 = 72."
+    },
+    {
+      "type": "mc",
+      "q": "Hộp nhỏ có 16 bút, hộp lớn gấp 4 lần. Hộp lớn có bao nhiêu?",
+      "opts": [
+        "64",
+        "65",
+        "63"
+      ],
+      "correct": 0,
+      "explain": "16 × 4 = 64."
+    },
+    {
+      "type": "mc",
+      "q": "Đội một trồng 17 cây, đội hai trồng gấp 4 lần. Đội hai trồng bao nhiêu cây?",
+      "opts": [
+        "69",
+        "68",
+        "67"
+      ],
+      "correct": 1,
+      "explain": "17 × 4 = 68."
+    },
+    {
+      "type": "mc",
+      "q": "Gấp 6 lên 3 lần khác tăng 6 thêm 3 đơn vị thế nào?",
+      "opts": [
+        "Cả hai đều bằng 9.",
+        "Cả hai đều bằng 18.",
+        "Kết quả lần lượt là 18 và 9."
+      ],
+      "correct": 2,
+      "explain": "6 × 3 = 18; 6 + 3 = 9."
+    },
+    {
+      "type": "mc",
+      "q": "Gấp 20 lên 4 lần.",
+      "opts": [
+        "80",
+        "81",
+        "79"
+      ],
+      "correct": 0,
+      "explain": "20 × 4 = 80."
+    },
+    {
+      "type": "tl",
+      "q": "Gấp 21 lên 4 lần (Chỉ nhập số.)",
+      "answer": "84",
+      "accepted": [
+        "84"
+      ],
+      "explain": "21 × 4 = 84."
+    },
+    {
+      "type": "tl",
+      "q": "Bể nhỏ có 22 lít nước, bể lớn gấp 4 lần. Bể lớn có bao nhiêu lít? (Chỉ nhập số.)",
+      "answer": "88",
+      "accepted": [
+        "88",
+        "88 lít",
+        "88lít"
+      ],
+      "explain": "22 × 4 = 88."
+    }
+  ]
+}

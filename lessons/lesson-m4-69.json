@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m4-69",
+  "bank": "M4",
+  "term": 2,
+  "title": "Bài 69: Ôn tập phân số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Điền tử số còn thiếu: 3/5 = □/30.",
+      "opts": [
+        "18",
+        "17",
+        "19"
+      ],
+      "correct": 0,
+      "explain": "Nhân cả tử và mẫu với cùng một số khác 0."
+    },
+    {
+      "type": "mc",
+      "q": "Rút gọn 30/55 đến tối giản.",
+      "opts": [
+        "5/11",
+        "7/11",
+        "6/11"
+      ],
+      "correct": 2,
+      "explain": "Chia cả tử và mẫu cho 5, được 6/11."
+    },
+    {
+      "type": "mc",
+      "q": "Quy đồng 6/8 và 8/11 với mẫu chung nhỏ nhất 88. Tử số của phân số thứ nhất sau quy đồng?",
+      "opts": [
+        "67",
+        "65",
+        "66"
+      ],
+      "correct": 2,
+      "explain": "Nhân tử và mẫu phân số thứ nhất với 11."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu thích hợp: 6/8 … 5/9.",
+      "opts": [
+        "<",
+        "=",
+        ">"
+      ],
+      "correct": 2,
+      "explain": "Tích chéo lần lượt là 54 và 40; so sánh hai tích."
+    },
+    {
+      "type": "mc",
+      "q": "Điền tử số còn thiếu: 3/6 = □/42.",
+      "opts": [
+        "22",
+        "20",
+        "21"
+      ],
+      "correct": 2,
+      "explain": "Nhân cả tử và mẫu với cùng một số khác 0."
+    },
+    {
+      "type": "mc",
+      "q": "Rút gọn 40/88 đến tối giản.",
+      "opts": [
+        "4/11",
+        "5/11",
+        "6/11"
+      ],
+      "correct": 1,
+      "explain": "Chia cả tử và mẫu cho 8, được 5/11."
+    },
+    {
+      "type": "mc",
+      "q": "Quy đồng 9/10 và 9/11 với mẫu chung nhỏ nhất 110. Tử số của phân số thứ nhất sau quy đồng?",
+      "opts": [
+        "98",
+        "100",
+        "99"
+      ],
+      "correct": 2,
+      "explain": "Nhân tử và mẫu phân số thứ nhất với 11."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu thích hợp: 4/7 … 5/8.",
+      "opts": [
+        ">",
+        "<",
+        "="
+      ],
+      "correct": 1,
+      "explain": "Tích chéo lần lượt là 32 và 35; so sánh hai tích."
+    },
+    {
+      "type": "tl",
+      "q": "Điền tử số còn thiếu: 2/9 = □/45. (Chỉ nhập số.)",
+      "answer": "10",
+      "accepted": [
+        "10"
+      ],
+      "explain": "Nhân cả tử và mẫu với cùng một số khác 0."
+    },
+    {
+      "type": "tl",
+      "q": "Rút gọn 42/54 đến tối giản.",
+      "answer": "7/9",
+      "accepted": [
+        "7/9"
+      ],
+      "explain": "Chia cả tử và mẫu cho 6, được 7/9."
+    }
+  ]
+}

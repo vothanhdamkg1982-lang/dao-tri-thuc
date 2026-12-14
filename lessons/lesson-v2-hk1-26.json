@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk1-26",
+  "bank": "V2",
+  "term": 1,
+  "title": "Bài 26: Em mang về yêu thương",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTan học, An thấy mẹ đang mệt. Em để cặp ngay ngắn, lấy một cốc nước ấm cho mẹ rồi hỏi mẹ có cần nghỉ không. Mẹ mỉm cười, xoa đầu An.\nAn nhận ra mẹ thế nào?",
+      "opts": [
+        "Mẹ đang chạy",
+        "Mẹ đang mệt",
+        "Mẹ đang đi học"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Mẹ đang mệt. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTan học, An thấy mẹ đang mệt. Em để cặp ngay ngắn, lấy một cốc nước ấm cho mẹ rồi hỏi mẹ có cần nghỉ không. Mẹ mỉm cười, xoa đầu An.\nViệc làm nào thể hiện sự quan tâm?",
+      "opts": [
+        "Đòi mẹ mua quà",
+        "Để cặp giữa lối đi",
+        "Lấy nước và hỏi thăm mẹ"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Lấy nước và hỏi thăm mẹ. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTan học, An thấy mẹ đang mệt. Em để cặp ngay ngắn, lấy một cốc nước ấm cho mẹ rồi hỏi mẹ có cần nghỉ không. Mẹ mỉm cười, xoa đầu An.\nNếu mẹ muốn nghỉ, An nên làm gì?",
+      "opts": [
+        "Giữ yên tĩnh",
+        "Rủ mẹ chạy chơi",
+        "Bật nhạc thật to"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Giữ yên tĩnh. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nêu đặc điểm nào đúng?",
+      "opts": [
+        "An là học sinh.",
+        "Cốc nước ấm.",
+        "An lấy nước."
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Cốc nước ấm.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Em mang về yêu thương”.",
+      "opts": [
+        "cốc",
+        "lấy",
+        "ấm"
+      ],
+      "correct": 1,
+      "explain": "“lấy” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Em mang về yêu thương”.",
+      "opts": [
+        "ấm",
+        "cốc",
+        "lấy"
+      ],
+      "correct": 0,
+      "explain": "“ấm” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: An rót một cốc nước … cho mẹ.",
+      "opts": [
+        "ấm",
+        "ẩm",
+        "ẫm"
+      ],
+      "correct": 0,
+      "explain": "Trong câu này, cách viết đúng là “ấm”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "tan học, An thấy mẹ đang mệt.",
+        "Tan học, An thấy mẹ đang mệt.",
+        "Tan học, An thấy mẹ đang mệt,"
+      ],
+      "correct": 1,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTan học, An thấy mẹ đang mệt. Em để cặp ngay ngắn, lấy một cốc nước ấm cho mẹ rồi hỏi mẹ có cần nghỉ không. Mẹ mỉm cười, xoa đầu An.\nAn về nhà sau buổi nào? (Viết ngắn gọn, có dấu.)",
+      "answer": "tan học",
+      "accepted": [
+        "tan học"
+      ],
+      "explain": "Đáp án mẫu: tan học. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTan học, An thấy mẹ đang mệt. Em để cặp ngay ngắn, lấy một cốc nước ấm cho mẹ rồi hỏi mẹ có cần nghỉ không. Mẹ mỉm cười, xoa đầu An.\nMẹ làm gì với đầu An? (Viết ngắn gọn, có dấu.)",
+      "answer": "xoa",
+      "accepted": [
+        "xoa"
+      ],
+      "explain": "Đáp án mẫu: xoa. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

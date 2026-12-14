@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m5-21",
+  "bank": "M5",
+  "term": 1,
+  "title": "Bài 21: Phép nhân số thập phân",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tính 5,49 × 0,53.",
+      "opts": [
+        "3,0097",
+        "2,8097",
+        "2,9097"
+      ],
+      "correct": 2,
+      "explain": "5,49 × 0,53 = 2,9097."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật dài 6,44 m, rộng 0,54 m. Diện tích bao nhiêu m²?",
+      "opts": [
+        "3,3776",
+        "3,5776",
+        "3,4776"
+      ],
+      "correct": 2,
+      "explain": "6,44 × 0,54 = 3,4776."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 5,21 × 0,76.",
+      "opts": [
+        "4,0596",
+        "3,9596",
+        "3,8596"
+      ],
+      "correct": 1,
+      "explain": "5,21 × 0,76 = 3,9596."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật dài 2,61 m, rộng 0,83 m. Diện tích bao nhiêu m²?",
+      "opts": [
+        "2,1663",
+        "2,2663",
+        "2,0663"
+      ],
+      "correct": 0,
+      "explain": "2,61 × 0,83 = 2,1663."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 9,05 × 0,49.",
+      "opts": [
+        "4,5345",
+        "4,4345",
+        "4,3345"
+      ],
+      "correct": 1,
+      "explain": "9,05 × 0,49 = 4,4345."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 7,87 × 0,95.",
+      "opts": [
+        "7,3765",
+        "7,4765",
+        "7,5765"
+      ],
+      "correct": 1,
+      "explain": "7,87 × 0,95 = 7,4765."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật dài 4,01 m, rộng 0,74 m. Diện tích bao nhiêu m²?",
+      "opts": [
+        "2,8674",
+        "3,0674",
+        "2,9674"
+      ],
+      "correct": 2,
+      "explain": "4,01 × 0,74 = 2,9674."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 8,84 × 0,87.",
+      "opts": [
+        "7,6908",
+        "7,7908",
+        "7,5908"
+      ],
+      "correct": 0,
+      "explain": "8,84 × 0,87 = 7,6908."
+    },
+    {
+      "type": "tl",
+      "q": "Hình chữ nhật dài 8,47 m, rộng 0,29 m. Diện tích bao nhiêu m²? (Chỉ nhập số; dùng dấu phẩy cho phần thập phân.)",
+      "answer": "2,4563",
+      "accepted": [
+        "2,4563",
+        "2.4563"
+      ],
+      "explain": "8,47 × 0,29 = 2,4563."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 6,26 × 0,5. (Chỉ nhập số; dùng dấu phẩy cho phần thập phân.)",
+      "answer": "3,13",
+      "accepted": [
+        "3,13",
+        "3.13"
+      ],
+      "explain": "6,26 × 0,5 = 3,13."
+    }
+  ]
+}

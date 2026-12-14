@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk1-15",
+  "bank": "V3",
+  "term": 1,
+  "title": "Bài 15: Thư viện",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nThư viện trường có một góc dành cho sách về biển đảo. Hương muốn tìm sách về sinh vật biển nên xem nhãn kệ rồi hỏi cô thủ thư. Đọc xong, em đặt sách vào nơi quy định để người sau dễ tìm. Hương ghi tên cuốn sách muốn mượn lần tới.\nCách tìm sách của Hương hiệu quả vì sao?",
+      "opts": [
+        "Dựa vào nhãn kệ và hỏi người phụ trách",
+        "Chỉ chọn sách theo màu bìa",
+        "Mở ngẫu nhiên tất cả sách"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Dựa vào nhãn kệ và hỏi người phụ trách. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nThư viện trường có một góc dành cho sách về biển đảo. Hương muốn tìm sách về sinh vật biển nên xem nhãn kệ rồi hỏi cô thủ thư. Đọc xong, em đặt sách vào nơi quy định để người sau dễ tìm. Hương ghi tên cuốn sách muốn mượn lần tới.\nViệc trả sách đúng nơi có lợi gì?",
+      "opts": [
+        "Làm sách có nhiều trang hơn",
+        "Người đọc sau dễ tìm sách",
+        "Giúp mọi người không phải đọc"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Người đọc sau dễ tìm sách. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nThư viện trường có một góc dành cho sách về biển đảo. Hương muốn tìm sách về sinh vật biển nên xem nhãn kệ rồi hỏi cô thủ thư. Đọc xong, em đặt sách vào nơi quy định để người sau dễ tìm. Hương ghi tên cuốn sách muốn mượn lần tới.\nThói quen nào đáng học tập?",
+      "opts": [
+        "Chỉ xem bìa không đọc",
+        "Tìm, đọc và giữ gìn sách có trách nhiệm",
+        "Lấy sách rồi đặt bất kì đâu"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Tìm, đọc và giữ gìn sách có trách nhiệm. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Hương muốn hỏi mượn sách, lời nào rõ ràng và lịch sự?",
+      "opts": [
+        "Thưa cô, cô cho em mượn cuốn sách về sinh vật biển được không ạ?",
+        "Sách nào cũng được, cô cứ lấy.",
+        "Cô đưa sách đây."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Thưa cô, cô cho em mượn cuốn sách về sinh vật biển được không ạ?. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Thư viện”, từ ngữ nào chỉ đặc điểm?",
+      "opts": [
+        "ngăn nắp",
+        "mượn",
+        "thư viện"
+      ],
+      "correct": 0,
+      "explain": "“ngăn nắp” là từ ngữ chỉ đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – hoạt động?",
+      "opts": [
+        "thư viện – mượn",
+        "ngăn nắp – thư viện",
+        "mượn – ngăn nắp"
+      ],
+      "correct": 0,
+      "explain": "“thư viện – mượn” lần lượt chỉ sự vật – hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Cô … thư hướng dẫn tìm sách.",
+      "opts": [
+        "thũ",
+        "thủ",
+        "thụ"
+      ],
+      "correct": 1,
+      "explain": "Cách viết phù hợp trong câu là “thủ”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "thư viện trường có một góc dành cho sách về biển đảo.",
+        "Thư viện trường có một góc dành cho sách về biển đảo,",
+        "Thư viện trường có một góc dành cho sách về biển đảo."
+      ],
+      "correct": 2,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nThư viện trường có một góc dành cho sách về biển đảo. Hương muốn tìm sách về sinh vật biển nên xem nhãn kệ rồi hỏi cô thủ thư. Đọc xong, em đặt sách vào nơi quy định để người sau dễ tìm. Hương ghi tên cuốn sách muốn mượn lần tới.\nHương muốn tìm sách về gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "sinh vật biển",
+      "accepted": [
+        "sinh vật biển"
+      ],
+      "explain": "Đáp án mẫu: sinh vật biển. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nThư viện trường có một góc dành cho sách về biển đảo. Hương muốn tìm sách về sinh vật biển nên xem nhãn kệ rồi hỏi cô thủ thư. Đọc xong, em đặt sách vào nơi quy định để người sau dễ tìm. Hương ghi tên cuốn sách muốn mượn lần tới.\nHương xem gì trên kệ? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "nhãn kệ",
+      "accepted": [
+        "nhãn kệ",
+        "nhãn"
+      ],
+      "explain": "Đáp án mẫu: nhãn kệ. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

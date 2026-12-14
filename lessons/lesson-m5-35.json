@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-m5-35",
+  "bank": "M5",
+  "term": 1,
+  "title": "Bài 35: Ôn tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Số gồm 95 đơn vị và 9 phần trăm viết thế nào?",
+      "opts": [
+        "95,09",
+        "104",
+        "95,9"
+      ],
+      "correct": 0,
+      "explain": "Chữ số hàng phần trăm đứng ở vị trí thứ hai sau dấu phẩy."
+    },
+    {
+      "type": "mc",
+      "q": "Bình thứ nhất 3,63 lít, bình thứ hai 0,56 lít. Tổng bao nhiêu lít?",
+      "opts": [
+        "4,29",
+        "4,19",
+        "4,09"
+      ],
+      "correct": 1,
+      "explain": "3,63 + 0,56 = 4,19."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 5,61 − 0,17.",
+      "opts": [
+        "5,44",
+        "5,34",
+        "5,54"
+      ],
+      "correct": 0,
+      "explain": "5,61 − 0,17 = 5,44."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật dài 8,71 m, rộng 0,38 m. Diện tích bao nhiêu m²?",
+      "opts": [
+        "3,4098",
+        "3,3098",
+        "3,2098"
+      ],
+      "correct": 1,
+      "explain": "8,71 × 0,38 = 3,3098."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 0,612 : 0,34.",
+      "opts": [
+        "1,8",
+        "1,9",
+        "1,7"
+      ],
+      "correct": 0,
+      "explain": "0,612 : 0,34 = 1,8."
+    },
+    {
+      "type": "mc",
+      "q": "Tam giác có đáy 20 cm, chiều cao tương ứng 8 cm. Diện tích bao nhiêu cm²?",
+      "opts": [
+        "80",
+        "79",
+        "81"
+      ],
+      "correct": 0,
+      "explain": "20 × 8 : 2 = 80."
+    },
+    {
+      "type": "mc",
+      "q": "Hình thang diện tích 32 cm², hai đáy 3 và 5 cm. Chiều cao?",
+      "opts": [
+        "8",
+        "7",
+        "9"
+      ],
+      "correct": 0,
+      "explain": "(32) × 2 : (3+5) = 8."
+    },
+    {
+      "type": "mc",
+      "q": "Đường kính hình tròn dài 14 cm. Chu vi bao nhiêu cm (lấy 3,14)?",
+      "opts": [
+        "44,06",
+        "43,96",
+        "43,86"
+      ],
+      "correct": 1,
+      "explain": "14 × 314 : 100 = 43,96."
+    },
+    {
+      "type": "tl",
+      "q": "10 km² hơn 992 ha bao nhiêu ha? (Chỉ nhập số.)",
+      "answer": "8",
+      "accepted": [
+        "8",
+        "8 ha",
+        "8ha"
+      ],
+      "explain": "10 × 100-992 = 8."
+    },
+    {
+      "type": "tl",
+      "q": "Số gồm 59 đơn vị và 5 phần trăm viết thế nào? (Chỉ nhập số; dùng dấu phẩy cho phần thập phân.)",
+      "answer": "59,05",
+      "accepted": [
+        "59,05",
+        "59.05"
+      ],
+      "explain": "Chữ số hàng phần trăm đứng ở vị trí thứ hai sau dấu phẩy."
+    }
+  ]
+}

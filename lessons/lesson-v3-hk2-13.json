@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk2-13",
+  "bank": "V3",
+  "term": 2,
+  "title": "Bài 13: Mèo đi câu cá",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong một truyện tưởng tượng, mèo con mang cần ra ao và ngồi chờ. Thấy bạn bướm bay qua, mèo bỏ cần chạy theo. Khi trở lại, mồi đã hết mà giỏ vẫn rỗng. Mèo quyết định lần sau hoàn thành việc đã định trước khi chuyển sang trò khác.\nNguyên nhân chính khiến giỏ vẫn rỗng là gì?",
+      "opts": [
+        "Mèo thiếu tập trung vào việc câu",
+        "Mèo mang giỏ quá lớn",
+        "Mèo không nhìn thấy bướm"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Mèo thiếu tập trung vào việc câu. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong một truyện tưởng tượng, mèo con mang cần ra ao và ngồi chờ. Thấy bạn bướm bay qua, mèo bỏ cần chạy theo. Khi trở lại, mồi đã hết mà giỏ vẫn rỗng. Mèo quyết định lần sau hoàn thành việc đã định trước khi chuyển sang trò khác.\nMèo dự định thay đổi điều gì?",
+      "opts": [
+        "Làm xong việc đã định trước khi đổi việc",
+        "Chạy theo nhiều bướm hơn",
+        "Bỏ giỏ ở nhà"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Làm xong việc đã định trước khi đổi việc. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong một truyện tưởng tượng, mèo con mang cần ra ao và ngồi chờ. Thấy bạn bướm bay qua, mèo bỏ cần chạy theo. Khi trở lại, mồi đã hết mà giỏ vẫn rỗng. Mèo quyết định lần sau hoàn thành việc đã định trước khi chuyển sang trò khác.\nBài học nào phù hợp với việc học?",
+      "opts": [
+        "Đổi bài liên tục khi thấy khó",
+        "Hoàn thành bài đang làm rồi mới chuyển hoạt động",
+        "Chỉ nhìn bạn học mà không làm"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Hoàn thành bài đang làm rồi mới chuyển hoạt động. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào giải thích rõ lí do mèo con chưa câu được cá?",
+      "opts": [
+        "Vì mèo bỏ cần để chạy theo bướm nên không tập trung câu cá.",
+        "Mèo có một cái giỏ.",
+        "Ao có nhiều nước."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Vì mèo bỏ cần để chạy theo bướm nên không tập trung câu cá.. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Mèo đi câu cá”, từ ngữ nào chỉ đặc điểm?",
+      "opts": [
+        "chờ",
+        "cần câu",
+        "rỗng"
+      ],
+      "correct": 2,
+      "explain": "“rỗng” là từ ngữ chỉ đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – hoạt động?",
+      "opts": [
+        "cần câu – chờ",
+        "chờ – rỗng",
+        "rỗng – cần câu"
+      ],
+      "correct": 0,
+      "explain": "“cần câu – chờ” lần lượt chỉ sự vật – hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Giỏ của mèo vẫn …",
+      "opts": [
+        "rổng",
+        "rỗng",
+        "rộng"
+      ],
+      "correct": 1,
+      "explain": "Cách viết phù hợp trong câu là “rỗng”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Trong một truyện tưởng tượng, mèo con mang cần ra ao và ngồi chờ.",
+        "trong một truyện tưởng tượng, mèo con mang cần ra ao và ngồi chờ.",
+        "Trong một truyện tưởng tượng, mèo con mang cần ra ao và ngồi chờ,"
+      ],
+      "correct": 0,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong một truyện tưởng tượng, mèo con mang cần ra ao và ngồi chờ. Thấy bạn bướm bay qua, mèo bỏ cần chạy theo. Khi trở lại, mồi đã hết mà giỏ vẫn rỗng. Mèo quyết định lần sau hoàn thành việc đã định trước khi chuyển sang trò khác.\nMèo chạy theo con gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bướm",
+      "accepted": [
+        "bướm",
+        "con bướm"
+      ],
+      "explain": "Đáp án mẫu: bướm. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong một truyện tưởng tượng, mèo con mang cần ra ao và ngồi chờ. Thấy bạn bướm bay qua, mèo bỏ cần chạy theo. Khi trở lại, mồi đã hết mà giỏ vẫn rỗng. Mèo quyết định lần sau hoàn thành việc đã định trước khi chuyển sang trò khác.\nMèo mang gì ra ao? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "cần câu",
+      "accepted": [
+        "cần câu",
+        "cần"
+      ],
+      "explain": "Đáp án mẫu: cần câu. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m5-42",
+  "bank": "M5",
+  "term": 2,
+  "title": "Bài 42: Máy tính cầm tay",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Dùng máy tính cầm tay kiểm tra kết quả của (9,76 + 0,38) × 5.",
+      "opts": [
+        "50,7",
+        "50,6",
+        "50,8"
+      ],
+      "correct": 0,
+      "explain": "Nhập phép tính có ngoặc (hoặc tính tổng trước): 10,14 × 5 = 50,7."
+    },
+    {
+      "type": "mc",
+      "q": "Dùng máy tính cầm tay kiểm tra kết quả của (4 + 0,29) × 4.",
+      "opts": [
+        "17,16",
+        "17,26",
+        "17,06"
+      ],
+      "correct": 0,
+      "explain": "Nhập phép tính có ngoặc (hoặc tính tổng trước): 4,29 × 4 = 17,16."
+    },
+    {
+      "type": "mc",
+      "q": "Dùng máy tính cầm tay kiểm tra kết quả của (5,04 + 0,88) × 6.",
+      "opts": [
+        "35,62",
+        "35,52",
+        "35,42"
+      ],
+      "correct": 1,
+      "explain": "Nhập phép tính có ngoặc (hoặc tính tổng trước): 5,92 × 6 = 35,52."
+    },
+    {
+      "type": "mc",
+      "q": "Dùng máy tính cầm tay kiểm tra kết quả của (2,95 + 0,79) × 4.",
+      "opts": [
+        "14,96",
+        "14,86",
+        "15,06"
+      ],
+      "correct": 0,
+      "explain": "Nhập phép tính có ngoặc (hoặc tính tổng trước): 3,74 × 4 = 14,96."
+    },
+    {
+      "type": "mc",
+      "q": "Dùng máy tính cầm tay kiểm tra kết quả của (5,86 + 0,82) × 8.",
+      "opts": [
+        "53,34",
+        "53,44",
+        "53,54"
+      ],
+      "correct": 1,
+      "explain": "Nhập phép tính có ngoặc (hoặc tính tổng trước): 6,68 × 8 = 53,44."
+    },
+    {
+      "type": "mc",
+      "q": "Dùng máy tính cầm tay kiểm tra kết quả của (4 + 0,24) × 8.",
+      "opts": [
+        "34,02",
+        "33,92",
+        "33,82"
+      ],
+      "correct": 1,
+      "explain": "Nhập phép tính có ngoặc (hoặc tính tổng trước): 4,24 × 8 = 33,92."
+    },
+    {
+      "type": "mc",
+      "q": "Dùng máy tính cầm tay kiểm tra kết quả của (9,57 + 0,38) × 6.",
+      "opts": [
+        "59,6",
+        "59,7",
+        "59,8"
+      ],
+      "correct": 1,
+      "explain": "Nhập phép tính có ngoặc (hoặc tính tổng trước): 9,95 × 6 = 59,7."
+    },
+    {
+      "type": "mc",
+      "q": "Dùng máy tính cầm tay kiểm tra kết quả của (5,58 + 0,56) × 8.",
+      "opts": [
+        "49,22",
+        "49,12",
+        "49,02"
+      ],
+      "correct": 1,
+      "explain": "Nhập phép tính có ngoặc (hoặc tính tổng trước): 6,14 × 8 = 49,12."
+    },
+    {
+      "type": "tl",
+      "q": "Dùng máy tính cầm tay kiểm tra kết quả của (3,38 + 0,86) × 7. (Chỉ nhập số; dùng dấu phẩy cho phần thập phân.)",
+      "answer": "29,68",
+      "accepted": [
+        "29,68",
+        "29.68"
+      ],
+      "explain": "Nhập phép tính có ngoặc (hoặc tính tổng trước): 4,24 × 7 = 29,68."
+    },
+    {
+      "type": "tl",
+      "q": "Dùng máy tính cầm tay kiểm tra kết quả của (2,56 + 0,43) × 6. (Chỉ nhập số; dùng dấu phẩy cho phần thập phân.)",
+      "answer": "17,94",
+      "accepted": [
+        "17,94",
+        "17.94"
+      ],
+      "explain": "Nhập phép tính có ngoặc (hoặc tính tổng trước): 2,99 × 6 = 17,94."
+    }
+  ]
+}

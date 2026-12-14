@@ -1,0 +1,121 @@
+{
+  "v": 1,
+  "id": "lesson-m3-81",
+  "bank": "M3",
+  "term": 2,
+  "title": "Bài 81: Ôn tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Số gồm 8 nhóm 10000 và 8043 đơn vị là?",
+      "opts": [
+        "88043",
+        "88033",
+        "88053"
+      ],
+      "correct": 0,
+      "explain": "80000 + 8043 = 88043."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 68038 … 68028.",
+      "opts": [
+        "<",
+        ">",
+        "="
+      ],
+      "correct": 1,
+      "explain": "Số bên trái lớn hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 68348 đến hàng nghìn, được số nào?",
+      "opts": [
+        "68010",
+        "68000",
+        "69000"
+      ],
+      "correct": 1,
+      "explain": "68348 cách 68000 là 348, cách 69000 là 652. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu số hạng thứ hai của 18715 + 17219 tăng 10, tổng mới là?",
+      "opts": [
+        "35944",
+        "35934",
+        "36034"
+      ],
+      "correct": 0,
+      "explain": "18715 + 17229 = 35944."
+    },
+    {
+      "type": "mc",
+      "q": "Nếu số bị trừ là 24377 và số trừ tăng từ 11759 lên 11769, hiệu mới là?",
+      "opts": [
+        "12608",
+        "12618",
+        "12628"
+      ],
+      "correct": 0,
+      "explain": "24377 - 11769 = 12608."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi nhóm được 17670 thẻ, 2 nhóm có bao nhiêu thẻ?",
+      "opts": [
+        "35335",
+        "35330",
+        "35340"
+      ],
+      "correct": 2,
+      "explain": "17670 × 2 = 35340."
+    },
+    {
+      "type": "mc",
+      "q": "Chia 10323 kg gạo đều vào 3 bao. Mỗi bao bao nhiêu kg?",
+      "opts": [
+        "3438",
+        "3441",
+        "3440"
+      ],
+      "correct": 1,
+      "explain": "10323 : 3 = 3441."
+    },
+    {
+      "type": "mc",
+      "q": "Để mua dây viền quanh một tấm bìa, cần tính đại lượng nào?",
+      "opts": [
+        "Số góc",
+        "Chu vi",
+        "Số đỉnh"
+      ],
+      "correct": 1,
+      "explain": "Chu vi là độ dài đường bao quanh."
+    },
+    {
+      "type": "tl",
+      "q": "Hình chữ nhật dài 10 cm, rộng 3 cm. Diện tích? (Chỉ nhập số.)",
+      "answer": "30",
+      "accepted": [
+        "30",
+        "30 cm²",
+        "30cm²",
+        "30 cm2",
+        "30cm2"
+      ],
+      "explain": "10 × 3 = 30."
+    },
+    {
+      "type": "tl",
+      "q": "Một giờ và 15 phút bằng bao nhiêu phút? (Chỉ nhập số.)",
+      "answer": "75",
+      "accepted": [
+        "75",
+        "75 phút",
+        "75phút"
+      ],
+      "explain": "60 + 15 = 75."
+    }
+  ]
+}

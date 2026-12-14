@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m5-37",
+  "bank": "M5",
+  "term": 2,
+  "title": "Bài 37: Tỉ lệ bản đồ và ứng dụng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Bản đồ tỉ lệ 1 : 1000, đoạn đo 10 cm. Thực tế dài bao nhiêu mét?",
+      "opts": [
+        "100",
+        "101",
+        "99"
+      ],
+      "correct": 0,
+      "explain": "10 × 1000 : 100 = 100."
+    },
+    {
+      "type": "mc",
+      "q": "Khoảng cách thực tế 80 m, bản đồ tỉ lệ 1 : 2000. Trên bản đồ dài bao nhiêu cm?",
+      "opts": [
+        "4",
+        "5",
+        "3"
+      ],
+      "correct": 0,
+      "explain": "80 × 100 : 2000 = 4."
+    },
+    {
+      "type": "mc",
+      "q": "Bản đồ tỉ lệ 1 : 1000, đoạn đo 9 cm. Thực tế dài bao nhiêu mét?",
+      "opts": [
+        "89",
+        "91",
+        "90"
+      ],
+      "correct": 2,
+      "explain": "9 × 1000 : 100 = 90."
+    },
+    {
+      "type": "mc",
+      "q": "Khoảng cách thực tế 80 m, bản đồ tỉ lệ 1 : 1000. Trên bản đồ dài bao nhiêu cm?",
+      "opts": [
+        "9",
+        "8",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "80 × 100 : 1000 = 8."
+    },
+    {
+      "type": "mc",
+      "q": "Bản đồ tỉ lệ 1 : 5000, đoạn đo 11 cm. Thực tế dài bao nhiêu mét?",
+      "opts": [
+        "549",
+        "551",
+        "550"
+      ],
+      "correct": 2,
+      "explain": "11 × 5000 : 100 = 550."
+    },
+    {
+      "type": "mc",
+      "q": "Bản đồ tỉ lệ 1 : 2000, đoạn đo 8 cm. Thực tế dài bao nhiêu mét?",
+      "opts": [
+        "161",
+        "160",
+        "159"
+      ],
+      "correct": 1,
+      "explain": "8 × 2000 : 100 = 160."
+    },
+    {
+      "type": "mc",
+      "q": "Khoảng cách thực tế 140 m, bản đồ tỉ lệ 1 : 2000. Trên bản đồ dài bao nhiêu cm?",
+      "opts": [
+        "6",
+        "8",
+        "7"
+      ],
+      "correct": 2,
+      "explain": "140 × 100 : 2000 = 7."
+    },
+    {
+      "type": "mc",
+      "q": "Bản đồ tỉ lệ 1 : 2000, đoạn đo 4 cm. Thực tế dài bao nhiêu mét?",
+      "opts": [
+        "80",
+        "79",
+        "81"
+      ],
+      "correct": 0,
+      "explain": "4 × 2000 : 100 = 80."
+    },
+    {
+      "type": "tl",
+      "q": "Khoảng cách thực tế 70 m, bản đồ tỉ lệ 1 : 1000. Trên bản đồ dài bao nhiêu cm? (Chỉ nhập số.)",
+      "answer": "7",
+      "accepted": [
+        "7",
+        "7 cm",
+        "7cm"
+      ],
+      "explain": "70 × 100 : 1000 = 7."
+    },
+    {
+      "type": "tl",
+      "q": "Bản đồ tỉ lệ 1 : 10000, đoạn đo 4 cm. Thực tế dài bao nhiêu mét? (Chỉ nhập số.)",
+      "answer": "400",
+      "accepted": [
+        "400",
+        "400 m",
+        "400m"
+      ],
+      "explain": "4 × 10000 : 100 = 400."
+    }
+  ]
+}

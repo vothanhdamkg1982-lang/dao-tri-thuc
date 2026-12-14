@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk1-29",
+  "bank": "V3",
+  "term": 1,
+  "title": "Bài 29: Ngôi nhà trong cỏ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong khu vườn, Vy thấy một đàn kiến đi thành hàng về khe đất dưới bụi cỏ. Em định nhấc bụi cỏ để xem nhưng dừng lại khi nghĩ đến nơi ở của kiến. Vy quan sát từ xa và vẽ lại đường đi của chúng.\nVì sao Vy không nhấc bụi cỏ?",
+      "opts": [
+        "Tránh làm hỏng nơi ở của kiến",
+        "Để kiến không tìm thấy lá",
+        "Để bụi cỏ mọc thấp hơn"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Tránh làm hỏng nơi ở của kiến. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong khu vườn, Vy thấy một đàn kiến đi thành hàng về khe đất dưới bụi cỏ. Em định nhấc bụi cỏ để xem nhưng dừng lại khi nghĩ đến nơi ở của kiến. Vy quan sát từ xa và vẽ lại đường đi của chúng.\nCách Vy chọn quan sát cho thấy điều gì?",
+      "opts": [
+        "Sợ phải vẽ hình kiến",
+        "Tôn trọng sinh vật nhỏ",
+        "Chỉ thích nhìn đồ vật lớn"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Tôn trọng sinh vật nhỏ. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong khu vườn, Vy thấy một đàn kiến đi thành hàng về khe đất dưới bụi cỏ. Em định nhấc bụi cỏ để xem nhưng dừng lại khi nghĩ đến nơi ở của kiến. Vy quan sát từ xa và vẽ lại đường đi của chúng.\nTên nào phù hợp cho đoạn?",
+      "opts": [
+        "Cách nhổ cỏ trong vườn",
+        "Chiếc bút bị hỏng",
+        "Quan sát một ngôi nhà nhỏ"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Quan sát một ngôi nhà nhỏ. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào tả được chuyển động của đàn kiến?",
+      "opts": [
+        "Đàn kiến nối nhau đi thành hàng về tổ.",
+        "Bụi cỏ có nhiều lá.",
+        "Đàn kiến có màu đen."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Đàn kiến nối nhau đi thành hàng về tổ.. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Ngôi nhà trong cỏ”, từ ngữ nào chỉ hoạt động?",
+      "opts": [
+        "nhỏ bé",
+        "đàn kiến",
+        "quan sát"
+      ],
+      "correct": 2,
+      "explain": "“quan sát” là từ ngữ chỉ hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – đặc điểm?",
+      "opts": [
+        "nhỏ bé – quan sát",
+        "đàn kiến – nhỏ bé",
+        "quan sát – đàn kiến"
+      ],
+      "correct": 1,
+      "explain": "“đàn kiến – nhỏ bé” lần lượt chỉ sự vật – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Đàn kiến đi … hàng.",
+      "opts": [
+        "thàn",
+        "thàng",
+        "thành"
+      ],
+      "correct": 2,
+      "explain": "Cách viết phù hợp trong câu là “thành”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Trong khu vườn, Vy thấy một đàn kiến đi thành hàng về khe đất dưới bụi cỏ.",
+        "Trong khu vườn, Vy thấy một đàn kiến đi thành hàng về khe đất dưới bụi cỏ,",
+        "trong khu vườn, Vy thấy một đàn kiến đi thành hàng về khe đất dưới bụi cỏ."
+      ],
+      "correct": 0,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong khu vườn, Vy thấy một đàn kiến đi thành hàng về khe đất dưới bụi cỏ. Em định nhấc bụi cỏ để xem nhưng dừng lại khi nghĩ đến nơi ở của kiến. Vy quan sát từ xa và vẽ lại đường đi của chúng.\nKiến đi về đâu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "khe đất dưới bụi cỏ",
+      "accepted": [
+        "khe đất dưới bụi cỏ",
+        "khe đất"
+      ],
+      "explain": "Đáp án mẫu: khe đất dưới bụi cỏ. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrong khu vườn, Vy thấy một đàn kiến đi thành hàng về khe đất dưới bụi cỏ. Em định nhấc bụi cỏ để xem nhưng dừng lại khi nghĩ đến nơi ở của kiến. Vy quan sát từ xa và vẽ lại đường đi của chúng.\nVy ghi lại đường đi bằng cách nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "vẽ lại",
+      "accepted": [
+        "vẽ lại",
+        "vẽ"
+      ],
+      "explain": "Đáp án mẫu: vẽ lại. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

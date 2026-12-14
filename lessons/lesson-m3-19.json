@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m3-19",
+  "bank": "M3",
+  "term": 1,
+  "title": "Bài 19: Hình tam giác, hình tứ giác. Hình chữ nhật, hình vuông",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hình nào luôn có bốn góc vuông và bốn cạnh bằng nhau?",
+      "opts": [
+        "Hình tam giác",
+        "Hình tứ giác bất kì",
+        "Hình vuông"
+      ],
+      "correct": 2,
+      "explain": "Đó là hai đặc điểm của hình vuông."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật dài hơn rộng. Hai cạnh dài có đặc điểm gì?",
+      "opts": [
+        "Bằng nhau",
+        "Khác nhau",
+        "Một cạnh dài gấp đôi cạnh kia"
+      ],
+      "correct": 0,
+      "explain": "Hai cạnh đối diện bằng nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Hình vuông có một cạnh 6 cm. Cạnh đối diện dài bao nhiêu?",
+      "opts": [
+        "5",
+        "7",
+        "6"
+      ],
+      "correct": 2,
+      "explain": "Bốn cạnh bằng nhau."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật ABCD có AB = 20 cm, BC = 6 cm. CD dài bao nhiêu?",
+      "opts": [
+        "19",
+        "20",
+        "21"
+      ],
+      "correct": 1,
+      "explain": "AB và CD là hai cạnh đối diện."
+    },
+    {
+      "type": "mc",
+      "q": "Ba hình tam giác rời nhau có tất cả bao nhiêu cạnh?",
+      "opts": [
+        "10",
+        "8",
+        "9"
+      ],
+      "correct": 2,
+      "explain": "3 × 3 = 9."
+    },
+    {
+      "type": "mc",
+      "q": "Hai hình tứ giác rời nhau có bao nhiêu đỉnh?",
+      "opts": [
+        "9",
+        "8",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "4 × 2 = 8."
+    },
+    {
+      "type": "mc",
+      "q": "Hình có 4 cạnh, 4 góc vuông, hai cạnh kề khác nhau là hình gì?",
+      "opts": [
+        "Hình chữ nhật",
+        "Hình tam giác",
+        "Hình vuông"
+      ],
+      "correct": 0,
+      "explain": "Bốn góc vuông, cạnh dài khác cạnh rộng."
+    },
+    {
+      "type": "mc",
+      "q": "Một hình vuông vẫn là hình gì?",
+      "opts": [
+        "Hình tứ giác",
+        "Hình tròn",
+        "Hình tam giác"
+      ],
+      "correct": 0,
+      "explain": "Vì có 4 cạnh."
+    },
+    {
+      "type": "tl",
+      "q": "Một hình chữ nhật và một hình tam giác rời nhau có tổng bao nhiêu đỉnh? (Chỉ nhập số.)",
+      "answer": "7",
+      "accepted": [
+        "7"
+      ],
+      "explain": "4 + 3 = 7."
+    },
+    {
+      "type": "tl",
+      "q": "Hình chữ nhật ABCD có AB = 20 cm, BC = 6 cm. AD dài bao nhiêu? (Chỉ nhập số.)",
+      "answer": "6",
+      "accepted": [
+        "6",
+        "6 cm",
+        "6cm"
+      ],
+      "explain": "AD và BC là hai cạnh đối diện."
+    }
+  ]
+}

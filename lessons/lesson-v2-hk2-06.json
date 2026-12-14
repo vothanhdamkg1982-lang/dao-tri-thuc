@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk2-06",
+  "bank": "V2",
+  "term": 2,
+  "title": "Bài 6: Mùa vàng",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên ruộng, bông lúa chín vàng. Bác nông dân gặt lúa rồi đem về phơi. Thấy công việc vất vả, Thu ăn vừa đủ và không bỏ cơm thừa.\nVì sao Thu không bỏ cơm thừa?",
+      "opts": [
+        "Muốn để cơm hỏng",
+        "Không thích lúa",
+        "Biết quý công sức làm ra lúa gạo"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Biết quý công sức làm ra lúa gạo. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên ruộng, bông lúa chín vàng. Bác nông dân gặt lúa rồi đem về phơi. Thấy công việc vất vả, Thu ăn vừa đủ và không bỏ cơm thừa.\nViệc nào diễn ra trước việc phơi lúa?",
+      "opts": [
+        "Nấu cơm",
+        "Ăn cơm",
+        "Gặt lúa"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Gặt lúa. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên ruộng, bông lúa chín vàng. Bác nông dân gặt lúa rồi đem về phơi. Thấy công việc vất vả, Thu ăn vừa đủ và không bỏ cơm thừa.\nNếu lấy cơm, nên làm gì?",
+      "opts": [
+        "Lấy thật nhiều rồi bỏ",
+        "Lấy lượng vừa ăn",
+        "Đổ cơm đi trước khi ăn"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Lấy lượng vừa ăn. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Từ nào thuộc nhóm cây trồng?",
+      "opts": [
+        "Lúa",
+        "Bát",
+        "Cối"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Lúa. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Mùa vàng”.",
+      "opts": [
+        "vất vả",
+        "lúa",
+        "gặt"
+      ],
+      "correct": 2,
+      "explain": "“gặt” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Mùa vàng”.",
+      "opts": [
+        "vất vả",
+        "lúa",
+        "gặt"
+      ],
+      "correct": 0,
+      "explain": "“vất vả” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Bác nông dân … lúa đã chín.",
+      "opts": [
+        "gặt",
+        "gặc",
+        "ghặt"
+      ],
+      "correct": 0,
+      "explain": "Trong câu này, cách viết đúng là “gặt”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "trên ruộng, bông lúa chín vàng.",
+        "Trên ruộng, bông lúa chín vàng.",
+        "Trên ruộng, bông lúa chín vàng,"
+      ],
+      "correct": 1,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên ruộng, bông lúa chín vàng. Bác nông dân gặt lúa rồi đem về phơi. Thấy công việc vất vả, Thu ăn vừa đủ và không bỏ cơm thừa.\nBông lúa chín màu gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "vàng",
+      "accepted": [
+        "vàng",
+        "màu vàng"
+      ],
+      "explain": "Đáp án mẫu: vàng. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTrên ruộng, bông lúa chín vàng. Bác nông dân gặt lúa rồi đem về phơi. Thấy công việc vất vả, Thu ăn vừa đủ và không bỏ cơm thừa.\nBác làm gì với lúa sau khi đem về? (Viết ngắn gọn, có dấu.)",
+      "answer": "phơi",
+      "accepted": [
+        "phơi"
+      ],
+      "explain": "Đáp án mẫu: phơi. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

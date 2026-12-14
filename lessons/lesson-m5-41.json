@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m5-41",
+  "bank": "M5",
+  "term": 2,
+  "title": "Bài 41: Tìm giá trị phần trăm của một số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Một thư viện có 80 sách, trong đó 15% là truyện. Có bao nhiêu truyện?",
+      "opts": [
+        "12",
+        "13",
+        "11"
+      ],
+      "correct": 0,
+      "explain": "80 × 15 : 100 = 12."
+    },
+    {
+      "type": "mc",
+      "q": "Một thư viện có 300 sách, trong đó 40% là truyện. Có bao nhiêu truyện?",
+      "opts": [
+        "119",
+        "120",
+        "121"
+      ],
+      "correct": 1,
+      "explain": "300 × 40 : 100 = 120."
+    },
+    {
+      "type": "mc",
+      "q": "Một thư viện có 260 sách, trong đó 35% là truyện. Có bao nhiêu truyện?",
+      "opts": [
+        "92",
+        "90",
+        "91"
+      ],
+      "correct": 2,
+      "explain": "260 × 35 : 100 = 91."
+    },
+    {
+      "type": "mc",
+      "q": "Một thư viện có 360 sách, trong đó 15% là truyện. Có bao nhiêu truyện?",
+      "opts": [
+        "55",
+        "53",
+        "54"
+      ],
+      "correct": 2,
+      "explain": "360 × 15 : 100 = 54."
+    },
+    {
+      "type": "mc",
+      "q": "Một thư viện có 400 sách, trong đó 25% là truyện. Có bao nhiêu truyện?",
+      "opts": [
+        "101",
+        "100",
+        "99"
+      ],
+      "correct": 1,
+      "explain": "400 × 25 : 100 = 100."
+    },
+    {
+      "type": "mc",
+      "q": "Một thư viện có 340 sách, trong đó 25% là truyện. Có bao nhiêu truyện?",
+      "opts": [
+        "84",
+        "85",
+        "86"
+      ],
+      "correct": 1,
+      "explain": "340 × 25 : 100 = 85."
+    },
+    {
+      "type": "mc",
+      "q": "Một thư viện có 340 sách, trong đó 35% là truyện. Có bao nhiêu truyện?",
+      "opts": [
+        "119",
+        "120",
+        "118"
+      ],
+      "correct": 0,
+      "explain": "340 × 35 : 100 = 119."
+    },
+    {
+      "type": "mc",
+      "q": "Một thư viện có 100 sách, trong đó 20% là truyện. Có bao nhiêu truyện?",
+      "opts": [
+        "19",
+        "20",
+        "21"
+      ],
+      "correct": 1,
+      "explain": "100 × 20 : 100 = 20."
+    },
+    {
+      "type": "tl",
+      "q": "Một thư viện có 140 sách, trong đó 40% là truyện. Có bao nhiêu truyện? (Chỉ nhập số.)",
+      "answer": "56",
+      "accepted": [
+        "56"
+      ],
+      "explain": "140 × 40 : 100 = 56."
+    },
+    {
+      "type": "tl",
+      "q": "Một thư viện có 280 sách, trong đó 25% là truyện. Có bao nhiêu truyện? (Chỉ nhập số.)",
+      "answer": "70",
+      "accepted": [
+        "70"
+      ],
+      "explain": "280 × 25 : 100 = 70."
+    }
+  ]
+}

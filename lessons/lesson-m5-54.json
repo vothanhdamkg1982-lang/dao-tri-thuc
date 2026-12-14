@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m5-54",
+  "bank": "M5",
+  "term": 2,
+  "title": "Bài 54: Thực hành tính toán và ước lượng thể tích một số hình khối",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hộp chữ nhật dài 19, rộng 3, cao 8 cm. Thể tích bao nhiêu cm³?",
+      "opts": [
+        "455",
+        "457",
+        "456"
+      ],
+      "correct": 2,
+      "explain": "19 × 3 × 8 = 456."
+    },
+    {
+      "type": "mc",
+      "q": "Hai khối lập phương cạnh 9 cm. Tổng thể tích bao nhiêu cm³?",
+      "opts": [
+        "1459",
+        "1458",
+        "1457"
+      ],
+      "correct": 1,
+      "explain": "2 × 9 × 9 × 9 = 1458."
+    },
+    {
+      "type": "mc",
+      "q": "11000000 cm³ bằng bao nhiêu m³?",
+      "opts": [
+        "12",
+        "10",
+        "11"
+      ],
+      "correct": 2,
+      "explain": "11000000 : 1000000 = 11."
+    },
+    {
+      "type": "mc",
+      "q": "Hộp chữ nhật thể tích 320 cm³, chiều cao 4 cm. Diện tích đáy?",
+      "opts": [
+        "80",
+        "79",
+        "81"
+      ],
+      "correct": 0,
+      "explain": "320 : 4 = 80."
+    },
+    {
+      "type": "mc",
+      "q": "Hình lập phương cạnh 9 cm. Thể tích bao nhiêu cm³?",
+      "opts": [
+        "730",
+        "728",
+        "729"
+      ],
+      "correct": 2,
+      "explain": "1 × 9 × 9 × 9 = 729."
+    },
+    {
+      "type": "mc",
+      "q": "10 m³ bằng bao nhiêu dm³?",
+      "opts": [
+        "10000",
+        "10001",
+        "9999"
+      ],
+      "correct": 0,
+      "explain": "10 × 1000 = 10000."
+    },
+    {
+      "type": "mc",
+      "q": "Hộp chữ nhật thể tích 480 cm³, đáy dài 16, rộng 5 cm. Chiều cao?",
+      "opts": [
+        "6",
+        "7",
+        "5"
+      ],
+      "correct": 0,
+      "explain": "480 : (16 × 5) = 6."
+    },
+    {
+      "type": "mc",
+      "q": "Hình lập phương cạnh 6 cm. Thể tích bao nhiêu cm³?",
+      "opts": [
+        "215",
+        "216",
+        "217"
+      ],
+      "correct": 1,
+      "explain": "1 × 6 × 6 × 6 = 216."
+    },
+    {
+      "type": "tl",
+      "q": "7 m³ hơn 6999995 cm³ bao nhiêu cm³? (Chỉ nhập số.)",
+      "answer": "5",
+      "accepted": [
+        "5",
+        "5 cm³",
+        "5cm³",
+        "5 cm3",
+        "5cm3"
+      ],
+      "explain": "7 × 1000000-6999995 = 5."
+    },
+    {
+      "type": "tl",
+      "q": "Hai hộp giống nhau, mỗi hộp dài 10, rộng 6, cao 2 cm. Tổng thể tích bao nhiêu cm³? (Chỉ nhập số.)",
+      "answer": "240",
+      "accepted": [
+        "240"
+      ],
+      "explain": "2 × 10 × 6 × 2 = 240."
+    }
+  ]
+}

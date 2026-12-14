@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m4-25",
+  "bank": "M4",
+  "term": 1,
+  "title": "Bài 25: Tìm hai số biết tổng và hiệu của hai số đó",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 33 và hiệu 19. Tìm số lớn.",
+      "opts": [
+        "14",
+        "26",
+        "52"
+      ],
+      "correct": 1,
+      "explain": "(33+19) : 2 = 26."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 33 và hiệu 19. Tìm số bé.",
+      "opts": [
+        "52",
+        "7",
+        "14"
+      ],
+      "correct": 1,
+      "explain": "(33-19) : 2 = 7."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 32 và hiệu 18. Tìm số lớn.",
+      "opts": [
+        "50",
+        "25",
+        "14"
+      ],
+      "correct": 1,
+      "explain": "(32+18) : 2 = 25."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 33 và hiệu 15. Tìm số bé.",
+      "opts": [
+        "9",
+        "18",
+        "48"
+      ],
+      "correct": 0,
+      "explain": "(33-15) : 2 = 9."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 34 và hiệu 16. Tìm số lớn.",
+      "opts": [
+        "50",
+        "25",
+        "18"
+      ],
+      "correct": 1,
+      "explain": "(34+16) : 2 = 25."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 49 và hiệu 41. Tìm số lớn.",
+      "opts": [
+        "45",
+        "90",
+        "8"
+      ],
+      "correct": 0,
+      "explain": "(49+41) : 2 = 45."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 36 và hiệu 18. Tìm số bé.",
+      "opts": [
+        "54",
+        "18",
+        "9"
+      ],
+      "correct": 2,
+      "explain": "(36-18) : 2 = 9."
+    },
+    {
+      "type": "mc",
+      "q": "Hai số có tổng 18 và hiệu 6. Tìm số lớn.",
+      "opts": [
+        "13",
+        "12",
+        "24"
+      ],
+      "correct": 1,
+      "explain": "(18+6) : 2 = 12."
+    },
+    {
+      "type": "tl",
+      "q": "Hai số có tổng 34 và hiệu 18. Tìm số bé. (Chỉ nhập số.)",
+      "answer": "8",
+      "accepted": [
+        "8"
+      ],
+      "explain": "(34-18) : 2 = 8."
+    },
+    {
+      "type": "tl",
+      "q": "Hai số có tổng 27 và hiệu 11. Tìm số lớn. (Chỉ nhập số.)",
+      "answer": "19",
+      "accepted": [
+        "19"
+      ],
+      "explain": "(27+11) : 2 = 19."
+    }
+  ]
+}

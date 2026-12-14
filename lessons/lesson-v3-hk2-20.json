@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk2-20",
+  "bank": "V3",
+  "term": 2,
+  "title": "Bài 20: Tiếng nước mình",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ nhà, Nga nghe bà kể chuyện bằng những từ ngữ quen thuộc của quê. Khi nói với bạn ở vùng khác, Nga giải thích một vài từ bạn chưa biết. Bạn cũng giới thiệu cách gọi ở quê mình. Cả hai thấy tiếng Việt phong phú và việc lắng nghe giúp hiểu nhau hơn.\nVì sao Nga giải thích từ cho bạn?",
+      "opts": [
+        "Để thay mọi từ quen thuộc bằng tiếng khác",
+        "Để bạn không được dùng tiếng địa phương",
+        "Giúp bạn hiểu cách nói của quê mình"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Giúp bạn hiểu cách nói của quê mình. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ nhà, Nga nghe bà kể chuyện bằng những từ ngữ quen thuộc của quê. Khi nói với bạn ở vùng khác, Nga giải thích một vài từ bạn chưa biết. Bạn cũng giới thiệu cách gọi ở quê mình. Cả hai thấy tiếng Việt phong phú và việc lắng nghe giúp hiểu nhau hơn.\nCuộc trò chuyện cho thấy điều gì?",
+      "opts": [
+        "Chỉ có một cách gọi đúng trong mọi tình huống",
+        "Các bạn không thể hiểu nhau",
+        "Tiếng Việt phong phú với cách dùng ở nhiều vùng"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Tiếng Việt phong phú với cách dùng ở nhiều vùng. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ nhà, Nga nghe bà kể chuyện bằng những từ ngữ quen thuộc của quê. Khi nói với bạn ở vùng khác, Nga giải thích một vài từ bạn chưa biết. Bạn cũng giới thiệu cách gọi ở quê mình. Cả hai thấy tiếng Việt phong phú và việc lắng nghe giúp hiểu nhau hơn.\nKhi gặp từ địa phương chưa hiểu, nên làm gì?",
+      "opts": [
+        "Giả vờ hiểu rồi kể lại sai",
+        "Chê người nói sai ngay",
+        "Hỏi nghĩa một cách lịch sự"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Hỏi nghĩa một cách lịch sự. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào là câu khiến?",
+      "opts": [
+        "Bạn dùng từ này ở đâu?",
+        "Hãy lắng nghe và tôn trọng cách nói của bạn!",
+        "Tiếng Việt rất phong phú."
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Hãy lắng nghe và tôn trọng cách nói của bạn!. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Tiếng nước mình”, từ ngữ nào chỉ sự vật?",
+      "opts": [
+        "giải thích",
+        "từ ngữ",
+        "phong phú"
+      ],
+      "correct": 1,
+      "explain": "“từ ngữ” là từ ngữ chỉ sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: hoạt động – đặc điểm?",
+      "opts": [
+        "phong phú – từ ngữ",
+        "từ ngữ – giải thích",
+        "giải thích – phong phú"
+      ],
+      "correct": 2,
+      "explain": "“giải thích – phong phú” lần lượt chỉ hoạt động – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Nga … thích nghĩa của từ.",
+      "opts": [
+        "giãi",
+        "giải",
+        "dải"
+      ],
+      "correct": 1,
+      "explain": "Cách viết phù hợp trong câu là “giải”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "ở nhà, Nga nghe bà kể chuyện bằng những từ ngữ quen thuộc của quê.",
+        "Ở nhà, Nga nghe bà kể chuyện bằng những từ ngữ quen thuộc của quê.",
+        "Ở nhà, Nga nghe bà kể chuyện bằng những từ ngữ quen thuộc của quê,"
+      ],
+      "correct": 1,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ nhà, Nga nghe bà kể chuyện bằng những từ ngữ quen thuộc của quê. Khi nói với bạn ở vùng khác, Nga giải thích một vài từ bạn chưa biết. Bạn cũng giới thiệu cách gọi ở quê mình. Cả hai thấy tiếng Việt phong phú và việc lắng nghe giúp hiểu nhau hơn.\nNga nghe ai kể chuyện ở nhà? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "bà",
+      "accepted": [
+        "bà"
+      ],
+      "explain": "Đáp án mẫu: bà. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nỞ nhà, Nga nghe bà kể chuyện bằng những từ ngữ quen thuộc của quê. Khi nói với bạn ở vùng khác, Nga giải thích một vài từ bạn chưa biết. Bạn cũng giới thiệu cách gọi ở quê mình. Cả hai thấy tiếng Việt phong phú và việc lắng nghe giúp hiểu nhau hơn.\nCác bạn thấy tiếng Việt như thế nào? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "phong phú",
+      "accepted": [
+        "phong phú"
+      ],
+      "explain": "Đáp án mẫu: phong phú. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

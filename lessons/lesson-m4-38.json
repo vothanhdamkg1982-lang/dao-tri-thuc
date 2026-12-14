@@ -1,0 +1,121 @@
+{
+  "v": 1,
+  "id": "lesson-m4-38",
+  "bank": "M4",
+  "term": 2,
+  "title": "Bài 38: Nhân với số có một chữ số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tính 7343 × 5.",
+      "opts": [
+        "36716",
+        "36715",
+        "36714"
+      ],
+      "correct": 1,
+      "explain": "7343 × 5 = 36715."
+    },
+    {
+      "type": "mc",
+      "q": "Có 9 thùng, mỗi thùng 4180 tờ giấy. Có bao nhiêu tờ?",
+      "opts": [
+        "37619",
+        "37620",
+        "37621"
+      ],
+      "correct": 1,
+      "explain": "4180 × 9 = 37620."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm □: □ : 9 = 1932 (phép chia hết).",
+      "opts": [
+        "17388",
+        "17389",
+        "17387"
+      ],
+      "correct": 0,
+      "explain": "1932 × 9 = 17388."
+    },
+    {
+      "type": "mc",
+      "q": "Mỗi ngày sản xuất 1421 sản phẩm. Sau 9 ngày có bao nhiêu sản phẩm?",
+      "opts": [
+        "12789",
+        "12790",
+        "12788"
+      ],
+      "correct": 0,
+      "explain": "1421 × 9 = 12789."
+    },
+    {
+      "type": "mc",
+      "q": "Một xe chở 4978 kg hàng, 5 xe như nhau chở bao nhiêu kg?",
+      "opts": [
+        "24889",
+        "24891",
+        "24890"
+      ],
+      "correct": 2,
+      "explain": "4978 × 5 = 24890."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 3188 × 4.",
+      "opts": [
+        "12753",
+        "12752",
+        "12751"
+      ],
+      "correct": 1,
+      "explain": "3188 × 4 = 12752."
+    },
+    {
+      "type": "mc",
+      "q": "Có 6 thùng, mỗi thùng 3359 tờ giấy. Có bao nhiêu tờ?",
+      "opts": [
+        "20155",
+        "20154",
+        "20153"
+      ],
+      "correct": 1,
+      "explain": "3359 × 6 = 20154."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm □: □ : 5 = 6088 (phép chia hết).",
+      "opts": [
+        "30439",
+        "30441",
+        "30440"
+      ],
+      "correct": 2,
+      "explain": "6088 × 5 = 30440."
+    },
+    {
+      "type": "tl",
+      "q": "Mỗi ngày sản xuất 2938 sản phẩm. Sau 3 ngày có bao nhiêu sản phẩm? (Chỉ nhập số.)",
+      "answer": "8814",
+      "accepted": [
+        "8814",
+        "8 814"
+      ],
+      "explain": "2938 × 3 = 8814."
+    },
+    {
+      "type": "tl",
+      "q": "Một xe chở 1936 kg hàng, 9 xe như nhau chở bao nhiêu kg? (Chỉ nhập số.)",
+      "answer": "17424",
+      "accepted": [
+        "17424",
+        "17 424",
+        "17424 kg",
+        "17424kg",
+        "17 424 kg",
+        "17 424kg"
+      ],
+      "explain": "1936 × 9 = 17424."
+    }
+  ]
+}

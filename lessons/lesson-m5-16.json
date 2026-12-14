@@ -1,0 +1,128 @@
+{
+  "v": 1,
+  "id": "lesson-m5-16",
+  "bank": "M5",
+  "term": 1,
+  "title": "Bài 16: Các đơn vị đo diện tích",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "10 ha bằng bao nhiêu m²?",
+      "opts": [
+        "100001",
+        "100000",
+        "99999"
+      ],
+      "correct": 1,
+      "explain": "10 × 10000 = 100000."
+    },
+    {
+      "type": "mc",
+      "q": "6,0001 ha bằng bao nhiêu m²?",
+      "opts": [
+        "60000",
+        "60002",
+        "60001"
+      ],
+      "correct": 2,
+      "explain": "(6+1 : 10000) × 10000 = 60001."
+    },
+    {
+      "type": "mc",
+      "q": "6000000 m² bằng bao nhiêu km²?",
+      "opts": [
+        "7",
+        "5",
+        "6"
+      ],
+      "correct": 2,
+      "explain": "6000000 : 1000000 = 6."
+    },
+    {
+      "type": "mc",
+      "q": "12,0009 ha bằng bao nhiêu m²?",
+      "opts": [
+        "120008",
+        "120010",
+        "120009"
+      ],
+      "correct": 2,
+      "explain": "(12+9 : 10000) × 10000 = 120009."
+    },
+    {
+      "type": "mc",
+      "q": "Cần thêm bao nhiêu m² vào 90007 m² để đủ 10 ha?",
+      "opts": [
+        "9994",
+        "9993",
+        "9992"
+      ],
+      "correct": 1,
+      "explain": "(9+1) × 10000-90007 = 9993."
+    },
+    {
+      "type": "mc",
+      "q": "9 dm² 8 cm² bằng bao nhiêu dm² (dạng thập phân)?",
+      "opts": [
+        "8,98",
+        "9,18",
+        "9,08"
+      ],
+      "correct": 2,
+      "explain": "8 cm² = 0,08 dm²; cộng với 9 dm² được 9,08 dm²."
+    },
+    {
+      "type": "mc",
+      "q": "4 ha 5 m² bằng bao nhiêu m²?",
+      "opts": [
+        "40006",
+        "40004",
+        "40005"
+      ],
+      "correct": 2,
+      "explain": "4 × 10000+5 = 40005."
+    },
+    {
+      "type": "mc",
+      "q": "6 m² 9 dm² bằng bao nhiêu m² (dạng thập phân)?",
+      "opts": [
+        "5,99",
+        "6,19",
+        "6,09"
+      ],
+      "correct": 2,
+      "explain": "9 dm² = 0,09 m²; cộng với 6 m² được 6,09 m²."
+    },
+    {
+      "type": "tl",
+      "q": "3 ha hơn 29997 m² bao nhiêu m²? (Chỉ nhập số.)",
+      "answer": "3",
+      "accepted": [
+        "3",
+        "3 m²",
+        "3m²",
+        "3 m2",
+        "3m2"
+      ],
+      "explain": "3 × 10000-29997 = 3."
+    },
+    {
+      "type": "tl",
+      "q": "12 m² 9 dm² bằng bao nhiêu m² (dạng thập phân)? (Chỉ nhập số; dùng dấu phẩy cho phần thập phân.)",
+      "answer": "12,09",
+      "accepted": [
+        "12,09",
+        "12.09",
+        "12,09 m²",
+        "12,09m²",
+        "12.09 m²",
+        "12.09m²",
+        "12,09 m2",
+        "12,09m2",
+        "12.09 m2",
+        "12.09m2"
+      ],
+      "explain": "9 dm² = 0,09 m²; cộng với 12 m² được 12,09 m²."
+    }
+  ]
+}

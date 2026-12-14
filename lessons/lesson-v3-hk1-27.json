@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk1-27",
+  "bank": "V3",
+  "term": 1,
+  "title": "Bài 27: Những chiếc áo ấm",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLớp Hà quyên góp áo ấm còn tốt cho các bạn vùng lạnh. Trước khi đóng thùng, cả lớp kiểm tra khuy áo, giặt sạch và phân theo cỡ. Hà viết nhãn để người nhận dễ chọn. Em hiểu rằng tặng đồ cũng cần đặt mình vào hoàn cảnh người nhận.\nVì sao cần phân áo theo cỡ?",
+      "opts": [
+        "Giúp người nhận chọn áo vừa người",
+        "Để mọi áo có cùng màu",
+        "Để thùng áo nặng hơn"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Giúp người nhận chọn áo vừa người. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLớp Hà quyên góp áo ấm còn tốt cho các bạn vùng lạnh. Trước khi đóng thùng, cả lớp kiểm tra khuy áo, giặt sạch và phân theo cỡ. Hà viết nhãn để người nhận dễ chọn. Em hiểu rằng tặng đồ cũng cần đặt mình vào hoàn cảnh người nhận.\nViệc kiểm tra khuy và giặt áo thể hiện gì?",
+      "opts": [
+        "Sự chu đáo với người nhận",
+        "Chỉ quan tâm số lượng thùng",
+        "Muốn giữ lại áo đẹp nhất"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Sự chu đáo với người nhận. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLớp Hà quyên góp áo ấm còn tốt cho các bạn vùng lạnh. Trước khi đóng thùng, cả lớp kiểm tra khuy áo, giặt sạch và phân theo cỡ. Hà viết nhãn để người nhận dễ chọn. Em hiểu rằng tặng đồ cũng cần đặt mình vào hoàn cảnh người nhận.\nHành động nào phù hợp nhất khi quyên góp?",
+      "opts": [
+        "Gửi cả đồ hỏng không kiểm tra",
+        "Chọn đồ còn dùng tốt và sắp xếp cẩn thận",
+        "Chỉ gửi những chiếc áo sai cỡ"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Chọn đồ còn dùng tốt và sắp xếp cẩn thận. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu lí do em thích nhân vật Hà rõ nhất?",
+      "opts": [
+        "Em thích Hà rất nhiều.",
+        "Em thích Hà vì bạn chu đáo khi chuẩn bị áo cho người nhận.",
+        "Hà có nhiều bạn."
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Em thích Hà vì bạn chu đáo khi chuẩn bị áo cho người nhận.. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Những chiếc áo ấm”, từ ngữ nào chỉ đặc điểm?",
+      "opts": [
+        "áo ấm",
+        "chu đáo",
+        "quyên góp"
+      ],
+      "correct": 1,
+      "explain": "“chu đáo” là từ ngữ chỉ đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – hoạt động?",
+      "opts": [
+        "chu đáo – áo ấm",
+        "áo ấm – quyên góp",
+        "quyên góp – chu đáo"
+      ],
+      "correct": 1,
+      "explain": "“áo ấm – quyên góp” lần lượt chỉ sự vật – hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Các bạn … góp áo còn tốt.",
+      "opts": [
+        "quyền",
+        "quyên",
+        "quyển"
+      ],
+      "correct": 1,
+      "explain": "Cách viết phù hợp trong câu là “quyên”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "lớp Hà quyên góp áo ấm còn tốt cho các bạn vùng lạnh.",
+        "Lớp Hà quyên góp áo ấm còn tốt cho các bạn vùng lạnh,",
+        "Lớp Hà quyên góp áo ấm còn tốt cho các bạn vùng lạnh."
+      ],
+      "correct": 2,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLớp Hà quyên góp áo ấm còn tốt cho các bạn vùng lạnh. Trước khi đóng thùng, cả lớp kiểm tra khuy áo, giặt sạch và phân theo cỡ. Hà viết nhãn để người nhận dễ chọn. Em hiểu rằng tặng đồ cũng cần đặt mình vào hoàn cảnh người nhận.\nHà viết gì lên thùng? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "nhãn",
+      "accepted": [
+        "nhãn"
+      ],
+      "explain": "Đáp án mẫu: nhãn. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nLớp Hà quyên góp áo ấm còn tốt cho các bạn vùng lạnh. Trước khi đóng thùng, cả lớp kiểm tra khuy áo, giặt sạch và phân theo cỡ. Hà viết nhãn để người nhận dễ chọn. Em hiểu rằng tặng đồ cũng cần đặt mình vào hoàn cảnh người nhận.\nÁo được phân theo gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "cỡ",
+      "accepted": [
+        "cỡ",
+        "kích cỡ"
+      ],
+      "explain": "Đáp án mẫu: cỡ. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

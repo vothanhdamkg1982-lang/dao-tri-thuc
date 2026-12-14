@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m4-19",
+  "bank": "M4",
+  "term": 1,
+  "title": "Bài 19: Giây, thế kỉ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "3 thế kỉ bằng bao nhiêu năm?",
+      "opts": [
+        "299",
+        "300",
+        "301"
+      ],
+      "correct": 1,
+      "explain": "3 × 100 = 300."
+    },
+    {
+      "type": "mc",
+      "q": "11 phút 7 giây bằng bao nhiêu giây?",
+      "opts": [
+        "668",
+        "667",
+        "666"
+      ],
+      "correct": 1,
+      "explain": "11 × 60+7 = 667."
+    },
+    {
+      "type": "mc",
+      "q": "360 giây bằng bao nhiêu phút?",
+      "opts": [
+        "5",
+        "7",
+        "6"
+      ],
+      "correct": 2,
+      "explain": "360 : 60 = 6."
+    },
+    {
+      "type": "mc",
+      "q": "3 phút hơn 174 giây bao nhiêu giây?",
+      "opts": [
+        "5",
+        "7",
+        "6"
+      ],
+      "correct": 2,
+      "explain": "3 × 60-174 = 6."
+    },
+    {
+      "type": "mc",
+      "q": "Năm 1870 thuộc thế kỉ thứ mấy (viết bằng số tự nhiên)?",
+      "opts": [
+        "20",
+        "18",
+        "19"
+      ],
+      "correct": 2,
+      "explain": "Thế kỉ n gồm các năm từ (n−1)×100+1 đến n×100."
+    },
+    {
+      "type": "mc",
+      "q": "8 phút bằng bao nhiêu giây?",
+      "opts": [
+        "479",
+        "480",
+        "481"
+      ],
+      "correct": 1,
+      "explain": "8 × 60 = 480."
+    },
+    {
+      "type": "mc",
+      "q": "6 phút 6 giây bằng bao nhiêu giây?",
+      "opts": [
+        "366",
+        "365",
+        "367"
+      ],
+      "correct": 0,
+      "explain": "6 × 60+6 = 366."
+    },
+    {
+      "type": "mc",
+      "q": "400 năm bằng bao nhiêu thế kỉ?",
+      "opts": [
+        "3",
+        "5",
+        "4"
+      ],
+      "correct": 2,
+      "explain": "400 : 100 = 4."
+    },
+    {
+      "type": "tl",
+      "q": "12 phút hơn 712 giây bao nhiêu giây? (Chỉ nhập số.)",
+      "answer": "8",
+      "accepted": [
+        "8",
+        "8 giây",
+        "8giây"
+      ],
+      "explain": "12 × 60-712 = 8."
+    },
+    {
+      "type": "tl",
+      "q": "Năm 1519 thuộc thế kỉ thứ mấy (viết bằng số tự nhiên)? (Chỉ nhập số.)",
+      "answer": "16",
+      "accepted": [
+        "16"
+      ],
+      "explain": "Thế kỉ n gồm các năm từ (n−1)×100+1 đến n×100."
+    }
+  ]
+}

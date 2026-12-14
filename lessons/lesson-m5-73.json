@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "id": "lesson-m5-73",
+  "bank": "M5",
+  "term": 2,
+  "title": "Bài 73: Ôn tập toán chuyển động đều",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Xe đi đều 28 km trong 30 phút. Vận tốc bao nhiêu km/giờ?",
+      "opts": [
+        "56",
+        "55",
+        "57"
+      ],
+      "correct": 0,
+      "explain": "28 × 60 : 30 = 56."
+    },
+    {
+      "type": "mc",
+      "q": "Xe đi đều với vận tốc 50 km/giờ trong 30 phút. Quãng đường bao nhiêu km?",
+      "opts": [
+        "24",
+        "25",
+        "26"
+      ],
+      "correct": 1,
+      "explain": "50 × 30 : 60 = 25."
+    },
+    {
+      "type": "mc",
+      "q": "Xe đi đều 45 km với vận tốc 30 km/giờ. Thời gian đi bao nhiêu phút?",
+      "opts": [
+        "89",
+        "91",
+        "90"
+      ],
+      "correct": 2,
+      "explain": "45 × 60 : 30 = 90."
+    },
+    {
+      "type": "mc",
+      "q": "Hai xe đi đều cùng quãng đường 64 km. Xe A đi 120 phút, xe B đi 240 phút. Vận tốc xe A hơn xe B bao nhiêu km/giờ?",
+      "opts": [
+        "15",
+        "16",
+        "17"
+      ],
+      "correct": 1,
+      "explain": "64 × 60 : 120-64 × 60 : 240 = 16."
+    },
+    {
+      "type": "mc",
+      "q": "Xe đi đều với vận tốc 58 km/giờ trong 60 phút. Quãng đường bao nhiêu km?",
+      "opts": [
+        "58",
+        "59",
+        "57"
+      ],
+      "correct": 0,
+      "explain": "58 × 60 : 60 = 58."
+    },
+    {
+      "type": "mc",
+      "q": "Xe đi đều 41 km với vận tốc 82 km/giờ. Thời gian đi bao nhiêu phút?",
+      "opts": [
+        "29",
+        "31",
+        "30"
+      ],
+      "correct": 2,
+      "explain": "41 × 60 : 82 = 30."
+    },
+    {
+      "type": "mc",
+      "q": "Hai xe đi đều cùng quãng đường 155 km. Xe A đi 150 phút, xe B đi 300 phút. Vận tốc xe A hơn xe B bao nhiêu km/giờ?",
+      "opts": [
+        "31",
+        "30",
+        "32"
+      ],
+      "correct": 0,
+      "explain": "155 × 60 : 150-155 × 60 : 300 = 31."
+    },
+    {
+      "type": "mc",
+      "q": "Xe đi đều với vận tốc 58 km/giờ trong 90 phút. Quãng đường bao nhiêu km?",
+      "opts": [
+        "86",
+        "88",
+        "87"
+      ],
+      "correct": 2,
+      "explain": "58 × 90 : 60 = 87."
+    },
+    {
+      "type": "tl",
+      "q": "Xe đi đều 12 km với vận tốc 24 km/giờ. Thời gian đi bao nhiêu phút? (Chỉ nhập số.)",
+      "answer": "30",
+      "accepted": [
+        "30",
+        "30 phút",
+        "30phút"
+      ],
+      "explain": "12 × 60 : 24 = 30."
+    },
+    {
+      "type": "tl",
+      "q": "Xe đi đều 65 km trong 150 phút. Vận tốc bao nhiêu km/giờ? (Chỉ nhập số.)",
+      "answer": "26",
+      "accepted": [
+        "26",
+        "26 km/giờ",
+        "26km/giờ"
+      ],
+      "explain": "65 × 60 : 150 = 26."
+    }
+  ]
+}

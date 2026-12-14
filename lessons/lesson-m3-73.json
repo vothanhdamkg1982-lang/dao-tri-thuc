@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m3-73",
+  "bank": "M3",
+  "term": 2,
+  "title": "Bài 73: Thu thập, phân loại, ghi chép số liệu. Bảng số liệu",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 8, lớp B 15, lớp C 3. Cả ba lớp trồng bao nhiêu cây?",
+      "opts": [
+        "27",
+        "26",
+        "25"
+      ],
+      "correct": 1,
+      "explain": "8 + 15 + 3 = 26."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 8, lớp B 15, lớp C 3. Lớp nào trồng nhiều nhất?",
+      "opts": [
+        "Lớp B",
+        "Lớp A",
+        "Lớp C"
+      ],
+      "correct": 0,
+      "explain": "Số của lớp B lớn nhất."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 8, lớp B 15, lớp C 3. Lớp nào trồng ít nhất?",
+      "opts": [
+        "Lớp B",
+        "Lớp A",
+        "Lớp C"
+      ],
+      "correct": 2,
+      "explain": "Số của lớp C bé nhất."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 8, lớp B 15, lớp C 3. Lớp B hơn lớp A bao nhiêu cây?",
+      "opts": [
+        "6",
+        "7",
+        "8"
+      ],
+      "correct": 1,
+      "explain": "15 - 8 = 7."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 8, lớp B 15, lớp C 3. Lớp A và C có tổng bao nhiêu cây?",
+      "opts": [
+        "11",
+        "10",
+        "12"
+      ],
+      "correct": 0,
+      "explain": "8 + 3 = 11."
+    },
+    {
+      "type": "mc",
+      "q": "Khi khảo sát sở thích mỗi bạn chọn đúng một môn, làm gì để không đếm lặp?",
+      "opts": [
+        "Bỏ các phiếu không giống mình.",
+        "Ghi bạn thích nhất hai lần.",
+        "Ghi mỗi phiếu đúng một lần."
+      ],
+      "correct": 2,
+      "explain": "Đếm mỗi người một lần theo quy tắc khảo sát."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 8, lớp B 15, lớp C 3. Nếu lớp C trồng thêm 4 cây, tổng số cây mới?",
+      "opts": [
+        "30",
+        "29",
+        "31"
+      ],
+      "correct": 0,
+      "explain": "26 + 4 = 30."
+    },
+    {
+      "type": "mc",
+      "q": "Kết quả đếm trong bảng không bằng số phiếu gốc. Cần làm gì?",
+      "opts": [
+        "Xóa toàn bộ phiếu.",
+        "Tự thêm số cho đủ.",
+        "Kiểm tra, đếm lại phiếu gốc."
+      ],
+      "correct": 2,
+      "explain": "Đối chiếu nguồn số liệu để phát hiện sai sót."
+    },
+    {
+      "type": "tl",
+      "q": "Bảng số cây: lớp A 8, lớp B 15, lớp C 3. Lớp B hơn lớp C bao nhiêu cây? (Chỉ nhập số.)",
+      "answer": "12",
+      "accepted": [
+        "12"
+      ],
+      "explain": "15 - 3 = 12."
+    },
+    {
+      "type": "tl",
+      "q": "Bảng số cây: lớp A 8, lớp B 15, lớp C 3. Lớp A trồng thêm 4 cây. Lớp A có bao nhiêu cây? (Chỉ nhập số.)",
+      "answer": "12",
+      "accepted": [
+        "12"
+      ],
+      "explain": "8 + 4 = 12."
+    }
+  ]
+}

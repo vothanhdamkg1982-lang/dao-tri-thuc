@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-review-m4-hk2",
+  "bank": "M4",
+  "term": 2,
+  "title": "Ôn tập cuối học kỳ II",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tính 7343 × 5.",
+      "opts": [
+        "36716",
+        "36715",
+        "36714"
+      ],
+      "correct": 1,
+      "explain": "7343 × 5 = 36715."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 21 × (4 + 2).",
+      "opts": [
+        "125",
+        "126",
+        "127"
+      ],
+      "correct": 1,
+      "explain": "Phân phối: 21 × 4 + 21 × 2 = 126."
+    },
+    {
+      "type": "mc",
+      "q": "Ba ngày thu được 47, 29, 38 kg cá. Trung bình mỗi ngày bao nhiêu kg?",
+      "opts": [
+        "38",
+        "37",
+        "39"
+      ],
+      "correct": 0,
+      "explain": "(47+29+38) : 3 = 38."
+    },
+    {
+      "type": "mc",
+      "q": "Biểu đồ cột số cây: A 23, B 26, C 19. Nếu lớp C trồng thêm 5 cây thì lớp C có bao nhiêu?",
+      "opts": [
+        "25",
+        "23",
+        "24"
+      ],
+      "correct": 2,
+      "explain": "19+5 = 24."
+    },
+    {
+      "type": "mc",
+      "q": "Chia đều 23 chiếc bánh cho 7 bạn. Viết lượng bánh mỗi bạn dưới dạng phân số với mẫu 7.",
+      "opts": [
+        "30/7",
+        "7/23",
+        "23/7"
+      ],
+      "correct": 2,
+      "explain": "23 : 7 = 23/7."
+    },
+    {
+      "type": "mc",
+      "q": "Quy đồng 3/6 và 9/11 với mẫu chung nhỏ nhất 66. Tử số của phân số thứ nhất sau quy đồng?",
+      "opts": [
+        "34",
+        "32",
+        "33"
+      ],
+      "correct": 2,
+      "explain": "Nhân tử và mẫu phân số thứ nhất với 11."
+    },
+    {
+      "type": "mc",
+      "q": "Có 3/7 m dây, cắt 2/5 m. Còn bao nhiêu mét (viết phân số tối giản)?",
+      "opts": [
+        "2/35",
+        "0",
+        "1/35"
+      ],
+      "correct": 2,
+      "explain": "Quy đồng mẫu số, trừ các tử số rồi rút gọn. Kết quả 1/35."
+    },
+    {
+      "type": "mc",
+      "q": "Lớp có 190 quyển sách, tặng 3/10 số sách. Tặng bao nhiêu quyển?",
+      "opts": [
+        "57",
+        "56",
+        "58"
+      ],
+      "correct": 0,
+      "explain": "190 : 10 × 3 = 57."
+    },
+    {
+      "type": "tl",
+      "q": "Điền tử số còn thiếu: 2/9 = □/45. (Chỉ nhập số.)",
+      "answer": "10",
+      "accepted": [
+        "10"
+      ],
+      "explain": "Nhân cả tử và mẫu với cùng một số khác 0."
+    },
+    {
+      "type": "tl",
+      "q": "Trong 51 lần thử, sự kiện E xảy ra 17 lần. Nếu thử thêm 2 lần và cả hai đều có E, E xuất hiện tổng cộng bao nhiêu lần? (Chỉ nhập số.)",
+      "answer": "19",
+      "accepted": [
+        "19"
+      ],
+      "explain": "17+2 = 19."
+    }
+  ]
+}

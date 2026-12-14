@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk1-14",
+  "bank": "V3",
+  "term": 1,
+  "title": "Bài 14: Cuộc họp của chữ viết",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTổ của Minh đọc tờ thông báo lớp và phát hiện câu cuối thiếu dấu chấm hỏi. Các bạn thử đọc lại, nhận ra người viết đang muốn hỏi. Minh sửa dấu câu rồi nhờ bạn kiểm tra lần nữa. Tờ thông báo trở nên dễ hiểu hơn.\nTại sao phải sửa dấu chấm hỏi?",
+      "opts": [
+        "Để thể hiện đúng mục đích hỏi",
+        "Để câu có nhiều chữ hơn",
+        "Để thay đổi tên lớp"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Để thể hiện đúng mục đích hỏi. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTổ của Minh đọc tờ thông báo lớp và phát hiện câu cuối thiếu dấu chấm hỏi. Các bạn thử đọc lại, nhận ra người viết đang muốn hỏi. Minh sửa dấu câu rồi nhờ bạn kiểm tra lần nữa. Tờ thông báo trở nên dễ hiểu hơn.\nSau khi sửa, Minh làm gì để tránh lỗi?",
+      "opts": [
+        "Xóa cả tờ thông báo",
+        "Nhờ bạn kiểm tra lại",
+        "Thay mọi dấu bằng dấu chấm"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Nhờ bạn kiểm tra lại. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTổ của Minh đọc tờ thông báo lớp và phát hiện câu cuối thiếu dấu chấm hỏi. Các bạn thử đọc lại, nhận ra người viết đang muốn hỏi. Minh sửa dấu câu rồi nhờ bạn kiểm tra lần nữa. Tờ thông báo trở nên dễ hiểu hơn.\nĐoạn văn cho thấy dấu câu có vai trò gì?",
+      "opts": [
+        "Giúp người đọc hiểu ý người viết",
+        "Không ảnh hưởng cách hiểu",
+        "Chỉ dùng để trang trí chữ"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Giúp người đọc hiểu ý người viết. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào kết thúc bằng dấu câu đúng với mục đích hỏi?",
+      "opts": [
+        "Bạn đã đọc thông báo chưa,",
+        "Bạn đã đọc thông báo chưa.",
+        "Bạn đã đọc thông báo chưa?"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Bạn đã đọc thông báo chưa?. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Cuộc họp của chữ viết”, từ ngữ nào chỉ hoạt động?",
+      "opts": [
+        "dễ hiểu",
+        "kiểm tra",
+        "dấu câu"
+      ],
+      "correct": 1,
+      "explain": "“kiểm tra” là từ ngữ chỉ hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: sự vật – đặc điểm?",
+      "opts": [
+        "kiểm tra – dấu câu",
+        "dấu câu – dễ hiểu",
+        "dễ hiểu – kiểm tra"
+      ],
+      "correct": 1,
+      "explain": "“dấu câu – dễ hiểu” lần lượt chỉ sự vật – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Dùng dấu chấm hỏi ở cuối câu …",
+      "opts": [
+        "hõi",
+        "họi",
+        "hỏi"
+      ],
+      "correct": 2,
+      "explain": "Cách viết phù hợp trong câu là “hỏi”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Tổ của Minh đọc tờ thông báo lớp và phát hiện câu cuối thiếu dấu chấm hỏi.",
+        "Tổ của Minh đọc tờ thông báo lớp và phát hiện câu cuối thiếu dấu chấm hỏi,",
+        "tổ của Minh đọc tờ thông báo lớp và phát hiện câu cuối thiếu dấu chấm hỏi."
+      ],
+      "correct": 0,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTổ của Minh đọc tờ thông báo lớp và phát hiện câu cuối thiếu dấu chấm hỏi. Các bạn thử đọc lại, nhận ra người viết đang muốn hỏi. Minh sửa dấu câu rồi nhờ bạn kiểm tra lần nữa. Tờ thông báo trở nên dễ hiểu hơn.\nDấu gì bị thiếu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "dấu chấm hỏi",
+      "accepted": [
+        "dấu chấm hỏi",
+        "chấm hỏi"
+      ],
+      "explain": "Đáp án mẫu: dấu chấm hỏi. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nTổ của Minh đọc tờ thông báo lớp và phát hiện câu cuối thiếu dấu chấm hỏi. Các bạn thử đọc lại, nhận ra người viết đang muốn hỏi. Minh sửa dấu câu rồi nhờ bạn kiểm tra lần nữa. Tờ thông báo trở nên dễ hiểu hơn.\nAi sửa dấu câu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "Minh",
+      "accepted": [
+        "Minh"
+      ],
+      "explain": "Đáp án mẫu: Minh. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

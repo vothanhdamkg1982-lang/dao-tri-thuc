@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m3-49",
+  "bank": "M3",
+  "term": 2,
+  "title": "Bài 49: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Số gồm 6 nhóm 1000 và 245 đơn vị là?",
+      "opts": [
+        "6255",
+        "6245",
+        "6235"
+      ],
+      "correct": 1,
+      "explain": "6000 + 245 = 6245."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 5731 … 5721.",
+      "opts": [
+        "=",
+        "<",
+        ">"
+      ],
+      "correct": 2,
+      "explain": "Số bên trái lớn hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Số 13 viết bằng chữ số La Mã là?",
+      "opts": [
+        "XIII",
+        "XIV",
+        "XII"
+      ],
+      "correct": 0,
+      "explain": "XIII biểu thị số 13."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 4492 đến hàng trăm, được số nào?",
+      "opts": [
+        "4400",
+        "4600",
+        "4500"
+      ],
+      "correct": 2,
+      "explain": "4492 cách 4400 là 92, cách 4500 là 8. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "mc",
+      "q": "3543 = 3540 + ?",
+      "opts": [
+        "5",
+        "3",
+        "4"
+      ],
+      "correct": 1,
+      "explain": "Phần còn thiếu là chữ số hàng đơn vị."
+    },
+    {
+      "type": "mc",
+      "q": "Điền dấu: 5784 … 5694.",
+      "opts": [
+        "=",
+        ">",
+        "<"
+      ],
+      "correct": 1,
+      "explain": "Hơn 90 đơn vị."
+    },
+    {
+      "type": "mc",
+      "q": "Chữ số La Mã XIV biểu thị số nào?",
+      "opts": [
+        "15",
+        "13",
+        "14"
+      ],
+      "correct": 2,
+      "explain": "XIV là 14."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 5907 đến hàng chục, được số nào?",
+      "opts": [
+        "5900",
+        "5910",
+        "5920"
+      ],
+      "correct": 1,
+      "explain": "5907 cách 5900 là 7, cách 5910 là 3. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "tl",
+      "q": "Số gồm 5 nhóm 1000 và 552 đơn vị là? (Chỉ nhập số.)",
+      "answer": "5552",
+      "accepted": [
+        "5552",
+        "5 552"
+      ],
+      "explain": "5000 + 552 = 5552."
+    },
+    {
+      "type": "tl",
+      "q": "Điền dấu: 7684 … 7674.",
+      "answer": ">",
+      "accepted": [
+        ">"
+      ],
+      "explain": "Số bên trái lớn hơn."
+    }
+  ]
+}

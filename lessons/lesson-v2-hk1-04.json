@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "id": "lesson-v2-hk1-04",
+  "bank": "V2",
+  "term": 1,
+  "title": "Bài 4: Làm việc thật là vui",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSáng sớm, mẹ chuẩn bị bữa ăn. Tú lau chiếc bàn sạch sẽ rồi xếp bát. Nhờ mỗi người góp một việc, cả nhà ăn sáng đúng giờ.\nVì sao cả nhà ăn đúng giờ?",
+      "opts": [
+        "Mọi người cùng làm việc",
+        "Mẹ làm tất cả",
+        "Tú đi chơi"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Mọi người cùng làm việc. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSáng sớm, mẹ chuẩn bị bữa ăn. Tú lau chiếc bàn sạch sẽ rồi xếp bát. Nhờ mỗi người góp một việc, cả nhà ăn sáng đúng giờ.\nTú làm việc nào để giúp mẹ?",
+      "opts": [
+        "Đọc sách và ngủ",
+        "Lau bàn và xếp bát",
+        "Nấu cơm và đi chợ"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Lau bàn và xếp bát. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSáng sớm, mẹ chuẩn bị bữa ăn. Tú lau chiếc bàn sạch sẽ rồi xếp bát. Nhờ mỗi người góp một việc, cả nhà ăn sáng đúng giờ.\nNếu mẹ đang bận và Tú đã xếp bát xong, việc nào thể hiện sự chủ động?",
+      "opts": [
+        "Chờ mẹ nhắc một việc đã biết làm",
+        "Rời bàn mà chưa hỏi mẹ",
+        "Hỏi mẹ còn cần giúp gì"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Hỏi mẹ còn cần giúp gì. Dựa vào chi tiết hoặc ý nghĩa của ngữ liệu để lựa chọn."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào nêu hoạt động?",
+      "opts": [
+        "Tú xếp bát.",
+        "Tú là học sinh.",
+        "Chiếc bàn sạch."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Tú xếp bát.. Phù hợp yêu cầu về từ ngữ, câu hoặc cách diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ hoạt động trong nhóm từ của chủ đề “Làm việc thật là vui”.",
+      "opts": [
+        "lau",
+        "sạch sẽ",
+        "bát"
+      ],
+      "correct": 0,
+      "explain": "“lau” nêu việc làm hoặc hoạt động."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ ngữ chỉ đặc điểm hoặc trạng thái trong nhóm từ của chủ đề “Làm việc thật là vui”.",
+      "opts": [
+        "sạch sẽ",
+        "lau",
+        "bát"
+      ],
+      "correct": 0,
+      "explain": "“sạch sẽ” miêu tả đặc điểm hoặc trạng thái."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả để điền vào chỗ trống: Tú … bàn trước bữa sáng.",
+      "opts": [
+        "nau",
+        "lau",
+        "lao"
+      ],
+      "correct": 1,
+      "explain": "Trong câu này, cách viết đúng là “lau”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn cách viết câu kể đúng quy tắc viết hoa chữ đầu câu và dấu kết thúc.",
+      "opts": [
+        "Sáng sớm, mẹ chuẩn bị bữa ăn,",
+        "sáng sớm, mẹ chuẩn bị bữa ăn.",
+        "Sáng sớm, mẹ chuẩn bị bữa ăn."
+      ],
+      "correct": 2,
+      "explain": "Câu kể viết hoa chữ cái đầu câu và kết thúc bằng dấu chấm trong trường hợp này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSáng sớm, mẹ chuẩn bị bữa ăn. Tú lau chiếc bàn sạch sẽ rồi xếp bát. Nhờ mỗi người góp một việc, cả nhà ăn sáng đúng giờ.\nMẹ chuẩn bị gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "bữa ăn",
+      "accepted": [
+        "bữa ăn",
+        "bữa sáng",
+        "bữa ăn sáng"
+      ],
+      "explain": "Đáp án mẫu: bữa ăn. Đối chiếu chi tiết trong ngữ liệu."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSáng sớm, mẹ chuẩn bị bữa ăn. Tú lau chiếc bàn sạch sẽ rồi xếp bát. Nhờ mỗi người góp một việc, cả nhà ăn sáng đúng giờ.\nTú lau vật gì? (Viết ngắn gọn, có dấu.)",
+      "answer": "bàn",
+      "accepted": [
+        "bàn",
+        "chiếc bàn"
+      ],
+      "explain": "Đáp án mẫu: bàn. Đối chiếu chi tiết trong ngữ liệu."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-v3-hk1-07",
+  "bank": "V3",
+  "term": 1,
+  "title": "Bài 7: Mùa hè lấp lánh",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSau cơn mưa mùa hè, An nhìn những giọt nước trên lá như hạt ngọc. Ngoài sân, lũ trẻ đợi mặt đất bớt trơn mới chơi chuyền bóng. An thích mùa hè vì có nhiều thời gian quan sát thiên nhiên và chơi cùng bạn.\nVì sao các bạn chờ trước khi chơi?",
+      "opts": [
+        "Để đếm hết giọt nước",
+        "Để tránh trượt ngã trên sân ướt",
+        "Để tránh ánh nắng buổi trưa"
+      ],
+      "correct": 1,
+      "explain": "Đáp án: Để tránh trượt ngã trên sân ướt. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSau cơn mưa mùa hè, An nhìn những giọt nước trên lá như hạt ngọc. Ngoài sân, lũ trẻ đợi mặt đất bớt trơn mới chơi chuyền bóng. An thích mùa hè vì có nhiều thời gian quan sát thiên nhiên và chơi cùng bạn.\nHình ảnh nào làm cảnh vật trở nên đẹp hơn?",
+      "opts": [
+        "Giọt nước trên lá như hạt ngọc",
+        "Những đôi giày đặt ngoài cửa",
+        "Sân còn trơn"
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Giọt nước trên lá như hạt ngọc. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSau cơn mưa mùa hè, An nhìn những giọt nước trên lá như hạt ngọc. Ngoài sân, lũ trẻ đợi mặt đất bớt trơn mới chơi chuyền bóng. An thích mùa hè vì có nhiều thời gian quan sát thiên nhiên và chơi cùng bạn.\nAn yêu mùa hè chủ yếu vì điều gì?",
+      "opts": [
+        "Vì mọi ngày đều ở trong nhà",
+        "Vì không bao giờ có mưa",
+        "Có dịp khám phá và vui chơi cùng bạn"
+      ],
+      "correct": 2,
+      "explain": "Đáp án: Có dịp khám phá và vui chơi cùng bạn. Đối chiếu chi tiết và ý nghĩa của đoạn đọc."
+    },
+    {
+      "type": "mc",
+      "q": "Câu nào diễn tả rõ cảm xúc của người viết sau cơn mưa?",
+      "opts": [
+        "Em thích ngắm giọt nước long lanh trên lá.",
+        "Sân có một vũng nước.",
+        "Trời vừa mưa."
+      ],
+      "correct": 0,
+      "explain": "Đáp án: Em thích ngắm giọt nước long lanh trên lá.. Phù hợp với yêu cầu về cách dùng từ, câu hoặc diễn đạt."
+    },
+    {
+      "type": "mc",
+      "q": "Trong nhóm từ ngữ thuộc chủ đề “Mùa hè lấp lánh”, từ ngữ nào chỉ sự vật?",
+      "opts": [
+        "giọt nước",
+        "quan sát",
+        "lấp lánh"
+      ],
+      "correct": 0,
+      "explain": "“giọt nước” là từ ngữ chỉ sự vật."
+    },
+    {
+      "type": "mc",
+      "q": "Cặp từ ngữ nào được xếp đúng thứ tự: hoạt động – đặc điểm?",
+      "opts": [
+        "giọt nước – quan sát",
+        "lấp lánh – giọt nước",
+        "quan sát – lấp lánh"
+      ],
+      "correct": 2,
+      "explain": "“quan sát – lấp lánh” lần lượt chỉ hoạt động – đặc điểm."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn từ viết đúng chính tả hoặc quy tắc viết hoa để hoàn thành câu: Giọt nước … dưới nắng.",
+      "opts": [
+        "nấp nánh",
+        "lấp lánh",
+        "lắp lánh"
+      ],
+      "correct": 1,
+      "explain": "Cách viết phù hợp trong câu là “lấp lánh”."
+    },
+    {
+      "type": "mc",
+      "q": "Chọn câu kể viết đúng chữ hoa đầu câu và dấu kết thúc.",
+      "opts": [
+        "Sau cơn mưa mùa hè, An nhìn những giọt nước trên lá như hạt ngọc.",
+        "Sau cơn mưa mùa hè, An nhìn những giọt nước trên lá như hạt ngọc,",
+        "sau cơn mưa mùa hè, An nhìn những giọt nước trên lá như hạt ngọc."
+      ],
+      "correct": 0,
+      "explain": "Câu kể bắt đầu bằng chữ hoa và kết thúc bằng dấu chấm trong ngữ cảnh này."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSau cơn mưa mùa hè, An nhìn những giọt nước trên lá như hạt ngọc. Ngoài sân, lũ trẻ đợi mặt đất bớt trơn mới chơi chuyền bóng. An thích mùa hè vì có nhiều thời gian quan sát thiên nhiên và chơi cùng bạn.\nCác bạn chơi trò gì? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "chuyền bóng",
+      "accepted": [
+        "chuyền bóng"
+      ],
+      "explain": "Đáp án mẫu: chuyền bóng. Dựa vào thông tin trong đoạn đọc."
+    },
+    {
+      "type": "tl",
+      "q": "Đọc ngữ liệu tự biên soạn:\nSau cơn mưa mùa hè, An nhìn những giọt nước trên lá như hạt ngọc. Ngoài sân, lũ trẻ đợi mặt đất bớt trơn mới chơi chuyền bóng. An thích mùa hè vì có nhiều thời gian quan sát thiên nhiên và chơi cùng bạn.\nGiọt nước đọng ở đâu? (Trả lời ngắn gọn, có dấu.)",
+      "answer": "trên lá",
+      "accepted": [
+        "trên lá",
+        "lá"
+      ],
+      "explain": "Đáp án mẫu: trên lá. Dựa vào thông tin trong đoạn đọc."
+    }
+  ]
+}

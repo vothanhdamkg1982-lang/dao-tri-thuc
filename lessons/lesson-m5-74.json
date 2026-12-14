@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m5-74",
+  "bank": "M5",
+  "term": 2,
+  "title": "Bài 74: Ôn tập một số yếu tố thống kê và xác suất",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 22, lớp B 30, lớp C 15. Cả ba lớp trồng bao nhiêu cây?",
+      "opts": [
+        "68",
+        "66",
+        "67"
+      ],
+      "correct": 2,
+      "explain": "22+30+15 = 67."
+    },
+    {
+      "type": "mc",
+      "q": "Biểu đồ hình quạt: chuối 40%, ổi 30%, xoài 30%. Tổng số phiếu 500. Số phiếu chọn ổi?",
+      "opts": [
+        "151",
+        "150",
+        "149"
+      ],
+      "correct": 1,
+      "explain": "30 × 500 : 100 = 150."
+    },
+    {
+      "type": "mc",
+      "q": "Gieo xúc xắc 37 lần, mặt 6 xuất hiện 5 lần. Tỉ số số lần xuất hiện mặt 6 so với tổng số lần gieo (viết phân số tối giản)?",
+      "opts": [
+        "20/37",
+        "12/37",
+        "5/37"
+      ],
+      "correct": 2,
+      "explain": "5 : 37 = 5/37."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 12, lớp B 15, lớp C 4. Nếu lớp C trồng thêm 9 cây thì lớp C có bao nhiêu?",
+      "opts": [
+        "13",
+        "12",
+        "14"
+      ],
+      "correct": 0,
+      "explain": "4+9 = 13."
+    },
+    {
+      "type": "mc",
+      "q": "Biểu đồ hình quạt: chuối 30%, mận 20%, xoài 50%. Tổng số phiếu 400. Chọn chuối và mận tổng cộng bao nhiêu phiếu?",
+      "opts": [
+        "199",
+        "200",
+        "201"
+      ],
+      "correct": 1,
+      "explain": "(30+20) × 400 : 100 = 200."
+    },
+    {
+      "type": "mc",
+      "q": "Gieo xúc xắc 63 lần, mặt 6 xuất hiện 17 lần. Tỉ số số lần xuất hiện mặt 6 so với tổng số lần gieo (viết phân số tối giản)?",
+      "opts": [
+        "20/63",
+        "26/63",
+        "17/63"
+      ],
+      "correct": 2,
+      "explain": "17 : 63 = 17/63."
+    },
+    {
+      "type": "mc",
+      "q": "Bảng số cây: lớp A 15, lớp B 20, lớp C 8. Lớp B hơn lớp C bao nhiêu cây?",
+      "opts": [
+        "13",
+        "12",
+        "11"
+      ],
+      "correct": 1,
+      "explain": "20-8 = 12."
+    },
+    {
+      "type": "mc",
+      "q": "Biểu đồ hình quạt: xoài 40%, chuối 30%, cam 30%. Tổng số phiếu 700. Số phiếu chọn cam?",
+      "opts": [
+        "210",
+        "211",
+        "209"
+      ],
+      "correct": 0,
+      "explain": "30 × 700 : 100 = 210."
+    },
+    {
+      "type": "tl",
+      "q": "Gieo xúc xắc 34 lần, mặt 6 xuất hiện 7 lần. Tỉ số số lần xuất hiện mặt 6 so với tổng số lần gieo (viết phân số tối giản)?",
+      "answer": "7/34",
+      "accepted": [
+        "7/34"
+      ],
+      "explain": "7 : 34 = 7/34."
+    },
+    {
+      "type": "tl",
+      "q": "Bảng số cây: lớp A 14, lớp B 21, lớp C 10. Hai lớp A và C trồng bao nhiêu cây? (Chỉ nhập số.)",
+      "answer": "24",
+      "accepted": [
+        "24"
+      ],
+      "explain": "14+10 = 24."
+    }
+  ]
+}

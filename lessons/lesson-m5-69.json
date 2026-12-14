@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "id": "lesson-m5-69",
+  "bank": "M5",
+  "term": 2,
+  "title": "Bài 69: Ôn tập các phép tính với số tự nhiên, phân số, số thập phân",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tính 14961 + 3382.",
+      "opts": [
+        "18343",
+        "18344",
+        "18342"
+      ],
+      "correct": 0,
+      "explain": "14961+3382 = 18343."
+    },
+    {
+      "type": "mc",
+      "q": "Có 141749 bút chia đều 23 nhóm. Mỗi nhóm bao nhiêu bút?",
+      "opts": [
+        "6162",
+        "6163",
+        "6164"
+      ],
+      "correct": 1,
+      "explain": "141749 : 23 = 6163."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 7/8 + 1/13; viết kết quả tối giản.",
+      "opts": [
+        "25/26",
+        "49/52",
+        "99/104"
+      ],
+      "correct": 2,
+      "explain": "Quy đồng mẫu số, cộng các tử số rồi rút gọn. Kết quả 99/104."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 4/5 : 4/8; viết kết quả tối giản.",
+      "opts": [
+        "8/5",
+        "9/5",
+        "7/5"
+      ],
+      "correct": 0,
+      "explain": "Nhân phân số thứ nhất với phân số đảo ngược của phân số thứ hai rồi rút gọn. Kết quả 8/5."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 6,63 + 0,42.",
+      "opts": [
+        "7,05",
+        "7,15",
+        "6,95"
+      ],
+      "correct": 0,
+      "explain": "6,63 + 0,42 = 7,05."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 5,99 × 0,43.",
+      "opts": [
+        "2,6757",
+        "2,5757",
+        "2,4757"
+      ],
+      "correct": 1,
+      "explain": "5,99 × 0,43 = 2,5757."
+    },
+    {
+      "type": "mc",
+      "q": "Có 2,08 kg gạo. Mỗi túi chứa 0,52 kg. Khối lượng gạo bằng bao nhiêu lần khối lượng mỗi túi?",
+      "opts": [
+        "4",
+        "3",
+        "5"
+      ],
+      "correct": 0,
+      "explain": "2,08 : 0,52 = 4."
+    },
+    {
+      "type": "mc",
+      "q": "Tìm số còn thiếu: □ − 8846 = 86452.",
+      "opts": [
+        "95298",
+        "95297",
+        "95299"
+      ],
+      "correct": 0,
+      "explain": "86452+8846 = 95298."
+    },
+    {
+      "type": "tl",
+      "q": "Có 30530 sản phẩm, đóng mỗi thùng 18. Đóng được tối đa bao nhiêu thùng đầy? (Chỉ nhập số.)",
+      "answer": "1696",
+      "accepted": [
+        "1696",
+        "1 696"
+      ],
+      "explain": "30528 : 18 = 1696."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 3/6 + 2/8; viết kết quả tối giản.",
+      "answer": "3/4",
+      "accepted": [
+        "3/4"
+      ],
+      "explain": "Quy đồng mẫu số, cộng các tử số rồi rút gọn. Kết quả 3/4."
+    }
+  ]
+}

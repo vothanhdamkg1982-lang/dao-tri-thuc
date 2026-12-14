@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m3-61",
+  "bank": "M3",
+  "term": 2,
+  "title": "Bài 61: Làm tròn số đến hàng nghìn, hàng chục nghìn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Làm tròn số 23257 đến hàng nghìn, được số nào?",
+      "opts": [
+        "23000",
+        "24000",
+        "23010"
+      ],
+      "correct": 0,
+      "explain": "23257 cách 23000 là 257, cách 24000 là 743. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 45863 đến hàng chục nghìn, được số nào?",
+      "opts": [
+        "40000",
+        "60000",
+        "50000"
+      ],
+      "correct": 2,
+      "explain": "45863 cách 40000 là 5863, cách 50000 là 4137. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 38808 đến hàng nghìn, được số nào?",
+      "opts": [
+        "39000",
+        "38000",
+        "40000"
+      ],
+      "correct": 0,
+      "explain": "38808 cách 38000 là 808, cách 39000 là 192. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 41622 đến hàng chục nghìn, được số nào?",
+      "opts": [
+        "50000",
+        "40000",
+        "40010"
+      ],
+      "correct": 1,
+      "explain": "41622 cách 40000 là 1622, cách 50000 là 8378. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 75565 đến hàng nghìn, được số nào?",
+      "opts": [
+        "75000",
+        "76000",
+        "77000"
+      ],
+      "correct": 1,
+      "explain": "75565 cách 75000 là 565, cách 76000 là 435. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 58201 đến hàng chục nghìn, được số nào?",
+      "opts": [
+        "60000",
+        "70000",
+        "50000"
+      ],
+      "correct": 0,
+      "explain": "58201 cách 50000 là 8201, cách 60000 là 1799. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 69387 đến hàng nghìn, được số nào?",
+      "opts": [
+        "69000",
+        "69010",
+        "70000"
+      ],
+      "correct": 0,
+      "explain": "69387 cách 69000 là 387, cách 70000 là 613. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Làm tròn số 77326 đến hàng chục nghìn, được số nào?",
+      "opts": [
+        "80000",
+        "90000",
+        "70000"
+      ],
+      "correct": 0,
+      "explain": "77326 cách 70000 là 7326, cách 80000 là 2674. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "tl",
+      "q": "Làm tròn số 59947 đến hàng nghìn, được số nào? (Chỉ nhập số.)",
+      "answer": "60000",
+      "accepted": [
+        "60000",
+        "60 000"
+      ],
+      "explain": "59947 cách 59000 là 947, cách 60000 là 53. Chọn số tròn gần hơn."
+    },
+    {
+      "type": "tl",
+      "q": "Làm tròn số 57911 đến hàng chục nghìn, được số nào? (Chỉ nhập số.)",
+      "answer": "60000",
+      "accepted": [
+        "60000",
+        "60 000"
+      ],
+      "explain": "57911 cách 50000 là 7911, cách 60000 là 2089. Chọn số tròn gần hơn."
+    }
+  ]
+}

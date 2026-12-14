@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m5-01",
+  "bank": "M5",
+  "term": 1,
+  "title": "Bài 1: Ôn tập số tự nhiên",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trong số 572416153, giá trị của chữ số ở hàng chục nghìn là bao nhiêu?",
+      "opts": [
+        "30000",
+        "20000",
+        "10000"
+      ],
+      "correct": 2,
+      "explain": "1 × 10000 = 10000."
+    },
+    {
+      "type": "mc",
+      "q": "Trong ba số 242064818, 242064819, 242064827, số bé nhất là số nào?",
+      "opts": [
+        "242064818",
+        "242064827",
+        "242064819"
+      ],
+      "correct": 0,
+      "explain": "So sánh các chữ số từ hàng cao nhất đến hàng thấp hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Trong ba số 344844785, 344844710, 344844709, số lớn nhất là số nào?",
+      "opts": [
+        "344844710",
+        "344844785",
+        "344844709"
+      ],
+      "correct": 1,
+      "explain": "So sánh các chữ số từ hàng cao nhất đến hàng thấp hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Dãy 71937, 71945, 71953, ... tiếp tục theo quy luật tăng đều. Số tiếp theo?",
+      "opts": [
+        "71961",
+        "71969",
+        "71953"
+      ],
+      "correct": 0,
+      "explain": "71937+3 × 8 = 71961."
+    },
+    {
+      "type": "mc",
+      "q": "Ghép 134769 nghìn và 490 đơn vị được số nào?",
+      "opts": [
+        "134769490",
+        "134770490",
+        "135259"
+      ],
+      "correct": 0,
+      "explain": "134769 × 1000+490 = 134769490."
+    },
+    {
+      "type": "mc",
+      "q": "Trong số 324539348, giá trị của chữ số ở hàng chục nghìn là bao nhiêu?",
+      "opts": [
+        "30000",
+        "50000",
+        "40000"
+      ],
+      "correct": 0,
+      "explain": "3 × 10000 = 30000."
+    },
+    {
+      "type": "mc",
+      "q": "Trong ba số 812382077, 812382078, 812382112, số bé nhất là số nào?",
+      "opts": [
+        "812382078",
+        "812382112",
+        "812382077"
+      ],
+      "correct": 2,
+      "explain": "So sánh các chữ số từ hàng cao nhất đến hàng thấp hơn."
+    },
+    {
+      "type": "mc",
+      "q": "Dãy 53746, 53747, 53748, ... tiếp tục theo quy luật tăng đều. Số tiếp theo?",
+      "opts": [
+        "53750",
+        "53749",
+        "53748"
+      ],
+      "correct": 1,
+      "explain": "53746+3 × 1 = 53749."
+    },
+    {
+      "type": "tl",
+      "q": "Số liền trước của 350833617 là số nào? (Chỉ nhập số.)",
+      "answer": "350833616",
+      "accepted": [
+        "350833616",
+        "350 833 616"
+      ],
+      "explain": "350833617-1 = 350833616."
+    },
+    {
+      "type": "tl",
+      "q": "Trong số 746554340, giá trị của chữ số ở hàng trăm triệu là bao nhiêu? (Chỉ nhập số.)",
+      "answer": "700000000",
+      "accepted": [
+        "700000000",
+        "700 000 000"
+      ],
+      "explain": "7 × 100000000 = 700000000."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "lesson-m5-36",
+  "bank": "M5",
+  "term": 2,
+  "title": "Bài 36: Tỉ số. Tỉ số phần trăm",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Có 120 bạn chọn cờ vua trong tổng 400 bạn. Tỉ số số bạn chọn cờ vua và tổng số bạn (phân số tối giản)?",
+      "opts": [
+        "1/5",
+        "3/10",
+        "2/5"
+      ],
+      "correct": 1,
+      "explain": "120 : 400 = 3/10."
+    },
+    {
+      "type": "mc",
+      "q": "Viết tỉ số 15/100 dưới dạng tỉ số phần trăm (nhập số phần trăm).",
+      "opts": [
+        "15",
+        "14",
+        "16"
+      ],
+      "correct": 0,
+      "explain": "15/100 = 15%."
+    },
+    {
+      "type": "mc",
+      "q": "Có 48 bạn chọn cờ vua trong tổng 160 bạn. Tỉ số số bạn chọn cờ vua và tổng số bạn (phân số tối giản)?",
+      "opts": [
+        "1/5",
+        "3/10",
+        "2/5"
+      ],
+      "correct": 1,
+      "explain": "48 : 160 = 3/10."
+    },
+    {
+      "type": "mc",
+      "q": "Viết tỉ số 10/100 dưới dạng tỉ số phần trăm (nhập số phần trăm).",
+      "opts": [
+        "10",
+        "11",
+        "9"
+      ],
+      "correct": 0,
+      "explain": "10/100 = 10%."
+    },
+    {
+      "type": "mc",
+      "q": "Có 28 bạn chọn cờ vua trong tổng 280 bạn. Tỉ số số bạn chọn cờ vua và tổng số bạn (phân số tối giản)?",
+      "opts": [
+        "1/10",
+        "1/5",
+        "0"
+      ],
+      "correct": 0,
+      "explain": "28 : 280 = 1/10."
+    },
+    {
+      "type": "mc",
+      "q": "Có 98 bạn chọn cờ vua trong tổng 280 bạn. Tỉ số số bạn chọn cờ vua và tổng số bạn (phân số tối giản)?",
+      "opts": [
+        "3/10",
+        "2/5",
+        "7/20"
+      ],
+      "correct": 2,
+      "explain": "98 : 280 = 7/20."
+    },
+    {
+      "type": "mc",
+      "q": "Viết tỉ số 20/100 dưới dạng tỉ số phần trăm (nhập số phần trăm).",
+      "opts": [
+        "19",
+        "21",
+        "20"
+      ],
+      "correct": 2,
+      "explain": "20/100 = 20%."
+    },
+    {
+      "type": "mc",
+      "q": "Có 22 bạn chọn cờ vua trong tổng 220 bạn. Tỉ số số bạn chọn cờ vua và tổng số bạn (phân số tối giản)?",
+      "opts": [
+        "1/5",
+        "1/10",
+        "0"
+      ],
+      "correct": 1,
+      "explain": "22 : 220 = 1/10."
+    },
+    {
+      "type": "tl",
+      "q": "Viết tỉ số 35/100 dưới dạng tỉ số phần trăm (nhập số phần trăm). (Chỉ nhập số.)",
+      "answer": "35",
+      "accepted": [
+        "35",
+        "35 %",
+        "35%"
+      ],
+      "explain": "35/100 = 35%."
+    },
+    {
+      "type": "tl",
+      "q": "Có 20 bạn chọn cờ vua trong tổng 100 bạn. Tỉ số số bạn chọn cờ vua và tổng số bạn (phân số tối giản)?",
+      "answer": "1/5",
+      "accepted": [
+        "1/5"
+      ],
+      "explain": "20 : 100 = 1/5."
+    }
+  ]
+}

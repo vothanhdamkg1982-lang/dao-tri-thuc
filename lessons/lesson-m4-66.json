@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "lesson-m4-66",
+  "bank": "M4",
+  "term": 2,
+  "title": "Bài 66: Luyện tập chung",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Tính 6/11 × 2/16; viết kết quả tối giản.",
+      "opts": [
+        "3/44",
+        "1/22",
+        "1/11"
+      ],
+      "correct": 0,
+      "explain": "Nhân tử với tử, mẫu với mẫu rồi rút gọn. Kết quả 3/44."
+    },
+    {
+      "type": "mc",
+      "q": "Có 2/7 lít nước. Lượng đó gấp bao nhiêu lần 7/10 lít (viết phân số tối giản)?",
+      "opts": [
+        "3/7",
+        "20/49",
+        "19/49"
+      ],
+      "correct": 1,
+      "explain": "Nhân phân số thứ nhất với phân số đảo ngược của phân số thứ hai rồi rút gọn. Kết quả 20/49."
+    },
+    {
+      "type": "mc",
+      "q": "Lớp có 360 quyển sách, tặng 4/10 số sách. Tặng bao nhiêu quyển?",
+      "opts": [
+        "145",
+        "143",
+        "144"
+      ],
+      "correct": 2,
+      "explain": "360 : 10 × 4 = 144."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 5/8 × 7/10; viết kết quả tối giản.",
+      "opts": [
+        "3/8",
+        "7/16",
+        "1/2"
+      ],
+      "correct": 1,
+      "explain": "Nhân tử với tử, mẫu với mẫu rồi rút gọn. Kết quả 7/16."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 3/12 : 13/17; viết kết quả tối giản.",
+      "opts": [
+        "4/13",
+        "9/26",
+        "17/52"
+      ],
+      "correct": 2,
+      "explain": "Nhân phân số thứ nhất với phân số đảo ngược của phân số thứ hai rồi rút gọn. Kết quả 17/52."
+    },
+    {
+      "type": "mc",
+      "q": "Lớp có 222 quyển sách, tặng 2/6 số sách. Tặng bao nhiêu quyển?",
+      "opts": [
+        "74",
+        "73",
+        "75"
+      ],
+      "correct": 0,
+      "explain": "222 : 6 × 2 = 74."
+    },
+    {
+      "type": "mc",
+      "q": "Hình chữ nhật dài 4/11 m, rộng 4/12 m. Diện tích bao nhiêu m² (viết phân số tối giản)?",
+      "opts": [
+        "4/33",
+        "5/33",
+        "1/11"
+      ],
+      "correct": 0,
+      "explain": "Nhân tử với tử, mẫu với mẫu rồi rút gọn. Kết quả 4/33."
+    },
+    {
+      "type": "mc",
+      "q": "Tính 4/5 : 7/9; viết kết quả tối giản.",
+      "opts": [
+        "1",
+        "36/35",
+        "37/35"
+      ],
+      "correct": 1,
+      "explain": "Nhân phân số thứ nhất với phân số đảo ngược của phân số thứ hai rồi rút gọn. Kết quả 36/35."
+    },
+    {
+      "type": "tl",
+      "q": "Lớp có 170 quyển sách, tặng 2/5 số sách. Tặng bao nhiêu quyển? (Chỉ nhập số.)",
+      "answer": "68",
+      "accepted": [
+        "68"
+      ],
+      "explain": "170 : 5 × 2 = 68."
+    },
+    {
+      "type": "tl",
+      "q": "Tính 10/11 × 5/14; viết kết quả tối giản.",
+      "answer": "25/77",
+      "accepted": [
+        "25/77"
+      ],
+      "explain": "Nhân tử với tử, mẫu với mẫu rồi rút gọn. Kết quả 25/77."
+    }
+  ]
+}
