@@ -1,6 +1,7 @@
 /* V2.1A.6 — chọn nguồn câu hỏi dùng chung cho mọi chế độ chơi trên lớp. */
 let classroomScope='lesson',classroomBank='T3',classroomLesson='',classroomReview='',classroomSearch='';
-const builtInReview=l=>SEMESTER_REVIEWS.some(x=>x.id===l.id);
+const dttReviewIds=new Set(SEMESTER_REVIEWS.map(x=>x.id));
+const builtInReview=l=>dttReviewIds.has(l.id);
 function classroomLessons(){return lessonList().filter(l=>l.bank===classroomBank&&l.term===cfg.term&&!builtInReview(l)&&l.questions.length);}
 function classroomReviews(){return lessonList().filter(l=>builtInReview(l)&&l.bank===classroomBank&&l.term===cfg.term&&l.questions.length);}
 const classroomSubjects=Array.from(new Map(Object.entries(DTTLesson.bankNames).map(([id,label])=>[id[0],label.replace(/ lớp [0-9]+$/,'')])).entries());

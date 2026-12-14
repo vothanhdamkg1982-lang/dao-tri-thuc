@@ -1,8 +1,34 @@
-# ĐẢO TRI THỨC V2.4.6.1 – Professional Educational Platform
+# ĐẢO TRI THỨC V2.4.9 – Gamification & Reward System
 
 Trường TH-THCS-THPT Lại Sơn · Tác giả: Võ Thanh Đậm · Năm học 2026–2027.
 
 Web App HTML/CSS/JavaScript thuần, chạy trên Live Server hoặc GitHub Pages. Không cần npm, tài khoản học sinh hoặc máy chủ dữ liệu. Supabase vẫn là tùy chọn chưa cấu hình.
+
+## Phiên bản V2.4.9 – Sao thưởng và huy hiệu
+
+- Sao thưởng tạm tính khi chơi; chỉ ghi thưởng lượt đã hoàn thành và lưu lịch sử thành công. Cùng mã lượt không cộng hai lần.
+- Vinh danh lớp/lượt chơi và từng đội; các đội có tỷ lệ đúng cao nhất và ít nhất một câu đúng được thưởng thắng (đồng hạng đều thưởng).
+- Mở Lịch sử & báo cáo → Trung tâm khen thưởng để xem lịch sử, cấp độ, quy tắc sao, khen thưởng cá nhân riêng và in giấy khen khích lệ.
+- Chỉ giáo viên xác nhận khen thưởng cá nhân; loại học sinh vắng và tên trùng trong lớp. Dữ liệu cục bộ, không đồng bộ Supabase. Sao không thay đổi điểm trò chơi.
+- Bản sao toàn bộ bao gồm sao thưởng; phục hồi hợp nhất theo mã, giữ quy tắc thưởng hiện tại. Tệp cũ không xóa sao đã có.
+- Xem `docs/V2_4_9_REWARDS.md` để biết quy tắc, giới hạn và kiểm thử.
+
+## Phiên bản V2.4.8 – Thống kê chuyên cần
+
+- Mở Quản lý lớp học → Thống kê chuyên cần. Thống kê chỉ đọc lịch sử điểm danh đã lưu, không tính ngày chưa điểm danh.
+- Lọc lớp, ngày/tuần/tháng, khoảng ngày học kỳ tùy chọn và họ tên không dấu. Nhắc theo dõi theo ngưỡng ngày vắng do giáo viên chọn.
+- Xuất Excel 5 trang tính; in PDF tổng hợp theo lớp, ngày, học sinh. Không đồng bộ các báo cáo hoặc dữ liệu điểm danh lên Cloud.
+- Dữ liệu dựa trên danh sách tại ngày điểm danh. Tên giống nhau trong cùng lớp được gộp nhóm và cảnh báo khi phát hiện trùng; không có mã học sinh ổn định để theo dõi chuyển lớp/đổi tên.
+- Xem `docs/V2_4_8_CLASSROOM_ANALYTICS.md`. Bản vá giữ nguyên cơ chế sao lưu, bảo mật V2.4.7 và giao diện trang chủ.
+
+## Phiên bản V2.4.7
+
+- Chặn ghi đè dữ liệu chính khi bản lưu đã thay đổi ở tab khác (kiểm tra trước khi ghi; không phải khóa giao dịch đa tab).
+- Tái sử dụng chỉ mục bài học và bộ ôn tích hợp, giữ nguyên dữ liệu.
+- Giới hạn tệp nhập câu hỏi và danh sách TXT/CSV; hạn chế gửi referrer.
+- Chặn đẩy Cloud nếu dữ liệu cục bộ lỗi hoặc đã thay đổi ở tab khác trước khi gửi.
+- Không đổi giao diện, khóa lưu trữ, schema hoặc cấu hình Supabase.
+- Xem `docs/V2_4_7_SECURITY_PERFORMANCE.md` trước khi nâng cấp.
 
 ## Phiên bản V2.4.6.1 – Quick Attendance Search
 

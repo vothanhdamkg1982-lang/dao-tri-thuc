@@ -45,3 +45,18 @@ node_modules/
 *SAO_LUU*
 # Chỉ mẫu Excel trống được phân phối cùng app.
 !templates/MAU_DANH_SACH_HOC_SINH.xlsx
+
+# V2.4.7 — local-only records and restore points
+*attendance*.json
+*diem_danh*.json
+*DIEM_DANH*.json
+*history*.json
+*DTT_FULL*.json
+*DTT_RESTORE_POINT*.json
+*DANH_SACH*.txt
+*DANH_SACH*.csv
+
+# V2.4.9 — private rewards
+*DTT_REWARDS*.json
+*reward*.json
+*KHEN_THUONG*.json
