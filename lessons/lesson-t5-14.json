@@ -1,1 +1,200 @@
-{"v":1,"bank":"T5","term":2,"title":"Bài 14: Sử dụng biến trong chương trình","questions":[{"type":"mc","q":"Biến Điểm ban đầu 0, tăng 1 sau mỗi câu đúng. Đúng 4 câu, điểm?","opts":["4","0","5"],"correct":0,"explain":"Ghi nhớ: 4."},{"type":"mc","q":"Muốn bắt đầu lượt mới với điểm 0, cần lệnh gì?","opts":["Chỉ đổi tên biến","Đặt biến Điểm bằng 0","Tăng điểm thêm 0"],"correct":1,"explain":"Ghi nhớ: Đặt biến Điểm bằng 0."},{"type":"mc","q":"Biến Số cá đang là 3, thay đổi thêm 2. Giá trị mới?","opts":["5","2","6"],"correct":0,"explain":"Ghi nhớ: 5."},{"type":"mc","q":"Muốn lưu số lượt chơi thay đổi, dùng gì?","opts":["Chỉ ảnh nền","Tên phần mềm","Biến"],"correct":2,"explain":"Ghi nhớ: Biến."},{"type":"mc","q":"Tại sao nên đặt tên biến Điểm thay vì x nếu ghi điểm trò chơi?","opts":["Tên x không bao giờ chạy","Tên dài làm điểm tăng","Dễ hiểu mục đích của biến"],"correct":2,"explain":"Ghi nhớ: Dễ hiểu mục đích của biến."},{"type":"mc","q":"Đặt biến A bằng 10 rồi đặt bằng 2. Giá trị cuối?","opts":["10","12","2"],"correct":2,"explain":"Ghi nhớ: 2."},{"type":"mc","q":"Điểm ban đầu 5, thay đổi thêm -1 hai lần. Kết quả?","opts":["3","4","7"],"correct":0,"explain":"Ghi nhớ: 3."},{"type":"mc","q":"Muốn hiển thị điểm người chơi trên sân khấu, nên làm gì?","opts":["Hiển thị biến điểm","Đổi màu chuột","Xóa biến điểm"],"correct":0,"explain":"Ghi nhớ: Hiển thị biến điểm."},{"type":"tl","q":"Biến x đang bằng 6, tăng thêm 4 thì giá trị mới là bao nhiêu?","answer":"10","accepted":["10","mười"],"explain":"Đáp án tham khảo: 10."},{"type":"tl","q":"Đại lượng có tên dùng lưu giá trị có thể thay đổi trong chương trình gọi là gì?","answer":"biến","accepted":["biến","biến số"],"explain":"Đáp án tham khảo: biến."}]}
+{
+  "v": 1,
+  "bank": "T5",
+  "term": 2,
+  "title": "Bài 14: Sử dụng biến trong chương trình",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trong Scratch, nhóm lệnh nào chứa lệnh tạo biến?",
+      "opts": [
+        "Âm thanh",
+        "Bút vẽ",
+        "Các biến số"
+      ],
+      "correct": 2,
+      "explain": "Nhóm Các biến số cung cấp lệnh tạo và cập nhật biến.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 14, tr. 67–72 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Biến trong chương trình dùng để làm gì?",
+      "opts": [
+        "Lưu giá trị có thể thay đổi",
+        "Chỉ vẽ đường tròn",
+        "Chỉ phát nhạc"
+      ],
+      "correct": 0,
+      "explain": "Biến có tên và lưu giá trị để chương trình sử dụng.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 14, tr. 67–72 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Khối đặt Điểm thành 0 có tác dụng gì?",
+      "opts": [
+        "Tăng Điểm thêm 10",
+        "Gán giá trị 0 cho biến Điểm",
+        "Đổi tên biến"
+      ],
+      "correct": 1,
+      "explain": "Lệnh đặt thay thế giá trị hiện có bằng giá trị được chỉ định.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 14, tr. 67–72 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Khối thay đổi Điểm một lượng 2 thực hiện gì?",
+      "opts": [
+        "Luôn gán Điểm bằng 2",
+        "Xóa biến Điểm",
+        "Cộng 2 vào giá trị hiện tại"
+      ],
+      "correct": 2,
+      "explain": "Lệnh thay đổi cộng lượng chỉ định vào giá trị cũ.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 14, tr. 67–72 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Điểm đang là 7, sau khối thay đổi Điểm một lượng 3, điểm mới là bao nhiêu?",
+      "opts": [
+        "10",
+        "3",
+        "7"
+      ],
+      "correct": 0,
+      "explain": "Giá trị mới bằng 7 cộng 3.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 14, tr. 67–72 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Biến Lượt đang là 9, thực hiện khối đặt Lượt thành 4. Giá trị cuối là gì?",
+      "opts": [
+        "13",
+        "4",
+        "9"
+      ],
+      "correct": 1,
+      "explain": "Lệnh đặt ghi đè giá trị trước, không cộng thêm.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 14, tr. 67–72 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Biến Số cá là 11, thay đổi một lượng -3 hai lần. Giá trị cuối là bao nhiêu?",
+      "opts": [
+        "8",
+        "17",
+        "5"
+      ],
+      "correct": 2,
+      "explain": "Mỗi lần giảm 3, sau hai lần còn 11 - 3 - 3 = 5.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 14, tr. 67–72 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Muốn mỗi lượt chơi mới bắt đầu với 0 điểm, nên làm gì ngay khi bấm cờ xanh?",
+      "opts": [
+        "Đặt Điểm thành 0",
+        "Thay đổi Điểm một lượng 0",
+        "Ẩn biến Điểm"
+      ],
+      "correct": 0,
+      "explain": "Gán 0 giúp xóa giá trị tích lũy của lượt trước.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 14, tr. 67–72 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Muốn học sinh nhìn thấy số điểm ngay trên sân khấu Scratch, thao tác nào phù hợp?",
+      "opts": [
+        "Xóa biến Điểm",
+        "Đánh dấu hộp kiểm trước tên biến Điểm",
+        "Đổi tên nhân vật thành Điểm"
+      ],
+      "correct": 1,
+      "explain": "Hộp kiểm điều khiển việc hiển thị giá trị biến.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 14, tr. 67–72 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Trò chơi cần lưu số quả thu được và thời gian. Cách đặt biến nào dễ hiểu?",
+      "opts": [
+        "Một biến không tên rõ ràng",
+        "Chỉ đổi màu sân khấu",
+        "Hai biến Số quả và Thời gian"
+      ],
+      "correct": 2,
+      "explain": "Hai đại lượng riêng cần hai biến có tên gợi đúng mục đích.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 14, tr. 67–72 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Biến a đang bằng 12. Thay đổi a một lượng -5. Nhập giá trị mới.",
+      "answer": "7",
+      "accepted": [
+        "7",
+        "bảy"
+      ],
+      "explain": "Lệnh thay đổi cộng lượng -5 vào giá trị 12, nên biến còn 7.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 14, tr. 67–72 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Đặt biến b thành 6 rồi thay đổi b một lượng 4. Nhập kết quả.",
+      "answer": "10",
+      "accepted": [
+        "10",
+        "mười"
+      ],
+      "explain": "Giá trị sau khi đặt là 6, sau khi tăng là 10.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 14, tr. 67–72 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Biến Điểm đang là 18. Muốn khởi tạo lượt mới không có điểm, nhập giá trị cần đặt.",
+      "answer": "0",
+      "accepted": [
+        "0",
+        "không"
+      ],
+      "explain": "Đặt 0 đưa biến về trạng thái ban đầu của lượt mới.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 14, tr. 67–72 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Biến x ban đầu bằng 3. Lặp 4 lần khối thay đổi x một lượng 2. Nhập kết quả.",
+      "answer": "11",
+      "accepted": [
+        "11",
+        "mười một"
+      ],
+      "explain": "Giá trị cuối là 3 + 4 nhân 2 = 11.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 14, tr. 67–72 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    }
+  ]
+}

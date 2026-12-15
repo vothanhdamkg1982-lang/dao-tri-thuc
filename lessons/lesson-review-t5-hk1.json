@@ -1,0 +1,232 @@
+{
+  "v": 1,
+  "bank": "T5",
+  "term": 1,
+  "title": "Ôn tập cuối học kỳ I – Tin học 5",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Máy tính có thể giúp em tạo sản phẩm số nào?",
+      "opts": [
+        "Bài trình chiếu",
+        "Cây hoa đang sống",
+        "Chiếc bàn gỗ thật"
+      ],
+      "correct": 0,
+      "explain": "Bài trình chiếu là sản phẩm số được tạo trên máy tính.",
+      "level": 1,
+      "sourceRef": "Tin học 5 HK I – đối chiếu phạm vi đề và đáp án 2026–2027; chờ GV xác nhận ma trận và SGK.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "mc",
+      "q": "Website có các mục Khoa học, Thể thao và Giải trí. Để tìm bài về một cuộc thi robot, em nên chọn mục nào phù hợp nhất?",
+      "opts": [
+        "Giải trí",
+        "Khoa học",
+        "Thể thao"
+      ],
+      "correct": 1,
+      "explain": "Cuộc thi robot liên quan tới khoa học và công nghệ; chọn chủ đề phù hợp giúp tìm nhanh hơn.",
+      "level": 1,
+      "sourceRef": "Tin học 5 HK I – đối chiếu phạm vi đề và đáp án 2026–2027; chờ GV xác nhận ma trận và SGK.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "mc",
+      "q": "Trong cây thư mục, mục chứa các tệp và thư mục con được gọi là gì?",
+      "opts": [
+        "Bàn phím",
+        "Đoạn văn",
+        "Thư mục"
+      ],
+      "correct": 2,
+      "explain": "Thư mục có thể chứa tệp và thư mục khác.",
+      "level": 1,
+      "sourceRef": "Tin học 5 HK I – đối chiếu phạm vi đề và đáp án 2026–2027; chờ GV xác nhận ma trận và SGK.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "mc",
+      "q": "Quyền của người sáng tạo đối với nội dung mình tạo ra được gọi là gì?",
+      "opts": [
+        "Bản quyền",
+        "Từ khóa",
+        "Tên tệp"
+      ],
+      "correct": 0,
+      "explain": "Bản quyền bảo vệ quyền của tác giả, chủ sở hữu.",
+      "level": 1,
+      "sourceRef": "Tin học 5 HK I – đối chiếu phạm vi đề và đáp án 2026–2027; chờ GV xác nhận ma trận và SGK.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "mc",
+      "q": "Em muốn tìm giờ tàu chạy để lập kế hoạch đi học. Nên làm gì với kết quả tìm kiếm?",
+      "opts": [
+        "Chọn ngẫu nhiên một giờ",
+        "Đối chiếu lịch từ đơn vị vận tải đáng tin cậy",
+        "Chỉ xem ảnh đẹp nhất"
+      ],
+      "correct": 1,
+      "explain": "Thông tin phù hợp và đáng tin cậy hỗ trợ quyết định.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK I – đối chiếu phạm vi đề và đáp án 2026–2027; chờ GV xác nhận ma trận và SGK.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "mc",
+      "q": "Các tệp Toán và Tin học nằm lẫn nhau. Cách sắp xếp nào giúp tìm nhanh?",
+      "opts": [
+        "Đổi tất cả tệp cùng một tên",
+        "Xóa các thư mục",
+        "Tạo thư mục theo môn và đặt tệp đúng nhóm"
+      ],
+      "correct": 2,
+      "explain": "Phân nhóm theo môn giúp tìm kiếm thuận tiện.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK I – đối chiếu phạm vi đề và đáp án 2026–2027; chờ GV xác nhận ma trận và SGK.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "mc",
+      "q": "Em muốn dùng một ảnh của tác giả khác trong sản phẩm. Cần làm gì?",
+      "opts": [
+        "Kiểm tra quyền sử dụng và ghi nguồn theo yêu cầu",
+        "Xóa tên tác giả rồi dùng",
+        "Mặc định mọi ảnh trên mạng đều được dùng"
+      ],
+      "correct": 0,
+      "explain": "Phải tôn trọng giấy phép và quyền tác giả.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK I – đối chiếu phạm vi đề và đáp án 2026–2027; chờ GV xác nhận ma trận và SGK.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "mc",
+      "q": "Tiêu đề văn bản chưa nổi bật. Em nên làm gì?",
+      "opts": [
+        "Xóa tiêu đề",
+        "Chọn tiêu đề rồi định dạng đậm và cỡ chữ phù hợp",
+        "Đổi màu toàn bộ chữ thành màu nền"
+      ],
+      "correct": 1,
+      "explain": "Định dạng kí tự giúp làm nổi bật nội dung cần nhấn mạnh.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK I – đối chiếu phạm vi đề và đáp án 2026–2027; chờ GV xác nhận ma trận và SGK.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "mc",
+      "q": "Em cần lặp lại một đoạn văn mà vẫn giữ đoạn ban đầu. Cách nào phù hợp?",
+      "opts": [
+        "Cut rồi Paste",
+        "Delete rồi Undo",
+        "Copy rồi Paste"
+      ],
+      "correct": 2,
+      "explain": "Sao chép tiết kiệm công gõ lại và giữ nội dung gốc.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK I – đối chiếu phạm vi đề và đáp án 2026–2027; chờ GV xác nhận ma trận và SGK.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm có bạn giỏi tìm ảnh, bạn giỏi soạn chữ. Phân công thế nào hiệu quả?",
+      "opts": [
+        "Chia việc theo khả năng và cùng kiểm tra sản phẩm",
+        "Một bạn làm tất cả",
+        "Mỗi bạn làm trùng toàn bộ phần việc"
+      ],
+      "correct": 0,
+      "explain": "Phân công phù hợp giúp hợp tác và tránh lặp việc.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK I – đối chiếu phạm vi đề và đáp án 2026–2027; chờ GV xác nhận ma trận và SGK.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "mc",
+      "q": "Em thấy tin nhắn riêng của bạn trên máy đang mở. Nên làm gì?",
+      "opts": [
+        "Đọc rồi gửi cho nhóm",
+        "Không tự ý đọc, tôn trọng riêng tư",
+        "Chụp lại để lưu"
+      ],
+      "correct": 1,
+      "explain": "Tin nhắn riêng không nên bị truy cập khi chưa được phép.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK I – đối chiếu phạm vi đề và đáp án 2026–2027; chờ GV xác nhận ma trận và SGK.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "mc",
+      "q": "Một bạn muốn đăng ảnh riêng của người khác lên mạng. Trước hết cần làm gì?",
+      "opts": [
+        "Đổi tên ảnh rồi đăng",
+        "Xin phép người có ảnh",
+        "Đăng ngay vì ảnh đẹp"
+      ],
+      "correct": 1,
+      "explain": "Tôn trọng quyền riêng tư và quyền sử dụng ảnh.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK I – đối chiếu phạm vi đề và đáp án 2026–2027; chờ GV xác nhận ma trận và SGK.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "tl",
+      "q": "Lệnh tiếng Anh dùng để sao chép đoạn văn đã chọn là gì?",
+      "answer": "Copy",
+      "accepted": [
+        "Copy"
+      ],
+      "explain": "Copy tạo bản sao của đoạn đã chọn.",
+      "level": 1,
+      "sourceRef": "Tin học 5 HK I – đối chiếu phạm vi đề và đáp án 2026–2027; chờ GV xác nhận ma trận và SGK.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "tl",
+      "q": "Bạn cho phép em dùng ảnh do bạn vẽ trong bài trình chiếu. Điền từ: Em cần ghi rõ … của ảnh.",
+      "answer": "nguồn",
+      "accepted": [
+        "nguồn",
+        "nguồn tin",
+        "nguồn gốc",
+        "tác giả",
+        "tên tác giả"
+      ],
+      "explain": "Ghi nguồn hoặc tên tác giả giúp người xem biết ảnh được tạo bởi ai hoặc lấy từ đâu.",
+      "level": 1,
+      "sourceRef": "Tin học 5 HK I – đối chiếu phạm vi đề và đáp án 2026–2027; chờ GV xác nhận ma trận và SGK.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "tl",
+      "q": "Điền cụm từ: Tổ chức thư mục rõ ràng giúp tìm tệp … hơn.",
+      "answer": "nhanh chóng",
+      "accepted": [
+        "nhanh chóng",
+        "nhanh",
+        "dễ dàng",
+        "thuận tiện"
+      ],
+      "explain": "Tổ chức tệp khoa học giúp tìm kiếm thuận tiện.",
+      "level": 1,
+      "sourceRef": "Tin học 5 HK I – đối chiếu phạm vi đề và đáp án 2026–2027; chờ GV xác nhận ma trận và SGK.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "tl",
+      "q": "Lệnh tiếng Anh thường dùng để định dạng chữ đậm là gì?",
+      "answer": "Bold",
+      "accepted": [
+        "Bold",
+        "B"
+      ],
+      "explain": "Bold làm kí tự đậm hơn để nhấn mạnh.",
+      "level": 1,
+      "sourceRef": "Tin học 5 HK I – đối chiếu phạm vi đề và đáp án 2026–2027; chờ GV xác nhận ma trận và SGK.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    }
+  ]
+}

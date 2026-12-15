@@ -1,1 +1,202 @@
-{"v":1,"bank":"T5","term":1,"title":"Bài 6: Định dạng kí tự và bố trí hình ảnh trong văn bản","questions":[{"type":"mc","q":"Muốn nhấn mạnh một cụm từ mà không đổi các từ khác, cần làm gì trước?","opts":["Chọn đúng cụm từ đó","Chèn ảnh lên cụm từ","Chọn cả tài liệu"],"correct":0,"explain":"Ghi nhớ: Chọn đúng cụm từ đó."},{"type":"mc","q":"Ảnh che mất chữ sau khi chèn, em nên điều chỉnh gì?","opts":["Tên ổ đĩa","Mật khẩu máy","Cách bố trí ảnh và văn bản"],"correct":2,"explain":"Ghi nhớ: Cách bố trí ảnh và văn bản."},{"type":"mc","q":"Tiêu đề có cỡ chữ quá nhỏ so với nội dung. Cách sửa hợp lí?","opts":["Đổi toàn bộ chữ thành màu trắng","Thu nhỏ hơn nữa","Tăng cỡ chữ tiêu đề và định dạng nổi bật vừa phải"],"correct":2,"explain":"Ghi nhớ: Tăng cỡ chữ tiêu đề và định dạng nổi bật vừa phải."},{"type":"mc","q":"Muốn ảnh vẫn giữ hình dạng khi thu nhỏ, nên làm gì?","opts":["Kéo ngang làm méo hình","Xóa một nửa ảnh tùy ý","Kéo ở góc và giữ tỉ lệ phù hợp"],"correct":2,"explain":"Ghi nhớ: Kéo ở góc và giữ tỉ lệ phù hợp."},{"type":"mc","q":"Tại sao nên hạn chế nhiều màu chữ trong văn bản?","opts":["Để tệp tự dịch","Mọi màu khác nhau đều không lưu được","Giúp dễ đọc và nhất quán"],"correct":2,"explain":"Ghi nhớ: Giúp dễ đọc và nhất quán."},{"type":"mc","q":"Muốn văn bản bao quanh hình ảnh, nên chọn nhóm thiết lập nào?","opts":["Đổi tên tệp","Bố trí chữ quanh ảnh","Định dạng số trang"],"correct":1,"explain":"Ghi nhớ: Bố trí chữ quanh ảnh."},{"type":"mc","q":"Ảnh lớn khiến nội dung sang trang không hợp lí. Em nên làm gì?","opts":["Chèn thêm nhiều ảnh","Giảm cỡ mọi chữ đến khó đọc","Điều chỉnh kích thước và vị trí ảnh"],"correct":2,"explain":"Ghi nhớ: Điều chỉnh kích thước và vị trí ảnh."},{"type":"mc","q":"Trước khi in văn bản có hình, nên làm gì?","opts":["Chỉ xem tên tài liệu","Xóa ảnh ngay","Xem trước để kiểm tra bố cục"],"correct":2,"explain":"Ghi nhớ: Xem trước để kiểm tra bố cục."},{"type":"tl","q":"Lệnh Wrap Text trong Word dùng để bố trí gì quanh ảnh?","answer":"văn bản","accepted":["văn bản","chữ","dòng chữ"],"explain":"Đáp án tham khảo: văn bản."},{"type":"tl","q":"Nút U trong nhóm định dạng kí tự thường làm gì?","answer":"gạch chân","accepted":["gạch chân","gạch dưới","underline"],"explain":"Đáp án tham khảo: gạch chân."}]}
+{
+  "v": 1,
+  "bank": "T5",
+  "term": 1,
+  "title": "Bài 6: Định dạng kí tự và bố trí hình ảnh trong văn bản",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trong Word, các lệnh phông chữ và cỡ chữ thuộc nhóm nào trên dải Home?",
+      "opts": [
+        "Clipboard",
+        "Editing",
+        "Font"
+      ],
+      "correct": 2,
+      "explain": "Nhóm Font chứa công cụ định dạng kí tự.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 6, tr. 29–33 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Lệnh Bold dùng để tạo kiểu chữ gì?",
+      "opts": [
+        "Chữ đậm",
+        "Chữ nghiêng",
+        "Chữ gạch chân"
+      ],
+      "correct": 0,
+      "explain": "Bold làm nét chữ đậm hơn để nhấn mạnh nội dung.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 6, tr. 29–33 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Lệnh Font Size dùng để thay đổi thuộc tính nào?",
+      "opts": [
+        "Màu nền trang",
+        "Cỡ chữ",
+        "Tên tệp"
+      ],
+      "correct": 1,
+      "explain": "Font Size điều chỉnh kích thước kí tự.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 6, tr. 29–33 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Tên lệnh thường dùng để chọn màu chữ là gì?",
+      "opts": [
+        "Paste",
+        "Save",
+        "Font Color"
+      ],
+      "correct": 2,
+      "explain": "Font Color thay đổi màu của phần văn bản được chọn.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 6, tr. 29–33 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Muốn chỉ dòng tiêu đề to hơn, em cần làm gì trước khi chọn cỡ chữ?",
+      "opts": [
+        "Chọn dòng tiêu đề",
+        "Chọn hình ảnh",
+        "Chọn tên thư mục"
+      ],
+      "correct": 0,
+      "explain": "Chọn đúng phạm vi giúp định dạng chỉ áp dụng cho phần cần sửa.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 6, tr. 29–33 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Một đầu mục cần vừa đậm vừa nghiêng. Em sử dụng cặp lệnh nào?",
+      "opts": [
+        "Underline và Save",
+        "Bold và Italic",
+        "Copy và Paste"
+      ],
+      "correct": 1,
+      "explain": "Bold tạo chữ đậm còn Italic tạo chữ nghiêng; có thể kết hợp hai kiểu.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 6, tr. 29–33 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em muốn đổi phông chữ của đoạn đã chọn sang Arial. Công cụ nào phù hợp?",
+      "opts": [
+        "Font Size",
+        "Font Color",
+        "Font"
+      ],
+      "correct": 2,
+      "explain": "Danh sách Font dùng để chọn họ phông chữ như Arial.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 6, tr. 29–33 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Ảnh minh họa nằm trước chữ và che mất nội dung. Muốn văn bản dàn xung quanh ảnh, chọn cách nào trong Word?",
+      "opts": [
+        "Square",
+        "In Front of Text",
+        "Behind Text"
+      ],
+      "correct": 0,
+      "explain": "Square bố trí văn bản xung quanh khung hình ảnh.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 6, tr. 29–33 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Ảnh đang có bố trí Square, em muốn chuyển ảnh sang bên phải đoạn văn. Cách làm nào phù hợp?",
+      "opts": [
+        "Chọn toàn bộ chữ và đổi phông",
+        "Chọn ảnh, kéo tới vị trí bên phải phù hợp",
+        "Chỉ đổi màu chữ"
+      ],
+      "correct": 1,
+      "explain": "Với bố trí văn bản quanh ảnh, có thể kéo ảnh để đổi vị trí.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 6, tr. 29–33 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Tiêu đề và nội dung dùng cỡ chữ giống nhau khiến khó phân biệt. Điều chỉnh nào hợp lí?",
+      "opts": [
+        "Tăng tất cả chữ đến mức không vừa trang",
+        "Đổi màu chữ trùng màu nền",
+        "Làm tiêu đề nổi bật bằng cỡ và kiểu chữ phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Định dạng có chủ đích giúp người đọc phân biệt phần chính và nội dung.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 6, tr. 29–33 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Muốn gạch chân cụm từ đã chọn trong Word, lệnh tiếng Anh là gì?",
+      "answer": "Underline",
+      "accepted": [
+        "Underline",
+        "Ctrl+U",
+        "Ctrl + U"
+      ],
+      "explain": "Underline hoặc phím tắt tương ứng tạo kiểu chữ gạch chân.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 6, tr. 29–33 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Muốn chữ đã chọn có màu xanh, dùng lệnh tiếng Anh nào?",
+      "answer": "Font Color",
+      "accepted": [
+        "Font Color"
+      ],
+      "explain": "Font Color cho phép chọn màu của chữ.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 6, tr. 29–33 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Trong Word, kiểu bố trí để chữ dàn xung quanh khung ảnh được gọi là gì?",
+      "answer": "Square",
+      "accepted": [
+        "Square"
+      ],
+      "explain": "Square là một kiểu bao quanh hình ảnh bằng văn bản.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 6, tr. 29–33 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Muốn chỉ một dòng chữ được định dạng, thao tác đầu tiên là gì?",
+      "answer": "Chọn dòng chữ",
+      "accepted": [
+        "Chọn dòng chữ",
+        "bôi đen dòng chữ",
+        "chọn dòng văn bản",
+        "bôi đen",
+        "chọn dòng"
+      ],
+      "explain": "Chọn đúng dòng trước khi áp dụng lệnh định dạng kí tự.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 6, tr. 29–33 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    }
+  ]
+}

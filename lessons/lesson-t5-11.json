@@ -1,1 +1,204 @@
-{"v":1,"bank":"T5","term":2,"title":"Bài 11: Cấu trúc lặp","questions":[{"type":"mc","q":"Muốn nhân vật nói 'Chào' 5 lần, dùng cấu trúc nào để giảm lệnh trùng?","opts":["Lặp 5 lần lệnh nói","Lặp 2 lần","Chỉ một lệnh nói không lặp"],"correct":0,"explain":"Ghi nhớ: Lặp 5 lần lệnh nói."},{"type":"mc","q":"Lặp 4 lần lệnh đi 10 bước cùng hướng. Tổng số bước?","opts":["10","40","14"],"correct":1,"explain":"Ghi nhớ: 40."},{"type":"mc","q":"Lặp 3 lần hai lệnh vỗ tay và nói. Lệnh nói thực hiện bao nhiêu lần?","opts":["3","2","6"],"correct":0,"explain":"Ghi nhớ: 3."},{"type":"mc","q":"Vì sao dùng vòng lặp khi có hành động giống nhau?","opts":["Không cần xác định hành động","Giúp chương trình gọn và dễ thay đổi số lần","Luôn làm kết quả khác mong muốn"],"correct":1,"explain":"Ghi nhớ: Giúp chương trình gọn và dễ thay đổi số lần."},{"type":"mc","q":"Muốn đổi từ 4 lần vẽ sang 6 lần, sửa gì?","opts":["Màu sân khấu","Tên nhân vật","Số lần lặp"],"correct":2,"explain":"Ghi nhớ: Số lần lặp."},{"type":"mc","q":"Nếu lệnh di chuyển nằm ngoài vòng lặp sau khối lặp, lệnh đó thực hiện thế nào?","opts":["Không bao giờ thực hiện","Lặp bằng số lần của khối trước","Một lần khi đến lượt lệnh đó"],"correct":2,"explain":"Ghi nhớ: Một lần khi đến lượt lệnh đó."},{"type":"mc","q":"Lặp 5 lần lệnh tăng 2 đơn vị, ban đầu là 0. Kết quả?","opts":["7","10","2"],"correct":1,"explain":"Ghi nhớ: 10."},{"type":"mc","q":"Một chương trình cần lặp đúng 8 lần nhưng dùng 9 lần. Cần sửa gì?","opts":["Đổi số lần lặp thành 8","Xóa toàn bộ nhân vật","Đổi màu lệnh"],"correct":0,"explain":"Ghi nhớ: Đổi số lần lặp thành 8."},{"type":"tl","q":"Lặp 6 lần hành động đi 3 bước cùng hướng, tổng số bước là bao nhiêu?","answer":"18","accepted":["18","18 bước","mười tám"],"explain":"Đáp án tham khảo: 18."},{"type":"tl","q":"Tên cấu trúc giúp thực hiện lại một hoặc nhiều lệnh là gì?","answer":"lặp","accepted":["lặp","cấu trúc lặp","vòng lặp"],"explain":"Đáp án tham khảo: lặp."}]}
+{
+  "v": 1,
+  "bank": "T5",
+  "term": 2,
+  "title": "Bài 11: Cấu trúc lặp",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Cấu trúc giúp thực hiện lại một nhóm lệnh gọi là gì?",
+      "opts": [
+        "Tuần tự",
+        "Rẽ nhánh",
+        "Lặp"
+      ],
+      "correct": 2,
+      "explain": "Cấu trúc lặp giảm việc viết lại các lệnh giống nhau.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 11, tr. 56–58 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Khối lặp lại 6 trong Scratch biểu thị điều gì?",
+      "opts": [
+        "Thực hiện thân vòng lặp 6 lần",
+        "Chờ 6 phút",
+        "Chọn 6 nhân vật"
+      ],
+      "correct": 0,
+      "explain": "Con số trong khối xác định số lần thực hiện thân lặp.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 11, tr. 56–58 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Khối nào lặp không định trước số lần cho đến khi dừng chương trình?",
+      "opts": [
+        "Đợi 1 giây",
+        "Liên tục (forever)",
+        "Di chuyển 10 bước"
+      ],
+      "correct": 1,
+      "explain": "Forever lặp thân khối liên tục khi chương trình còn chạy.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 11, tr. 56–58 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Khối lặp nằm trong nhóm lệnh nào?",
+      "opts": [
+        "Âm thanh",
+        "Bút vẽ",
+        "Điều khiển"
+      ],
+      "correct": 2,
+      "explain": "Nhóm Điều khiển quyết định cách các lệnh được thực hiện.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 11, tr. 56–58 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Muốn nhân vật nói Chào 7 lần, cách viết gọn là gì?",
+      "opts": [
+        "Lặp 7 lần lệnh nói",
+        "Lặp 3 lần lệnh nói",
+        "Chỉ đặt một lệnh nói ngoài vòng lặp"
+      ],
+      "correct": 0,
+      "explain": "Một vòng lặp với 7 lượt thực hiện đúng 7 lần nói.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 11, tr. 56–58 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Lặp 3 lần khối di chuyển 8 bước cùng hướng, không chạm biên. Tổng số bước?",
+      "opts": [
+        "11",
+        "24",
+        "8"
+      ],
+      "correct": 1,
+      "explain": "Mỗi lượt đi 8 bước nên 3 lượt đi 24 bước.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 11, tr. 56–58 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Lặp 4 lần hai lệnh đổi trang phục và đợi 1 giây. Lệnh đổi trang phục chạy mấy lần?",
+      "opts": [
+        "8",
+        "1",
+        "4"
+      ],
+      "correct": 2,
+      "explain": "Mỗi lượt lặp thực hiện mỗi lệnh bên trong một lần.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 11, tr. 56–58 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Lệnh nói Hết nằm ngay sau vòng lặp 5 lần. Lệnh nói Hết chạy mấy lần khi vòng lặp kết thúc?",
+      "opts": [
+        "1",
+        "5",
+        "0"
+      ],
+      "correct": 0,
+      "explain": "Lệnh ngoài vòng lặp chỉ chạy một lần khi đến lượt.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 11, tr. 56–58 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Muốn chú cá bơi liên tục khi trò chơi đang chạy, chọn khối nào?",
+      "opts": [
+        "Lặp lại 2 lần",
+        "Liên tục chứa các lệnh bơi",
+        "Đợi 10 giây"
+      ],
+      "correct": 1,
+      "explain": "Vòng lặp liên tục duy trì hoạt động bơi trong lúc chạy.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 11, tr. 56–58 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Chương trình phải vỗ tay 9 lần nhưng mới vỗ 6 lần. Thay đổi gì nếu mỗi lượt lặp vỗ một lần?",
+      "opts": [
+        "Thêm 9 giây đợi",
+        "Đổi trang phục",
+        "Đổi số lần lặp thành 9"
+      ],
+      "correct": 2,
+      "explain": "Số lần lặp trực tiếp xác định số lần vỗ tay.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 11, tr. 56–58 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Lặp 5 lần lệnh di chuyển 6 bước cùng hướng. Nhập tổng số bước.",
+      "answer": "30",
+      "accepted": [
+        "30",
+        "30 bước",
+        "ba mươi"
+      ],
+      "explain": "5 nhân 6 bằng 30 bước.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 11, tr. 56–58 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Lặp 3 lần khối đợi 2 giây. Tổng thời gian đợi là mấy giây?",
+      "answer": "6",
+      "accepted": [
+        "6",
+        "6 giây",
+        "sáu"
+      ],
+      "explain": "Mỗi lượt đợi 2 giây, tổng 3 nhân 2 bằng 6 giây.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 11, tr. 56–58 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Khối tiếng Anh nào trong Scratch lặp liên tục?",
+      "answer": "forever",
+      "accepted": [
+        "forever",
+        "liên tục",
+        "lặp mãi mãi"
+      ],
+      "explain": "Khối forever lặp thân lệnh cho đến khi dừng kịch bản.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 11, tr. 56–58 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Lặp 8 lần, mỗi lượt nhân vật đổi trang phục một lần. Nhập số lần đổi.",
+      "answer": "8",
+      "accepted": [
+        "8",
+        "tám",
+        "8 lần"
+      ],
+      "explain": "Số lần đổi bằng số lượt lặp vì thân có một lệnh đổi.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 11, tr. 56–58 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    }
+  ]
+}

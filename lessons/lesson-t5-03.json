@@ -1,1 +1,204 @@
-{"v":1,"bank":"T5","term":1,"title":"Bài 3: Tìm kiếm thông tin trong giải quyết vấn đề","questions":[{"type":"mc","q":"Nhóm muốn chọn cây phù hợp sân trường. Trước khi tìm kiếm cần xác định gì?","opts":["Điều kiện sân và thông tin cần biết về cây","Tên máy tính","Màu của trình duyệt"],"correct":0,"explain":"Ghi nhớ: Điều kiện sân và thông tin cần biết về cây."},{"type":"mc","q":"Muốn tìm cách giảm rác nhựa, từ khóa nào phù hợp?","opts":["rác","cách giảm rác nhựa trong trường học","ảnh đẹp"],"correct":1,"explain":"Ghi nhớ: cách giảm rác nhựa trong trường học."},{"type":"mc","q":"Hai nguồn đề xuất cách khác nhau, nên xử lí thế nào?","opts":["Chọn nguồn dài hơn bất kể nội dung","So sánh độ tin cậy và tính phù hợp rồi quyết định","Dùng cả hai dù mâu thuẫn"],"correct":1,"explain":"Ghi nhớ: So sánh độ tin cậy và tính phù hợp rồi quyết định."},{"type":"mc","q":"Một bài viết về cây ở vùng lạnh không phù hợp đảo nhiệt đới. Vì sao cần chọn lại?","opts":["Mọi cây đều giống nhau","Điều kiện thực tế ảnh hưởng giải pháp","Từ khóa luôn quyết định đáp án đúng"],"correct":1,"explain":"Ghi nhớ: Điều kiện thực tế ảnh hưởng giải pháp."},{"type":"mc","q":"Sau khi thu thập thông tin, nhóm nên làm gì?","opts":["Sắp xếp, đánh giá và dùng thông tin giải quyết nhiệm vụ","Sao chép tất cả không đọc","Xóa toàn bộ nguồn"],"correct":0,"explain":"Ghi nhớ: Sắp xếp, đánh giá và dùng thông tin giải quyết nhiệm vụ."},{"type":"mc","q":"Muốn xác định giờ tàu chạy, nguồn nào nên ưu tiên?","opts":["Thông báo cập nhật của đơn vị vận chuyển","Ảnh biển ngẫu nhiên","Bài đăng không rõ ngày"],"correct":0,"explain":"Ghi nhớ: Thông báo cập nhật của đơn vị vận chuyển."},{"type":"mc","q":"Kết quả tìm kiếm thiếu số liệu cần thiết. Cần làm gì?","opts":["Tự bịa số liệu","Điều chỉnh câu hỏi tìm kiếm hoặc hỏi nguồn phù hợp","Lấy số bất kì"],"correct":1,"explain":"Ghi nhớ: Điều chỉnh câu hỏi tìm kiếm hoặc hỏi nguồn phù hợp."},{"type":"mc","q":"Khi trình bày giải pháp, vì sao cần nêu nguồn?","opts":["Để thay lời giải","Giúp kiểm tra căn cứ và tôn trọng tác giả","Để tăng số trang"],"correct":1,"explain":"Ghi nhớ: Giúp kiểm tra căn cứ và tôn trọng tác giả."},{"type":"tl","q":"Trước khi tìm thông tin, em cần xác định rõ điều gì của vấn đề? Trả lời bằng cụm 'thông tin ...'.","answer":"thông tin cần tìm","accepted":["thông tin cần tìm","thông tin cần biết","thông tin cần thu thập"],"explain":"Đáp án tham khảo: thông tin cần tìm."},{"type":"tl","q":"Khi dùng thông tin của người khác, em cần ghi rõ gì để người đọc kiểm tra được?","answer":"nguồn","accepted":["nguồn","nguồn thông tin","nguồn trích dẫn"],"explain":"Đáp án tham khảo: nguồn."}]}
+{
+  "v": 1,
+  "bank": "T5",
+  "term": 1,
+  "title": "Bài 3: Tìm kiếm thông tin trong giải quyết vấn đề",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trước khi chọn cách giải quyết một vấn đề, em cần có gì để làm căn cứ?",
+      "opts": [
+        "Một màu nền đẹp",
+        "Một mật khẩu mới",
+        "Thông tin phù hợp"
+      ],
+      "correct": 2,
+      "explain": "Thông tin liên quan giúp em lựa chọn cách giải quyết có căn cứ.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 3, tr. 14–18 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Việc chia nhiệm vụ cho từng thành viên gọi là gì?",
+      "opts": [
+        "Phân công công việc",
+        "Đổi tên tệp",
+        "Định dạng chữ"
+      ],
+      "correct": 0,
+      "explain": "Phân công làm rõ phần việc mỗi người cần thực hiện.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 3, tr. 14–18 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Nguồn nào có thể cung cấp thông tin khi giải quyết vấn đề?",
+      "opts": [
+        "Chỉ tên tệp chưa mở",
+        "Sách, báo và website phù hợp",
+        "Chỉ màu nền của máy"
+      ],
+      "correct": 1,
+      "explain": "Nhiều nguồn có thể cung cấp nội dung cần thiết cho một vấn đề.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 3, tr. 14–18 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Khi nhiều bạn cùng bàn bạc để giải quyết nhiệm vụ, hoạt động đó gọi là gì?",
+      "opts": [
+        "Sao chép tệp",
+        "Đổi phông chữ",
+        "Thảo luận"
+      ],
+      "correct": 2,
+      "explain": "Thảo luận giúp các thành viên trao đổi ý kiến và chọn cách làm.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 3, tr. 14–18 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm chuẩn bị hoạt động ngoài trời vào ngày mai. Thông tin nào cần tìm trước?",
+      "opts": [
+        "Dự báo thời tiết tại địa điểm tổ chức",
+        "Tên một trò chơi trên máy",
+        "Màu bìa cuốn sách"
+      ],
+      "correct": 0,
+      "explain": "Thông tin thời tiết có liên quan trực tiếp đến kế hoạch ngoài trời.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 3, tr. 14–18 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em tìm được hai lịch tàu có giờ khác nhau. Cách nào giúp chọn thông tin có ích?",
+      "opts": [
+        "Chọn lịch có chữ lớn nhất",
+        "Kiểm tra ngày và đối chiếu nguồn của đơn vị vận tải",
+        "Chọn giờ nào sớm nhất mà không kiểm tra"
+      ],
+      "correct": 1,
+      "explain": "Lịch đúng thời điểm và nguồn phù hợp giúp đưa ra quyết định đáng tin cậy hơn.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 3, tr. 14–18 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm cần tìm thông tin về an toàn khi tắm biển. Kết quả nào nên ưu tiên?",
+      "opts": [
+        "Bài giới thiệu giá áo quần",
+        "Video nhạc không có hướng dẫn",
+        "Hướng dẫn an toàn từ nguồn đáng tin cậy"
+      ],
+      "correct": 2,
+      "explain": "Nội dung an toàn có liên quan trực tiếp đến nhiệm vụ của nhóm.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 3, tr. 14–18 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Ba bạn có khả năng viết, tìm ảnh và trình bày khác nhau. Cách phối hợp nào hợp lí?",
+      "opts": [
+        "Giao mỗi bạn phần phù hợp rồi cùng ghép và kiểm tra",
+        "Cả ba đều chỉ tìm ảnh",
+        "Một bạn làm hết mà không trao đổi"
+      ],
+      "correct": 0,
+      "explain": "Phân công theo khả năng và kiểm tra chung giúp hoàn thành nhiệm vụ hiệu quả.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 3, tr. 14–18 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Một thành viên chưa tìm được thông tin đúng chủ đề. Nhóm nên làm gì?",
+      "opts": [
+        "Bỏ tên bạn khỏi nhóm ngay",
+        "Cùng góp ý từ khóa và chia sẻ nguồn phù hợp",
+        "Dùng thông tin không liên quan cho đủ số lượng"
+      ],
+      "correct": 1,
+      "explain": "Hỗ trợ và chia sẻ nguồn giúp thành viên hoàn thành phần việc đúng yêu cầu.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 3, tr. 14–18 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em cần chọn phương tiện đến trường khi trời mưa. Thông tin nào hữu ích hơn?",
+      "opts": [
+        "Tên bài hát yêu thích",
+        "Màu chữ trong văn bản",
+        "Điều kiện đường đi và thời tiết"
+      ],
+      "correct": 2,
+      "explain": "Thông tin về đường và thời tiết giúp cân nhắc phương án di chuyển.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 3, tr. 14–18 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Điền từ: Trước khi quyết định, cần thu thập và chọn lọc … liên quan đến vấn đề.",
+      "answer": "Thông tin",
+      "accepted": [
+        "Thông tin"
+      ],
+      "explain": "Thông tin phù hợp là căn cứ để lựa chọn cách giải quyết.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 3, tr. 14–18 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Nhóm chia việc rõ ràng cho từng bạn. Hoạt động này gọi là gì?",
+      "answer": "Phân công",
+      "accepted": [
+        "Phân công",
+        "phân công công việc"
+      ],
+      "explain": "Phân công giúp mỗi thành viên biết nhiệm vụ của mình.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 3, tr. 14–18 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Hai kết quả tìm kiếm mâu thuẫn nhau. Điền từ: Em cần … lại nguồn trước khi sử dụng.",
+      "answer": "Kiểm tra",
+      "accepted": [
+        "Kiểm tra",
+        "đối chiếu",
+        "xác minh",
+        "kiểm chứng"
+      ],
+      "explain": "Kiểm tra lại nguồn giúp hạn chế sử dụng thông tin sai.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 3, tr. 14–18 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Nhóm còn thiếu ảnh cho bài trình chiếu. Bạn đã có ảnh gửi cho nhóm, việc đó gọi là chia sẻ gì?",
+      "answer": "Thông tin",
+      "accepted": [
+        "Thông tin",
+        "hình ảnh",
+        "ảnh",
+        "tệp ảnh",
+        "dữ liệu"
+      ],
+      "explain": "Chuyển ảnh phù hợp cho các thành viên là một cách chia sẻ thông tin.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 3, tr. 14–18 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    }
+  ]
+}

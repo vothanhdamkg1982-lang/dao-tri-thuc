@@ -1,1 +1,202 @@
-{"v":1,"bank":"T5","term":2,"title":"Bài 9B: Thực hành tạo đồ dùng gia đình theo video hướng dẫn","questions":[{"type":"mc","q":"Muốn làm hộp đựng bút theo video, cần chọn mẫu thế nào?","opts":["Phù hợp mục đích, vật liệu và khả năng","Chọn mẫu có dụng cụ nguy hiểm nhất","Chỉ chọn video nhiều lượt thích"],"correct":0,"explain":"Ghi nhớ: Phù hợp mục đích, vật liệu và khả năng."},{"type":"mc","q":"Để tránh cắt sai kích thước, nên làm gì?","opts":["Cắt rồi đo","Đo và đánh dấu trước khi cắt","Ước lượng không kiểm tra"],"correct":1,"explain":"Ghi nhớ: Đo và đánh dấu trước khi cắt."},{"type":"mc","q":"Video hướng dẫn dán hai phần, em chưa hiểu vị trí. Nên làm gì?","opts":["Tua lại và quan sát kĩ","Dán ngẫu nhiên","Bỏ phần nối"],"correct":0,"explain":"Ghi nhớ: Tua lại và quan sát kĩ."},{"type":"mc","q":"Khi làm sản phẩm, cách tận dụng vật liệu nào tốt?","opts":["Dùng vật liệu bẩn bất kể nguy cơ","Dùng vật liệu sạch, phù hợp và an toàn","Dùng chai vỡ sắc cạnh"],"correct":1,"explain":"Ghi nhớ: Dùng vật liệu sạch, phù hợp và an toàn."},{"type":"mc","q":"Hộp đã làm bị đổ khi đặt bút. Nên cải tiến gì?","opts":["Đặt nhiều vật nặng lên mép","Trang trí thêm mà bỏ qua đáy","Làm đáy vững và cân đối hơn"],"correct":2,"explain":"Ghi nhớ: Làm đáy vững và cân đối hơn."},{"type":"mc","q":"Để sản phẩm dùng được lâu, cần kiểm tra gì?","opts":["Chỉ tên video","Mối nối chắc, mép an toàn và đúng công dụng","Chỉ màu sắc"],"correct":1,"explain":"Ghi nhớ: Mối nối chắc, mép an toàn và đúng công dụng."},{"type":"mc","q":"Khi làm nhóm theo video, cách phối hợp hợp lí?","opts":["Mọi người cắt cùng lúc trên một mảnh","Phân công chuẩn bị, thực hiện và kiểm tra","Không thống nhất mẫu"],"correct":1,"explain":"Ghi nhớ: Phân công chuẩn bị, thực hiện và kiểm tra."},{"type":"mc","q":"Sau khi hoàn thành, hành động nào phù hợp?","opts":["Vứt mọi vật liệu còn dùng được","Bỏ kéo dưới sàn","Thu dọn, phân loại phần thừa và giới thiệu sản phẩm"],"correct":2,"explain":"Ghi nhớ: Thu dọn, phân loại phần thừa và giới thiệu sản phẩm."},{"type":"tl","q":"Trước khi cắt, em dùng dụng cụ nào để xác định chiều dài chính xác?","answer":"thước","accepted":["thước","thước kẻ","thước đo"],"explain":"Đáp án tham khảo: thước."},{"type":"tl","q":"Bộ phận nào của hộp cần vững để hộp không bị đổ khi đặt trên bàn?","answer":"đáy","accepted":["đáy","đáy hộp","đế"],"explain":"Đáp án tham khảo: đáy."}]}
+{
+  "v": 1,
+  "bank": "T5",
+  "term": 2,
+  "title": "Bài 9B: Thực hành tạo đồ dùng gia đình theo video hướng dẫn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Bài thực hành theo video có thể tạo đồ dùng nào từ bìa sạch đã qua sử dụng?",
+      "opts": [
+        "Hộp đựng bút",
+        "Tệp âm thanh",
+        "Phông nền Scratch"
+      ],
+      "correct": 0,
+      "explain": "Bìa tái sử dụng có thể tạo đồ dùng thủ công hữu ích.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 9B, tr. 49–51 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Vật liệu đã qua sử dụng được dùng lại để làm đồ dùng gọi là gì?",
+      "opts": [
+        "Dữ liệu số",
+        "Vật liệu tái chế",
+        "Tệp chương trình"
+      ],
+      "correct": 1,
+      "explain": "Tái sử dụng vật liệu giúp giảm lượng rác thải.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 9B, tr. 49–51 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Trong trình phát video, nút Play thực hiện việc gì?",
+      "opts": [
+        "Đổi tên sản phẩm",
+        "Xóa video",
+        "Phát video"
+      ],
+      "correct": 2,
+      "explain": "Play phát nội dung hướng dẫn để theo dõi các bước.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 9B, tr. 49–51 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Trước khi cắt bìa theo kích thước, dụng cụ nào giúp đo?",
+      "opts": [
+        "Thước",
+        "Bút tô màu",
+        "Băng dính"
+      ],
+      "correct": 0,
+      "explain": "Thước giúp xác định độ dài trước khi cắt.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 9B, tr. 49–51 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em muốn làm khung ảnh từ bìa cũ, nên tìm từ khóa nào?",
+      "opts": [
+        "Ảnh đẹp",
+        "Làm khung ảnh từ bìa tái chế",
+        "Máy tính bảng"
+      ],
+      "correct": 1,
+      "explain": "Từ khóa nêu rõ mục tiêu và loại vật liệu cần tìm.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9B, tr. 49–51 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Một video yêu cầu dụng cụ sắc mà em chưa biết dùng. Nên làm gì?",
+      "opts": [
+        "Tự thử bằng mọi cách",
+        "Bỏ qua lời cảnh báo",
+        "Nhờ giáo viên hỗ trợ hoặc chọn cách an toàn"
+      ],
+      "correct": 2,
+      "explain": "Người lớn giúp lựa chọn thao tác an toàn, phù hợp lứa tuổi.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9B, tr. 49–51 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Khi video hướng dẫn dán hai miếng bìa, em chưa rõ chiều đặt. Nên làm gì?",
+      "opts": [
+        "Quay về đoạn đó và quan sát kỹ",
+        "Chuyển đến phần kết thúc",
+        "Tắt màn hình rồi đoán"
+      ],
+      "correct": 0,
+      "explain": "Xem lại từng bước giúp xác định đúng vị trí ghép.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9B, tr. 49–51 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Hộp bút làm xong bị nghiêng khi đặt lên bàn. Em nên kiểm tra phần nào trước?",
+      "opts": [
+        "Tên người đăng video",
+        "Đáy hộp có phẳng và vững không",
+        "Màu của thanh tiến trình"
+      ],
+      "correct": 1,
+      "explain": "Đáy vững giúp hộp đứng ổn định khi sử dụng.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9B, tr. 49–51 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm có hai bạn cùng làm một khung ảnh theo video. Cách phối hợp nào tốt?",
+      "opts": [
+        "Cùng giành một chiếc kéo",
+        "Mỗi bạn làm theo video khác nhau không trao đổi",
+        "Phân công người chuẩn bị và người thực hiện, cùng kiểm tra"
+      ],
+      "correct": 2,
+      "explain": "Phân công rõ giúp các bước ăn khớp với nhau.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9B, tr. 49–51 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Sau khi làm hộp đựng giấy, em thử đặt giấy vào và phát hiện mối dán bị bung. Nên làm gì?",
+      "opts": [
+        "Gia cố mối dán rồi thử lại",
+        "Chỉ chụp ảnh để nộp",
+        "Bỏ qua vì hộp đã đẹp"
+      ],
+      "correct": 0,
+      "explain": "Thử công dụng giúp phát hiện phần cần sửa trước khi sử dụng.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9B, tr. 49–51 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Khi cần làm tiếp một bước mà không bỏ lỡ đoạn video sau, dùng nút tiếng Anh nào?",
+      "answer": "Pause",
+      "accepted": [
+        "Pause"
+      ],
+      "explain": "Tạm dừng giúp dành thời gian thực hiện bước đang xem.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9B, tr. 49–51 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Điền tên thanh giúp xem lại bước dán trong video.",
+      "answer": "thanh tiến trình",
+      "accepted": [
+        "thanh tiến trình",
+        "thanh thời gian",
+        "thanh tua",
+        "tiến trình"
+      ],
+      "explain": "Thanh này cho phép trở về đoạn hướng dẫn cần thiết.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9B, tr. 49–51 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Điền từ: làm đồ dùng từ bìa cũ là một cách sử dụng vật liệu …",
+      "answer": "tái chế",
+      "accepted": [
+        "tái chế",
+        "tái sử dụng"
+      ],
+      "explain": "Tận dụng vật liệu cũ phù hợp giúp giảm rác thải.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9B, tr. 49–51 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Phần nào của hộp đựng bút cần phẳng để hộp đứng vững?",
+      "answer": "đáy",
+      "accepted": [
+        "đáy",
+        "đáy hộp",
+        "đế"
+      ],
+      "explain": "Đáy tiếp xúc với mặt bàn và giữ ổn định cho hộp.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9B, tr. 49–51 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    }
+  ]
+}

@@ -1,1 +1,200 @@
-{"v":1,"bank":"T5","term":2,"title":"Bài 15: Sử dụng biểu thức trong chương trình","questions":[{"type":"mc","q":"Biến a=3, b=4. Giá trị biểu thức a+b là gì?","opts":["1","7","12"],"correct":1,"explain":"Ghi nhớ: 7."},{"type":"mc","q":"Biểu thức 2+3 nhân 4 theo quy tắc ưu tiên phép nhân có giá trị?","opts":["20","9","14"],"correct":2,"explain":"Ghi nhớ: 14."},{"type":"mc","q":"Muốn tính tổng điểm của hai đội, biểu thức nào đúng?","opts":["Điểm1 nhân Điểm2","Điểm1 + Điểm2","Điểm1 - Điểm2"],"correct":1,"explain":"Ghi nhớ: Điểm1 + Điểm2."},{"type":"mc","q":"Biến n=5, điều kiện n>4 có kết quả?","opts":["Đúng","Sai","5"],"correct":0,"explain":"Ghi nhớ: Đúng."},{"type":"mc","q":"Muốn kiểm tra hai điểm bằng nhau, dùng phép so sánh nào?","opts":["Cộng","Nhân","Bằng"],"correct":2,"explain":"Ghi nhớ: Bằng."},{"type":"mc","q":"Biến x=8, biểu thức x-3+2 có giá trị?","opts":["3","7","13"],"correct":1,"explain":"Ghi nhớ: 7."},{"type":"mc","q":"Muốn tính chu vi hình vuông cạnh a, biểu thức phù hợp?","opts":["a nhân a","a + 4","a nhân 4"],"correct":2,"explain":"Ghi nhớ: a nhân 4."},{"type":"mc","q":"Nếu biến a thay đổi, giá trị biểu thức dùng a sẽ thế nào?","opts":["Không thể tính được nữa","Có thể thay đổi khi tính lại","Luôn giữ giá trị cũ"],"correct":1,"explain":"Ghi nhớ: Có thể thay đổi khi tính lại."},{"type":"tl","q":"Biến n=7. Giá trị biểu thức n nhân 2 là bao nhiêu?","answer":"14","accepted":["14","mười bốn"],"explain":"Đáp án tham khảo: 14."},{"type":"tl","q":"Biểu thức 9 = 8 cho kết quả đúng hay sai?","answer":"sai","accepted":["sai","false"],"explain":"Đáp án tham khảo: sai."}]}
+{
+  "v": 1,
+  "bank": "T5",
+  "term": 2,
+  "title": "Bài 15: Sử dụng biểu thức trong chương trình",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trong Scratch, nhóm lệnh nào có các khối cộng, trừ, nhân, chia?",
+      "opts": [
+        "Các phép toán",
+        "Âm thanh",
+        "Hiển thị"
+      ],
+      "correct": 0,
+      "explain": "Nhóm Các phép toán chứa các khối tạo biểu thức.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 15, tr. 73–77 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Ký hiệu nào biểu thị phép nhân trong Scratch?",
+      "opts": [
+        "+",
+        "*",
+        "/"
+      ],
+      "correct": 1,
+      "explain": "Dấu sao trong khối phép toán là phép nhân.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 15, tr. 73–77 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Phép so sánh bằng sử dụng ký hiệu nào?",
+      "opts": [
+        ">",
+        "<",
+        "="
+      ],
+      "correct": 2,
+      "explain": "Dấu bằng kiểm tra hai giá trị có bằng nhau không.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 15, tr. 73–77 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Kết quả của biểu thức so sánh 2 < 5 là gì?",
+      "opts": [
+        "Đúng",
+        "Sai",
+        "7"
+      ],
+      "correct": 0,
+      "explain": "2 nhỏ hơn 5 nên phép so sánh là đúng.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 15, tr. 73–77 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Trong Scratch, khối nhân có hai ô. Ô thứ nhất là biến Số hộp có giá trị 4, ô thứ hai là số 6. Khối cho kết quả nào?",
+      "opts": [
+        "10",
+        "24",
+        "46"
+      ],
+      "correct": 1,
+      "explain": "Khối nhân lấy giá trị của biến là 4 nhân với 6, được 24.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 15, tr. 73–77 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Biến a = 18 và b = 3. Biểu thức a chia b bằng bao nhiêu?",
+      "opts": [
+        "15",
+        "54",
+        "6"
+      ],
+      "correct": 2,
+      "explain": "Thay a bằng 18 và b bằng 3, phép chia cho kết quả 6.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 15, tr. 73–77 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Muốn tính tổng số vỏ sò của hai đội được lưu trong biến A, B, dùng gì?",
+      "opts": [
+        "A + B",
+        "A - B",
+        "A > B"
+      ],
+      "correct": 0,
+      "explain": "Phép cộng kết hợp số lượng của hai đội.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 15, tr. 73–77 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Biến a = 5. Biểu thức nhân 2 với kết quả của a + 1 bằng bao nhiêu?",
+      "opts": [
+        "11",
+        "12",
+        "7"
+      ],
+      "correct": 1,
+      "explain": "Khối cộng bên trong cho 6, nhân 2 được 12.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 15, tr. 73–77 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Điểm = 9. Điều kiện Điểm > 10 có kết quả nào?",
+      "opts": [
+        "Đúng",
+        "19",
+        "Sai"
+      ],
+      "correct": 2,
+      "explain": "9 chưa lớn hơn 10 nên điều kiện sai.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 15, tr. 73–77 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Biến n tăng từ 4 lên 8. Khi tính lại biểu thức n nhân 2, giá trị thay đổi thế nào?",
+      "opts": [
+        "Từ 8 thành 16",
+        "Luôn bằng 8",
+        "Từ 4 thành 8"
+      ],
+      "correct": 0,
+      "explain": "Biểu thức dùng giá trị hiện tại của biến khi được tính lại.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 15, tr. 73–77 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Biến x = 9, y = 5. Nhập giá trị biểu thức x - y.",
+      "answer": "4",
+      "accepted": [
+        "4",
+        "bốn"
+      ],
+      "explain": "Thay giá trị của x và y vào phép trừ, 9 trừ 5 được 4.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 15, tr. 73–77 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Biến n = 8. Nhập giá trị biểu thức n * 3.",
+      "answer": "24",
+      "accepted": [
+        "24",
+        "hai mươi bốn"
+      ],
+      "explain": "Thay n bằng 8 rồi nhân với 3, kết quả bằng 24.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 15, tr. 73–77 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Cho a = 7. Điều kiện a = 7 đúng hay sai?",
+      "answer": "đúng",
+      "accepted": [
+        "đúng",
+        "true"
+      ],
+      "explain": "Hai vế cùng giá trị 7 nên điều kiện đúng.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 15, tr. 73–77 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Khối cộng nhận kết quả của 4 * 3 ở ô đầu và số 2 ở ô sau. Nhập kết quả.",
+      "answer": "14",
+      "accepted": [
+        "14",
+        "mười bốn"
+      ],
+      "explain": "Khối nhân tính 12 trước, rồi cộng 2 thành 14.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 15, tr. 73–77 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    }
+  ]
+}

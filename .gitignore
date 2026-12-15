@@ -63,3 +63,13 @@ node_modules/
 
 # RC2 encrypted backups remain private
 *.dttbackup
+
+# RC2.7a - private exam assets must stay OUTSIDE web root
+DAO_TRI_THUC_LUU_TRU*/
+*NOI_BO*/
+*DE_KIEM_TRA*/
+
+# RC8.2 – hồ sơ kiểm định riêng, không phát hành
+*REVIEW_NOI_BO*.json
+*QUALITY_BASELINE*.json
+*BAO_CAO_KIEM_DINH*

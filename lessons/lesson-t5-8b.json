@@ -1,1 +1,201 @@
-{"v":1,"bank":"T5","term":2,"title":"Bài 8B: Làm sản phẩm thủ công theo video hướng dẫn","questions":[{"type":"mc","q":"Trước khi làm theo video, nên xem gì trước?","opts":["Chỉ đoạn kết thúc","Yêu cầu sản phẩm, vật liệu và các bước","Chỉ tên người đăng"],"correct":1,"explain":"Ghi nhớ: Yêu cầu sản phẩm, vật liệu và các bước."},{"type":"mc","q":"Video chuyển bước quá nhanh, em làm gì?","opts":["Tắt máy ngay","Tạm dừng hoặc tua lại đoạn cần xem","Làm ngẫu nhiên"],"correct":1,"explain":"Ghi nhớ: Tạm dừng hoặc tua lại đoạn cần xem."},{"type":"mc","q":"Nếu thiếu vật liệu được nêu, cần làm gì?","opts":["Dùng bất kì vật sắc nhọn","Hỏi người lớn và chọn thay thế phù hợp an toàn","Bỏ mọi bước"],"correct":1,"explain":"Ghi nhớ: Hỏi người lớn và chọn thay thế phù hợp an toàn."},{"type":"mc","q":"Khi video dùng dụng cụ nguy hiểm, em nên làm gì?","opts":["Nhờ người lớn hoặc giáo viên hỗ trợ","Chơi đùa với dụng cụ","Tự làm một mình"],"correct":0,"explain":"Ghi nhớ: Nhờ người lớn hoặc giáo viên hỗ trợ."},{"type":"mc","q":"Vì sao cần xem thứ tự các bước?","opts":["Để không cần chuẩn bị","Để tránh lắp sai hoặc bỏ sót","Để sản phẩm tự hoàn thành"],"correct":1,"explain":"Ghi nhớ: Để tránh lắp sai hoặc bỏ sót."},{"type":"mc","q":"Sản phẩm chưa giống mẫu. Cách xử lí?","opts":["Xem lại bước liên quan và sửa phù hợp","Bỏ qua mọi lỗi","Chép tên người làm khác"],"correct":0,"explain":"Ghi nhớ: Xem lại bước liên quan và sửa phù hợp."},{"type":"mc","q":"Chọn video hướng dẫn nào phù hợp nhất?","opts":["Video có nhạc to nhất","Video dài nhất bất kể nội dung","Có các bước rõ, phù hợp vật liệu và lứa tuổi"],"correct":2,"explain":"Ghi nhớ: Có các bước rõ, phù hợp vật liệu và lứa tuổi."},{"type":"mc","q":"Sau khi làm xong, cần kiểm tra gì?","opts":["Chỉ số lượt xem video","Màu của màn hình","Độ hoàn thiện và an toàn của sản phẩm"],"correct":2,"explain":"Ghi nhớ: Độ hoàn thiện và an toàn của sản phẩm."},{"type":"tl","q":"Nút nào thường dùng để dừng video tạm thời rồi xem tiếp?","answer":"pause","accepted":["pause","tạm dừng"],"explain":"Đáp án tham khảo: pause."},{"type":"tl","q":"Trước khi dùng kéo hoặc dụng cụ sắc khó sử dụng, em nên nhờ ai hỗ trợ?","answer":"người lớn","accepted":["người lớn","giáo viên","thầy cô","cha mẹ","phụ huynh"],"explain":"Đáp án tham khảo: người lớn."}]}
+{
+  "v": 1,
+  "bank": "T5",
+  "term": 2,
+  "title": "Bài 8B: Làm sản phẩm thủ công theo video hướng dẫn",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Website nào sau đây chuyên chia sẻ video?",
+      "opts": [
+        "Paint",
+        "YouTube",
+        "Scratch"
+      ],
+      "correct": 1,
+      "explain": "YouTube có nhiều video hướng dẫn thao tác và làm sản phẩm.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 8B, tr. 46–48 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Nút có hai vạch đứng trên trình phát video thường có chức năng gì?",
+      "opts": [
+        "Tăng âm lượng",
+        "Đóng trang web",
+        "Tạm dừng"
+      ],
+      "correct": 2,
+      "explain": "Pause giúp dừng phát tại vị trí đang xem.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 8B, tr. 46–48 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Thanh tiến trình video dùng để làm gì?",
+      "opts": [
+        "Chuyển tới thời điểm khác trong video",
+        "Đổi tên video",
+        "Tạo tệp văn bản"
+      ],
+      "correct": 0,
+      "explain": "Kéo thanh tiến trình cho phép xem lại hoặc chuyển đoạn.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 8B, tr. 46–48 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Nút toàn màn hình giúp em làm gì?",
+      "opts": [
+        "Tắt âm thanh",
+        "Xem video trên vùng hiển thị lớn hơn",
+        "Tải tự động mọi video"
+      ],
+      "correct": 1,
+      "explain": "Toàn màn hình giúp nhìn rõ hơn các thao tác minh họa.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 8B, tr. 46–48 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Muốn học gấp con thuyền bằng giấy, từ khóa nào phù hợp nhất?",
+      "opts": [
+        "Thuyền",
+        "Giấy màu đẹp",
+        "Cách gấp thuyền giấy"
+      ],
+      "correct": 2,
+      "explain": "Từ khóa nêu rõ sản phẩm và thao tác cần học.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8B, tr. 46–48 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Video hướng dẫn gấp hoa đòi hỏi loại giấy em chưa có. Trước khi bắt đầu nên làm gì?",
+      "opts": [
+        "Xem yêu cầu và chuẩn bị giấy phù hợp",
+        "Bỏ qua các nếp gấp",
+        "Đổi sang video bất kỳ"
+      ],
+      "correct": 0,
+      "explain": "Chuẩn bị đúng vật liệu giúp thực hiện được từng bước.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8B, tr. 46–48 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em chưa nhìn rõ cách gấp ở giây 40. Công cụ nào giúp quay lại đoạn đó?",
+      "opts": [
+        "Nút video tiếp theo",
+        "Thanh tiến trình",
+        "Nút tắt tiếng"
+      ],
+      "correct": 1,
+      "explain": "Thanh tiến trình đưa video về thời điểm cần quan sát.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8B, tr. 46–48 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em cần thời gian để hoàn thành một nếp gấp. Nên thao tác thế nào?",
+      "opts": [
+        "Chuyển video khác",
+        "Tăng tốc độ phát",
+        "Tạm dừng video rồi phát tiếp khi xong"
+      ],
+      "correct": 2,
+      "explain": "Tạm dừng cho phép em làm theo mà không bỏ mất bước sau.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8B, tr. 46–48 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Vì sao nên xem toàn bộ video một lượt trước khi làm?",
+      "opts": [
+        "Để biết sản phẩm và vật liệu cần chuẩn bị",
+        "Để không cần xem lại từng bước",
+        "Để tăng âm lượng"
+      ],
+      "correct": 0,
+      "explain": "Xem tổng thể giúp lập kế hoạch trước khi thực hành.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8B, tr. 46–48 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Hai video hướng dẫn cùng một mẫu giấy. Nên chọn video nào?",
+      "opts": [
+        "Video dài nhất",
+        "Các bước rõ, phù hợp khả năng và vật liệu",
+        "Video có tiêu đề nhiều chữ nhất"
+      ],
+      "correct": 1,
+      "explain": "Video phù hợp giúp quan sát và làm đúng trình tự.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8B, tr. 46–48 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Nhập tên nút tiếng Anh dùng để tạm dừng video đang phát.",
+      "answer": "Pause",
+      "accepted": [
+        "Pause"
+      ],
+      "explain": "Pause giữ vị trí phát để em có thể tiếp tục sau.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8B, tr. 46–48 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Điền tên thanh điều khiển để chuyển tới một thời điểm trước đó trong video.",
+      "answer": "thanh tiến trình",
+      "accepted": [
+        "thanh tiến trình",
+        "thanh thời gian",
+        "thanh tua",
+        "tiến trình"
+      ],
+      "explain": "Thanh tiến trình giúp chọn lại đoạn cần xem.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8B, tr. 46–48 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Khi video đã tạm dừng, nút tiếng Anh nào để phát tiếp?",
+      "answer": "Play",
+      "accepted": [
+        "Play"
+      ],
+      "explain": "Play tiếp tục phát từ vị trí đang dừng.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8B, tr. 46–48 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Để thấy rõ động tác gấp giấy trên màn hình lớn, chọn chế độ xem nào?",
+      "answer": "toàn màn hình",
+      "accepted": [
+        "toàn màn hình",
+        "full screen",
+        "fullscreen"
+      ],
+      "explain": "Chế độ này mở rộng vùng hiển thị của video.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8B, tr. 46–48 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    }
+  ]
+}

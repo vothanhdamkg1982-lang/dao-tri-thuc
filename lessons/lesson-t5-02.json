@@ -1,1 +1,203 @@
-{"v":1,"bank":"T5","term":1,"title":"Bài 2: Tìm kiếm thông tin trên website","questions":[{"type":"mc","q":"Muốn tìm tin thi đấu trên website báo thiếu nhi, chọn mục nào?","opts":["Quảng cáo","Ẩm thực","Thể thao"],"correct":2,"explain":"Ghi nhớ: Thể thao."},{"type":"mc","q":"Khi biết website cần tìm nhưng chưa thấy bài, dùng công cụ nào?","opts":["Lệnh xóa tệp","Nút tắt máy","Ô tìm kiếm của website nếu có"],"correct":2,"explain":"Ghi nhớ: Ô tìm kiếm của website nếu có."},{"type":"mc","q":"Bài viết có nhiều trang chuyên mục. Muốn tìm tin về trường học, nên làm gì?","opts":["Chỉ xem trang thể thao","Chọn chuyên mục giáo dục hoặc học đường phù hợp","Mở ngẫu nhiên quảng cáo"],"correct":1,"explain":"Ghi nhớ: Chọn chuyên mục giáo dục hoặc học đường phù hợp."},{"type":"mc","q":"Tìm từ khóa trên website khác tìm toàn Internet thế nào?","opts":["Phạm vi chủ yếu là nội dung của website đó","Luôn tìm mọi trang trên thế giới","Không dùng từ khóa"],"correct":0,"explain":"Ghi nhớ: Phạm vi chủ yếu là nội dung của website đó."},{"type":"mc","q":"Khi tìm tin mới nhất về cuộc thi, cần kiểm tra gì?","opts":["Chỉ ảnh bìa","Chỉ tên tác giả","Ngày đăng và nội dung liên quan"],"correct":2,"explain":"Ghi nhớ: Ngày đăng và nội dung liên quan."},{"type":"mc","q":"Ô tìm kiếm cho quá nhiều bài về biển. Cách thu hẹp?","opts":["Xóa hết từ khóa","Thêm tên địa phương hoặc chủ đề cụ thể","Chỉ nhập chữ b"],"correct":1,"explain":"Ghi nhớ: Thêm tên địa phương hoặc chủ đề cụ thể."},{"type":"mc","q":"Khi mở nhầm bài, em nên làm gì?","opts":["Thoát máy tính","Xóa trang web","Quay lại kết quả và chọn bài phù hợp"],"correct":2,"explain":"Ghi nhớ: Quay lại kết quả và chọn bài phù hợp."},{"type":"mc","q":"Một kết quả trên website có tiêu đề hấp dẫn nhưng không đúng câu hỏi. Nên làm gì?","opts":["Coi là nguồn chính thức của mọi vấn đề","Bỏ qua và tìm bài liên quan hơn","Dùng ngay vì tiêu đề hay"],"correct":1,"explain":"Ghi nhớ: Bỏ qua và tìm bài liên quan hơn."},{"type":"tl","q":"Phần phân nhóm bài viết theo chủ đề trên website thường gọi là gì?","answer":"chuyên mục","accepted":["chuyên mục","danh mục","menu"],"explain":"Đáp án tham khảo: chuyên mục."},{"type":"tl","q":"Thông tin nào giúp biết bài viết được đăng khi nào?","answer":"ngày đăng","accepted":["ngày đăng","thời gian đăng","ngày xuất bản"],"explain":"Đáp án tham khảo: ngày đăng."}]}
+{
+  "v": 1,
+  "bank": "T5",
+  "term": 1,
+  "title": "Bài 2: Tìm kiếm thông tin trên website",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trang xuất hiện đầu tiên khi mở địa chỉ chính của một website thường gọi là gì?",
+      "opts": [
+        "Thư mục con",
+        "Trang chủ",
+        "Tệp văn bản"
+      ],
+      "correct": 1,
+      "explain": "Trang chủ là điểm bắt đầu để truy cập các phần nội dung của website.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 2, tr. 8–13 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Biểu tượng nào thường dùng để mở ô tìm kiếm trên website?",
+      "opts": [
+        "Loa",
+        "Pin",
+        "Kính lúp"
+      ],
+      "correct": 2,
+      "explain": "Hình kính lúp thường biểu thị chức năng tìm kiếm.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 2, tr. 8–13 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Tên gọi chung của các mục như Học đường, Giải trí trên website là gì?",
+      "opts": [
+        "Chủ đề",
+        "Mật khẩu",
+        "Tên ổ đĩa"
+      ],
+      "correct": 0,
+      "explain": "Các chủ đề giúp phân nhóm và truy cập thông tin trên website.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 2, tr. 8–13 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Thiết bị lưu trữ di động nào có thể dùng để chuyển tệp giữa hai máy?",
+      "opts": [
+        "Chuột",
+        "USB",
+        "Màn hình"
+      ],
+      "correct": 1,
+      "explain": "USB lưu dữ liệu và có thể mang sang máy khác để chia sẻ tệp.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 2, tr. 8–13 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Website cho trước có mục Khoa học, Giải trí, Thể thao. Để đọc bài về vòng đời bướm, nên mở mục nào trước?",
+      "opts": [
+        "Thể thao",
+        "Giải trí",
+        "Khoa học"
+      ],
+      "correct": 2,
+      "explain": "Vòng đời bướm thuộc nội dung tìm hiểu tự nhiên, phù hợp chủ đề Khoa học.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 2, tr. 8–13 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em cần tìm bài về rùa biển trong một website có sẵn ô tìm kiếm. Từ khóa nào phù hợp nhất?",
+      "opts": [
+        "Rùa biển",
+        "Biển",
+        "Bài viết"
+      ],
+      "correct": 0,
+      "explain": "Từ khóa rùa biển nêu rõ đối tượng cần tìm, giúp thu hẹp kết quả.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 2, tr. 8–13 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Kết quả tìm kiếm có nhiều tiêu đề. Em chọn bài nào cho nhiệm vụ tìm hiểu cách bảo vệ rùa biển?",
+      "opts": [
+        "Bài về lịch thi đấu bóng đá",
+        "Bài có nội dung về bảo vệ rùa biển",
+        "Bài có ảnh đẹp nhưng khác chủ đề"
+      ],
+      "correct": 1,
+      "explain": "Cần chọn nội dung liên quan trực tiếp đến nhiệm vụ, không chỉ dựa vào hình thức.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 2, tr. 8–13 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Một bạn đã lưu tệp ảnh dùng chung. Muốn bạn khác nhận được tệp khi không có mạng, có thể làm gì?",
+      "opts": [
+        "Chỉ đọc tên tệp cho bạn",
+        "Đổi hình nền máy tính",
+        "Sao chép tệp vào USB và chuyển cho bạn"
+      ],
+      "correct": 2,
+      "explain": "USB giúp chia sẻ chính tệp dữ liệu mà không cần kết nối Internet.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 2, tr. 8–13 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Máy vừa báo đang sao chép tệp vào USB. Em cần làm gì trước khi rút?",
+      "opts": [
+        "Chờ sao chép xong rồi ngắt USB an toàn",
+        "Rút ngay để tiết kiệm thời gian",
+        "Tắt màn hình rồi rút"
+      ],
+      "correct": 0,
+      "explain": "Chờ hoàn tất và ngắt đúng cách giúp hạn chế lỗi dữ liệu.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 2, tr. 8–13 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em đã tìm được bài viết có ích cho nhóm. Cách chia sẻ nào giúp nhóm biết cả nội dung và nguồn?",
+      "opts": [
+        "Chỉ gửi một biểu tượng không liên quan",
+        "Gửi tệp ghi nội dung kèm địa chỉ nguồn",
+        "Chỉ nói đã tìm thấy nhưng không gửi"
+      ],
+      "correct": 1,
+      "explain": "Nội dung kèm nguồn giúp bạn sử dụng và kiểm tra lại thông tin.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 2, tr. 8–13 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Nút hình ngôi nhà trên website thường đưa em về trang nào?",
+      "answer": "Trang chủ",
+      "accepted": [
+        "Trang chủ",
+        "homepage"
+      ],
+      "explain": "Nút ngôi nhà là cách thường gặp để trở lại trang chủ.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 2, tr. 8–13 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Em muốn tìm đúng thông tin về san hô trên website. Nhập cụm từ nào ngắn gọn, đúng đối tượng?",
+      "answer": "San hô",
+      "accepted": [
+        "San hô",
+        "đá san hô",
+        "rạn san hô"
+      ],
+      "explain": "Từ khóa nêu trực tiếp đối tượng cần tìm nên hữu ích hơn từ quá chung.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 2, tr. 8–13 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Khi sao chép ảnh được phép sử dụng từ trang web về máy, lệnh tiếng Anh thường dùng là gì?",
+      "answer": "Save image as",
+      "accepted": [
+        "Save image as",
+        "Save image as...",
+        "Save image as…"
+      ],
+      "explain": "Lệnh Save image as lưu hình ảnh thành tệp trên máy.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 2, tr. 8–13 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Trước khi rút USB đã sao chép xong, lệnh tiếng Anh dùng để ngắt thiết bị an toàn là gì?",
+      "answer": "Eject",
+      "accepted": [
+        "Eject",
+        "safely remove",
+        "safely remove hardware"
+      ],
+      "explain": "Eject yêu cầu hệ thống ngắt kết nối thiết bị an toàn.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 2, tr. 8–13 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    }
+  ]
+}

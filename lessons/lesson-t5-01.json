@@ -1,1 +1,203 @@
-{"v":1,"bank":"T5","term":1,"title":"Bài 1: Em có thể làm gì với máy tính","questions":[{"type":"mc","q":"Nhóm cần cùng hoàn thành bài giới thiệu quê hương. Cách dùng máy tính hiệu quả nhất?","opts":["Chỉ chơi trò chơi","Tra cứu, trao đổi và cùng tạo sản phẩm số","Để máy tự chọn toàn bộ nội dung"],"correct":1,"explain":"Ghi nhớ: Tra cứu, trao đổi và cùng tạo sản phẩm số."},{"type":"mc","q":"Muốn chia sẻ bài làm với bạn ở xa, máy tính hỗ trợ việc nào?","opts":["Tự in bài ở nhà bạn khi chưa kết nối","Trao đổi tệp qua công cụ liên lạc phù hợp","Tự gửi sách giấy"],"correct":1,"explain":"Ghi nhớ: Trao đổi tệp qua công cụ liên lạc phù hợp."},{"type":"mc","q":"Để kiểm tra bảng số liệu đã nhập, nên làm gì?","opts":["Dùng máy tính tính toán và đối chiếu dữ liệu","Chỉ đổi màu màn hình","Tin mọi kết quả dù nhập sai"],"correct":0,"explain":"Ghi nhớ: Dùng máy tính tính toán và đối chiếu dữ liệu."},{"type":"mc","q":"Một bạn tạo ảnh giới thiệu đảo bằng phần mềm. Kết quả được gọi là gì?","opts":["Dụng cụ trồng cây","Thiết bị phần cứng","Sản phẩm số"],"correct":2,"explain":"Ghi nhớ: Sản phẩm số."},{"type":"mc","q":"Máy tính hỗ trợ việc học ngoại ngữ thế nào?","opts":["Nghe, luyện tập và tra cứu nội dung phù hợp","Tự biết mọi từ mà không cần luyện","Thay thế hoàn toàn việc học"],"correct":0,"explain":"Ghi nhớ: Nghe, luyện tập và tra cứu nội dung phù hợp."},{"type":"mc","q":"Khi làm việc nhóm qua máy tính, cần thống nhất gì?","opts":["Ai dùng máy đắt nhất","Nhiệm vụ, cách lưu và chia sẻ tài liệu","Màu phông nền bắt buộc"],"correct":1,"explain":"Ghi nhớ: Nhiệm vụ, cách lưu và chia sẻ tài liệu."},{"type":"mc","q":"Bạn dùng máy tính giải trí liên tục rồi quên học. Giải pháp phù hợp?","opts":["Tắt máy vĩnh viễn","Chơi cho đến khi hết pin","Sắp xếp thời gian học, chơi và nghỉ hợp lí"],"correct":2,"explain":"Ghi nhớ: Sắp xếp thời gian học, chơi và nghỉ hợp lí."},{"type":"mc","q":"Máy tính giúp làm nhanh nhưng kết quả có thể sai khi nào?","opts":["Không bao giờ sai","Khi thông tin nhập sai hoặc thao tác sai","Chỉ khi máy có màn hình lớn"],"correct":1,"explain":"Ghi nhớ: Khi thông tin nhập sai hoặc thao tác sai."},{"type":"tl","q":"Một bức tranh được tạo và lưu bằng phần mềm là loại sản phẩm gì?","answer":"sản phẩm số","accepted":["sản phẩm số","sản phẩm kĩ thuật số","sản phẩm kỹ thuật số"],"explain":"Đáp án tham khảo: sản phẩm số."},{"type":"tl","q":"Để cùng hoàn thành một nhiệm vụ, các thành viên cần làm việc theo hình thức gì?","answer":"hợp tác","accepted":["hợp tác","làm việc nhóm","làm việc cùng nhau","phối hợp"],"explain":"Đáp án tham khảo: hợp tác."}]}
+{
+  "v": 1,
+  "bank": "T5",
+  "term": 1,
+  "title": "Bài 1: Em có thể làm gì với máy tính?",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Một bài giới thiệu quê hương được tạo bằng phần mềm là loại sản phẩm nào?",
+      "opts": [
+        "Sản phẩm số",
+        "Thiết bị lưu trữ",
+        "Dụng cụ thủ công"
+      ],
+      "correct": 0,
+      "explain": "Văn bản, ảnh và trình chiếu được tạo bằng phần mềm là những sản phẩm số.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 1, tr. 5–7 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Phần mềm nào thích hợp để luyện gõ phím?",
+      "opts": [
+        "Phần mềm nghe nhạc",
+        "Phần mềm luyện gõ",
+        "Phần mềm xem ảnh"
+      ],
+      "correct": 1,
+      "explain": "Phần mềm luyện gõ có bài tập giúp rèn thao tác bàn phím.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 1, tr. 5–7 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Trong trò chơi mê cung trên máy tính, nhóm phím nào điều khiển nhân vật theo hướng?",
+      "opts": [
+        "Các phím số",
+        "Các phím chữ cái",
+        "Các phím mũi tên"
+      ],
+      "correct": 2,
+      "explain": "Các phím mũi tên được dùng để điều khiển hướng di chuyển trong trò chơi.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 1, tr. 5–7 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Hoạt động nào là trao đổi thông tin qua máy tính?",
+      "opts": [
+        "Gửi tệp văn bản cho bạn",
+        "Chọn màu vỏ máy",
+        "Xếp sách lên bàn"
+      ],
+      "correct": 0,
+      "explain": "Gửi tệp qua công cụ liên lạc giúp người khác nhận thông tin.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 1, tr. 5–7 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm muốn giới thiệu các loài cá ở địa phương trước lớp. Phần mềm nào phù hợp nhất để kết hợp chữ và ảnh trên màn hình?",
+      "opts": [
+        "Phần mềm luyện gõ",
+        "Phần mềm trình chiếu",
+        "Phần mềm phát nhạc"
+      ],
+      "correct": 1,
+      "explain": "Bài trình chiếu giúp trình bày chữ và ảnh theo các trang chiếu.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 1, tr. 5–7 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Bạn ở xa cần góp ý cho bài giới thiệu của nhóm. Cách làm nào có ích?",
+      "opts": [
+        "Chỉ đổi tên tệp mà không gửi",
+        "Gửi một tệp không liên quan",
+        "Gửi bản bài làm để bạn đọc và góp ý"
+      ],
+      "correct": 2,
+      "explain": "Chia sẻ đúng tệp giúp bạn ở xa tham gia hoàn thiện sản phẩm.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 1, tr. 5–7 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em chưa hiểu cách phát âm một từ tiếng Anh. Máy tính giúp em thế nào?",
+      "opts": [
+        "Nghe phát âm từ nguồn học tập rồi luyện lại",
+        "Chỉ thay cỡ chữ của từ",
+        "Mở một trò chơi không liên quan"
+      ],
+      "correct": 0,
+      "explain": "Nghe mẫu và luyện lại là cách sử dụng phần mềm để hỗ trợ học ngoại ngữ.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 1, tr. 5–7 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Nhóm muốn tự tạo một trò chơi đơn giản theo ý tưởng. Nên chọn công cụ nào?",
+      "opts": [
+        "Trình phát video",
+        "Scratch",
+        "Phần mềm xem ảnh"
+      ],
+      "correct": 1,
+      "explain": "Scratch hỗ trợ tạo chương trình và trò chơi theo ý tưởng.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 1, tr. 5–7 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Trong mê cung, nhân vật đứng trước tường bên phải nhưng có lối trống bên trên. Em nên thử phím nào?",
+      "opts": [
+        "Mũi tên phải",
+        "Phím cách",
+        "Mũi tên lên"
+      ],
+      "correct": 2,
+      "explain": "Hướng lên có lối trống nên phù hợp để tiếp tục di chuyển.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 1, tr. 5–7 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Hai bạn muốn cùng hoàn thành một album ảnh số. Cách dùng máy tính nào giúp hợp tác?",
+      "opts": [
+        "Chia sẻ ảnh phù hợp rồi cùng sắp xếp vào album",
+        "Mỗi bạn giữ ảnh riêng và không trao đổi",
+        "Chỉ chọn ảnh đầu tiên không xem nội dung"
+      ],
+      "correct": 0,
+      "explain": "Chia sẻ tư liệu và phối hợp sắp xếp giúp tạo một sản phẩm chung.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 1, tr. 5–7 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Muốn trình bày chữ và ảnh qua các trang chiếu trước lớp, em dùng loại phần mềm nào?",
+      "answer": "Phần mềm trình chiếu",
+      "accepted": [
+        "Phần mềm trình chiếu",
+        "trình chiếu"
+      ],
+      "explain": "Phần mềm trình chiếu phù hợp để báo cáo bằng nhiều trang có chữ và ảnh.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 1, tr. 5–7 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Trong trò chơi mê cung, để di chuyển nhân vật lên trên, em nhấn phím gì?",
+      "answer": "Mũi tên lên",
+      "accepted": [
+        "Mũi tên lên",
+        "phím mũi tên lên",
+        "phím lên",
+        "↑"
+      ],
+      "explain": "Phím mũi tên lên điều khiển nhân vật đi theo hướng lên trong trò chơi.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 1, tr. 5–7 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Em vẽ và lưu một tấm thiệp bằng phần mềm. Tấm thiệp lưu trên máy thuộc loại sản phẩm nào?",
+      "answer": "Sản phẩm số",
+      "accepted": [
+        "Sản phẩm số",
+        "sản phẩm kĩ thuật số",
+        "sản phẩm kỹ thuật số"
+      ],
+      "explain": "Tấm thiệp được tạo và lưu dưới dạng dữ liệu số trên máy tính.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 1, tr. 5–7 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Điền từ còn thiếu: Hai bạn chia sẻ tài liệu và cùng hoàn thành bài trình chiếu là đang … với nhau.",
+      "answer": "Hợp tác",
+      "accepted": [
+        "Hợp tác",
+        "phối hợp"
+      ],
+      "explain": "Cùng trao đổi và đóng góp vào nhiệm vụ chung là hợp tác.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 1, tr. 5–7 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    }
+  ]
+}

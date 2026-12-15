@@ -1,1 +1,199 @@
-{"v":1,"bank":"T5","term":2,"title":"Bài 13: Cấu trúc rẽ nhánh","questions":[{"type":"mc","q":"Nếu chạm mép thì bật lại. Khi chưa chạm mép, lệnh bật lại có chạy theo điều kiện này không?","opts":["Có luôn","Không","Có nếu tên nhân vật đúng"],"correct":1,"explain":"Ghi nhớ: Không."},{"type":"mc","q":"Nếu điểm lớn hơn 5 thì chúc mừng, điểm bằng 5 có thỏa điều kiện không?","opts":["Không thể biết","Không","Có"],"correct":1,"explain":"Ghi nhớ: Không."},{"type":"mc","q":"Nếu câu trả lời đúng thì tăng điểm, nếu sai thì báo thử lại. Đây là cấu trúc gì?","opts":["Rẽ nhánh","Lặp cố định","Tuần tự không điều kiện"],"correct":0,"explain":"Ghi nhớ: Rẽ nhánh."},{"type":"mc","q":"Muốn nhân vật phản ứng khi chạm vật, cần xác định gì?","opts":["Điều kiện chạm và hành động tương ứng","Màu màn hình","Tên ổ đĩa"],"correct":0,"explain":"Ghi nhớ: Điều kiện chạm và hành động tương ứng."},{"type":"mc","q":"Nếu nhiệt độ cao hơn 30 thì bật quạt. Nhiệt độ 31, hành động?","opts":["Không làm gì dù điều kiện đúng","Bật quạt theo quy tắc","Tắt quạt theo quy tắc"],"correct":1,"explain":"Ghi nhớ: Bật quạt theo quy tắc."},{"type":"mc","q":"Trong khối nếu-thì-không thì, có bao nhiêu nhánh được chọn mỗi lần?","opts":["Không nhánh nào","Cả hai bắt buộc","Một nhánh theo kết quả điều kiện"],"correct":2,"explain":"Ghi nhớ: Một nhánh theo kết quả điều kiện."},{"type":"mc","q":"Điều kiện kiểm tra điểm sai khiến trò chơi báo thắng sớm. Nên sửa gì?","opts":["Tăng âm lượng","Biểu thức điều kiện và kiểm thử lại","Chỉ đổi ảnh nhân vật"],"correct":1,"explain":"Ghi nhớ: Biểu thức điều kiện và kiểm thử lại."},{"type":"mc","q":"Nếu điều kiện sai trong khối chỉ có nếu-thì, điều gì xảy ra?","opts":["Bỏ qua lệnh trong nhánh đó","Luôn thực hiện nhánh","Tự dừng mọi chương trình"],"correct":0,"explain":"Ghi nhớ: Bỏ qua lệnh trong nhánh đó."},{"type":"tl","q":"Tên cấu trúc chọn hành động theo điều kiện là gì?","answer":"rẽ nhánh","accepted":["rẽ nhánh","cấu trúc rẽ nhánh"],"explain":"Đáp án tham khảo: rẽ nhánh."},{"type":"tl","q":"Điều kiện 4 > 7 cho kết quả đúng hay sai?","answer":"sai","accepted":["sai","false"],"explain":"Đáp án tham khảo: sai."}]}
+{
+  "v": 1,
+  "bank": "T5",
+  "term": 2,
+  "title": "Bài 13: Cấu trúc rẽ nhánh",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Cấu trúc chọn cách thực hiện theo điều kiện gọi là gì?",
+      "opts": [
+        "Tuần tự",
+        "Rẽ nhánh",
+        "Lặp"
+      ],
+      "correct": 1,
+      "explain": "Rẽ nhánh quyết định hành động dựa trên kết quả điều kiện.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 13, tr. 62–66 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Kết quả của một điều kiện so sánh là gì?",
+      "opts": [
+        "Luôn là một hình ảnh",
+        "Luôn là một âm thanh",
+        "Đúng hoặc sai"
+      ],
+      "correct": 2,
+      "explain": "Điều kiện được đánh giá thành đúng hoặc sai.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 13, tr. 62–66 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Khối nếu ... thì nằm ở nhóm lệnh nào?",
+      "opts": [
+        "Điều khiển",
+        "Chuyển động",
+        "Bút vẽ"
+      ],
+      "correct": 0,
+      "explain": "Nhóm Điều khiển có các khối chọn nhánh.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 13, tr. 62–66 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Khối nếu ... thì ... nếu không có bao nhiêu nhánh hành động?",
+      "opts": [
+        "Một",
+        "Hai",
+        "Ba"
+      ],
+      "correct": 1,
+      "explain": "Một nhánh ứng với điều kiện đúng, nhánh kia ứng với điều kiện sai.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 13, tr. 62–66 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Nếu đang chạm con trỏ chuột thì đổi trang phục. Nhân vật chưa chạm con trỏ, khối đổi trang phục trong nhánh có chạy không?",
+      "opts": [
+        "Có, luôn chạy",
+        "Có, nếu đổi màu nền",
+        "Không"
+      ],
+      "correct": 2,
+      "explain": "Khi điều kiện sai, thân của khối nếu-thì được bỏ qua.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 13, tr. 62–66 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Nếu số sao lớn hơn 4 thì nói Tốt; nếu không thì nói Cố gắng. Số sao là 4, nhân vật nói gì?",
+      "opts": [
+        "Cố gắng",
+        "Tốt",
+        "Cả hai câu"
+      ],
+      "correct": 0,
+      "explain": "4 không lớn hơn 4 nên nhánh nếu không được chọn.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 13, tr. 62–66 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Nếu chạm màu đỏ thì phát âm thanh, nếu không thì di chuyển. Khi chạm màu đỏ, hành động nào trong hai nhánh được chọn?",
+      "opts": [
+        "Di chuyển",
+        "Phát âm thanh",
+        "Cả hai"
+      ],
+      "correct": 1,
+      "explain": "Chỉ nhánh đúng của cùng một khối nếu-thì-nếu không được chọn.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 13, tr. 62–66 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Trò chơi chỉ cấp huy hiệu khi đạt ít nhất 12 sao. Điều kiện nào đúng?",
+      "opts": [
+        "Sao < 12",
+        "Sao = 0",
+        "Sao > 11 (số sao nguyên)"
+      ],
+      "correct": 2,
+      "explain": "Với số sao nguyên, lớn hơn 11 tương đương ít nhất 12.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 13, tr. 62–66 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Muốn nhân vật chỉ nhảy khi phím cách đang được nhấn, chọn cấu trúc nào?",
+      "opts": [
+        "Nếu phím cách được nhấn thì nhảy",
+        "Luôn nhảy không kiểm tra",
+        "Lặp 3 lần nói Chào"
+      ],
+      "correct": 0,
+      "explain": "Điều kiện phím nhấn quyết định việc nhảy.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 13, tr. 62–66 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Kiểm tra chương trình cấp huy hiệu khi đủ 12 sao. Nên thử giá trị nào?",
+      "opts": [
+        "Chỉ 20",
+        "11, 12 và 13",
+        "Chỉ 0"
+      ],
+      "correct": 1,
+      "explain": "Các giá trị ngay dưới, tại và trên ngưỡng giúp kiểm tra hai nhánh.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 13, tr. 62–66 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Điều kiện 6 > 9 có kết quả đúng hay sai?",
+      "answer": "sai",
+      "accepted": [
+        "sai",
+        "false"
+      ],
+      "explain": "6 nhỏ hơn 9 nên phép so sánh lớn hơn là sai.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 13, tr. 62–66 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Nếu số điểm nhỏ hơn 5 thì nói Thử lại. Điểm bằng 5, nhánh đó có chạy không? Nhập có hoặc không.",
+      "answer": "không",
+      "accepted": [
+        "không",
+        "khong"
+      ],
+      "explain": "5 không nhỏ hơn 5 nên bỏ qua nhánh đúng.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 13, tr. 62–66 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Điền số nguyên vào điều kiện Sao > … để tương đương đạt ít nhất 7 sao.",
+      "answer": "6",
+      "accepted": [
+        "6",
+        "sáu"
+      ],
+      "explain": "Vì số sao nguyên, lớn hơn 6 nghĩa là từ 7 trở lên.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 13, tr. 62–66 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Nếu chạm bóng thì nói Trúng; nếu không thì nói Trượt. Chưa chạm bóng, nhập lời nhân vật nói.",
+      "answer": "Trượt",
+      "accepted": [
+        "Trượt"
+      ],
+      "explain": "Điều kiện sai nên thực hiện nhánh nếu không.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 13, tr. 62–66 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    }
+  ]
+}

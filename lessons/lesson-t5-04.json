@@ -1,1 +1,198 @@
-{"v":1,"bank":"T5","term":1,"title":"Bài 4: Cây thư mục","questions":[{"type":"mc","q":"Cây Học tập → Tin học → Bài 1 chứa tệp bai1.docx. Đường dẫn nào đúng?","opts":["Bài 1/Học tập/bai1.docx","Học tập/Tin học/Bài 1/bai1.docx","Tin học/Học tập/bai1.docx"],"correct":1,"explain":"Ghi nhớ: Học tập/Tin học/Bài 1/bai1.docx."},{"type":"mc","q":"Muốn tổ chức ảnh theo năm rồi theo chuyến đi, cấu trúc nào hợp lí?","opts":["Ảnh → Năm → Chuyến đi","Mọi ảnh nằm chung một thư mục không tên","Năm → Tệp → Ảnh → Năm"],"correct":0,"explain":"Ghi nhớ: Ảnh → Năm → Chuyến đi."},{"type":"mc","q":"Hai tệp cùng tên ở hai thư mục khác nhau có thể tồn tại không?","opts":["Có, vì vị trí khác nhau","Chỉ khi cả hai là ảnh","Không, máy luôn cấm"],"correct":0,"explain":"Ghi nhớ: Có, vì vị trí khác nhau."},{"type":"mc","q":"Xóa thư mục cha thường ảnh hưởng gì?","opts":["Tệp bên trong tự chuyển sang thư mục khác","Chỉ đổi màu thư mục","Các thư mục và tệp bên trong cũng bị xóa khỏi vị trí đó"],"correct":2,"explain":"Ghi nhớ: Các thư mục và tệp bên trong cũng bị xóa khỏi vị trí đó."},{"type":"mc","q":"Một bạn muốn tìm nhanh bài của lớp 5B. Cấu trúc nào phù hợp?","opts":["Năm học → Mọi tệp tên giống nhau","Năm học → Lớp 5B → Môn","Mỗi tệp ở một chỗ không quy tắc"],"correct":1,"explain":"Ghi nhớ: Năm học → Lớp 5B → Môn."},{"type":"mc","q":"Muốn đổi tên một thư mục, vì sao nên chọn tên có nghĩa?","opts":["Tự thay đổi nội dung tệp","Làm máy tính tự tăng bộ nhớ","Giúp xác định nội dung và tìm kiếm dễ dàng"],"correct":2,"explain":"Ghi nhớ: Giúp xác định nội dung và tìm kiếm dễ dàng."},{"type":"mc","q":"Khi sao chép thư mục, muốn kiểm tra bản sao đầy đủ cần làm gì?","opts":["Chỉ nhìn tên ổ đĩa","Kiểm tra các tệp và thư mục con ở đích","Xóa nguồn trước"],"correct":1,"explain":"Ghi nhớ: Kiểm tra các tệp và thư mục con ở đích."},{"type":"mc","q":"Cây thư mục có ích nhất khi nào?","opts":["Có nhiều tệp cần tổ chức theo cấp nhóm","Không lưu dữ liệu nào","Chỉ muốn bật loa"],"correct":0,"explain":"Ghi nhớ: Có nhiều tệp cần tổ chức theo cấp nhóm."},{"type":"tl","q":"Trong cây Du lịch → 2026 → LaiSon, thư mục cha trực tiếp của LaiSon là gì?","answer":"2026","accepted":["2026","năm 2026"],"explain":"Đáp án tham khảo: 2026."},{"type":"tl","q":"Cách tổ chức thư mục theo nhiều cấp gọi là cấu trúc gì?","answer":"cây thư mục","accepted":["cây thư mục","cấu trúc cây","sơ đồ hình cây"],"explain":"Đáp án tham khảo: cây thư mục."}]}
+{
+  "v": 1,
+  "bank": "T5",
+  "term": 1,
+  "title": "Bài 4: Cây thư mục",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Mục có thể chứa tệp và các thư mục con gọi là gì?",
+      "opts": [
+        "Thư mục",
+        "Từ khóa",
+        "Phím tắt"
+      ],
+      "correct": 0,
+      "explain": "Thư mục được dùng để tổ chức các tệp và thư mục khác.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 4, tr. 19–23 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Trong Windows, phần mềm nào dùng để xem tệp và thư mục?",
+      "opts": [
+        "Paint",
+        "File Explorer",
+        "Scratch"
+      ],
+      "correct": 1,
+      "explain": "File Explorer giúp duyệt và quản lí tệp, thư mục trên máy tính.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 4, tr. 19–23 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Ô tìm kiếm trong File Explorer thường nằm ở đâu?",
+      "opts": [
+        "Giữa bàn phím",
+        "Trong thanh âm lượng",
+        "Góc trên bên phải cửa sổ"
+      ],
+      "correct": 2,
+      "explain": "Ô tìm kiếm ở phần trên cửa sổ File Explorer giúp tìm tệp và thư mục.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 4, tr. 19–23 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Phân loại tệp theo năm học là sắp xếp theo tiêu chí nào?",
+      "opts": [
+        "Thời gian",
+        "Màu vỏ máy",
+        "Kích thước màn hình"
+      ],
+      "correct": 0,
+      "explain": "Năm học là một mốc thời gian dùng để phân nhóm tài liệu.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 4, tr. 19–23 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em có nhiều bài Toán và Tin học. Cây thư mục nào dễ tìm hơn?",
+      "opts": [
+        "Một thư mục đặt tên ngẫu nhiên chứa mọi tệp",
+        "Hai thư mục Toán và Tin học dưới thư mục Bài tập",
+        "Hai thư mục cùng tên không phân biệt nội dung"
+      ],
+      "correct": 1,
+      "explain": "Phân nhóm theo môn giúp định vị bài tập dễ dàng hơn.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 4, tr. 19–23 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Muốn lưu ảnh của từng tháng trong năm, cách đặt tên nào nhất quán?",
+      "opts": [
+        "Ảnh hay, Thư mục mới, A",
+        "Mỗi tháng đặt tên giống hệt nhau",
+        "2026-01, 2026-02, 2026-03"
+      ],
+      "correct": 2,
+      "explain": "Tên theo cùng quy tắc năm-tháng giúp nhận biết thời gian của ảnh.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 4, tr. 19–23 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em chỉ nhớ một phần tên tệp, không nhớ thư mục lưu. Nên dùng công cụ nào?",
+      "opts": [
+        "Tìm kiếm trong File Explorer",
+        "Thay đổi màu nền",
+        "Chỉnh âm lượng"
+      ],
+      "correct": 0,
+      "explain": "Công cụ tìm kiếm hỗ trợ tìm tệp theo tên hoặc một phần tên.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 4, tr. 19–23 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em đang mở thư mục Bài tập và nhập tên tệp vào ô tìm kiếm. Phạm vi tìm thông thường là đâu?",
+      "opts": [
+        "Mọi website trên Internet",
+        "Thư mục Bài tập và các thư mục con của nó",
+        "Chỉ tệp đang mở bằng Word"
+      ],
+      "correct": 1,
+      "explain": "File Explorer tìm trong vị trí đang mở, gồm các thư mục con thuộc phạm vi đó.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 4, tr. 19–23 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Tìm thấy tệp trong kết quả nhưng chưa biết tệp nằm ở đâu. Lệnh nào mở thư mục chứa tệp?",
+      "opts": [
+        "New folder",
+        "Rename",
+        "Open file location"
+      ],
+      "correct": 2,
+      "explain": "Open file location đưa em đến thư mục đang chứa tệp.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 4, tr. 19–23 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Trong thư mục Ảnh có ảnh biển và ảnh hoa. Muốn tìm theo chủ đề, em nên làm gì?",
+      "opts": [
+        "Tạo thư mục Biển và Hoa, chuyển từng ảnh vào đúng nơi",
+        "Đổi tất cả tệp thành cùng một tên",
+        "Xóa mọi ảnh chưa xem"
+      ],
+      "correct": 0,
+      "explain": "Phân loại và đặt tên theo nội dung giúp cấu trúc cây dễ sử dụng.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 4, tr. 19–23 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Muốn tìm tệp theo tên trong File Explorer, nhập tên rồi nhấn phím nào?",
+      "answer": "Enter",
+      "accepted": [
+        "Enter",
+        "phím Enter"
+      ],
+      "explain": "Enter thực hiện tìm kiếm theo từ khóa đã nhập.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 4, tr. 19–23 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Thư mục Bài tập chứa thư mục Toán. Toán là thư mục gì của Bài tập?",
+      "answer": "Thư mục con",
+      "accepted": [
+        "Thư mục con",
+        "con"
+      ],
+      "explain": "Toán nằm trực tiếp bên trong Bài tập nên là thư mục con của nó.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 4, tr. 19–23 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Điền từ: Đặt tên tệp rõ ràng, gợi nhớ … của tệp giúp tìm kiếm thuận tiện.",
+      "answer": "Nội dung",
+      "accepted": [
+        "Nội dung"
+      ],
+      "explain": "Tên gợi nhớ nội dung giúp nhận biết tệp mà không cần mở từng tệp.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 4, tr. 19–23 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Muốn mở thư mục chứa tệp vừa tìm thấy, em chọn lệnh tiếng Anh nào?",
+      "answer": "Open file location",
+      "accepted": [
+        "Open file location"
+      ],
+      "explain": "Lệnh này mở vị trí lưu tệp trong File Explorer.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 4, tr. 19–23 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    }
+  ]
+}

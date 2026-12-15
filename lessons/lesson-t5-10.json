@@ -1,1 +1,203 @@
-{"v":1,"bank":"T5","term":2,"title":"Bài 10: Cấu trúc tuần tự","questions":[{"type":"mc","q":"Chương trình gồm đi 10 bước rồi nói 'Xin chào'. Lệnh nào chạy trước?","opts":["Đi 10 bước","Nói xin chào","Cả hai luôn chạy đồng thời"],"correct":0,"explain":"Ghi nhớ: Đi 10 bước."},{"type":"mc","q":"Nhân vật đi 5 bước rồi đi 7 bước cùng hướng. Tổng quãng đi?","opts":["12 bước","7 bước","35 bước"],"correct":0,"explain":"Ghi nhớ: 12 bước."},{"type":"mc","q":"Đổi thứ tự lệnh nói và lệnh chuyển động có thể gây gì?","opts":["Tự tạo vòng lặp","Luôn không ảnh hưởng","Thay đổi diễn biến chương trình"],"correct":2,"explain":"Ghi nhớ: Thay đổi diễn biến chương trình."},{"type":"mc","q":"Muốn nhân vật đến đích rồi mới phát tiếng, thứ tự đúng?","opts":["Chỉ phát tiếng","Phát tiếng, sau đó di chuyển","Di chuyển, sau đó phát tiếng"],"correct":2,"explain":"Ghi nhớ: Di chuyển, sau đó phát tiếng."},{"type":"mc","q":"Ba lệnh nối liền trong một khối tuần tự chạy thế nào?","opts":["Chỉ chạy lệnh cuối","Ngẫu nhiên","Lần lượt từ trên xuống dưới"],"correct":2,"explain":"Ghi nhớ: Lần lượt từ trên xuống dưới."},{"type":"mc","q":"Một đoạn lệnh thiếu bước cuối. Kết quả?","opts":["Lệnh đầu tự chạy vô hạn","Công việc có thể chưa hoàn thành","Máy tự đoán bước còn thiếu"],"correct":1,"explain":"Ghi nhớ: Công việc có thể chưa hoàn thành."},{"type":"mc","q":"Nhân vật di chuyển 20 bước rồi lùi 5 bước trên một đường. Vị trí cuối cách điểm đầu bao nhiêu bước?","opts":["5 bước theo hướng ngược","15 bước theo hướng ban đầu","25 bước"],"correct":1,"explain":"Ghi nhớ: 15 bước theo hướng ban đầu."},{"type":"mc","q":"Muốn kiểm tra thứ tự lệnh có đúng không, làm gì?","opts":["Chỉ lưu tên tệp","Đổi màu tất cả khối","Dự đoán kết quả và chạy thử"],"correct":2,"explain":"Ghi nhớ: Dự đoán kết quả và chạy thử."},{"type":"tl","q":"Tên cấu trúc thực hiện các lệnh theo thứ tự lần lượt là gì?","answer":"tuần tự","accepted":["tuần tự","cấu trúc tuần tự"],"explain":"Đáp án tham khảo: tuần tự."},{"type":"tl","q":"Nhân vật đi 8 bước rồi đi thêm 6 bước cùng hướng. Tổng số bước?","answer":"14","accepted":["14","14 bước","mười bốn"],"explain":"Đáp án tham khảo: 14."}]}
+{
+  "v": 1,
+  "bank": "T5",
+  "term": 2,
+  "title": "Bài 10: Cấu trúc tuần tự",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Cấu trúc thực hiện các lệnh lần lượt gọi là gì?",
+      "opts": [
+        "Rẽ nhánh",
+        "Tuần tự",
+        "Lặp"
+      ],
+      "correct": 1,
+      "explain": "Tuần tự thực hiện mỗi lệnh theo thứ tự đã xác định.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 10, tr. 52–55 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Trong một dãy khối Scratch nối liền, thứ tự chạy thông thường là gì?",
+      "opts": [
+        "Từ dưới lên trên",
+        "Theo màu đậm trước",
+        "Từ trên xuống dưới"
+      ],
+      "correct": 2,
+      "explain": "Thứ tự các khối quyết định trình tự thực hiện.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 10, tr. 52–55 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Khối di chuyển 10 bước thuộc nhóm lệnh nào?",
+      "opts": [
+        "Chuyển động",
+        "Âm thanh",
+        "Các biến số"
+      ],
+      "correct": 0,
+      "explain": "Nhóm Chuyển động điều khiển vị trí và hướng nhân vật.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 10, tr. 52–55 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Khối đợi 1 giây thuộc nhóm nào?",
+      "opts": [
+        "Hiển thị",
+        "Điều khiển",
+        "Âm thanh"
+      ],
+      "correct": 1,
+      "explain": "Khối đợi tạm ngưng dãy lệnh trong thời gian đặt trước.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 10, tr. 52–55 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Nhân vật nói Xin chào rồi di chuyển. Muốn nhân vật đến đích trước khi chào, cần làm gì?",
+      "opts": [
+        "Tăng âm lượng",
+        "Xóa phông nền",
+        "Đổi thứ tự hai lệnh"
+      ],
+      "correct": 2,
+      "explain": "Di chuyển trước và nói sau làm đúng trình tự mới.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 10, tr. 52–55 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Nhân vật tiến 12 bước rồi tiến 9 bước cùng hướng, không chạm biên. Tổng quãng đường là bao nhiêu?",
+      "opts": [
+        "21 bước",
+        "3 bước",
+        "108 bước"
+      ],
+      "correct": 0,
+      "explain": "Hai lần di chuyển cùng hướng có tổng độ dài 12 + 9.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 10, tr. 52–55 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Trong Scratch, nhân vật nói “Xin chào”, đợi 2 giây rồi đổi trang phục. Hành động nào xảy ra ngay sau khi đợi?",
+      "opts": [
+        "Nói “Xin chào”",
+        "Đổi trang phục",
+        "Quay về vị trí ban đầu"
+      ],
+      "correct": 1,
+      "explain": "Các khối lệnh nối tiếp được thực hiện theo thứ tự; sau lệnh đợi là lệnh đổi trang phục.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 10, tr. 52–55 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Muốn nhân vật đổi trang phục rồi mới đợi 2 giây, sắp xếp thế nào?",
+      "opts": [
+        "Đợi 2 giây, trang phục kế tiếp",
+        "Chỉ đợi 2 giây",
+        "Trang phục kế tiếp, đợi 2 giây"
+      ],
+      "correct": 2,
+      "explain": "Khối đổi trang phục cần đứng trước khối đợi.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 10, tr. 52–55 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Ba lệnh đặt vị trí, di chuyển, nói đã chạy sai kết quả. Em nên kiểm tra gì trước?",
+      "opts": [
+        "Thứ tự và giá trị từng lệnh",
+        "Tên máy tính",
+        "Màu biểu tượng Scratch"
+      ],
+      "correct": 0,
+      "explain": "Đối chiếu thứ tự và tham số giúp phát hiện sai sót.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 10, tr. 52–55 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Muốn nhân vật đến điểm đích, phát âm thanh rồi dừng, cấu trúc nào phù hợp?",
+      "opts": [
+        "Ba lệnh trong ba nhánh ngẫu nhiên",
+        "Ba lệnh nối tiếp theo đúng thứ tự",
+        "Chỉ lệnh phát âm thanh"
+      ],
+      "correct": 1,
+      "explain": "Trình tự rõ ràng đáp ứng các hành động theo yêu cầu.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 10, tr. 52–55 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Nhân vật đi 14 bước rồi đi thêm 5 bước cùng hướng. Nhập tổng số bước.",
+      "answer": "19",
+      "accepted": [
+        "19",
+        "19 bước",
+        "mười chín"
+      ],
+      "explain": "Tổng số bước bằng 14 + 5 = 19.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 10, tr. 52–55 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Nhân vật tiến 18 bước rồi lùi 6 bước cùng đường. Nhập số bước cách điểm đầu.",
+      "answer": "12",
+      "accepted": [
+        "12",
+        "12 bước",
+        "mười hai"
+      ],
+      "explain": "Độ dời theo hướng ban đầu là 18 - 6 = 12 bước.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 10, tr. 52–55 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Dãy lệnh thực hiện từng lệnh theo thứ tự thuộc cấu trúc nào?",
+      "answer": "tuần tự",
+      "accepted": [
+        "tuần tự",
+        "cấu trúc tuần tự"
+      ],
+      "explain": "Cấu trúc này không lặp hay chọn nhánh theo điều kiện.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 10, tr. 52–55 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Khối đợi 2 giây thực hiện sau khối đợi 3 giây. Tổng thời gian đợi là mấy giây?",
+      "answer": "5",
+      "accepted": [
+        "5",
+        "5 giây",
+        "năm"
+      ],
+      "explain": "Hai khoảng đợi nối tiếp có tổng 2 + 3 = 5 giây.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 10, tr. 52–55 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    }
+  ]
+}

@@ -1,1 +1,204 @@
-{"v":1,"bank":"T5","term":1,"title":"Bài 5: Bản quyền nội dung thông tin","questions":[{"type":"mc","q":"Bạn tải ảnh người khác và xóa tên tác giả để nhận là của mình. Hành vi này thế nào?","opts":["Đúng nếu đổi tên tệp","Không tôn trọng bản quyền","Hợp lí vì ảnh có trên mạng"],"correct":1,"explain":"Ghi nhớ: Không tôn trọng bản quyền."},{"type":"mc","q":"Muốn sử dụng bài viết trong sản phẩm của mình, nên làm gì?","opts":["Kiểm tra quyền sử dụng, xin phép nếu cần và ghi nguồn","Chỉ đổi màu chữ","Sao chép nguyên văn rồi nhận của mình"],"correct":0,"explain":"Ghi nhớ: Kiểm tra quyền sử dụng, xin phép nếu cần và ghi nguồn."},{"type":"mc","q":"Ảnh được đăng công khai có luôn được dùng tùy ý không?","opts":["Có, công khai là từ bỏ mọi quyền","Có, nếu không thu tiền","Không, cần xem quyền và điều kiện sử dụng"],"correct":2,"explain":"Ghi nhớ: Không, cần xem quyền và điều kiện sử dụng."},{"type":"mc","q":"Tác giả yêu cầu ghi tên khi sử dụng ảnh. Em cần làm gì?","opts":["Ghi tên và nguồn theo điều kiện được phép","Đổi thành tên mình","Xóa tên cho đẹp"],"correct":0,"explain":"Ghi nhớ: Ghi tên và nguồn theo điều kiện được phép."},{"type":"mc","q":"Một bạn chụp sản phẩm nhóm, muốn đăng lên mạng. Cần lưu ý gì?","opts":["Quyền sử dụng và sự đồng ý khi có thông tin riêng tư","Không cần xem nội dung","Cứ đăng mọi thứ"],"correct":0,"explain":"Ghi nhớ: Quyền sử dụng và sự đồng ý khi có thông tin riêng tư."},{"type":"mc","q":"Khi trích một ý từ sách, cách nào phù hợp?","opts":["Chép toàn bộ sách không dẫn nguồn","Giả vờ tự nghĩ ra","Diễn đạt lại hoặc trích hợp lí và ghi nguồn"],"correct":2,"explain":"Ghi nhớ: Diễn đạt lại hoặc trích hợp lí và ghi nguồn."},{"type":"mc","q":"Vì sao không nên tải phần mềm hoặc nội dung vi phạm bản quyền?","opts":["Không thể xem trên màn hình","Không tôn trọng quyền tác giả và có thể gây rủi ro","Tệp luôn có màu xấu"],"correct":1,"explain":"Ghi nhớ: Không tôn trọng quyền tác giả và có thể gây rủi ro."},{"type":"mc","q":"Để tạo tranh minh họa an toàn về bản quyền, lựa chọn nào tốt?","opts":["Dùng ảnh bất kì rồi xóa dấu tác giả","Chép tranh bạn mà không hỏi","Tự vẽ hoặc dùng ảnh có quyền phù hợp"],"correct":2,"explain":"Ghi nhớ: Tự vẽ hoặc dùng ảnh có quyền phù hợp."},{"type":"tl","q":"Tên gọi quyền của người sáng tạo đối với nội dung họ tạo ra là gì?","answer":"bản quyền","accepted":["bản quyền","quyền tác giả"],"explain":"Đáp án tham khảo: bản quyền."},{"type":"tl","q":"Khi được phép dùng ảnh có yêu cầu ghi tác giả, em cần ghi rõ tên tác giả và gì?","answer":"nguồn","accepted":["nguồn","nguồn ảnh","nguồn thông tin"],"explain":"Đáp án tham khảo: nguồn."}]}
+{
+  "v": 1,
+  "bank": "T5",
+  "term": 1,
+  "title": "Bài 5: Bản quyền nội dung thông tin",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Hình ảnh, bài viết hoặc bản ghi âm do người khác tạo ra có thể là gì?",
+      "opts": [
+        "Cổng USB",
+        "Nội dung thông tin",
+        "Phím chức năng"
+      ],
+      "correct": 1,
+      "explain": "Nội dung thông tin được thể hiện bằng nhiều dạng như chữ, ảnh và âm thanh.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 5, tr. 24–28 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Người sáng tạo một bức tranh được gọi là gì của bức tranh đó?",
+      "opts": [
+        "Người xem bất kì",
+        "Tên thư mục",
+        "Tác giả"
+      ],
+      "correct": 2,
+      "explain": "Tác giả là người sáng tạo ra tác phẩm.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 5, tr. 24–28 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Thông tin như nhật kí riêng hoặc địa chỉ nhà thuộc nhóm thông tin nào?",
+      "opts": [
+        "Thông tin cá nhân, riêng tư",
+        "Tên phần mềm",
+        "Thông tin công khai bắt buộc"
+      ],
+      "correct": 0,
+      "explain": "Thông tin cá nhân cần được tôn trọng và bảo vệ quyền riêng tư.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 5, tr. 24–28 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Ghi tên người tạo bức ảnh bên dưới ảnh giúp nhận biết điều gì?",
+      "opts": [
+        "Tốc độ máy tính",
+        "Nguồn và tác giả của ảnh",
+        "Kích thước ổ đĩa"
+      ],
+      "correct": 1,
+      "explain": "Ghi nguồn giúp người xem biết ai là tác giả hoặc ảnh lấy từ đâu.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 5, tr. 24–28 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em muốn dùng hình vẽ của bạn trong bài giới thiệu. Cách làm phù hợp?",
+      "opts": [
+        "Cắt tên bạn rồi sử dụng",
+        "Đăng ảnh lên mạng trước khi hỏi",
+        "Hỏi bạn cho phép và ghi tên tác giả"
+      ],
+      "correct": 2,
+      "explain": "Xin phép và ghi nguồn thể hiện tôn trọng quyền của người sáng tạo.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 5, tr. 24–28 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em kể lại một câu chuyện bằng lời của mình dựa trên một truyện đã đọc. Nên ghi gì?",
+      "opts": [
+        "Ghi nguồn truyện đã dựa vào",
+        "Ghi mình là tác giả truyện gốc",
+        "Không ghi vì đã đổi câu chữ"
+      ],
+      "correct": 0,
+      "explain": "Diễn đạt lại không làm mất yêu cầu ghi nhận nguồn đã sử dụng.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 5, tr. 24–28 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Bạn để máy mở một thư riêng. Em cần xử sự thế nào?",
+      "opts": [
+        "Chụp thư rồi gửi cho cả lớp",
+        "Không tự ý đọc hoặc sao chép thư",
+        "Đọc vì màn hình đang mở"
+      ],
+      "correct": 1,
+      "explain": "Màn hình đang mở không có nghĩa là được phép xem thông tin riêng.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 5, tr. 24–28 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em đang soạn bài dự thi chưa muốn người khác đọc. Cách nào bảo vệ nội dung?",
+      "opts": [
+        "Đăng bản nháp công khai ngay",
+        "Gửi bản nháp cho người lạ",
+        "Lưu ở nơi riêng và chỉ chia sẻ cho người được phép"
+      ],
+      "correct": 2,
+      "explain": "Giới hạn người được truy cập giúp bảo vệ nội dung chưa công bố.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 5, tr. 24–28 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Một bạn tự nhận ảnh do người khác vẽ là ảnh của mình. Em nên làm gì?",
+      "opts": [
+        "Góp ý bạn ghi đúng tác giả và xin phép sử dụng",
+        "Khen vì ảnh đẹp nên không cần quan tâm",
+        "Cùng nhận mình là người vẽ"
+      ],
+      "correct": 0,
+      "explain": "Cần tôn trọng tác giả, không nhận công lao của người khác.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 5, tr. 24–28 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Một website ghi ảnh được phép sử dụng nếu ghi tên tác giả. Em muốn dùng ảnh thì làm gì?",
+      "opts": [
+        "Bỏ qua điều kiện vì ảnh tải miễn phí",
+        "Thực hiện đúng điều kiện và ghi tên tác giả",
+        "Đổi tên tệp để khỏi ghi nguồn"
+      ],
+      "correct": 1,
+      "explain": "Quyền sử dụng cần được thực hiện theo điều kiện mà nguồn cho phép.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 5, tr. 24–28 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Điền từ: Khi sử dụng ảnh được phép của người khác, em cần ghi rõ … thông tin.",
+      "answer": "Nguồn",
+      "accepted": [
+        "Nguồn",
+        "nguồn gốc",
+        "nguồn tin"
+      ],
+      "explain": "Ghi nguồn giúp người đọc nhận biết nơi xuất phát của nội dung.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 5, tr. 24–28 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Em muốn ghi cách kể lại dựa trên một truyện có sẵn. Cụm từ nào thường dùng trước tên truyện?",
+      "answer": "Phỏng theo",
+      "accepted": [
+        "Phỏng theo",
+        "dựa theo",
+        "dựa trên"
+      ],
+      "explain": "Cụm từ phỏng theo cho biết nội dung dựa trên tác phẩm khác.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 5, tr. 24–28 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Không tự ý xem thư riêng là thể hiện sự tôn trọng điều gì của người khác?",
+      "answer": "Tính riêng tư",
+      "accepted": [
+        "Tính riêng tư",
+        "quyền riêng tư",
+        "sự riêng tư",
+        "riêng tư"
+      ],
+      "explain": "Thông tin riêng của mỗi người không nên bị truy cập tùy tiện.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 5, tr. 24–28 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Điền từ: Người sáng tạo có quyền cho phép sử dụng nội dung của mình; đó là quyền gì?",
+      "answer": "Bản quyền",
+      "accepted": [
+        "Bản quyền",
+        "quyền tác giả"
+      ],
+      "explain": "Tôn trọng bản quyền là tôn trọng quyền đối với nội dung được sáng tạo.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 5, tr. 24–28 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    }
+  ]
+}

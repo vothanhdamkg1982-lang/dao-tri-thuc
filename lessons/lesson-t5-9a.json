@@ -1,1 +1,204 @@
-{"v":1,"bank":"T5","term":2,"title":"Bài 9A: Sử dụng phần mềm đồ hoạ tạo sản phẩm số","questions":[{"type":"mc","q":"Muốn làm tranh bảo vệ biển, bước đầu nên làm gì?","opts":["Xác định ý tưởng và bố cục tranh","In ngay trang trống","Chọn màu ngẫu nhiên trước mọi ý tưởng"],"correct":0,"explain":"Ghi nhớ: Xác định ý tưởng và bố cục tranh."},{"type":"mc","q":"Vẽ nhiều hình chồng lên nhau làm khó nhìn. Em nên làm gì?","opts":["Thêm nhiều hình che kín","Xóa tên tệp","Sắp xếp lại vị trí và kích thước"],"correct":2,"explain":"Ghi nhớ: Sắp xếp lại vị trí và kích thước."},{"type":"mc","q":"Muốn vẽ hai vật giống hệt trong tranh, thao tác phù hợp?","opts":["Sao chép đối tượng hoặc vùng hình đã chọn","Vẽ lại tùy ý","Xóa hình đầu"],"correct":0,"explain":"Ghi nhớ: Sao chép đối tượng hoặc vùng hình đã chọn."},{"type":"mc","q":"Khi thông điệp tranh khó đọc, cần chỉnh gì?","opts":["Cỡ chữ, màu và vị trí phù hợp","Chỉ đổi tên thư mục","Tắt phần mềm"],"correct":0,"explain":"Ghi nhớ: Cỡ chữ, màu và vị trí phù hợp."},{"type":"mc","q":"Một ảnh nhỏ bị phóng quá lớn nên mờ. Cách phù hợp?","opts":["Phóng lớn thêm","Dùng kích thước hợp lí hoặc ảnh rõ hơn","Tô đen toàn bộ"],"correct":1,"explain":"Ghi nhớ: Dùng kích thước hợp lí hoặc ảnh rõ hơn."},{"type":"mc","q":"Khi tạo poster, tiêu chí nào phù hợp?","opts":["Càng nhiều chi tiết không liên quan càng tốt","Hình và chữ truyền đạt đúng thông điệp, dễ nhìn","Mọi chữ phải thật nhỏ"],"correct":1,"explain":"Ghi nhớ: Hình và chữ truyền đạt đúng thông điệp, dễ nhìn."},{"type":"mc","q":"Muốn giữ bản có thể chỉnh sửa và bản dùng để chia sẻ, nên làm gì?","opts":["Lưu bản làm việc và xuất bản ảnh phù hợp","Chỉ chụp màn hình mờ","Xóa bản chỉnh sửa ngay"],"correct":0,"explain":"Ghi nhớ: Lưu bản làm việc và xuất bản ảnh phù hợp."},{"type":"mc","q":"Trước khi nộp sản phẩm số, nên kiểm tra gì?","opts":["Nội dung, bố cục và quyền sử dụng ảnh","Chỉ màu bàn phím","Chỉ số lượng phím gõ"],"correct":0,"explain":"Ghi nhớ: Nội dung, bố cục và quyền sử dụng ảnh."},{"type":"tl","q":"Sản phẩm hình ảnh số gồm chữ và hình để truyền tải thông điệp thường gọi là gì?","answer":"poster","accepted":["poster","áp phích","tranh cổ động"],"explain":"Đáp án tham khảo: poster."},{"type":"tl","q":"Muốn sửa thao tác vẽ vừa thực hiện, dùng lệnh gì?","answer":"undo","accepted":["undo","hoàn tác","ctrl+z","ctrl + z"],"explain":"Đáp án tham khảo: undo."}]}
+{
+  "v": 1,
+  "bank": "T5",
+  "term": 2,
+  "title": "Bài 9A: Sử dụng phần mềm đồ hoạ tạo sản phẩm số",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trong Paint, công cụ nào dùng để đưa dòng chữ lên tranh?",
+      "opts": [
+        "Eraser",
+        "Rotate",
+        "Text"
+      ],
+      "correct": 2,
+      "explain": "Text tạo phần chữ trên trang vẽ.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 9A, tr. 43–45 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Công cụ Rectangle tạo hình gì?",
+      "opts": [
+        "Hình chữ nhật",
+        "Đường cong",
+        "Hình ô van"
+      ],
+      "correct": 0,
+      "explain": "Rectangle dùng để vẽ các hình chữ nhật.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 9A, tr. 43–45 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Tên lệnh tạo bản sao vùng hình đã chọn là gì?",
+      "opts": [
+        "Cut",
+        "Copy",
+        "Delete"
+      ],
+      "correct": 1,
+      "explain": "Copy đưa bản sao của vùng chọn vào bộ nhớ tạm.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 9A, tr. 43–45 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Áp phích số thường kết hợp những dạng thông tin nào?",
+      "opts": [
+        "Chỉ âm thanh",
+        "Chỉ số tệp",
+        "Chữ và hình ảnh"
+      ],
+      "correct": 2,
+      "explain": "Chữ và hình phối hợp để truyền đạt thông điệp.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 9A, tr. 43–45 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Thiết kế tranh giới thiệu đảo Lại Sơn. Trước khi vẽ, nên xác định gì?",
+      "opts": [
+        "Thông điệp, hình chính và bố cục",
+        "Tên máy tính",
+        "Số ứng dụng đang mở"
+      ],
+      "correct": 0,
+      "explain": "Xác định nội dung trước giúp các chi tiết phục vụ cùng mục đích.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9A, tr. 43–45 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Dòng chữ xanh nhạt nằm trên nền trắng khó đọc. Cần điều chỉnh gì?",
+      "opts": [
+        "Tên thư mục",
+        "Màu chữ tương phản với nền",
+        "Âm lượng máy"
+      ],
+      "correct": 1,
+      "explain": "Độ tương phản tốt giúp thông điệp dễ nhìn.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9A, tr. 43–45 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Một hình cây bị đặt quá sát mép áp phích. Em nên làm gì?",
+      "opts": [
+        "Tô màu cả trang",
+        "Đổi ngày của máy tính",
+        "Chọn vùng hình và bố trí lại"
+      ],
+      "correct": 2,
+      "explain": "Bố trí lại vùng hình giúp cân đối sản phẩm.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9A, tr. 43–45 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Muốn dùng cùng một biểu tượng cá ở hai góc tranh, thao tác nào tiết kiệm thời gian?",
+      "opts": [
+        "Chọn, sao chép và dán hình",
+        "Vẽ lại toàn bộ trang",
+        "Xóa hình đã có"
+      ],
+      "correct": 0,
+      "explain": "Sao chép giữ hình gốc và tạo thêm hình tương tự.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9A, tr. 43–45 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Áp phích tuyên truyền giữ sạch bãi biển có một hình không liên quan. Em nên làm gì?",
+      "opts": [
+        "Thêm nhiều hình không liên quan",
+        "Bỏ hoặc thay bằng hình đúng chủ đề",
+        "Chỉ đổi tên tệp"
+      ],
+      "correct": 1,
+      "explain": "Mỗi chi tiết nên hỗ trợ thông điệp chính của sản phẩm.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9A, tr. 43–45 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em đã hoàn thành thiệp, muốn giữ bản cũ và tạo phiên bản khác. Dùng cách nào?",
+      "opts": [
+        "Save đè lên bản cũ",
+        "Delete tệp gốc",
+        "Save As với tên mới"
+      ],
+      "correct": 2,
+      "explain": "Lưu tên khác giữ được bản trước để đối chiếu.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9A, tr. 43–45 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Nhập tên công cụ tiếng Anh để thêm chữ vào sản phẩm Paint.",
+      "answer": "Text",
+      "accepted": [
+        "Text"
+      ],
+      "explain": "Text tạo dòng chữ truyền tải nội dung của sản phẩm.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9A, tr. 43–45 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Gõ lệnh tiếng Anh để dán vùng ảnh đã sao chép.",
+      "answer": "Paste",
+      "accepted": [
+        "Paste",
+        "Ctrl+V",
+        "Ctrl + V"
+      ],
+      "explain": "Paste đưa bản sao trong bộ nhớ tạm lên trang vẽ.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9A, tr. 43–45 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Muốn sửa thao tác vừa thực hiện trên áp phích, dùng lệnh nào?",
+      "answer": "Undo",
+      "accepted": [
+        "Undo",
+        "hoàn tác",
+        "Ctrl+Z",
+        "Ctrl + Z"
+      ],
+      "explain": "Undo khôi phục trạng thái ngay trước thao tác vừa làm.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9A, tr. 43–45 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Muốn lưu một phiên bản tranh với tên mới và giữ bản cũ, dùng lệnh nào?",
+      "answer": "Save As",
+      "accepted": [
+        "Save As",
+        "Save as",
+        "Lưu thành",
+        "Lưu với tên khác"
+      ],
+      "explain": "Save As tạo tệp mới thay vì ghi đè tệp ban đầu.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 9A, tr. 43–45 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    }
+  ]
+}

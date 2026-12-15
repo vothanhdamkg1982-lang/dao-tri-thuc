@@ -21,7 +21,7 @@ function dttDrawer(open,restore=false){
  else if(restore&&dttMobile.matches)$('dttMenuToggle').focus();
 }
 function dttMark(){
- let active=({manage:'library',questionEditor:'library',editor:'library',lessons:'lessons',lessonEditor:'lessons',lessonShare:'lessons',rosters:'rosters',wheel:'wheel',cloud:'cloud',result:'play',quiz:'play',history:'history',backup:'backup'})[screen]||dttActive;
+ let active=({manage:'library',questionEditor:'library',editor:'library',lessons:'lessons',lessonEditor:'lessons',lessonShare:'lessons',rosters:'rosters',wheel:'wheel',cloud:'cloud',result:'play',quiz:'play',history:'history',backup:'backup',quality:'quality'})[screen]||dttActive;
  if(screen==='manage'&&dttActive==='backup'&&$('qmBackup'))active='backup';
  if(screen==='home'&&!['overview','play','settings'].includes(active))active='overview';
  if(screen==='home')dttActive=active;
@@ -38,7 +38,7 @@ function dttNavigate(key){
   const dest=key==='overview'?'dttOverview':'dttSetup';
   requestAnimationFrame(()=>{if(key==='overview')window.scrollTo(0,0);else {$(dest)?.scrollIntoView({block:'start'});if(key==='settings')$('voiceSelect')?.focus({preventScroll:true});}});
  }else{
-  const action={library:openQuestionBank,lessons:lessonManager,rosters:rosterPage,wheel:wheelPage,history:reportPage,cloud:dttRender,backup:dttDataCenter}[key];
+  const action={library:openQuestionBank,lessons:lessonManager,rosters:rosterPage,wheel:wheelPage,history:reportPage,cloud:dttRender,backup:dttDataCenter,quality:dttQualityPage}[key];
   if(action){nav(action);window.scrollTo(0,0);if(dttMobile.matches&&key!=='backup')app.focus({preventScroll:true});}
  }
  dttMark();

@@ -6,111 +6,223 @@
   "questions": [
     {
       "type": "mc",
-      "q": "Video chuyển bước quá nhanh, em làm gì?",
+      "q": "Thanh tiến trình video dùng để làm gì?",
       "opts": [
-        "Tắt máy ngay",
-        "Tạm dừng hoặc tua lại đoạn cần xem",
-        "Làm ngẫu nhiên"
+        "Chuyển tới thời điểm khác trong video",
+        "Đổi tên video",
+        "Tạo tệp văn bản"
       ],
-      "correct": 1,
-      "explain": "Ghi nhớ: Tạm dừng hoặc tua lại đoạn cần xem."
+      "correct": 0,
+      "explain": "Kéo thanh tiến trình cho phép xem lại hoặc chuyển đoạn.",
+      "level": 1,
+      "sourceRef": "Tin học 5 HK II, Bài 8B; phạm vi ma trận đề nhánh B 2026–2027; câu tự biên soạn, chờ thẩm định.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
     },
     {
       "type": "mc",
-      "q": "Để sản phẩm dùng được lâu, cần kiểm tra gì?",
+      "q": "Cấu trúc thực hiện các lệnh lần lượt gọi là gì?",
       "opts": [
-        "Chỉ tên video",
-        "Mối nối chắc, mép an toàn và đúng công dụng",
-        "Chỉ màu sắc"
+        "Rẽ nhánh",
+        "Tuần tự",
+        "Lặp"
       ],
       "correct": 1,
-      "explain": "Ghi nhớ: Mối nối chắc, mép an toàn và đúng công dụng."
+      "explain": "Tuần tự thực hiện mỗi lệnh theo thứ tự đã xác định.",
+      "level": 1,
+      "sourceRef": "Tin học 5 HK II, Bài 10; phạm vi ma trận đề nhánh B 2026–2027; câu tự biên soạn, chờ thẩm định.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
     },
     {
       "type": "mc",
-      "q": "Nhân vật di chuyển 20 bước rồi lùi 5 bước trên một đường. Vị trí cuối cách điểm đầu bao nhiêu bước?",
+      "q": "Khối lặp lại 6 trong Scratch biểu thị điều gì?",
       "opts": [
-        "5 bước theo hướng ngược",
-        "15 bước theo hướng ban đầu",
-        "25 bước"
+        "Thực hiện thân vòng lặp 6 lần",
+        "Chờ 6 phút",
+        "Chọn 6 nhân vật"
       ],
-      "correct": 1,
-      "explain": "Ghi nhớ: 15 bước theo hướng ban đầu."
+      "correct": 0,
+      "explain": "Con số trong khối xác định số lần thực hiện thân lặp.",
+      "level": 1,
+      "sourceRef": "Tin học 5 HK II, Bài 11; phạm vi ma trận đề nhánh B 2026–2027; câu tự biên soạn, chờ thẩm định.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
     },
     {
       "type": "mc",
-      "q": "Lặp 5 lần lệnh tăng 2 đơn vị, ban đầu là 0. Kết quả?",
+      "q": "Nhóm ghi ra nhân vật, thứ tự hành động và cảnh kết thúc trước khi ghép khối lệnh. Nhóm đang lập tài liệu gì?",
       "opts": [
-        "7",
+        "Tên tệp",
+        "Kịch bản",
+        "Hộp màu"
+      ],
+      "correct": 1,
+      "explain": "Bản mô tả các hành động và diễn biến là kịch bản của chương trình.",
+      "level": 1,
+      "sourceRef": "Tin học 5 HK II, Bài 16; phạm vi ma trận đề nhánh B 2026–2027; câu tự biên soạn, chờ thẩm định.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "mc",
+      "q": "Em chưa nhìn rõ cách gấp ở giây 40. Công cụ nào giúp quay lại đoạn đó?",
+      "opts": [
+        "Nút video tiếp theo",
+        "Thanh tiến trình",
+        "Nút tắt tiếng"
+      ],
+      "correct": 1,
+      "explain": "Thanh tiến trình đưa video về thời điểm cần quan sát.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK II, Bài 8B; phạm vi ma trận đề nhánh B 2026–2027; câu tự biên soạn, chờ thẩm định.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "mc",
+      "q": "Sau khi làm hộp đựng giấy, em thử đặt giấy vào và phát hiện mối dán bị bung. Nên làm gì?",
+      "opts": [
+        "Gia cố mối dán rồi thử lại",
+        "Chỉ chụp ảnh để nộp",
+        "Bỏ qua vì hộp đã đẹp"
+      ],
+      "correct": 0,
+      "explain": "Thử công dụng giúp phát hiện phần cần sửa trước khi sử dụng.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK II, Bài 9B; phạm vi ma trận đề nhánh B 2026–2027; câu tự biên soạn, chờ thẩm định.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "mc",
+      "q": "Trong Scratch, nhân vật nói “Xin chào”, đợi 2 giây rồi đổi trang phục. Hành động nào xảy ra ngay sau khi đợi?",
+      "opts": [
+        "Nói “Xin chào”",
+        "Đổi trang phục",
+        "Quay về vị trí ban đầu"
+      ],
+      "correct": 1,
+      "explain": "Các khối lệnh nối tiếp được thực hiện theo thứ tự; sau lệnh đợi là lệnh đổi trang phục.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK II, Bài 10; phạm vi ma trận đề nhánh B 2026–2027; câu tự biên soạn, chờ thẩm định.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "mc",
+      "q": "Lặp 3 lần khối di chuyển 8 bước cùng hướng, không chạm biên. Tổng số bước?",
+      "opts": [
+        "11",
+        "24",
+        "8"
+      ],
+      "correct": 1,
+      "explain": "Mỗi lượt đi 8 bước nên 3 lượt đi 24 bước.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK II, Bài 11; phạm vi ma trận đề nhánh B 2026–2027; câu tự biên soạn, chờ thẩm định.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "mc",
+      "q": "Bút đang đặt xuống; lặp 4 lần đi 15 bước và quay 90 độ theo cùng chiều. Muốn cạnh dài 25 bước, sửa gì?",
+      "opts": [
+        "Thay 15 bằng 25, giữ số lần và góc",
+        "Thay 4 bằng 25",
+        "Thay 90 bằng 25"
+      ],
+      "correct": 0,
+      "explain": "Độ dài cạnh phụ thuộc số bước, không phụ thuộc số cạnh.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK II, Bài 12; phạm vi ma trận đề nhánh B 2026–2027; câu tự biên soạn, chờ thẩm định.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "mc",
+      "q": "Trò chơi chỉ cấp huy hiệu khi đạt ít nhất 12 sao. Điều kiện nào đúng?",
+      "opts": [
+        "Sao < 12",
+        "Sao = 0",
+        "Sao > 11 (số sao nguyên)"
+      ],
+      "correct": 2,
+      "explain": "Với số sao nguyên, lớn hơn 11 tương đương ít nhất 12.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK II, Bài 13; phạm vi ma trận đề nhánh B 2026–2027; câu tự biên soạn, chờ thẩm định.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "mc",
+      "q": "Biến Số cá là 11, thay đổi một lượng -3 hai lần. Giá trị cuối là bao nhiêu?",
+      "opts": [
+        "8",
+        "17",
+        "5"
+      ],
+      "correct": 2,
+      "explain": "Mỗi lần giảm 3, sau hai lần còn 11 - 3 - 3 = 5.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK II, Bài 14; phạm vi ma trận đề nhánh B 2026–2027; câu tự biên soạn, chờ thẩm định.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "mc",
+      "q": "Trong Scratch, khối nhân có hai ô. Ô thứ nhất là biến Số hộp có giá trị 4, ô thứ hai là số 6. Khối cho kết quả nào?",
+      "opts": [
         "10",
-        "2"
+        "24",
+        "46"
       ],
       "correct": 1,
-      "explain": "Ghi nhớ: 10."
-    },
-    {
-      "type": "mc",
-      "q": "Muốn hình vuông lớn gấp đôi cạnh 30 bước, sửa gì?",
-      "opts": [
-        "Số bước thành 60, giữ 4 lần và góc 90",
-        "Số lần thành 8",
-        "Góc quay thành 180"
-      ],
-      "correct": 0,
-      "explain": "Ghi nhớ: Số bước thành 60, giữ 4 lần và góc 90."
-    },
-    {
-      "type": "mc",
-      "q": "Điều kiện kiểm tra điểm sai khiến trò chơi báo thắng sớm. Nên sửa gì?",
-      "opts": [
-        "Tăng âm lượng",
-        "Biểu thức điều kiện và kiểm thử lại",
-        "Chỉ đổi ảnh nhân vật"
-      ],
-      "correct": 1,
-      "explain": "Ghi nhớ: Biểu thức điều kiện và kiểm thử lại."
-    },
-    {
-      "type": "mc",
-      "q": "Điểm ban đầu 5, thay đổi thêm -1 hai lần. Kết quả?",
-      "opts": [
-        "3",
-        "4",
-        "7"
-      ],
-      "correct": 0,
-      "explain": "Ghi nhớ: 3."
-    },
-    {
-      "type": "mc",
-      "q": "Trò chơi có điểm tăng khi trả lời đúng. Cần kết hợp gì?",
-      "opts": [
-        "Chỉ lệnh đổi màu",
-        "Biến điểm và điều kiện trả lời đúng",
-        "Chỉ phông nền"
-      ],
-      "correct": 1,
-      "explain": "Ghi nhớ: Biến điểm và điều kiện trả lời đúng."
+      "explain": "Khối nhân lấy giá trị của biến là 4 nhân với 6, được 24.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK II, Bài 15; phạm vi ma trận đề nhánh B 2026–2027; câu tự biên soạn, chờ thẩm định.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
     },
     {
       "type": "tl",
-      "q": "Biến n=7. Giá trị biểu thức n nhân 2 là bao nhiêu?",
+      "q": "Điền số nguyên vào điều kiện Sao > … để tương đương đạt ít nhất 7 sao.",
+      "answer": "6",
+      "accepted": [
+        "6",
+        "sáu"
+      ],
+      "explain": "Vì số sao nguyên, lớn hơn 6 nghĩa là từ 7 trở lên.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK II, Bài 13; phạm vi ma trận đề nhánh B 2026–2027; câu tự biên soạn, chờ thẩm định.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "tl",
+      "q": "Biến x ban đầu bằng 3. Lặp 4 lần khối thay đổi x một lượng 2. Nhập kết quả.",
+      "answer": "11",
+      "accepted": [
+        "11",
+        "mười một"
+      ],
+      "explain": "Giá trị cuối là 3 + 4 nhân 2 = 11.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK II, Bài 14; phạm vi ma trận đề nhánh B 2026–2027; câu tự biên soạn, chờ thẩm định.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
+    },
+    {
+      "type": "tl",
+      "q": "Khối cộng nhận kết quả của 4 * 3 ở ô đầu và số 2 ở ô sau. Nhập kết quả.",
       "answer": "14",
       "accepted": [
         "14",
         "mười bốn"
       ],
-      "explain": "Đáp án tham khảo: 14."
+      "explain": "Khối nhân tính 12 trước, rồi cộng 2 thành 14.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK II, Bài 15; phạm vi ma trận đề nhánh B 2026–2027; câu tự biên soạn, chờ thẩm định.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
     },
     {
       "type": "tl",
-      "q": "Bản mô tả nhân vật, hành động và diễn biến trước khi viết chương trình gọi là gì?",
-      "answer": "kịch bản",
+      "q": "Trò chơi khởi tạo điểm 0. Mỗi lần chạm sao hợp lệ tăng 2 điểm. Chạm đúng 3 lần, nhập điểm cuối.",
+      "answer": "6",
       "accepted": [
-        "kịch bản",
-        "kịch bản chương trình"
+        "6",
+        "sáu"
       ],
-      "explain": "Đáp án tham khảo: kịch bản."
+      "explain": "Mỗi sự kiện hợp lệ tăng 2, tổng là 3 nhân 2.",
+      "level": 2,
+      "sourceRef": "Tin học 5 HK II, Bài 16; phạm vi ma trận đề nhánh B 2026–2027; câu tự biên soạn, chờ thẩm định.",
+      "reviewStatus": "DRAFT_REVIEW_BANK"
     }
   ]
 }

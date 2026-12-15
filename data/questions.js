@@ -1,118 +1,118 @@
-// Ngân hàng gốc học kỳ I. Mỗi bộ gồm 10 câu. Học kỳ II được khởi tạo trong state.js.
+// Sáu bộ luyện tập mặc định HK I; không chứa đề gốc. Dữ liệu đã lưu riêng không tự ghi đè.
 const ORIGINAL = [
   {
     "id": "T3",
     "subject": "Tin học",
     "grade": 3,
-    "source": "ĐỀ KIỂM TRA HK 1 MÔN TIN HỌC LỚP 3 NĂM 2026-2027.docx",
+    "source": "Bộ luyện tập HK I từ học liệu ôn tập RC2.4a–RC2.6; chờ giáo viên duyệt, không phải đề kiểm tra.",
     "questions": [
       {
         "id": 1,
         "type": "mc",
-        "q": "Khi đi trên tàu hoặc đi dọc bờ biển, em thấy biển báo \"Cấm đổ rác xuống biển\". Thông tin này thuộc dạng nào?",
+        "q": "Tiếng trống báo giờ vào học là dạng thông tin nào?",
         "opts": [
-          "Dạng âm thanh",
-          "Dạng hình ảnh (chữ viết, ký hiệu)",
-          "Dạng video"
+          "Âm thanh",
+          "Hình ảnh",
+          "Chữ"
         ],
-        "correct": 1,
-        "explain": "Biển báo truyền thông tin bằng chữ viết và kí hiệu nhìn thấy được."
+        "correct": 0,
+        "explain": "Em nhận biết tiếng trống bằng tai."
       },
       {
         "id": 2,
         "type": "mc",
-        "q": "Bộ phận nào của máy tính dùng để nhập thông tin (như gõ tên em hoặc gửi tin nhắn)?",
+        "q": "Thiết bị nào dùng để gõ chữ vào máy tính?",
         "opts": [
-          "Màn hình",
+          "Loa",
           "Bàn phím",
-          "Loa"
+          "Màn hình thường"
         ],
         "correct": 1,
-        "explain": "Bàn phím dùng để nhập chữ, số và các kí hiệu."
+        "explain": "Bàn phím đưa kí tự vào máy tính."
       },
       {
         "id": 3,
         "type": "mc",
-        "q": "Trong phòng máy tính, nếu phát hiện dây điện có mùi khét hoặc bốc khói, em nên làm gì?",
+        "q": "Hai ngón trỏ khi đặt tay ở vị trí xuất phát nằm trên hai phím nào?",
         "opts": [
-          "Báo ngay cho thầy cô hoặc người lớn",
-          "Tự ý rút dây điện ra",
-          "Dùng khăn ướt lau dây điện"
+          "A và L",
+          "Q và P",
+          "F và J"
         ],
-        "correct": 0,
-        "explain": "Không tự xử lí dây điện có dấu hiệu nguy hiểm; cần báo người lớn."
+        "correct": 2,
+        "explain": "F và J có gờ giúp xác định vị trí ngón trỏ."
       },
       {
         "id": 4,
         "type": "mc",
-        "q": "Khi em bấm số 3 trên điều khiển ti vi để xem kênh số 3, bộ phận xử lí trong ti vi đã làm gì?",
+        "q": "Một bài hát và bức ảnh trên Internet thuộc hai dạng thông tin nào?",
         "opts": [
-          "Tự động tắt màn hình.",
-          "Nhận thông tin số 3 và quyết định chuyển sang kênh số 3.",
-          "Tăng âm lượng lên mức tối đa."
+          "Âm thanh và hình ảnh",
+          "Chỉ chữ",
+          "Chỉ âm thanh"
         ],
-        "correct": 1,
-        "explain": "Ti vi nhận tín hiệu từ điều khiển và xử lí để chuyển kênh."
+        "correct": 0,
+        "explain": "Bài hát nghe được, bức ảnh nhìn được."
       },
       {
         "id": 5,
         "type": "mc",
-        "q": "Những loại thông tin nào sau đây em có thể tìm thấy trên Internet?",
+        "q": "Em thấy thông báo thư viện đóng cửa nên đổi giờ đến. Đâu là thông tin nhận được?",
         "opts": [
-          "Lịch thủy triều, dự báo thời tiết biển",
-          "Tất cả các đáp án trên",
-          "Video về các loài cá đại dương"
+          "Việc đổi giờ đến",
+          "Thông báo thư viện đóng cửa",
+          "Việc chuẩn bị sách"
         ],
         "correct": 1,
-        "explain": "Cả thông tin dự báo thời tiết, lịch thủy triều và video đều có thể tìm thấy trên Internet."
+        "explain": "Thông tin là căn cứ để đưa ra quyết định đổi giờ."
       },
       {
         "id": 6,
         "type": "mc",
-        "q": "Khi thấy sóng biển vỗ mạnh và bầu trời tối sầm lại (âm u), bạn Nam quyết định không đi ra bờ biển chơi. Thông tin nào giúp Nam ra quyết định đó?",
+        "q": "Em nhấn nút giảm âm lượng trên điều khiển ti vi. Kết quả xử lí là gì?",
         "opts": [
-          "Bạn bè nhắc Nam",
-          "Bầu trời âm u và sóng mạnh",
-          "Nam sợ bị ướt áo"
+          "Nút bấm đổi chỗ",
+          "Màn hình tắt hẳn",
+          "Âm lượng nhỏ đi"
         ],
-        "correct": 1,
-        "explain": "Sóng mạnh và bầu trời âm u là thông tin Nam quan sát được."
+        "correct": 2,
+        "explain": "Ti vi xử lí tín hiệu và giảm âm lượng."
       },
       {
         "id": 7,
         "type": "mc",
-        "q": "Khi thả diều trên bãi cát, thông tin \"dây diều bị chùng\" giúp em xử lý để đưa ra quyết định nào?",
+        "q": "Khi phát hiện dây điện máy tính bị hở, em cần làm gì?",
         "opts": [
-          "Thả diều nơi nhiều gió",
-          "Chạy ngược chiều gió để làm căng dây",
-          "Buông tay cho diều bay đi"
+          "Không chạm vào, báo giáo viên",
+          "Dùng tay kiểm tra",
+          "Tiếp tục sử dụng"
         ],
-        "correct": 1,
-        "explain": "Theo đáp án đề gốc, chạy ngược chiều gió giúp làm căng dây diều; chỉ chơi ở nơi an toàn."
+        "correct": 0,
+        "explain": "Dây điện hở có thể gây điện giật; cần người lớn xử lí."
       },
       {
         "id": 8,
         "type": "mc",
-        "q": "Đặc điểm nào sau đây KHÔNG đúng khi nói về thông tin trên Internet?",
+        "q": "Bạn đọc hai thông tin trái ngược nhau trên Internet. Em khuyên bạn thế nào?",
         "opts": [
-          "Luôn luôn đáng tin cậy",
-          "Đa dạng và phong phú",
-          "Chứa một số nội dung không phù hợp"
+          "Tin ngay thông tin đầu tiên",
+          "Nhờ người lớn hướng dẫn kiểm tra nguồn",
+          "Tin trang có nhiều màu hơn"
         ],
-        "correct": 0,
-        "explain": "Thông tin trên Internet cần được kiểm tra vì không phải thông tin nào cũng đúng."
+        "correct": 1,
+        "explain": "Thông tin trên Internet không phải lúc nào cũng chính xác."
       },
       {
         "id": 9,
         "type": "tl",
-        "q": "Thông tin giúp con người có hiểu biết và đưa ra ________ phù hợp trong cuộc sống hằng ngày.",
-        "answer": "Quyết định"
+        "q": "Điền từ: Từ thông tin nhận được, em có thể đưa ra … phù hợp.",
+        "answer": "quyết định"
       },
       {
         "id": 10,
         "type": "tl",
-        "q": "Sau khi gõ phím xong, em cần đưa các ngón tay về vị trí xuất phát trên ________",
-        "answer": "Hàng phím cơ sở"
+        "q": "Tên hàng phím chứa các phím F và J là gì?",
+        "answer": "hàng phím cơ sở"
       }
     ]
   },
@@ -120,114 +120,114 @@ const ORIGINAL = [
     "id": "T4",
     "subject": "Tin học",
     "grade": 4,
-    "source": "ĐỀ KIỂM TRA HK 1 MÔN TIN HỌC LỚP 4 NĂM 2026-2027.docx",
+    "source": "Bộ luyện tập HK I từ học liệu ôn tập RC2.4a–RC2.6; chờ giáo viên duyệt, không phải đề kiểm tra.",
     "questions": [
       {
         "id": 1,
         "type": "mc",
-        "q": "Trong các lựa chọn sau, thiết bị nào là phần cứng của máy tính?",
+        "q": "Thiết bị nào là phần cứng của máy tính xách tay?",
         "opts": [
-          "Ứng dụng luyện gõ bàn phím",
-          "Máy in",
-          "Trò chơi điện tử"
+          "Chương trình vẽ",
+          "Màn hình",
+          "Ứng dụng đọc sách"
         ],
         "correct": 1,
-        "explain": "Máy in là thiết bị vật lí, thuộc phần cứng."
+        "explain": "Màn hình là bộ phận vật lí của máy tính."
       },
       {
         "id": 2,
         "type": "mc",
-        "q": "Khi thực hiện gõ các phím số xong, em nên đặt các ngón tay về vị trí xuất phát ở hàng phím nào?",
+        "q": "Ngón nào đặt ở phím J khi bắt đầu gõ đúng cách?",
         "opts": [
-          "Hàng phím số",
-          "Hàng phím cơ sở",
-          "Hàng phím trên"
+          "Ngón giữa tay trái",
+          "Ngón út tay phải",
+          "Ngón trỏ tay phải"
         ],
-        "correct": 1,
-        "explain": "Hàng phím cơ sở là vị trí đặt ngón tay xuất phát."
+        "correct": 2,
+        "explain": "Phím J có gờ định vị cho ngón trỏ phải."
       },
       {
         "id": 3,
         "type": "mc",
-        "q": "Trên các trang web về du lịch biển đảo, thông tin thường được thể hiện dưới dạng nào?",
+        "q": "Một bản thu tiếng chim trên web thuộc loại thông tin nào?",
         "opts": [
-          "Chỉ có văn bản (chữ viết)",
-          "Văn bản, hình ảnh, âm thanh và video",
-          "Chỉ có video"
+          "Âm thanh",
+          "Văn bản",
+          "Hình ảnh tĩnh"
         ],
-        "correct": 1,
-        "explain": "Trang web có thể kết hợp nhiều dạng thông tin."
+        "correct": 0,
+        "explain": "Bản thu được tiếp nhận qua thính giác."
       },
       {
         "id": 4,
         "type": "mc",
-        "q": "Để tìm kiếm thông tin về \"Lễ hội Nghinh Ông\" trên mạng Internet, từ khóa nào sau đây là phù hợp nhất?",
+        "q": "Tên nào là công cụ tìm kiếm thông tin trên Internet?",
         "opts": [
-          "Lễ hội",
-          "Nghinh Ông",
-          "Lễ hội Nghinh Ông"
+          "Notepad",
+          "Bing",
+          "Paint"
         ],
-        "correct": 2,
-        "explain": "Từ khóa đầy đủ và cụ thể giúp tìm đúng chủ đề."
+        "correct": 1,
+        "explain": "Bing cung cấp dịch vụ tìm kiếm thông tin trên mạng."
       },
       {
         "id": 5,
         "type": "mc",
-        "q": "Thao tác đúng để thực hiện sao chép (copy) một tập tin ảnh từ thư mục này sang thư mục khác là?",
+        "q": "Máy có micro nhưng chưa có ứng dụng ghi âm. Cần bổ sung gì để thu tiếng?",
         "opts": [
-          "Cut → Paste",
-          "Copy → Paste",
-          "Delete → Paste"
+          "Một màn hình mới",
+          "Một máy in",
+          "Phần mềm ghi âm thích hợp"
         ],
-        "correct": 1,
-        "explain": "Copy tạo bản sao, Paste dán bản sao vào vị trí mới."
+        "correct": 2,
+        "explain": "Phần cứng thu tiếng và phần mềm ghi âm phối hợp thực hiện nhiệm vụ."
       },
       {
         "id": 6,
         "type": "mc",
-        "q": "Trong các phần mềm dưới đây, phần mềm nào thường phải trả phí để sử dụng đầy đủ các tính năng?",
+        "q": "Sau khi ngón trỏ trái vươn lên gõ số 4, em đặt ngón đó về đâu?",
         "opts": [
-          "Unikey",
-          "Microsoft Word",
-          "Kiran's Typing Tutor"
+          "Phím F",
+          "Phím J",
+          "Phím số 4"
         ],
-        "correct": 1,
-        "explain": "Microsoft Word thường cần giấy phép phù hợp để sử dụng đầy đủ tính năng."
+        "correct": 0,
+        "explain": "Ngón trỏ trái trở về phím F ở hàng cơ sở."
       },
       {
         "id": 7,
         "type": "mc",
-        "q": "Tại sao chúng ta cần sử dụng các phần mềm có bản quyền hợp pháp?",
+        "q": "Một trang giới thiệu khu bảo tồn có ảnh, lời kể và đoạn chữ. Nhận xét nào đúng?",
         "opts": [
-          "Để máy tính chạy nhanh hơn",
-          "Tránh vi phạm pháp luật và đảm bảo an toàn cho máy tính",
-          "Để tiết kiệm dung lượng ổ đĩa"
+          "Trang chỉ có âm thanh",
+          "Trang kết hợp nhiều dạng thông tin",
+          "Trang chỉ có thông tin hình ảnh"
         ],
         "correct": 1,
-        "explain": "Sử dụng phần mềm hợp pháp giúp tôn trọng bản quyền và giảm rủi ro bảo mật."
+        "explain": "Trang web có thể kết hợp các dạng thông tin để giới thiệu nội dung."
       },
       {
         "id": 8,
         "type": "mc",
-        "q": "Khi đang xem một trang web, nếu con trỏ chuột đổi hình dạng (thường thành hình bàn tay), điều này có nghĩa là gì?",
+        "q": "Em nháy dòng “Xem lịch hoạt động” và mở được trang khác. Dòng đó có gì?",
         "opts": [
-          "Trang web đang bị lỗi",
-          "Máy tính của em đang bị nhiễm virus",
-          "Tại vị trí đó có chứa siêu liên kết (để chuyển sang trang khác)"
+          "Tên tệp đã xóa",
+          "Lỗi màn hình",
+          "Siêu liên kết"
         ],
         "correct": 2,
-        "explain": "Hình bàn tay thường xuất hiện khi trỏ vào siêu liên kết."
+        "explain": "Siêu liên kết dẫn tới địa chỉ hoặc vị trí khác khi nháy vào."
       },
       {
         "id": 9,
         "type": "tl",
-        "q": "Khi di chuyển con trỏ chuột vào một siêu liên kết trên trang web, con trỏ chuột thường chuyển thành hình ________",
-        "answer": "bàn tay chỉ ngón trỏ"
+        "q": "Khi trỏ chuột lên một liên kết, con trỏ thường có hình gì?",
+        "answer": "bàn tay"
       },
       {
         "id": 10,
         "type": "tl",
-        "q": "Để tìm kiếm thông tin trên Internet nhanh và chính xác, em nên nhập các ________ ngắn gọn, rõ nghĩa vào ô tìm kiếm.",
+        "q": "Điền từ: Cụm từ nhập vào ô tìm kiếm gọi là …",
         "answer": "từ khóa"
       }
     ]
@@ -236,115 +236,115 @@ const ORIGINAL = [
     "id": "T5",
     "subject": "Tin học",
     "grade": 5,
-    "source": "ĐỀ KIỂM TRA HK 1 MÔN TIN HỌC LỚP 5 NĂM 2026-2027.docx",
+    "source": "Bộ luyện tập HK I từ học liệu ôn tập RC2.4a–RC2.6; chờ giáo viên duyệt, không phải đề kiểm tra.",
     "questions": [
       {
         "id": 1,
         "type": "mc",
-        "q": "Trong học tập và cuộc sống hằng ngày, máy tính có thể giúp em làm những việc gì?",
+        "q": "Máy tính có thể giúp em tạo sản phẩm số nào?",
         "opts": [
-          "Học tập, giải trí, nấu ăn giúp mẹ",
-          "Tìm kiếm thông tin, trao đổi công việc, chơi thể thao ngoài trời",
-          "Học tập, giải trí, hợp tác với bạn bè và tạo ra các sản phẩm số"
+          "Bài trình chiếu",
+          "Cây hoa đang sống",
+          "Chiếc bàn gỗ thật"
         ],
-        "correct": 2,
-        "explain": "Máy tính hỗ trợ nhiều hoạt động học tập, giải trí, hợp tác và tạo sản phẩm số."
+        "correct": 0,
+        "explain": "Bài trình chiếu là sản phẩm số được tạo trên máy tính."
       },
       {
         "id": 2,
         "type": "mc",
-        "q": "Khi muốn tìm kiếm thông tin về kết quả bóng đá trên website báo Thiếu niên Tiền phong và Nhi đồng, em nên chọn chủ đề nào?",
+        "q": "Website có các mục Khoa học, Thể thao và Giải trí. Để tìm bài về một cuộc thi robot, em nên chọn mục nào phù hợp nhất?",
         "opts": [
-          "Chuyển động",
-          "Học đường",
+          "Giải trí",
+          "Khoa học",
           "Thể thao"
         ],
-        "correct": 2,
-        "explain": "Kết quả bóng đá thuộc chủ đề thể thao."
+        "correct": 1,
+        "explain": "Cuộc thi robot liên quan tới khoa học và công nghệ; chọn chủ đề phù hợp giúp tìm nhanh hơn."
       },
       {
         "id": 3,
         "type": "mc",
-        "q": "Việc sắp xếp các tệp bài tập và thư mục theo cấu trúc cây hợp lý mang lại lợi ích gì?",
+        "q": "Trong cây thư mục, mục chứa các tệp và thư mục con được gọi là gì?",
         "opts": [
-          "Giúp máy tính của em chạy nhanh hơn",
-          "Giúp em tìm kiếm tệp và thư mục dễ dàng, nhanh chóng hơn",
-          "Giúp tiết kiệm dung lượng lưu trữ của ổ đĩa"
+          "Bàn phím",
+          "Đoạn văn",
+          "Thư mục"
         ],
-        "correct": 1,
-        "explain": "Cấu trúc cây giúp tổ chức tệp và thư mục dễ tìm."
+        "correct": 2,
+        "explain": "Thư mục có thể chứa tệp và thư mục khác."
       },
       {
         "id": 4,
         "type": "mc",
-        "q": "Em hiểu thế nào là \"Bản quyền nội dung thông tin\" trên Internet?",
+        "q": "Quyền của người sáng tạo đối với nội dung mình tạo ra được gọi là gì?",
         "opts": [
-          "Quyền của mọi người được tự do sao chép thông tin",
-          "Quyền của tác giả được phép hoặc không cho phép người khác sử dụng nội dung mình tạo ra",
-          "Quyền sở hữu chiếc máy tính đang sử dụng"
+          "Bản quyền",
+          "Từ khóa",
+          "Tên tệp"
         ],
-        "correct": 1,
-        "explain": "Tác giả có quyền đối với nội dung do mình tạo ra theo quy định."
+        "correct": 0,
+        "explain": "Bản quyền bảo vệ quyền của tác giả, chủ sở hữu."
       },
       {
         "id": 5,
         "type": "mc",
-        "q": "Mục đích chính của việc thực hiện định dạng kí tự trong một đoạn văn bản là gì?",
+        "q": "Em muốn tìm giờ tàu chạy để lập kế hoạch đi học. Nên làm gì với kết quả tìm kiếm?",
         "opts": [
-          "Để tăng tốc độ xử lý dữ liệu của máy tính",
-          "Để giảm dung lượng lưu trữ của tệp văn bản đó",
-          "Làm cho văn bản đẹp hơn, dễ đọc và giúp người xem dễ ghi nhớ nội dung"
+          "Chọn ngẫu nhiên một giờ",
+          "Đối chiếu lịch từ đơn vị vận tải đáng tin cậy",
+          "Chỉ xem ảnh đẹp nhất"
         ],
-        "correct": 2,
-        "explain": "Định dạng kí tự giúp nội dung rõ ràng, dễ đọc và nổi bật."
+        "correct": 1,
+        "explain": "Thông tin phù hợp và đáng tin cậy hỗ trợ quyết định."
       },
       {
         "id": 6,
         "type": "mc",
-        "q": "Thao tác nào giúp em tiết kiệm thời gian nhất khi cần soạn thảo những đoạn văn bản giống hệt nhau?",
+        "q": "Các tệp Toán và Tin học nằm lẫn nhau. Cách sắp xếp nào giúp tìm nhanh?",
         "opts": [
-          "Xóa đoạn cũ và gõ lại đoạn mới",
-          "Sử dụng lệnh Sao chép (Copy) và Dán (Paste)",
-          "Thay đổi màu chữ cho đoạn văn bản đó"
+          "Đổi tất cả tệp cùng một tên",
+          "Xóa các thư mục",
+          "Tạo thư mục theo môn và đặt tệp đúng nhóm"
         ],
-        "correct": 1,
-        "explain": "Sao chép và dán giúp dùng lại đoạn văn bản mà không phải gõ lại."
+        "correct": 2,
+        "explain": "Phân nhóm theo môn giúp tìm kiếm thuận tiện."
       },
       {
         "id": 7,
         "type": "mc",
-        "q": "Khi làm việc nhóm để hoàn thành bài tập về chủ đề \"Bảo vệ môi trường biển\", cách phân công nào sau đây là hiệu quả nhất?",
+        "q": "Em muốn dùng một ảnh của tác giả khác trong sản phẩm. Cần làm gì?",
         "opts": [
-          "Để cho một bạn giỏi nhất làm hết mọi việc",
-          "Phân công công việc dựa trên điểm mạnh của từng thành viên trong nhóm",
-          "Chia việc bằng cách bốc thăm ngẫu nhiên"
+          "Kiểm tra quyền sử dụng và ghi nguồn theo yêu cầu",
+          "Xóa tên tác giả rồi dùng",
+          "Mặc định mọi ảnh trên mạng đều được dùng"
         ],
-        "correct": 1,
-        "explain": "Phân công theo thế mạnh giúp các bạn phối hợp hiệu quả."
+        "correct": 0,
+        "explain": "Phải tôn trọng giấy phép và quyền tác giả."
       },
       {
         "id": 8,
         "type": "mc",
-        "q": "Hành vi nào sau đây được coi là vi phạm tính riêng tư của người khác?",
+        "q": "Tiêu đề văn bản chưa nổi bật. Em nên làm gì?",
         "opts": [
-          "Xin phép bạn trước khi muốn sử dụng bài viết của bạn",
-          "Tự ý đọc nhật ký hoặc tin nhắn của người khác khi chưa được cho phép",
-          "Ghi rõ tên tác giả khi trích dẫn thông tin từ sách, báo"
+          "Xóa tiêu đề",
+          "Chọn tiêu đề rồi định dạng đậm và cỡ chữ phù hợp",
+          "Đổi màu toàn bộ chữ thành màu nền"
         ],
         "correct": 1,
-        "explain": "Không tự ý đọc tin nhắn hoặc nhật ký riêng tư của người khác."
+        "explain": "Định dạng kí tự giúp làm nổi bật nội dung cần nhấn mạnh."
       },
       {
         "id": 9,
         "type": "tl",
-        "q": "Sắp xếp các thư mục và tệp theo cấu trúc phân cấp giúp lưu trữ và tìm kiếm thông tin trên máy tính một cách ________",
-        "answer": "khoa học và thuận tiện"
+        "q": "Lệnh tiếng Anh dùng để sao chép đoạn văn đã chọn là gì?",
+        "answer": "Copy"
       },
       {
         "id": 10,
         "type": "tl",
-        "q": "Khi sử dụng thông tin, hình ảnh hoặc sản phẩm số của người khác, em cần tôn trọng ________ và ghi rõ nguồn theo quy định.",
-        "answer": "bản quyền"
+        "q": "Bạn cho phép em dùng ảnh do bạn vẽ trong bài trình chiếu. Điền từ: Em cần ghi rõ … của ảnh.",
+        "answer": "nguồn"
       }
     ]
   },
@@ -352,115 +352,115 @@ const ORIGINAL = [
     "id": "C3",
     "subject": "Công nghệ",
     "grade": 3,
-    "source": "DE_CONG_NGHE_LOP_3_HK1_2026-2027_ROC_PHACH.docx",
+    "source": "Bộ luyện tập HK I từ học liệu ôn tập RC2.4a–RC2.6; chờ giáo viên duyệt, không phải đề kiểm tra.",
     "questions": [
       {
         "id": 1,
         "type": "mc",
-        "q": "Trong các vật sau đây, vật nào là sản phẩm công nghệ?",
+        "q": "Vật nào dưới đây do con người tạo ra để phục vụ đời sống?",
         "opts": [
-          "Vỏ ốc biển.",
-          "Chiếc đèn học.",
-          "Hòn đá."
+          "Quạt điện",
+          "Hòn đá tự nhiên",
+          "Cây mọc tự nhiên"
         ],
-        "correct": 1,
-        "explain": "Đèn học do con người tạo ra để phục vụ nhu cầu chiếu sáng."
+        "correct": 0,
+        "explain": "Quạt điện là sản phẩm công nghệ."
       },
       {
         "id": 2,
         "type": "mc",
-        "q": "Bộ phận nào của đèn học dùng để bật hoặc tắt đèn?",
+        "q": "Muốn tắt đèn học sau khi sử dụng, em tác động vào đâu?",
         "opts": [
-          "Công tắc.",
-          "Chụp đèn.",
-          "Đế đèn."
+          "Chụp đèn",
+          "Bóng đèn",
+          "Công tắc"
         ],
-        "correct": 0,
-        "explain": "Công tắc điều khiển việc bật, tắt đèn."
+        "correct": 2,
+        "explain": "Công tắc điều khiển bật hoặc tắt đèn."
       },
       {
         "id": 3,
         "type": "mc",
-        "q": "Bộ phận nào của quạt điện tạo ra gió khi quay?",
+        "q": "Khi quạt điện chạy, chi tiết nào làm không khí chuyển động?",
         "opts": [
-          "Lồng quạt.",
-          "Đế quạt.",
-          "Cánh quạt."
+          "Cánh quạt",
+          "Đế quạt",
+          "Dây nguồn"
         ],
-        "correct": 2,
+        "correct": 0,
         "explain": "Cánh quạt quay tạo luồng gió."
       },
       {
         "id": 4,
         "type": "mc",
-        "q": "Máy thu thanh (ra-đi-ô) có công dụng chính nào?",
+        "q": "Thiết bị nào dùng để thu và phát chương trình phát thanh?",
         "opts": [
-          "Chiếu sáng bàn học.",
-          "Thu và phát âm thanh của chương trình phát thanh.",
-          "Làm mát phòng."
+          "Máy thu thanh",
+          "Đèn học",
+          "Quạt điện"
         ],
-        "correct": 1,
-        "explain": "Máy thu thanh thu và phát âm thanh từ chương trình phát thanh."
+        "correct": 0,
+        "explain": "Máy thu thanh phát âm thanh của chương trình phát thanh."
       },
       {
         "id": 5,
         "type": "mc",
-        "q": "Lan muốn vừa nhìn hình ảnh vừa nghe lời giới thiệu về các loài cá. Thiết bị nào phù hợp nhất?",
+        "q": "Em muốn xem phim có cả hình ảnh và âm thanh. Thiết bị nào phù hợp?",
         "opts": [
-          "Máy thu thanh.",
-          "Quạt điện.",
-          "Máy thu hình (ti vi)."
+          "Máy thu thanh thông thường",
+          "Ti vi",
+          "Đèn học"
         ],
-        "correct": 2,
-        "explain": "Ti vi truyền tải cả hình ảnh và âm thanh."
+        "correct": 1,
+        "explain": "Ti vi có thể hiển thị hình ảnh và phát âm thanh."
       },
       {
         "id": 6,
         "type": "mc",
-        "q": "Khi học bài buổi tối, vì sao em không nên để ánh sáng đèn học chiếu thẳng vào mắt?",
+        "q": "Đèn học chiếu thẳng vào mắt làm em chói. Cần điều chỉnh thế nào?",
         "opts": [
-          "Vì ánh sáng chiếu thẳng vào mắt dễ gây chói.",
-          "Vì ánh sáng chiếu vào mắt giúp nhìn chữ rõ hơn.",
-          "Vì mắt sẽ quen dần với ánh sáng mạnh."
+          "Nhìn sát bóng đèn",
+          "Tăng độ chói",
+          "Hướng ánh sáng vào trang sách, tránh chiếu vào mắt"
         ],
-        "correct": 0,
-        "explain": "Ánh sáng chiếu trực tiếp vào mắt có thể gây chói."
+        "correct": 2,
+        "explain": "Ánh sáng cần chiếu phù hợp vào vùng học tập."
       },
       {
         "id": 7,
         "type": "mc",
-        "q": "Vì sao không được đưa ngón tay qua lồng quạt khi quạt đang chạy?",
+        "q": "Quạt đang quay, bạn muốn lấy giấy vướng gần lồng quạt. Nên làm gì?",
         "opts": [
-          "Vì có thể làm bẩn lồng quạt.",
-          "Vì cánh quạt đang quay có thể làm bị thương.",
-          "Vì có thể làm thay đổi hướng gió của quạt."
+          "Không đưa tay vào; báo người lớn xử lí",
+          "Luồn ngón tay qua lồng quạt",
+          "Tháo lồng quạt khi đang chạy"
         ],
-        "correct": 1,
-        "explain": "Cánh quạt đang quay có thể gây thương tích."
+        "correct": 0,
+        "explain": "Cánh quạt quay có thể gây thương tích."
       },
       {
         "id": 8,
         "type": "mc",
-        "q": "Trong lúc cả nhà đang xem ti vi, bà muốn nghỉ ngơi vì bị mệt. Em vẫn muốn xem tiếp. Em nên làm gì?",
+        "q": "Cả nhà cần nghỉ ngơi nhưng ti vi đang phát lớn. Em nên làm gì?",
         "opts": [
-          "Tăng âm lượng để nghe rõ hơn.",
-          "Chuyển sang kênh khác nhưng giữ âm lượng lớn.",
-          "Giảm âm lượng vừa đủ nghe hoặc tắt ti vi nếu cần."
+          "Tăng âm lượng",
+          "Giảm âm lượng hoặc tắt ti vi phù hợp",
+          "Để ti vi lớn rồi rời phòng"
         ],
-        "correct": 2,
-        "explain": "Giảm âm lượng hoặc tắt ti vi để không ảnh hưởng đến người cần nghỉ ngơi."
+        "correct": 1,
+        "explain": "Sử dụng ti vi văn minh, không gây ảnh hưởng người khác."
       },
       {
         "id": 9,
         "type": "tl",
-        "q": "Sau cơn mưa, em thấy ổ cắm điện gần cửa sổ bị nước mưa làm ướt. Em sẽ làm gì để giữ an toàn?",
-        "answer": "Không chạm vào ổ cắm điện bị ướt và báo ngay cho người lớn."
+        "q": "Bộ phận của đèn học dùng để che và hướng ánh sáng gọi là gì?",
+        "answer": "chụp đèn"
       },
       {
         "id": 10,
         "type": "tl",
-        "q": "Tan học, em thấy quạt điện ở lớp vẫn chạy nhưng không còn ai cần dùng. Em sẽ làm gì để tránh lãng phí điện?",
-        "answer": "Tắt quạt bằng công tắc hoặc nút điều khiển an toàn (khi tay khô, nếu được phép); nếu không thể tự tắt an toàn thì báo thầy cô để tắt quạt."
+        "q": "Tên bộ phận bao quanh cánh quạt để bảo vệ người dùng là gì?",
+        "answer": "lồng quạt"
       }
     ]
   },
@@ -468,115 +468,115 @@ const ORIGINAL = [
     "id": "C4",
     "subject": "Công nghệ",
     "grade": 4,
-    "source": "DE_CONG_NGHE_LOP_4_HK1_2026-2027_ROC_PHACH.docx",
+    "source": "Bộ luyện tập HK I từ học liệu ôn tập RC2.4a–RC2.6; chờ giáo viên duyệt, không phải đề kiểm tra.",
     "questions": [
       {
         "id": 1,
         "type": "mc",
-        "q": "Hoa và cây cảnh được trồng trong sân trường chủ yếu để làm gì?",
+        "q": "Hoa và cây cảnh trong lớp học có thể đem lại lợi ích nào?",
         "opts": [
-          "Làm đẹp cảnh quan.",
-          "Làm tăng lượng rác thải.",
-          "Che kín mọi lối đi."
+          "Làm không gian đẹp hơn",
+          "Làm tắc mọi lối đi",
+          "Tạo thêm rác"
         ],
         "correct": 0,
-        "explain": "Hoa và cây cảnh làm đẹp không gian sống và học tập."
+        "explain": "Hoa và cây cảnh giúp làm đẹp không gian."
       },
       {
         "id": 2,
         "type": "mc",
-        "q": "Loài hoa nào thường có năm cánh màu vàng, được trưng bày vào dịp Tết ở miền Nam?",
+        "q": "Một chậu hoa ngày Tết ở Nam Bộ có cánh vàng, nở trên cành. Loài hoa nào thường gặp?",
         "opts": [
-          "Hoa sen.",
-          "Hoa mai vàng.",
-          "Hoa cúc trắng."
+          "Mai vàng",
+          "Hoa sen",
+          "Hoa sữa"
         ],
-        "correct": 1,
-        "explain": "Mai vàng là loài hoa quen thuộc vào dịp Tết ở miền Nam."
+        "correct": 0,
+        "explain": "Mai vàng là loài hoa quen thuộc dịp Tết miền Nam."
       },
       {
         "id": 3,
         "type": "mc",
-        "q": "Dụng cụ nào dùng để xúc giá thể cho vào chậu trồng cây?",
+        "q": "Dụng cụ nào dùng để tưới nước nhẹ lên giá thể?",
         "opts": [
-          "Bình tưới cây.",
-          "Găng tay làm vườn.",
-          "Xẻng nhỏ."
+          "Kéo cắt giấy",
+          "Thước kẻ",
+          "Bình tưới"
         ],
         "correct": 2,
-        "explain": "Xẻng nhỏ dùng để xúc giá thể vào chậu."
+        "explain": "Bình tưới dùng để cung cấp nước cho cây và giá thể."
       },
       {
         "id": 4,
         "type": "mc",
-        "q": "Vì sao chậu trồng hoa thường có lỗ thoát nước ở đáy?",
+        "q": "Dụng cụ nào phù hợp để xúc giá thể vào chậu?",
         "opts": [
-          "Để dễ đổ thêm giá thể qua đáy chậu.",
-          "Để nước thừa thoát ra, hạn chế úng rễ.",
-          "Để giữ lại toàn bộ nước đã tưới."
+          "Xẻng nhỏ",
+          "Bình tưới",
+          "Bút chì"
         ],
-        "correct": 1,
-        "explain": "Lỗ thoát nước giúp nước thừa thoát ra, hạn chế úng rễ."
+        "correct": 0,
+        "explain": "Xẻng nhỏ giúp lấy và chuyển giá thể."
       },
       {
         "id": 5,
         "type": "mc",
-        "q": "Với loại hạt hoa cần phủ một lớp giá thể mỏng sau khi gieo, thứ tự việc làm nào phù hợp khi đã chuẩn bị chậu và giá thể?",
+        "q": "Một chậu không có lỗ thoát nước, dễ đọng nước. Nên chọn chậu thế nào?",
         "opts": [
-          "Gieo hạt, phủ lớp giá thể mỏng rồi tưới nhẹ.",
-          "Phủ lớp giá thể mỏng, tưới nhẹ rồi đặt hạt lên trên.",
-          "Tưới nhẹ, phủ lớp giá thể mỏng rồi đặt hạt lên trên."
+          "Chậu kín giữ toàn bộ nước",
+          "Chậu phù hợp, có lỗ thoát nước",
+          "Chậu nhỏ đến mức ép rễ"
         ],
-        "correct": 0,
-        "explain": "Với loại hạt cần phủ giá thể, gieo hạt rồi phủ mỏng và tưới nhẹ."
+        "correct": 1,
+        "explain": "Thoát nước giúp hạn chế tình trạng úng rễ."
       },
       {
         "id": 6,
         "type": "mc",
-        "q": "Khi lấy cây giống ra khỏi bầu để trồng vào chậu, vì sao cần thao tác nhẹ nhàng?",
+        "q": "Với hạt cần phủ giá thể mỏng, sau khi gieo hạt nên làm gì?",
         "opts": [
-          "Để làm cây rụng nhiều lá.",
-          "Để làm rễ cây ngắn đi.",
-          "Để hạn chế làm đứt rễ và vỡ bầu cây."
+          "Nén thật chặt và dội nước mạnh",
+          "Đào hạt lên ngay",
+          "Phủ mỏng giá thể rồi tưới nhẹ"
         ],
         "correct": 2,
-        "explain": "Thao tác nhẹ giúp bảo vệ rễ và giữ bầu cây."
+        "explain": "Phủ và tưới phù hợp giúp bảo vệ hạt mới gieo."
       },
       {
         "id": 7,
         "type": "mc",
-        "q": "Có hai chậu hoa cùng loại: chậu thứ nhất còn ẩm sau mưa, chậu thứ hai đã khô và cần nước. Em nên tưới thế nào?",
+        "q": "Khi chuyển cây giống từ bầu vào chậu, cần giữ gì để tránh hại cây?",
         "opts": [
-          "Tưới nhẹ, vừa đủ cho chậu thứ hai; chưa cần tưới chậu thứ nhất.",
-          "Tưới nhiều nước cho cả hai chậu.",
-          "Chỉ tưới chậu thứ nhất vì giá thể đang ẩm."
+          "Giữ bầu và rễ, thao tác nhẹ",
+          "Kéo mạnh thân cho bật rễ",
+          "Bẻ rễ cho vừa chậu"
         ],
         "correct": 0,
-        "explain": "Tưới theo độ ẩm và nhu cầu nước của từng chậu."
+        "explain": "Rễ và bầu được bảo vệ giúp cây thích nghi tốt hơn."
       },
       {
         "id": 8,
         "type": "mc",
-        "q": "Nhóm em vừa gieo hạt hoa ở sân trường. Trời sắp mưa to, chậu lại đặt ngay dưới mái hiên có nước chảy mạnh. Em nên làm gì?",
+        "q": "Giá thể chậu hoa còn rất ẩm sau mưa. Em nên làm gì?",
         "opts": [
-          "Đổ thêm nhiều nước vào chậu.",
-          "Chuyển chậu đến nơi tránh dòng nước mạnh, vẫn thông thoáng.",
-          "Đặt chậu ngay dưới dòng nước mưa để hạt nhanh mọc."
+          "Tưới thật nhiều ngay",
+          "Kiểm tra nhu cầu nước, chưa tưới thêm nếu chưa cần",
+          "Bịt lỗ thoát nước"
         ],
         "correct": 1,
-        "explain": "Dòng nước mạnh có thể cuốn trôi hạt; nên chuyển chậu đến nơi phù hợp."
+        "explain": "Tưới theo nhu cầu và độ ẩm giúp hạn chế úng."
       },
       {
         "id": 9,
         "type": "tl",
-        "q": "Sau khi trồng, một cây hoa trong chậu bị nghiêng, gốc cây chưa chắc. Em hãy nêu cách giúp cây đứng vững mà không làm hỏng rễ.",
-        "answer": "Giữ cây thẳng, bổ sung giá thể nếu cần và ấn nhẹ giá thể quanh gốc để cố định cây; chấp nhận dùng que đỡ và buộc lỏng phù hợp, không làm tổn thương cây."
+        "q": "Tên vật liệu trồng cây được cho vào chậu để rễ bám và phát triển là gì?",
+        "answer": "giá thể"
       },
       {
         "id": 10,
         "type": "tl",
-        "q": "Khi chuẩn bị trồng cây, em nhận thấy chậu đã chọn quá nhỏ, không đủ chỗ cho bầu rễ của cây giống. Em sẽ làm gì?",
-        "answer": "Chọn chậu có kích thước phù hợp, đủ chỗ cho bầu rễ và giá thể, không ép hoặc cắt bớt rễ để nhét cây vào chậu nhỏ."
+        "q": "Dụng cụ thường dùng để xúc giá thể vào chậu gọi là gì?",
+        "answer": "xẻng nhỏ"
       }
     ]
   },
@@ -584,115 +584,115 @@ const ORIGINAL = [
     "id": "C5",
     "subject": "Công nghệ",
     "grade": 5,
-    "source": "DE_CONG_NGHE_LOP_5_HK1_2026-2027_ROC_PHACH.docx",
+    "source": "Bộ luyện tập HK I từ học liệu ôn tập RC2.4a–RC2.6; chờ giáo viên duyệt, không phải đề kiểm tra.",
     "questions": [
       {
         "id": 1,
         "type": "mc",
-        "q": "Sản phẩm công nghệ nào giúp con người di chuyển trên mặt nước?",
+        "q": "Sản phẩm công nghệ nào hỗ trợ đi lại giữa các đảo?",
         "opts": [
-          "Máy thu thanh.",
-          "Tàu, thuyền.",
-          "Máy giặt."
+          "Đèn bàn",
+          "Tủ lạnh",
+          "Tàu khách"
         ],
-        "correct": 1,
-        "explain": "Tàu, thuyền giúp con người di chuyển trên mặt nước."
+        "correct": 2,
+        "explain": "Tàu khách hỗ trợ vận chuyển người trên nước."
       },
       {
         "id": 2,
         "type": "mc",
-        "q": "Alexander Graham Bell thường được biết đến với sáng chế tiêu biểu nào?",
+        "q": "Alexander Graham Bell gắn với công nghệ liên lạc nào trong bài học về nhà sáng chế?",
         "opts": [
-          "Điện thoại.",
-          "Máy bay.",
-          "Ô tô."
+          "Quạt điện",
+          "Điện thoại",
+          "Máy giặt"
         ],
-        "correct": 0,
-        "explain": "Alexander Graham Bell thường được biết đến với sáng chế điện thoại."
+        "correct": 1,
+        "explain": "Bell thường được nhắc đến với sáng chế điện thoại."
       },
       {
         "id": 3,
         "type": "mc",
-        "q": "Khi thiết kế sản phẩm, công việc nào giúp thể hiện ý tưởng bằng hình vẽ?",
+        "q": "Việc vẽ hình sơ bộ để thể hiện ý tưởng sản phẩm gọi là gì?",
         "opts": [
-          "Dọn nơi làm việc.",
-          "Cất dụng cụ.",
-          "Vẽ phác thảo sản phẩm."
+          "Đóng gói",
+          "Vận chuyển",
+          "Vẽ phác thảo"
         ],
         "correct": 2,
-        "explain": "Vẽ phác thảo giúp thể hiện ý tưởng về hình dạng sản phẩm."
+        "explain": "Phác thảo giúp hình dung hình dạng và cấu tạo dự kiến."
       },
       {
         "id": 4,
         "type": "mc",
-        "q": "Bạn Nam sử dụng điện thoại để tìm hiểu bài học, nhưng thường chơi điện thoại đến khuya. Nhận xét nào phù hợp?",
+        "q": "Bộ phận nào của tủ lạnh dùng để bảo quản thực phẩm đông lạnh?",
         "opts": [
-          "Điện thoại chỉ mang lại lợi ích.",
-          "Điện thoại có ích, nhưng sử dụng không hợp lí có thể ảnh hưởng sức khỏe.",
-          "Điện thoại không có ích cho việc học."
+          "Ngăn đông",
+          "Cánh cửa ngoài",
+          "Tay nắm cửa"
         ],
-        "correct": 1,
-        "explain": "Công nghệ có ích nhưng cần sử dụng hợp lí để bảo vệ sức khỏe."
+        "correct": 0,
+        "explain": "Ngăn đông duy trì nhiệt độ thấp để giữ thực phẩm đông lạnh."
       },
       {
         "id": 5,
         "type": "mc",
-        "q": "Nhóm em muốn làm hộp đựng bút đặt trên bàn học. Vật liệu nào phù hợp nhất để hộp có thể đứng vững và giữ được bút?",
+        "q": "Một bạn dùng điện thoại học bài nhưng thức quá khuya. Nhận xét nào đúng?",
         "opts": [
-          "Bìa cứng sạch, đủ chắc.",
-          "Giấy ăn mỏng, dễ rách.",
-          "Lá cây khô dễ vụn."
+          "Dùng càng lâu càng tốt",
+          "Cần sử dụng đúng mục đích và thời gian hợp lí",
+          "Điện thoại luôn có hại"
         ],
-        "correct": 0,
-        "explain": "Bìa cứng đủ chắc phù hợp với yêu cầu làm hộp đựng bút."
+        "correct": 1,
+        "explain": "Công nghệ có lợi khi được sử dụng phù hợp."
       },
       {
         "id": 6,
         "type": "mc",
-        "q": "Khi gọi điện hỏi thăm ông bà, cách nói nào thể hiện việc sử dụng điện thoại lịch sự?",
+        "q": "Nhóm thiết kế hộp bút đứng trên bàn. Vật liệu nào phù hợp?",
         "opts": [
-          "Nói thật to và ngắt lời ông bà.",
-          "Cúp máy ngay khi ông bà đang nói.",
-          "Chào hỏi, nói rõ ràng, lắng nghe và chào trước khi kết thúc."
+          "Giấy ướt dễ rách",
+          "Túi nilon mềm",
+          "Bìa cứng sạch, đủ chắc"
         ],
         "correct": 2,
-        "explain": "Chào hỏi, nói rõ và lắng nghe thể hiện cách giao tiếp lịch sự."
+        "explain": "Vật liệu đủ chắc giúp hộp giữ hình dạng."
       },
       {
         "id": 7,
         "type": "mc",
-        "q": "Gia đình mua cá tươi và muốn bảo quản lâu hơn so với làm lạnh thông thường. Sau khi sơ chế, đóng gói phù hợp, nên đặt cá ở đâu?",
+        "q": "Một giá đựng bút cao bị chao đảo khi đặt bút. Thay đổi nào giúp vững hơn?",
         "opts": [
-          "Ngăn mát của tủ lạnh.",
-          "Ngăn để rau quả.",
-          "Ngăn đông của tủ lạnh."
+          "Gắn vật nặng lên đỉnh",
+          "Làm đế nhỏ hơn",
+          "Tăng độ rộng phần đế"
         ],
         "correct": 2,
-        "explain": "Ngăn đông giúp bảo quản cá lâu hơn so với làm lạnh thông thường."
+        "explain": "Đế rộng giúp tăng độ ổn định."
       },
       {
         "id": 8,
         "type": "mc",
-        "q": "Một người lạ gọi điện nói em trúng thưởng và yêu cầu cung cấp địa chỉ nhà cùng mã xác nhận gửi về điện thoại. Em nên làm gì?",
+        "q": "Khi gọi điện hỏi thăm ông bà, nên giao tiếp thế nào?",
         "opts": [
-          "Cung cấp ngay vì người đó hứa tặng quà.",
-          "Không cung cấp thông tin, kết thúc cuộc gọi và báo người lớn.",
-          "Nhờ bạn cung cấp thông tin thay mình."
+          "Nói chen liên tục",
+          "Chào hỏi, nói rõ ràng và lắng nghe",
+          "Cúp máy giữa câu"
         ],
         "correct": 1,
-        "explain": "Không chia sẻ thông tin cá nhân hoặc mã xác nhận với người lạ; báo người lớn."
+        "explain": "Sử dụng điện thoại lịch sự thể hiện sự tôn trọng."
       },
       {
         "id": 9,
         "type": "tl",
-        "q": "Nhóm em làm hộp đựng bút bằng bìa. Khi thử đặt bút vào, hộp dễ bị đổ vì đáy quá hẹp. Em hãy đề xuất một cách cải tiến sản phẩm.",
-        "answer": "Mở rộng hoặc gia cố phần đáy để hộp đứng vững hơn (ví dụ gắn thêm một tấm bìa cứng có kích thước lớn hơn làm đế)."
+        "q": "Tên bản vẽ sơ bộ thể hiện ý tưởng sản phẩm là gì?",
+        "answer": "bản phác thảo"
       },
       {
         "id": 10,
         "type": "tl",
-        "q": "Ở sân trường, em thấy một bạn ngã bị thương và không tự đứng dậy được. Em có điện thoại. Em cần dùng điện thoại như thế nào để giúp bạn?",
-        "answer": "Gọi thầy cô, nhân viên y tế trường hoặc người lớn có trách nhiệm để nhờ trợ giúp, nói rõ bạn bị ngã và vị trí xảy ra sự việc. Chấp nhận gọi số cấp cứu 115 nếu tình huống nghiêm trọng và cung cấp thông tin phù hợp."
+        "q": "Thiết bị dùng để liên lạc bằng cuộc gọi từ xa là gì?",
+        "answer": "điện thoại"
       }
     ]
   }

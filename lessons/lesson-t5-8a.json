@@ -1,1 +1,201 @@
-{"v":1,"bank":"T5","term":2,"title":"Bài 8A: Làm quen với phần mềm đồ hoạ","questions":[{"type":"mc","q":"Muốn vẽ hình và tô màu trên máy, dùng loại phần mềm nào?","opts":["Phần mềm nén tệp","Phần mềm nghe nhạc","Phần mềm đồ họa"],"correct":2,"explain":"Ghi nhớ: Phần mềm đồ họa."},{"type":"mc","q":"Khi tô một vùng kín mà màu tràn ra ngoài, nguyên nhân thường là gì?","opts":["Đường viền chưa khép kín","Tên tệp quá ngắn","Màn hình quá lớn"],"correct":0,"explain":"Ghi nhớ: Đường viền chưa khép kín."},{"type":"mc","q":"Muốn xóa một nét vẽ sai mà giữ phần còn lại, dùng gì?","opts":["Tẩy hoặc hoàn tác phù hợp","Xóa toàn bộ tệp bắt buộc","Đổi màu nền máy"],"correct":0,"explain":"Ghi nhớ: Tẩy hoặc hoàn tác phù hợp."},{"type":"mc","q":"Cần vẽ một hình chữ nhật đều, công cụ phù hợp là gì?","opts":["Công cụ hình chữ nhật","Nút lưu tệp","Công cụ nhập chữ"],"correct":0,"explain":"Ghi nhớ: Công cụ hình chữ nhật."},{"type":"mc","q":"Muốn đổi màu nét trước khi vẽ, cần chọn gì?","opts":["Tên máy tính","Màu vẽ trong bảng màu","Nút tắt phần mềm"],"correct":1,"explain":"Ghi nhớ: Màu vẽ trong bảng màu."},{"type":"mc","q":"Khi chọn công cụ vẽ khác, điều gì thay đổi?","opts":["Tất cả tệp bị xóa","Cách tạo hoặc chỉnh hình","Tên tài khoản tự đổi"],"correct":1,"explain":"Ghi nhớ: Cách tạo hoặc chỉnh hình."},{"type":"mc","q":"Vẽ sai nét vừa thực hiện, cách sửa nhanh?","opts":["Đóng mà không lưu","In tranh","Hoàn tác"],"correct":2,"explain":"Ghi nhớ: Hoàn tác."},{"type":"mc","q":"Muốn tiếp tục chỉnh sửa tranh ngày mai, cần làm gì?","opts":["Chỉ tắt màn hình","Lưu sản phẩm dưới dạng phù hợp","Xóa bản đang làm"],"correct":1,"explain":"Ghi nhớ: Lưu sản phẩm dưới dạng phù hợp."},{"type":"tl","q":"Công cụ thường có biểu tượng cục tẩy dùng để làm gì?","answer":"xóa nét","accepted":["xóa nét","tẩy","xóa","erase"],"explain":"Đáp án tham khảo: xóa nét."},{"type":"tl","q":"Công cụ tô màu vùng kín thường có biểu tượng vật gì?","answer":"thùng sơn","accepted":["thùng sơn","xô sơn","thùng màu","bình sơn"],"explain":"Đáp án tham khảo: thùng sơn."}]}
+{
+  "v": 1,
+  "bank": "T5",
+  "term": 2,
+  "title": "Bài 8A: Làm quen với phần mềm đồ hoạ",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Trong Paint, vùng dùng để tạo bức tranh được gọi là gì?",
+      "opts": [
+        "Trang vẽ",
+        "Thanh tiêu đề",
+        "Hộp màu"
+      ],
+      "correct": 0,
+      "explain": "Trang vẽ là nơi các nét vẽ và hình ảnh xuất hiện.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 8A, tr. 37–42 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Công cụ Oval dùng để vẽ hình nào?",
+      "opts": [
+        "Đường thẳng",
+        "Hình ô van",
+        "Hình chữ nhật"
+      ],
+      "correct": 1,
+      "explain": "Oval tạo hình elip hoặc hình tròn tùy cách kéo chuột.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 8A, tr. 37–42 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Công cụ Select có chức năng gì?",
+      "opts": [
+        "Phát âm thanh",
+        "Mở trình duyệt",
+        "Chọn vùng hình ảnh"
+      ],
+      "correct": 2,
+      "explain": "Select đánh dấu vùng cần sao chép hoặc chỉnh sửa.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 8A, tr. 37–42 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Trong Paint, Rotate dùng để làm gì?",
+      "opts": [
+        "Quay hoặc lật hình",
+        "Đổi tên tệp",
+        "Viết chữ"
+      ],
+      "correct": 0,
+      "explain": "Rotate thay đổi hướng của vùng hình được chọn.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 8A, tr. 37–42 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em muốn vẽ thân chiếc thuyền bằng các đoạn thẳng. Chọn công cụ nào?",
+      "opts": [
+        "Text",
+        "Line",
+        "Fill"
+      ],
+      "correct": 1,
+      "explain": "Line giúp tạo các đoạn thẳng nối nhau.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8A, tr. 37–42 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Tô màu một cánh buồm nhưng màu lan cả ra nền. Em cần kiểm tra gì?",
+      "opts": [
+        "Tên tệp ảnh",
+        "Vị trí thanh công cụ",
+        "Chỗ hở trên nét bao quanh cánh buồm"
+      ],
+      "correct": 2,
+      "explain": "Vùng chưa được bao kín có thể làm màu lan sang nền.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8A, tr. 37–42 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em muốn tạo hai hình cá giống nhau từ một hình có sẵn. Thao tác nào phù hợp?",
+      "opts": [
+        "Chọn hình rồi Copy và Paste",
+        "Chọn hình rồi Delete",
+        "Tô lại nền trắng"
+      ],
+      "correct": 0,
+      "explain": "Sao chép vùng chọn tạo thêm một bản hình ảnh.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8A, tr. 37–42 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Trong Paint, quả bóng vừa vẽ quá to. Cần chọn hình rồi dùng gì?",
+      "opts": [
+        "Text",
+        "Resize",
+        "Fill"
+      ],
+      "correct": 1,
+      "explain": "Resize thay đổi kích thước của phần hình đã chọn.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8A, tr. 37–42 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em chọn màu xanh trước khi vẽ một đường thẳng. Điều gì thay đổi?",
+      "opts": [
+        "Tên bức tranh",
+        "Kích thước cửa sổ",
+        "Màu của nét vẽ mới"
+      ],
+      "correct": 2,
+      "explain": "Màu hiện tại được sử dụng khi tạo nét vẽ mới.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8A, tr. 37–42 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em vừa vẽ nhầm một nét đè lên hình. Muốn trở về ngay trạng thái trước đó, dùng gì?",
+      "opts": [
+        "Undo",
+        "Save",
+        "Open"
+      ],
+      "correct": 0,
+      "explain": "Undo giúp hoàn tác thao tác vừa thực hiện.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8A, tr. 37–42 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Điền tên công cụ tiếng Anh trong Paint để tô màu một vùng kín.",
+      "answer": "Fill",
+      "accepted": [
+        "Fill",
+        "Fill with color"
+      ],
+      "explain": "Fill tô màu các điểm liền nhau trong vùng được bao kín.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8A, tr. 37–42 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Muốn lật một hình từ trái sang phải, chọn lệnh Flip nào?",
+      "answer": "Flip horizontal",
+      "accepted": [
+        "Flip horizontal",
+        "horizontal"
+      ],
+      "explain": "Flip horizontal phản chiếu hình theo chiều ngang.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8A, tr. 37–42 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Gõ tên công cụ tiếng Anh để chọn một vùng trước khi sao chép.",
+      "answer": "Select",
+      "accepted": [
+        "Select"
+      ],
+      "explain": "Select xác định phần hình cần thực hiện thao tác tiếp theo.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8A, tr. 37–42 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Để giữ tranh vừa vẽ và mở lại vào hôm sau, dùng lệnh nào?",
+      "answer": "Save",
+      "accepted": [
+        "Save",
+        "Lưu",
+        "Ctrl+S",
+        "Ctrl + S"
+      ],
+      "explain": "Lưu tạo hoặc cập nhật tệp để tiếp tục sử dụng sau này.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 8A, tr. 37–42 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    }
+  ]
+}

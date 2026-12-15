@@ -1,1 +1,207 @@
-{"v":1,"bank":"T5","term":1,"title":"Bài 7: Thực hành soạn thảo văn bản","questions":[{"type":"mc","q":"Khi soạn thông báo họp lớp, bố cục nào hợp lí?","opts":["Chỉ ghi tên tệp","Tiêu đề rõ, thời gian, địa điểm, nội dung","Dồn mọi chữ thành một dòng dài"],"correct":1,"explain":"Ghi nhớ: Tiêu đề rõ, thời gian, địa điểm, nội dung."},{"type":"mc","q":"Muốn lặp lại một đoạn giống nhau, cách nhanh và chính xác?","opts":["Gõ lại từng chữ","Xóa đoạn cũ","Sao chép rồi dán"],"correct":2,"explain":"Ghi nhớ: Sao chép rồi dán."},{"type":"mc","q":"Khi cần chuyển một đoạn sang vị trí mới, chọn thao tác nào?","opts":["Chỉ đổi cỡ chữ","Sao chép rồi dán nhưng giữ nguyên đoạn cũ","Cắt rồi dán"],"correct":2,"explain":"Ghi nhớ: Cắt rồi dán."},{"type":"mc","q":"Nhóm vừa sửa bài, muốn lưu bản mới mà giữ bản gốc, chọn gì?","opts":["Save As với tên khác","Đóng mà không lưu","Delete bản gốc"],"correct":0,"explain":"Ghi nhớ: Save As với tên khác."},{"type":"mc","q":"Ảnh minh họa không liên quan nội dung, nên làm gì?","opts":["Che văn bản bằng ảnh","Thay bằng ảnh phù hợp hoặc bỏ ảnh","Thêm nhiều ảnh tương tự"],"correct":1,"explain":"Ghi nhớ: Thay bằng ảnh phù hợp hoặc bỏ ảnh."},{"type":"mc","q":"Muốn phát hiện lỗi chính tả và định dạng, nên làm gì trước nộp?","opts":["In ngay không xem","Chỉ kiểm tra tên tệp","Đọc lại toàn văn và xem bố cục"],"correct":2,"explain":"Ghi nhớ: Đọc lại toàn văn và xem bố cục."},{"type":"mc","q":"Nếu hai đoạn bị dán nhầm thứ tự, cách sửa phù hợp?","opts":["Gõ lại tất cả","Đổi tên tệp","Di chuyển đoạn đến vị trí đúng"],"correct":2,"explain":"Ghi nhớ: Di chuyển đoạn đến vị trí đúng."},{"type":"mc","q":"Khi dùng nội dung từ nguồn khác cho bài thực hành, cần gì?","opts":["Xóa tên tác giả","Chọn nội dung phù hợp và ghi nguồn theo quyền sử dụng","Đăng mọi tài liệu cá nhân"],"correct":1,"explain":"Ghi nhớ: Chọn nội dung phù hợp và ghi nguồn theo quyền sử dụng."},{"type":"tl","q":"Lệnh tiếng Anh nào dùng để lưu tài liệu thành bản khác tên?","answer":"save as","accepted":["save as"],"explain":"Đáp án tham khảo: save as."},{"type":"tl","q":"Tổ hợp Ctrl+X dùng để làm gì với nội dung đã chọn?","answer":"cắt","accepted":["cắt","cut"],"explain":"Đáp án tham khảo: cắt."}]}
+{
+  "v": 1,
+  "bank": "T5",
+  "term": 1,
+  "title": "Bài 7: Thực hành soạn thảo văn bản",
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Lệnh Copy trong Word dùng để làm gì?",
+      "opts": [
+        "Sao chép nội dung đã chọn",
+        "Xóa tệp",
+        "Lưu văn bản"
+      ],
+      "correct": 0,
+      "explain": "Copy tạo bản sao nội dung đã chọn vào vùng nhớ tạm.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 7, tr. 34–36 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Lệnh Cut có tác dụng gì với đoạn văn đã chọn?",
+      "opts": [
+        "Tăng cỡ chữ",
+        "Cắt đoạn văn để có thể dán sang nơi khác",
+        "Chèn ảnh mới"
+      ],
+      "correct": 1,
+      "explain": "Cut chuyển nội dung đã chọn vào vùng nhớ tạm và bỏ khỏi vị trí cũ.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 7, tr. 34–36 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Lệnh Paste thực hiện việc gì?",
+      "opts": [
+        "Đổi tên tệp",
+        "Mở cửa sổ tìm kiếm",
+        "Dán nội dung đã sao chép hoặc cắt"
+      ],
+      "correct": 2,
+      "explain": "Paste đưa nội dung từ vùng nhớ tạm vào vị trí đang chọn.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 7, tr. 34–36 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Trong Word, thẻ lệnh thường dùng để chèn hình ảnh là gì?",
+      "opts": [
+        "Insert",
+        "Review",
+        "View"
+      ],
+      "correct": 0,
+      "explain": "Insert chứa công cụ chèn các đối tượng như hình ảnh vào văn bản.",
+      "level": 1,
+      "sourceRef": "Tin học 5 KNTT, Bài 7, tr. 34–36 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Bản thông báo cần có cùng một lời nhắc ở hai nơi, vẫn giữ lời nhắc đầu. Em làm thế nào?",
+      "opts": [
+        "Cut lời nhắc rồi Paste sang nơi mới",
+        "Chọn lời nhắc, Copy, đặt con trỏ ở nơi mới rồi Paste",
+        "Delete lời nhắc rồi đổi màu tiêu đề"
+      ],
+      "correct": 1,
+      "explain": "Copy và Paste tạo thêm bản sao mà không làm mất đoạn đầu.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 7, tr. 34–36 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Dòng tên tác giả đang ở cuối văn bản, cần đưa lên ngay dưới tiêu đề và không giữ dòng cũ. Chọn cách nào?",
+      "opts": [
+        "Copy và Paste rồi giữ cả hai dòng",
+        "Chọn dòng rồi tăng cỡ chữ",
+        "Chọn dòng, Cut rồi Paste ở vị trí mới"
+      ],
+      "correct": 2,
+      "explain": "Cut và Paste di chuyển nội dung đến vị trí khác.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 7, tr. 34–36 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Sau khi chèn ảnh minh họa được phép dùng, cần bổ sung gì để người đọc biết ảnh lấy từ đâu?",
+      "opts": [
+        "Thông tin nguồn ảnh",
+        "Màu của bàn phím",
+        "Dung lượng ổ đĩa"
+      ],
+      "correct": 0,
+      "explain": "Ghi rõ nguồn ảnh giúp tôn trọng tác giả và kiểm tra nguồn thông tin.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 7, tr. 34–36 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Con trỏ nằm giữa chữ a và b, không chọn chữ nào. Muốn xóa riêng chữ a, dùng phím nào?",
+      "opts": [
+        "Delete",
+        "Backspace",
+        "Enter"
+      ],
+      "correct": 1,
+      "explain": "Backspace xóa kí tự ngay phía trái con trỏ.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 7, tr. 34–36 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Một đoạn văn bị lặp thừa sau khi dán. Muốn xóa đúng đoạn thừa, em làm thế nào?",
+      "opts": [
+        "Xóa toàn bộ tệp",
+        "Chỉ thay màu chữ đoạn thừa",
+        "Chọn đoạn thừa rồi nhấn Delete"
+      ],
+      "correct": 2,
+      "explain": "Chọn chính xác phạm vi cần xóa để giữ các nội dung khác.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 7, tr. 34–36 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "mc",
+      "q": "Em đã hoàn thành văn bản và bạn góp ý sửa lỗi chính tả. Bước cuối nào phù hợp?",
+      "opts": [
+        "Sửa lỗi, xem lại nội dung và lưu tệp",
+        "Đóng không lưu ngay sau khi sửa",
+        "Xóa ảnh và bỏ qua góp ý"
+      ],
+      "correct": 0,
+      "explain": "Kiểm tra và lưu giúp giữ phiên bản đã hoàn thiện.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 7, tr. 34–36 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Em cần sao chép đoạn đã chọn bằng bàn phím. Tổ hợp phím nào trong Word?",
+      "answer": "Ctrl+C",
+      "accepted": [
+        "Ctrl+C",
+        "Ctrl + C",
+        "Control+C",
+        "Control + C"
+      ],
+      "explain": "Ctrl+C sao chép nội dung đã chọn mà không xóa bản gốc.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 7, tr. 34–36 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Em đã cắt đoạn văn, đặt con trỏ tại vị trí mới. Nhấn tổ hợp phím nào để dán?",
+      "answer": "Ctrl+V",
+      "accepted": [
+        "Ctrl+V",
+        "Ctrl + V",
+        "Control+V",
+        "Control + V"
+      ],
+      "explain": "Ctrl+V dán nội dung từ vùng nhớ tạm vào vị trí con trỏ.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 7, tr. 34–36 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Con trỏ đứng ngay trước chữ b, không chọn chữ nào. Muốn xóa chữ b, nhấn phím gì?",
+      "answer": "Delete",
+      "accepted": [
+        "Delete",
+        "Del",
+        "phím Delete"
+      ],
+      "explain": "Delete xóa kí tự bên phải vị trí con trỏ.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 7, tr. 34–36 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    },
+    {
+      "type": "tl",
+      "q": "Sau khi sửa văn bản, muốn lưu thay đổi bằng bàn phím, dùng tổ hợp phím nào?",
+      "answer": "Ctrl+S",
+      "accepted": [
+        "Ctrl+S",
+        "Ctrl + S",
+        "Control+S",
+        "Control + S"
+      ],
+      "explain": "Ctrl+S lưu thay đổi vào tệp văn bản hiện tại.",
+      "level": 2,
+      "sourceRef": "Tin học 5 KNTT, Bài 7, tr. 34–36 (bản số hóa; chờ giáo viên duyệt)",
+      "reviewStatus": "DRAFT_SOURCE_CHECKED"
+    }
+  ]
+}
