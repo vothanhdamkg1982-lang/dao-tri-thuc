@@ -1,12 +1,14 @@
-/* Đảo Tri Thức V2.4.10 — explicit public static assets only. */
+/* Đảo Tri Thức V2.5.0 — explicit public static assets only. */
 importScripts('./pwa-files.js');
-const VERSION='2.4.10', PREFIX='dtt-pwa:'+self.registration.scope+':', CORE=PREFIX+VERSION+':core', PACK=PREFIX+VERSION+':pack';
+const VERSION='2.5.0', PREFIX='dtt-pwa:'+self.registration.scope+':', CORE=PREFIX+VERSION+':core', PACK=PREFIX+VERSION+':pack';
 const scope=new URL(self.registration.scope), url=p=>new URL(p,scope).href;
 const coreSet=new Set(DTT_CORE.map(url)),packSet=new Set(DTT_PACK.map(url));
 const marker=url('__dtt_pack_ready__');
 let job=null;
 const request=p=>new Request(p,{cache:'reload',credentials:'omit',redirect:'error'});
-self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CORE);await c.addAll([...coreSet].map(request));})()));
+// Reuse only verified supplemental assets from the known RC3, RC2 or V2.4.10 cache.
+async function reusePack(){const keysBefore=await caches.keys();const previous=['2.5.0-RC3','2.5.0-RC2','2.4.10'].map(v=>PREFIX+v+':pack').find(k=>keysBefore.includes(k));if(!previous)return;const old=await caches.open(previous),next=await caches.open(PACK);for(const rel of DTT_PACK){const k=url(rel),r=await old.match(k);if(!r||!r.ok||r.redirected)continue;const raw=await r.clone().arrayBuffer(),hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',raw)),x=>x.toString(16).padStart(2,'0')).join('');if(hash===DTT_PACK_SHA256[rel])await next.put(k,r);}const keys=new Set((await next.keys()).map(r=>r.url));if([...packSet].every(k=>keys.has(k)))await next.put(marker,new Response(VERSION));}
+self.addEventListener('install',e=>e.waitUntil((async()=>{try{const c=await caches.open(CORE);await c.addAll([...coreSet].map(request));await reusePack();}catch(err){await caches.delete(CORE);await caches.delete(PACK);throw err;}})()));
 // No automatic skipWaiting; an open lesson stays on its old release.
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith(PREFIX)&&k!==CORE&&k!==PACK)await caches.delete(k);await self.clients.claim();})()));
 function assetKey(u){if(u.search && !/^\?v=\d+$/.test(u.search))return null;return u.origin+u.pathname;}

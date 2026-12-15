@@ -1,0 +1,9 @@
+/* RC3: local presentation only. Uses the already selected team plan. */
+function dttProjectTeams(plan){
+ if(!plan||!Array.isArray(plan.members)||!plan.members.some(a=>a.length))return;
+ const dialog=document.createElement('dialog');dialog.className='dtt-team-project';dialog.setAttribute('aria-labelledby','dttTeamProjectTitle');
+ let selected=-1;
+ const draw=()=>{dialog.innerHTML=`<div class="dtt-team-project-head"><div><h2 id="dttTeamProjectTitle">Danh sách đội – lớp ${esc(plan.cls)}</h2><p>${plan.members.reduce((n,a)=>n+a.length,0)} học sinh · ${plan.members.length} đội</p></div><div class="row"><button type="button" data-team-full>⛶ Toàn màn hình</button><button type="button" data-team-close>Đóng ✕</button></div></div><div class="dtt-team-project-tabs"><button type="button" data-team-index="-1" aria-pressed="${selected===-1}">Tất cả đội</button>${plan.labels.map((label,i)=>`<button type="button" data-team-index="${i}" aria-pressed="${selected===i}">${esc(label)}</button>`).join('')}</div><div class="dtt-team-project-body ${selected===-1?'':'single'}">${selected===-1?teamCards(plan.members,plan.labels):teamCards([plan.members[selected]],[plan.labels[selected]]).replace("team-color-0","team-color-"+selected)}</div><p class="dtt-team-project-note">Chỉ trình chiếu trong lớp. Chọn từng đội để xem tên lớn hơn; cuộn khi danh sách dài.</p>`;
+ dialog.querySelector('[data-team-close]').onclick=()=>dialog.close();dialog.querySelector('[data-team-full]').onclick=()=>document.getElementById('fullBtn').click();dialog.querySelectorAll('[data-team-index]').forEach(b=>b.onclick=()=>{selected=Number(b.dataset.teamIndex);draw();dialog.querySelector(`[data-team-index="${selected}"]`).focus();});};
+ dialog.addEventListener('close',()=>dialog.remove(),{once:true});document.body.append(dialog);draw();dialog.showModal();
+}

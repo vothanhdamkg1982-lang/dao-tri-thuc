@@ -1,13 +1,14 @@
 from pathlib import Path
+from tempfile import gettempdir
 from playwright.sync_api import sync_playwright
 import re,base64,json,openpyxl,io
 root=Path(__file__).resolve().parents[1]
-html=(root/'index.html').read_text()
-html=re.sub(r'<link rel="stylesheet" href="([^"]+)">',lambda m:'<style>'+ (root/m[1].split("?")[0]).read_text()+'</style>',html)
-html=re.sub(r'<script src="([^"]+)"></script>',lambda m:'<script>'+ (root/m[1].split("?")[0]).read_text()+'</script>',html)
+html=(root/'index.html').read_text(encoding='utf-8')
+html=re.sub(r'<link rel="stylesheet" href="([^"]+)">',lambda m:'<style>'+ (root/m[1].split("?")[0]).read_text(encoding='utf-8')+'</style>',html)
+html=re.sub(r'<script src="([^"]+)"></script>',lambda m:'<script>'+ (root/m[1].split("?")[0]).read_text(encoding='utf-8')+'</script>',html)
 html=html.replace('assets/brand.svg','data:image/svg+xml;base64,'+base64.b64encode((root/'assets/brand.svg').read_bytes()).decode())
 with sync_playwright() as p:
- b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']);t=b.new_page(viewport={'width':1440,'height':1000},reduced_motion='reduce',accept_downloads=True);errors=[];t.on('pageerror',lambda e:errors.append(str(e)));t.on('dialog',lambda d:d.accept());t.set_default_timeout(7000)
+ b=p.chromium.launch(**({'executable_path':'/usr/bin/chromium','args':['--no-sandbox']} if Path('/usr/bin/chromium').exists() else {}));t=b.new_page(viewport={'width':1440,'height':1000},reduced_motion='reduce',accept_downloads=True);errors=[];t.on('pageerror',lambda e:errors.append(str(e)));t.on('dialog',lambda d:d.accept());t.set_default_timeout(7000)
  t.evaluate('Object.defineProperty(window,"localStorage",{value:{getItem:k=>window.__mem?.[k]||null,setItem:(k,v)=>{if(window.__fail&&k==="daoTriThucHistoryV1")throw Error("QuotaExceededError");window.__mem??={};window.__mem[k]=v}}})');t.set_content(html)
  t.evaluate('data.rosters={"3A1":Array.from({length:24},(_,i)=>"Học sinh mẫu "+(i+1))};cfg.voice=false;cfg.sound=false;save();home()');old=t.evaluate('localStorage.getItem("daoTriThucV2")')
  def start(mode,bank='T3',term=2,cls='3A1'):
@@ -34,7 +35,7 @@ with sync_playwright() as p:
  bad=json.loads(backup);bad['records'][0]['correct']=99;t.locator('#historyFile').set_input_files({'name':'bad.json','mimeType':'application/json','buffer':json.dumps(bad).encode()});t.wait_for_timeout(250);assert t.evaluate('DTTReports.read().records.length')==4
  t.locator('[data-report-delete]').first.click();assert t.evaluate('DTTReports.read().records.length')==3
  t.locator('#historyFile').set_input_files({'name':'history.json','mimeType':'application/json','buffer':backup});t.wait_for_function('DTTReports.read().records.length===4');t.wait_for_timeout(500);print('PASS JSON restore merge, invalid import, delete',flush=True)
- t.evaluate('window.__printed=0;Object.defineProperty(window,"print",{configurable:true,value:()=>window.__printed++})');t.locator('#historyPrint').evaluate('el=>el.click()');assert t.evaluate('window.__printed')==1,t.evaluate('[window.__printed,typeof window.print,document.getElementById("historyPrint").disabled,document.getElementById("historyPrint").onclick.toString()]');t.emulate_media(media='print');assert t.locator('.report-print-heading').is_visible() and t.locator('#dttSidebar').is_hidden();t.emulate_media(media='screen');t.screenshot(path='/tmp/dtt244-history.png')
+ t.evaluate('window.__printed=0;Object.defineProperty(window,"print",{configurable:true,value:()=>window.__printed++})');t.locator('#historyPrint').evaluate('el=>el.click()');assert t.evaluate('window.__printed')==1,t.evaluate('[window.__printed,typeof window.print,document.getElementById("historyPrint").disabled,document.getElementById("historyPrint").onclick.toString()]');t.emulate_media(media='print');assert t.locator('.report-print-heading').is_visible() and t.locator('#dttSidebar').is_hidden();t.emulate_media(media='screen');t.screenshot(path=str(Path(gettempdir())/'dtt244-history.png'))
  for w,h in [(320,720),(390,844),(768,1024),(1024,768),(1440,1000)]:
   t.set_viewport_size({'width':w,'height':h});assert t.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),t.evaluate('[innerWidth,document.documentElement.scrollWidth]')
  print('PASS print layout and five responsive widths',flush=True)

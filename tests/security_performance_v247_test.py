@@ -7,9 +7,9 @@ from urllib.parse import urlsplit, unquote
 import mimetypes, json, os
 root=Path(__file__).resolve().parents[1]
 import re
-html=(root/'index.html').read_text()
-html=re.sub(r'<link rel="stylesheet" href="([^"]+)">',lambda m:'<style>'+ (root/m[1].split('?')[0]).read_text()+'</style>',html)
-html=re.sub(r'<script src="([^"]+)"></script>',lambda m:'<script>'+ (root/m[1].split('?')[0]).read_text()+'</script>',html)
+html=(root/'index.html').read_text(encoding='utf-8')
+html=re.sub(r'<link rel="stylesheet" href="([^"]+)">',lambda m:'<style>'+ (root/m[1].split('?')[0]).read_text(encoding='utf-8')+'</style>',html)
+html=re.sub(r'<script src="([^"]+)"></script>',lambda m:'<script>'+ (root/m[1].split('?')[0]).read_text(encoding='utf-8')+'</script>',html)
 with sync_playwright() as p:
     launch={'args':['--no-sandbox']}
     if Path('/usr/bin/chromium').exists(): launch['executable_path']='/usr/bin/chromium'
@@ -25,15 +25,16 @@ with sync_playwright() as p:
         destination.evaluate('mem=>window.__mem=mem',source.evaluate('window.__mem'))
     def reopen(t,source):
         n=page(source.evaluate('window.__mem'));t.close();return n
-    a=page(); assert a.locator('.dtt-version').inner_text()=='V2.4.10';print('PASS boot V2.4.10 / inline source')
+    a=page(); assert a.locator('.dtt-version').inner_text()=='V2.5.0';print('PASS boot V2.5.0 / inline source')
     assert a.evaluate("localStorage.getItem('daoTriThucV2')===null");print('PASS boot performs no workspace write')
     assert a.evaluate('''()=>{data.rosters={'3A1':['Mẫu A','Mẫu B','Mẫu C']};return save()}''')
     c=page(a.evaluate("window.__mem"));assert c.evaluate('data.rosters["3A1"].length')==3;print('PASS existing workspace loaded in second tab')
     assert a.evaluate('''()=>{data.rosters['3A1'].push('Mẫu D');return save()}''')
+    c.evaluate("window.__oldBackup=DTTDataCenter.snapshot()")
     sync(a,c)
     assert not c.evaluate('''()=>{data.rosters['3A1'].push('Mẫu E');return save()}''')
     assert c.evaluate('JSON.parse(localStorage.getItem("daoTriThucV2")).rosters["3A1"]')==['Mẫu A','Mẫu B','Mẫu C','Mẫu D'];print('PASS stale workspace save blocked / newer data intact')
-    assert c.evaluate('''()=>{const old=DTTDataCenter.snapshot();try{DTTDataCenter.apply(old,old);return false}catch(e){return e.message.includes('tab khác')}}''');print('PASS stale full restore blocked')
+    assert c.evaluate('''()=>{const old=window.__oldBackup;let a=false,b=false;try{DTTDataCenter.snapshot()}catch(e){a=e.message.includes('tab khác')}try{DTTDataCenter.apply(old,old)}catch(e){b=e.message.includes('tab khác')}return a&&b}''');print('PASS stale snapshot and full restore blocked')
     c=reopen(c,a);assert c.evaluate('data.rosters["3A1"].length')==4
     assert c.evaluate('''()=>{const old=DTTDataCenter.snapshot(),next=clone(old);next.workspace.rosters['3A1'].push('Mẫu E');DTTDataCenter.apply(next,old);data.rosters['3A1'].push('Mẫu F');return save()}''');print('PASS restore updates baseline / subsequent save works')
     a=reopen(a,c);a.evaluate('cfg.cls="3A1";rosterPage()');c.evaluate('cfg.cls="3A1";rosterPage()');

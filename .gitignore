@@ -60,3 +60,6 @@ node_modules/
 *DTT_REWARDS*.json
 *reward*.json
 *KHEN_THUONG*.json
+
+# RC2 encrypted backups remain private
+*.dttbackup

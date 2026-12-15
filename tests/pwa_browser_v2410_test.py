@@ -16,7 +16,7 @@ with sync_playwright() as p:
     page=ctx.new_page(); page.goto(base,timeout=60000)
     page.wait_for_function('navigator.serviceWorker.controller !== null',timeout=120000)
     page.locator('#dttPwaOpen').click();page.wait_for_function("document.querySelector('#dttPwaStatus').textContent.includes('Gói cơ bản đã tải đủ')")
-    assert page.locator('.dtt-version').inner_text()=='V2.4.10';print('PASS real worker controls page and core ready',flush=True)
+    assert page.locator('.dtt-version').inner_text()=='V2.5.0';print('PASS real worker controls page and core ready',flush=True)
     page.locator('#dttPwaDownload').click();page.wait_for_function("document.querySelector('#dttPwaMessage').textContent.includes('Đã tải đủ gói bổ sung')",timeout=300000);print('PASS supplemental pack complete',flush=True)
     page.locator('#dttPwaClose').click();page.evaluate("localStorage.setItem('dttPwaSyntheticProbe','preserve')")
     ctx.set_offline(True);page.reload(wait_until='load');page.wait_for_selector('.dtt-welcome');assert page.evaluate("localStorage.getItem('dttPwaSyntheticProbe')")=='preserve';print('PASS reload offline / storage retained',flush=True)

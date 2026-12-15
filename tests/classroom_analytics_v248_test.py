@@ -3,14 +3,14 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 import re, io, openpyxl, os
 root=Path(__file__).resolve().parents[1]
-html=(root/'index.html').read_text()
-html=re.sub(r'<link rel="stylesheet" href="([^"]+)">',lambda m:'<style>'+ (root/m[1].split('?')[0]).read_text()+'</style>',html)
-html=re.sub(r'<script src="([^"]+)"></script>',lambda m:'<script>'+ (root/m[1].split('?')[0]).read_text()+'</script>',html)
+html=(root/'index.html').read_text(encoding='utf-8')
+html=re.sub(r'<link rel="stylesheet" href="([^"]+)">',lambda m:'<style>'+ (root/m[1].split('?')[0]).read_text(encoding='utf-8')+'</style>',html)
+html=re.sub(r'<script src="([^"]+)"></script>',lambda m:'<script>'+ (root/m[1].split('?')[0]).read_text(encoding='utf-8')+'</script>',html)
 with sync_playwright() as p:
  launch={'args':['--no-sandbox']}
  if Path('/usr/bin/chromium').exists():launch['executable_path']='/usr/bin/chromium'
  b=p.chromium.launch(**launch);t=b.new_page(viewport={'width':1440,'height':900},accept_downloads=True);errors=[];t.on('pageerror',lambda e:errors.append(str(e)));t.on('dialog',lambda d:d.accept());t.set_default_timeout(8000)
- t.evaluate('''()=>{window.__mem={};Object.defineProperty(window,'localStorage',{configurable:true,value:{getItem:k=>window.__mem[k]??null,setItem:(k,v)=>window.__mem[k]=String(v),removeItem:k=>delete window.__mem[k]}})}''');t.set_content(html);t.wait_for_selector('.dtt-welcome');assert t.locator('.dtt-version').inner_text()=='V2.4.10';print('PASS boot V2.4.10')
+ t.evaluate('''()=>{window.__mem={};Object.defineProperty(window,'localStorage',{configurable:true,value:{getItem:k=>window.__mem[k]??null,setItem:(k,v)=>window.__mem[k]=String(v),removeItem:k=>delete window.__mem[k]}})}''');t.set_content(html);t.wait_for_selector('.dtt-welcome');assert t.locator('.dtt-version').inner_text()=='V2.5.0';print('PASS boot V2.5.0')
  t.evaluate('''()=>{data.rosters={'5B':['Nguyễn Mẫu A','Mẫu B'],'5C':['Mẫu C']};cfg.cls='5B';save();rosterPage()}''');t.locator('#attAnalytics').click();assert t.locator('#caExport').is_disabled() and 'Chưa có' in t.locator('#caStatus').inner_text();print('PASS empty report, no phantom attendance')
  # Fixed synthetic dataset: two 5B days separated by unrecorded days, one 5C day; old roster includes departed name.
  t.evaluate('''()=>{const r=(cls,date,students)=>({cls,date,students:students.map(([name,status])=>({name,status})),updatedAt:date+'T08:00:00Z'});window.fixture={v:1,records:[r('5B','2026-01-05',[['Nguyễn Mẫu A','present'],['Mẫu B','excused'],['=1+1','present']]),r('5B','2026-01-08',[['Nguyễn Mẫu A','unexcused'],['Mẫu B','present']]),r('5C','2026-01-05',[['Mẫu C','present']])]};localStorage.setItem(DTTAttendance.key,JSON.stringify(fixture));window.before=JSON.stringify(window.__mem)}''');t.locator('#caRefresh').click();assert t.locator('.ca-metrics strong').all_inner_texts()==['5','3','1','1','60%'];print('PASS selected class: 3/5, historic roster retained')

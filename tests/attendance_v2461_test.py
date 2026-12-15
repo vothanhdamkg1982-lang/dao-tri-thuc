@@ -2,11 +2,11 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 import re
 root=Path(__file__).resolve().parents[1]
-html=(root/'index.html').read_text()
-html=re.sub(r'<link rel="stylesheet" href="([^"]+)">',lambda m:'<style>'+ (root/m[1].split('?')[0]).read_text()+'</style>',html)
-html=re.sub(r'<script src="([^"]+)"></script>',lambda m:'<script>'+ (root/m[1].split('?')[0]).read_text()+'</script>',html)
+html=(root/'index.html').read_text(encoding='utf-8')
+html=re.sub(r'<link rel="stylesheet" href="([^"]+)">',lambda m:'<style>'+ (root/m[1].split('?')[0]).read_text(encoding='utf-8')+'</style>',html)
+html=re.sub(r'<script src="([^"]+)"></script>',lambda m:'<script>'+ (root/m[1].split('?')[0]).read_text(encoding='utf-8')+'</script>',html)
 with sync_playwright() as p:
- b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']);t=b.new_page(viewport={'width':1440,'height':900});errors=[];t.on('pageerror',lambda e:errors.append(str(e)));t.on('dialog',lambda d:d.accept());t.evaluate("Object.defineProperty(window,'localStorage',{value:{getItem:k=>window.__mem?.[k]??null,setItem:(k,v)=>{if(window.__fail&&k==='dttAttendanceV1')throw Error('quota');window.__mem??={};window.__mem[k]=String(v)},removeItem:k=>{if(window.__mem)delete window.__mem[k]}}})");t.set_content(html);t.wait_for_selector('.dtt-welcome');t.evaluate('data.rosters={"5B":["A","B","C","D"],"5C":["E","F"]};cfg.cls="5B";save();home()');t.locator('[data-dtt-nav=rosters]').click();t.wait_for_selector('#attSave');assert t.locator('#attClass').input_value()=='5B';print('PASS boot and class attendance')
+ b=p.chromium.launch(**({'executable_path':'/usr/bin/chromium','args':['--no-sandbox']} if Path('/usr/bin/chromium').exists() else {}));t=b.new_page(viewport={'width':1440,'height':900});errors=[];t.on('pageerror',lambda e:errors.append(str(e)));t.on('dialog',lambda d:d.accept());t.evaluate("Object.defineProperty(window,'localStorage',{value:{getItem:k=>window.__mem?.[k]??null,setItem:(k,v)=>{if(window.__fail&&k==='dttAttendanceV1')throw Error('quota');window.__mem??={};window.__mem[k]=String(v)},removeItem:k=>{if(window.__mem)delete window.__mem[k]}}})");t.set_content(html);t.wait_for_selector('.dtt-welcome');t.evaluate('data.rosters={"5B":["A","B","C","D"],"5C":["E","F"]};cfg.cls="5B";save();home()');t.locator('[data-dtt-nav=rosters]').click();t.wait_for_selector('#attSave');assert t.locator('#attClass').input_value()=='5B';print('PASS boot and class attendance')
  assert t.locator('#attResults .att-person').count()==0 and t.locator('#attBody select').count()==0;print('PASS no full roster or status dropdown')
  t.evaluate('data.rosters["5B"]=["Nguyễn Ánh Đào","Trần Bình","Lê C","D"];rosterPage()');t.locator('#attSearch').fill('nguyen dao');assert t.locator('#attResults .att-person').count()==1;assert 'Nguyễn Ánh Đào' in t.locator('#attResults').inner_text();print('PASS Vietnamese search without accents')
  t.locator('#attSearch').fill('khongtimthay');assert t.locator('#attResults .att-person').count()==0;print('PASS unmatched search')

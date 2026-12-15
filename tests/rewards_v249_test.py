@@ -3,14 +3,14 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 import re, json
 root=Path(__file__).resolve().parents[1]
-html=(root/'index.html').read_text()
-html=re.sub(r'<link rel="stylesheet" href="([^"]+)">',lambda m:'<style>'+ (root/m[1].split('?')[0]).read_text()+'</style>',html)
-html=re.sub(r'<script src="([^"]+)"></script>',lambda m:'<script>'+ (root/m[1].split('?')[0]).read_text()+'</script>',html)
+html=(root/'index.html').read_text(encoding='utf-8')
+html=re.sub(r'<link rel="stylesheet" href="([^"]+)">',lambda m:'<style>'+ (root/m[1].split('?')[0]).read_text(encoding='utf-8')+'</style>',html)
+html=re.sub(r'<script src="([^"]+)"></script>',lambda m:'<script>'+ (root/m[1].split('?')[0]).read_text(encoding='utf-8')+'</script>',html)
 with sync_playwright() as p:
  launch={'args':['--no-sandbox']}
  if Path('/usr/bin/chromium').exists():launch['executable_path']='/usr/bin/chromium'
  b=p.chromium.launch(**launch);t=b.new_page(viewport={'width':1440,'height':900},accept_downloads=True);errors=[];t.on('pageerror',lambda e:errors.append(str(e)));t.on('dialog',lambda d:d.accept())
- t.evaluate('''()=>{window.__mem={};Object.defineProperty(window,'localStorage',{value:{getItem:k=>window.__mem[k]??null,setItem:(k,v)=>{if(window.__fail&&k==='dttRewardsV1')throw Error('quota');window.__mem[k]=String(v)},removeItem:k=>delete window.__mem[k]}})}''');t.set_content(html);t.wait_for_selector('.dtt-welcome');assert t.locator('.dtt-version').inner_text()=='V2.4.10';print('PASS 01 boot banner',flush=True)
+ t.evaluate('''()=>{window.__mem={};Object.defineProperty(window,'localStorage',{value:{getItem:k=>window.__mem[k]??null,setItem:(k,v)=>{if(window.__fail&&k==='dttRewardsV1')throw Error('quota');window.__mem[k]=String(v)},removeItem:k=>delete window.__mem[k]}})}''');t.set_content(html);t.wait_for_selector('.dtt-welcome');assert t.locator('.dtt-version').inner_text()=='V2.5.0';print('PASS 01 boot banner',flush=True)
  t.evaluate('data.rosters={"3A1":["Mẫu An","Mẫu Bình","Mẫu Chi","Mẫu Dũng","Trùng","Trùng"]};cfg.cls="3A1";cfg.voice=false;cfg.sound=false;save();home()');old=t.evaluate('localStorage.getItem("daoTriThucV2")')
  assert t.evaluate('DTTRewards.scoring([true,true,true,true,true,true,false,true,true,true].map(ok=>({ok})),DTTRewards.defaults)')=={'total':10,'correct':9,'streak':6,'stars':18};print('PASS 02 correct and streak milestones',flush=True)
  assert t.evaluate('DTTRewards.scoring([{ok:false}],DTTRewards.defaults).stars')==0;print('PASS 03 wrong no negative stars',flush=True)
