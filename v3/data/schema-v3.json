@@ -1,0 +1,370 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Đường Đua Tri Thức - học liệu 16 câu",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "subject",
+    "grade",
+    "semester",
+    "textbook",
+    "topic",
+    "lessonNumber",
+    "lessonTitle",
+    "sourcePages",
+    "sourceNotes",
+    "learningOutcomes",
+    "keyPoints",
+    "questions"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 3
+    },
+    "subject": {
+      "enum": [
+        "Tin học",
+        "Công nghệ"
+      ]
+    },
+    "grade": {
+      "enum": [
+        3,
+        4,
+        5
+      ]
+    },
+    "semester": {
+      "enum": [
+        1,
+        2
+      ]
+    },
+    "textbook": {
+      "type": "string"
+    },
+    "topic": {
+      "type": "string"
+    },
+    "lessonNumber": {
+      "type": "string"
+    },
+    "lessonTitle": {
+      "type": "string"
+    },
+    "sourcePages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sourceNotes": {
+      "type": "string"
+    },
+    "learningOutcomes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "keyPoints": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 16,
+      "maxItems": 16,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "type",
+          "level",
+          "question",
+          "knowledgePoint",
+          "sourcePage",
+          "sourceEvidence",
+          "explanation"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,96}$"
+          },
+          "type": {
+            "enum": [
+              "mcq",
+              "essay"
+            ]
+          },
+          "level": {
+            "enum": [
+              "NB",
+              "TH",
+              "VD"
+            ]
+          },
+          "question": {
+            "type": "string"
+          },
+          "knowledgePoint": {
+            "type": "string"
+          },
+          "sourcePage": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "learningOutcome": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "sourceEvidence": {
+            "type": "string"
+          },
+          "explanation": {
+            "type": "string"
+          },
+          "options": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "text"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                },
+                "imageRequired": {
+                  "type": "boolean"
+                },
+                "imageUrl": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "maxLength": 180000,
+                  "pattern": "^data:image/(png|jpeg);base64,[A-Za-z0-9+/]+={0,2}$"
+                },
+                "imagePrompt": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "maxLength": 1500
+                },
+                "imageAlt": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "maxLength": 1500
+                },
+                "imageSource": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "maxLength": 1500
+                },
+                "imageStatus": {
+                  "enum": [
+                    "ready",
+                    "missing",
+                    "not_required"
+                  ]
+                }
+              }
+            }
+          },
+          "correctOptionId": {
+            "type": "string"
+          },
+          "distractorExplanations": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "referenceAnswer": {
+            "type": "string"
+          },
+          "requiredConcepts": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "acceptedVariants": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "commonMisconceptions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "gradingCriteria": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "examplesAccepted": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "examplesRejected": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "imageRequired": {
+            "type": "boolean"
+          },
+          "imageUrl": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 180000,
+            "pattern": "^data:image/(png|jpeg);base64,[A-Za-z0-9+/]+={0,2}$"
+          },
+          "imagePrompt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 1500
+          },
+          "imageAlt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 1500
+          },
+          "imageSource": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 1500
+          },
+          "imageStatus": {
+            "enum": [
+              "ready",
+              "missing",
+              "not_required"
+            ]
+          },
+          "answerImage": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "imageRequired": {
+                "type": "boolean"
+              },
+              "imageUrl": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "maxLength": 180000,
+                "pattern": "^data:image/(png|jpeg);base64,[A-Za-z0-9+/]+={0,2}$"
+              },
+              "imagePrompt": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "maxLength": 1500
+              },
+              "imageAlt": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "maxLength": 1500
+              },
+              "imageSource": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "maxLength": 1500
+              },
+              "imageStatus": {
+                "enum": [
+                  "ready",
+                  "missing",
+                  "not_required"
+                ]
+              }
+            }
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "mcq"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "options",
+                "correctOptionId",
+                "distractorExplanations"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "essay"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "referenceAnswer",
+                "requiredConcepts",
+                "acceptedVariants",
+                "commonMisconceptions",
+                "gradingCriteria",
+                "examplesAccepted",
+                "examplesRejected"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

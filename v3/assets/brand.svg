@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="Đường Đua Tri Thức">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#123159"/><stop offset="1" stop-color="#087e83"/></linearGradient></defs>
+<rect width="80" height="80" rx="18" fill="url(#b)"/>
+<path d="M10 45h21M8 51h15M45 13h22" stroke="#81e2db" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+<path d="M41 12v19m0-18h17v12H41" stroke="#fff4d0" stroke-width="2.8" stroke-linejoin="round" fill="none"/><path d="M43 14h6v5h-6zm12 5h-6v5h6z" fill="#ffd35b"/>
+<path d="M15 58Q27 52 40 59Q53 52 65 58L65 66Q52 63 40 70Q27 63 15 66Z" fill="#f4f9fb"/><path d="M40 59v11" stroke="#70b5c4" stroke-width="2"/>
+<circle cx="22" cy="44" r="10" fill="none" stroke="#f5fbff" stroke-width="3.5"/><circle cx="58" cy="44" r="10" fill="none" stroke="#f5fbff" stroke-width="3.5"/>
+<path d="M22 44L35 44L29 28L22 44L48 31L35 44L58 44L50 25L56 24M25 28h9" fill="none" stroke="#ffd35b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

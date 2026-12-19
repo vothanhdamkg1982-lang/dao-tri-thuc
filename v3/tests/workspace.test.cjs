@@ -1,0 +1,21 @@
+const assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs'),path=require('node:path');
+const C=require('../js/core'),School=require('../js/school'),W=require('../js/workspace'),{fixture,cfg}=require('./core.test.cjs');
+function fresh(){return W.init(School.init({schemaVersion:3,lessons:[],rosters:{},dossiers:[],assignments:[],history:[],settings:{year:'2026–2027',teacher:'',school:''}}))}
+assert.equal(W.scopeKind('Ngoại ngữ 1',1),'optional');assert.equal(W.scopeKind('Tin học',1),null);assert.equal(W.scopeKind('Khoa học',4),'required');assert.equal(W.catalog.filter(x=>x.ready).length,2);
+let s=fresh(),raw={...cfg(),kind:'school',teacher:'không đưa vào mẫu',lessonIds:['test']},t=W.makeTemplate('Mẫu A',raw);
+assert.equal(t.config.count,10);assert(!('teacher' in t.config));assert(!('lessonIds' in t.config));assert(!('school' in t.config));assert(!('year' in t.config));assert.equal(W.applyTemplate(t,{year:'2027–2028',school:'Trường mới'}).year,'2027–2028');assert.deepEqual(W.applyTemplate(t,{}).lessonIds,[]);assert.throws(()=>W.blueprint({...raw,levelPercent:[40,40,40]}));assert.throws(()=>W.blueprint({...raw,kind:'invalid'}));
+s.examTemplates.push(t);W.validate(s);
+let records=[{className:'3A',name:'HS mẫu A',code:'001'},{className:'3A',name:'HS mẫu A',code:'002'},{className:'1B',name:'HS mẫu B',code:'003'}];
+W.importRoster(s,records);School.reconcile(s);School.validate(s);W.validate(s);
+let ids=School.students(s,'3A').map(x=>x.id);assert.equal(new Set(ids).size,2);assert.equal(School.students(s,'3A')[0].externalCode,'001');
+W.importRoster(s,[{className:'3A',name:'HS mẫu A sửa',code:'001'},{className:'3A',name:'HS mẫu A',code:'002'}]);School.reconcile(s);assert.equal(School.students(s,'3A')[0].id,ids[0]);
+assert.throws(()=>W.importRoster(s,[{className:'4B',name:'HS mẫu',code:'001'}]),/đang thuộc/);
+assert.throws(()=>W.importRoster(s,[{className:'3A',name:'HS',code:'001'},{className:'3A',name:'HS khác',code:'001'}]),/Trùng mã/);
+let attendance=School.saveAttendance(s,{year:s.settings.year,cls:'3A',date:School.localDate(),slot:'1',subject:'Tin học',semester:1},Object.fromEntries(ids.map(i=>[i,'present'])));
+W.switchYear(s,'2027-2028');School.reconcile(s);School.validate(s);W.validate(s);assert.equal(Object.keys(s.rosters).length,0);assert.equal(s.attendance[0].id,attendance.id);assert.equal(School.students(s,'3A').length,0);assert(School.findStudent(s,'3A',ids[0]));
+W.importRoster(s,[{className:'3A',name:'HS mẫu A sửa',code:'001'}]);School.reconcile(s);let newId=School.students(s,'3A')[0].id;assert.notEqual(newId,ids[0]);W.switchYear(s,'2026–2027');School.reconcile(s);School.validate(s);W.validate(s);assert.deepEqual(School.students(s,'3A').map(x=>x.id),ids);assert.equal(s.rosters['1B'].length,1);
+W.switchYear(s,'2027–2028');School.reconcile(s);School.validate(s);W.validate(s);assert.equal(School.students(s,'3A')[0].id,newId);assert.equal(s.attendance[0].id,attendance.id);
+let d=W.dashboard(s,[]);assert.equal(d.classes,1);assert.equal(d.templates,1);assert.equal(d.students,1);
+let old=JSON.stringify({rosters:{'3A':['DỮ LIỆU RIÊNG']}}),data=new Map([['daoTriThucV2',old],['daoTriThucV3',JSON.stringify(s)]]),ctx=vm.createContext({DTT:C,School,DTTWorkspace:W,DTT_DEPLOYMENT:{mode:'customer-preview',storageKey:'daoTriThucV3CustomerPreview',migrateLegacy:false},localStorage:{getItem:k=>data.get(k)??null,setItem:(k,v)=>data.set(k,v)}});vm.runInContext(fs.readFileSync(path.join(__dirname,'../js/store.js'),'utf8'),ctx);
+let customer=vm.runInContext('Store.current()',ctx);assert.equal(customer.settings.school,'');assert.equal(customer.settings.teacher,'');assert.equal(Object.keys(customer.rosters).length,0);assert.equal(customer.examTemplates.length,0);assert.equal(customer.lessons.length,0);assert.equal(data.get('daoTriThucV2'),old);assert(data.has('daoTriThucV3CustomerPreview'));
+console.log('PASS RC10 catalog, blueprint independence, optional student code, collisions, yearly snapshots and identity, attendance historical retention, customer preview isolation.');

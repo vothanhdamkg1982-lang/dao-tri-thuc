@@ -1,0 +1,33 @@
+const assert=require('node:assert/strict'),C=require('../js/core'),SCH=require('../js/school'),{fixture}=require('./core.test.cjs'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const s=SCH.init({rosters:{'3A':['An','Bình','Cường','Dũng','An'],'4A':['Em']}}),[an,b,c,d,an2]=SCH.students(s,'3A');
+assert.notEqual(an.id,an2.id);assert.notEqual(SCH.display(s,'3A',an),SCH.display(s,'3A',an2));
+const today=SCH.localDate(),yesterday=SCH.localDate(new Date(Date.now()-86400000)),year='2026–2027',scope={year,cls:'3A',subject:'Tin học',semester:1,slot:'1',date:today};
+const marks={[an.id]:'present',[b.id]:'absent',[c.id]:'late',[d.id]:'excused',[an2.id]:'present'};
+assert.throws(()=>SCH.saveAttendance(s,scope,{}));
+let a=SCH.saveAttendance(s,scope,marks);assert.deepEqual(SCH.eligible(s,a).map(p=>p.id),[an.id,c.id,an2.id]);
+assert.equal(SCH.saveAttendance(s,scope,marks).id,a.id);assert.equal(s.attendance.length,1);
+assert.throws(()=>SCH.saveAttendance(s,{...scope,subject:'Công nghệ'},marks));
+let teams=SCH.buildTeams(SCH.eligible(s,a),2);assert.equal(teams.length,2);assert.equal(teams.flatMap(t=>t.members).length,3);assert(!teams.some(t=>t.members.some(p=>p.id===b.id||p.id===d.id)));
+assert.throws(()=>SCH.buildTeams(SCH.eligible(s,a),4));assert.throws(()=>SCH.buildTeams(SCH.eligible(s,a),2,['A','A']));
+const q=C.flatten([fixture()])[0]; const record=(st,opts={})=>SCH.recordAnswer(s,{attendanceId:a.id,studentId:st.id,q,result:'pass',time:'2026-12-18T05:00:00Z',...opts});
+assert.throws(()=>record(b));assert.throws(()=>record(d));assert.throws(()=>record(an,{competency:'CN1'}));assert.throws(()=>record(an,{result:'unknown'}));
+let e=record(an,{competency:'NLa',team:teams[0].name});assert.equal(e.rating,'H');assert.equal(s.assessments.length,1);assert.equal(SCH.assessmentList(s,{...scope,studentId:c.id}).length,0);
+let latest=record(an,{result:'fail',time:'2026-12-18T05:00:01Z'});assert.equal(latest.rating,'C');
+let earlier=SCH.saveAttendance(s,{...scope,date:yesterday},marks);record(an,{attendanceId:earlier.id,time:'2026-12-18T07:00:00Z'});assert.equal(SCH.assessmentList(s,scope)[0].id,latest.id);
+let cn=SCH.saveAttendance(s,{...scope,slot:'2',subject:'Công nghệ'},marks);record(an,{attendanceId:cn.id,q:C.flatten([fixture('Công nghệ')])[0],competency:'CN1'});assert.equal(SCH.assessmentList(s,scope).length,3);
+let hk2=SCH.saveAttendance(s,{...scope,slot:'3',semester:2},marks);assert.throws(()=>record(an,{attendanceId:hk2.id}));record(an,{attendanceId:hk2.id,q:C.flatten([fixture('Tin học',3,2)])[0]});assert.equal(SCH.assessmentList(s,scope).length,3);
+let sum=SCH.attendanceSummary(s,{year,cls:'3A',from:yesterday,to:today});assert.equal(sum.sessions.length,4);assert.equal(sum.rows.find(r=>r.id===b.id).absent,4);assert.equal(sum.rows.find(r=>r.id===c.id).late,4);
+let mid={...scope,period:'GK1',from:yesterday,to:today};let report=SCH.draftReport(s,mid);assert.equal(report.rows[0].latest.id,latest.id);assert.equal(report.rows[0].eventCount,3);assert.equal(report.rows[1].suggested,'');assert.throws(()=>SCH.saveReport(s,report,report.rows,true));
+report.rows[0].confirmed=true;let saved=SCH.saveReport(s,report,report.rows);assert(saved.rows[0].confirmed);assert.equal(saved.rows[0].rating,'C');assert(!SCH.reportDrift(s,saved));
+SCH.editAssessment(s,latest.id,{rating:'H',comment:'Đã rà soát lại qua thực hành.',competency:'NLc'});assert(SCH.reportDrift(s,saved));assert.throws(()=>SCH.saveReport(s,saved,saved.rows));
+const final={...mid,period:'CK1'};assert.throws(()=>SCH.writeScores(s,final,{[an.id]:10.5}));assert.throws(()=>SCH.writeScores(s,final,{[an.id]:-1}));assert.throws(()=>SCH.writeScores(s,mid,{[an.id]:9}));SCH.writeScores(s,final,{[an.id]:9,[b.id]:6,[c.id]:4,[d.id]:0});
+report=SCH.draftReport(s,final);assert.equal(report.rows[0].scoreLevel,'T');assert.equal(report.rows[1].scoreLevel,'H');assert.equal(report.rows[2].scoreLevel,'C');assert.equal(report.rows[3].score,0);assert.equal(report.rows[4].score,null);assert(report.rows[0].conflict);assert(report.rows[0].comment.includes('9/10'));
+report.rows[0].confirmed=true;assert.throws(()=>SCH.saveReport(s,report,report.rows));report.rows[0].otherEvidence='Đối chiếu bài thực hành và các yêu cầu đã đạt.';saved=SCH.saveReport(s,report,report.rows);assert(saved.rows[0].confirmed);assert.equal(saved.rows[0].rating,'T');
+SCH.writeScores(s,final,{[an.id]:8});assert(SCH.reportDrift(s,saved));
+s.rosters['3A']=['Cường','An','Bình','An'];SCH.reconcile(s);assert.equal(SCH.students(s,'3A')[0].id,c.id);assert.equal(SCH.students(s,'3A')[1].id,an.id);assert(!SCH.findStudent(s,'3A',d.id).active);assert.equal(SCH.eligible(s,a).length,3);
+SCH.validate(s);let imported=SCH.init(C.clone(s));assert.deepEqual(imported,s);
+if(process.argv[2]){
+ const ctx=vm.createContext({TextEncoder});vm.runInContext(fs.readFileSync(path.join(__dirname,'../js/report-xlsx.js'),'utf8')+'\nthis.writer=DTTReportXlsx;',ctx);
+ fs.mkdirSync(process.argv[2],{recursive:true});fs.writeFileSync(path.join(process.argv[2],'school.xlsx'),ctx.writer.buildSheets([['Chuyen can',[['Học sinh','Có mặt','Vắng KP'],...sum.rows.map(r=>[r.name,r.present,r.absent])]],['Danh gia',[['Học sinh','Điểm','Mức','Nhận xét'],...saved.rows.map(r=>[r.name,r.score??'',r.confirmed?r.rating:'',r.comment])]]]));
+}
+console.log('PASS: attendance gate; per-student team evidence; semester/subject and latest; score thresholds/conflicts; confirmation; stale drafts; ID/backup integrity.');
