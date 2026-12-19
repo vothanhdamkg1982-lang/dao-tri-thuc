@@ -5,7 +5,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),{fix
  try{
   await p.goto(process.env.DTT_TEST_BASE||'http://127.0.0.1:8765/');await p.locator('h1').waitFor();
   // Simulate additive migration from RC10 without touching a different local storage key.
-  await p.evaluate(()=>{let s=JSON.parse(localStorage.getItem(DTT_DEPLOYMENT.storageKey));delete s.learningPlans;localStorage.setItem(DTT_DEPLOYMENT.storageKey,JSON.stringify(s))});await p.reload();
+  await p.evaluate(()=>{let s=JSON.parse(Store.raw());delete s.learningPlans;Store.restore(s);return Store.whenIdle()});await p.reload();
   await p.locator('[data-page=plans]').click();await p.locator('#planNew').click();
   await p.locator('#plSource').fill('Mục lục giả lập (TEST)');
   await p.locator('#plRows').fill('1 | Bài kiểm thử a\n2 | Bài kiểm thử b');
@@ -26,7 +26,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),{fix
   assert.equal(await p.locator('[data-plan-status=approved]').count(),1);assert.equal(await p.locator('[data-plan-status=draft]').count(),1);
   // Extra book must not pollute the inventory or the plan's bank view.
   const outsider={...a,lessonId:'test-other-book',textbook:'Bộ sách GIẢ LẬP khác'};
-  await p.evaluate(l=>Store.change(s=>s.lessons.push(l)),outsider);
+  await p.evaluate(l=>{Store.change(s=>s.lessons.push(l));return Store.whenIdle()},outsider);
   await p.locator('#planBank').click();assert.equal(await p.locator('[data-edit]').count(),2);
   await p.locator('[data-page=plans]').click();await p.locator('[data-plan-open]').click();
   const [download]=await Promise.all([p.waitForEvent('download'),p.locator('#planExport').click()]);fs.mkdirSync('test-output',{recursive:true});await download.saveAs('test-output/rc11-manifest.json');

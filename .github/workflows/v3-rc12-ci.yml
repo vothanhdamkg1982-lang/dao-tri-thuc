@@ -1,0 +1,38 @@
+name: RC13 V3 release QA
+on:
+  push:
+    branches: [rc12-production-v3, rc13-storage, main]
+    paths: ['v3/**', '.github/workflows/v3-rc12-ci.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: v3
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - name: Syntax and unit tests
+        run: |
+          for f in js/*.js tests/*.cjs; do node --check "$f"; done
+          npm test
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Test under /dao-tri-thuc/v3/
+        run: npm run test:browser
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: rc13-v3-synthetic-tests
+          path: v3/test-output/
+          if-no-files-found: warn
+          retention-days: 7

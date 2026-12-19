@@ -12,7 +12,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),{fix
  await p.locator('#batchConfirmed').check();await p.locator('#batchSave').click();assert.equal(await p.locator('.badge.draft').count(),1);
  assert.equal(await p.evaluate(()=>Store.current().lessons.length),2);
  await p.locator('[data-edit]').click();await p.locator('#approve').click();await p.locator('.badge.approved').waitFor();
- await p.evaluate(()=>{Store.change(s=>{s.rosters['3A']=['HS thử A','HS thử B'];s.settings.voice=false;s.settings.sound=false;s.settings.raceMusic=false;s.settings.timerMCQ=2;s.settings.timerEssay=2})});
+ await p.evaluate(()=>{Store.change(s=>{s.rosters['3A']=['HS thử A','HS thử B'];s.settings.voice=false;s.settings.sound=false;s.settings.raceMusic=false;s.settings.timerMCQ=2;s.settings.timerEssay=2});return Store.whenIdle()});
  await p.locator('[data-page=race]').click();await p.locator('#raceClass').selectOption('3A');await p.locator('#raceAttendance').click();await p.locator('#atAll').click();await p.locator('#atSaveRace').click();await p.locator('#startRace').click();await p.locator('#nextRacer').click();
  await p.locator('#revealQuestion').click({timeout:30000});await p.locator('#clockDisplay').waitFor();assert.match(await p.locator('#clockDisplay').textContent(),/\d s/);
  await p.locator('#clockPause').click();assert.match(await p.locator('#clockLabel').textContent(),/Tạm dừng/);await p.locator('#clockPause').click();await p.waitForFunction(()=>document.querySelector('#clockLabel')?.textContent.includes('Hết giờ'),{},{timeout:5000});
