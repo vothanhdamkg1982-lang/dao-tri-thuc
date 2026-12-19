@@ -1,0 +1,494 @@
+[
+  {
+    "id": "lesson-t3-01",
+    "bank": "T3",
+    "term": 1,
+    "title": "Bài 1: Thông tin và quyết định"
+  },
+  {
+    "id": "lesson-t3-02",
+    "bank": "T3",
+    "term": 1,
+    "title": "Bài 2: Xử lí thông tin"
+  },
+  {
+    "id": "lesson-t3-03",
+    "bank": "T3",
+    "term": 1,
+    "title": "Bài 3: Máy tính và em"
+  },
+  {
+    "id": "lesson-t3-04",
+    "bank": "T3",
+    "term": 1,
+    "title": "Bài 4: Làm việc với máy tính"
+  },
+  {
+    "id": "lesson-t3-05",
+    "bank": "T3",
+    "term": 1,
+    "title": "Bài 5: Sử dụng bàn phím"
+  },
+  {
+    "id": "lesson-t3-06",
+    "bank": "T3",
+    "term": 1,
+    "title": "Bài 6: Khám phá thông tin trên Internet"
+  },
+  {
+    "id": "lesson-t3-07",
+    "bank": "T3",
+    "term": 1,
+    "title": "Bài 7: Sắp xếp để dễ tìm"
+  },
+  {
+    "id": "lesson-t3-08",
+    "bank": "T3",
+    "term": 1,
+    "title": "Bài 8: Sơ đồ hình cây. Tổ chức thông tin trong máy tính"
+  },
+  {
+    "id": "lesson-t3-09",
+    "bank": "T3",
+    "term": 2,
+    "title": "Bài 9: Thực hành với tệp và thư mục trong máy tính"
+  },
+  {
+    "id": "lesson-t3-10",
+    "bank": "T3",
+    "term": 2,
+    "title": "Bài 10: Bảo vệ thông tin khi dùng máy tính"
+  },
+  {
+    "id": "lesson-t3-11",
+    "bank": "T3",
+    "term": 2,
+    "title": "Bài 11: Bài trình chiếu của em"
+  },
+  {
+    "id": "lesson-t3-12",
+    "bank": "T3",
+    "term": 2,
+    "title": "Bài 12: Tìm hiểu về thế giới tự nhiên"
+  },
+  {
+    "id": "lesson-t3-13",
+    "bank": "T3",
+    "term": 2,
+    "title": "Bài 13: Luyện tập sử dụng chuột"
+  },
+  {
+    "id": "lesson-t3-14",
+    "bank": "T3",
+    "term": 2,
+    "title": "Bài 14: Em thực hiện công việc như thế nào?"
+  },
+  {
+    "id": "lesson-t3-15",
+    "bank": "T3",
+    "term": 2,
+    "title": "Bài 15: Công việc được thực hiện theo điều kiện"
+  },
+  {
+    "id": "lesson-t3-16",
+    "bank": "T3",
+    "term": 2,
+    "title": "Bài 16: Công việc của em và sự trợ giúp của máy tính"
+  },
+  {
+    "id": "lesson-t4-01",
+    "bank": "T4",
+    "term": 1,
+    "title": "Bài 1: Phần cứng và phần mềm máy tính"
+  },
+  {
+    "id": "lesson-t4-02",
+    "bank": "T4",
+    "term": 1,
+    "title": "Bài 2: Gõ bàn phím đúng cách"
+  },
+  {
+    "id": "lesson-t4-03",
+    "bank": "T4",
+    "term": 1,
+    "title": "Bài 3: Thông tin trên trang web"
+  },
+  {
+    "id": "lesson-t4-04",
+    "bank": "T4",
+    "term": 1,
+    "title": "Bài 4: Tìm kiếm thông tin trên Internet"
+  },
+  {
+    "id": "lesson-t4-05",
+    "bank": "T4",
+    "term": 1,
+    "title": "Bài 5: Thao tác với tệp và thư mục"
+  },
+  {
+    "id": "lesson-t4-06",
+    "bank": "T4",
+    "term": 1,
+    "title": "Bài 6: Sử dụng phần mềm khi được phép"
+  },
+  {
+    "id": "lesson-t4-07",
+    "bank": "T4",
+    "term": 1,
+    "title": "Bài 7: Tạo bài trình chiếu"
+  },
+  {
+    "id": "lesson-t4-08",
+    "bank": "T4",
+    "term": 1,
+    "title": "Bài 8: Định dạng văn bản trên trang chiếu"
+  },
+  {
+    "id": "lesson-t4-09",
+    "bank": "T4",
+    "term": 1,
+    "title": "Bài 9: Hiệu ứng chuyển trang"
+  },
+  {
+    "id": "lesson-t4-10",
+    "bank": "T4",
+    "term": 2,
+    "title": "Bài 10: Phần mềm soạn thảo văn bản"
+  },
+  {
+    "id": "lesson-t4-11",
+    "bank": "T4",
+    "term": 2,
+    "title": "Bài 11: Chỉnh sửa văn bản"
+  },
+  {
+    "id": "lesson-t4-12a",
+    "bank": "T4",
+    "term": 2,
+    "title": "Bài 12A: Thực hành đa phương tiện"
+  },
+  {
+    "id": "lesson-t4-12b",
+    "bank": "T4",
+    "term": 2,
+    "title": "Bài 12B: Phần mềm luyện tập gõ bàn phím"
+  },
+  {
+    "id": "lesson-t4-13",
+    "bank": "T4",
+    "term": 2,
+    "title": "Bài 13: Chơi với máy tính"
+  },
+  {
+    "id": "lesson-t4-14",
+    "bank": "T4",
+    "term": 2,
+    "title": "Bài 14: Khám phá môi trường lập trình trực quan"
+  },
+  {
+    "id": "lesson-t4-15",
+    "bank": "T4",
+    "term": 2,
+    "title": "Bài 15: Tạo chương trình máy tính để diễn tả ý tưởng"
+  },
+  {
+    "id": "lesson-t4-16",
+    "bank": "T4",
+    "term": 2,
+    "title": "Bài 16: Chương trình của em"
+  },
+  {
+    "id": "lesson-t5-01",
+    "bank": "T5",
+    "term": 1,
+    "title": "Bài 1: Em có thể làm gì với máy tính?"
+  },
+  {
+    "id": "lesson-t5-02",
+    "bank": "T5",
+    "term": 1,
+    "title": "Bài 2: Tìm kiếm thông tin trên website"
+  },
+  {
+    "id": "lesson-t5-03",
+    "bank": "T5",
+    "term": 1,
+    "title": "Bài 3: Tìm kiếm thông tin trong giải quyết vấn đề"
+  },
+  {
+    "id": "lesson-t5-04",
+    "bank": "T5",
+    "term": 1,
+    "title": "Bài 4: Cây thư mục"
+  },
+  {
+    "id": "lesson-t5-05",
+    "bank": "T5",
+    "term": 1,
+    "title": "Bài 5: Bản quyền nội dung thông tin"
+  },
+  {
+    "id": "lesson-t5-06",
+    "bank": "T5",
+    "term": 1,
+    "title": "Bài 6: Định dạng kí tự và bố trí hình ảnh trong văn bản"
+  },
+  {
+    "id": "lesson-t5-07",
+    "bank": "T5",
+    "term": 1,
+    "title": "Bài 7: Thực hành soạn thảo văn bản"
+  },
+  {
+    "id": "lesson-t5-8a",
+    "bank": "T5",
+    "term": 2,
+    "title": "Bài 8A: Làm quen với phần mềm đồ hoạ"
+  },
+  {
+    "id": "lesson-t5-8b",
+    "bank": "T5",
+    "term": 2,
+    "title": "Bài 8B: Làm sản phẩm thủ công theo video hướng dẫn"
+  },
+  {
+    "id": "lesson-t5-9a",
+    "bank": "T5",
+    "term": 2,
+    "title": "Bài 9A: Sử dụng phần mềm đồ hoạ tạo sản phẩm số"
+  },
+  {
+    "id": "lesson-t5-9b",
+    "bank": "T5",
+    "term": 2,
+    "title": "Bài 9B: Thực hành tạo đồ dùng gia đình theo video hướng dẫn"
+  },
+  {
+    "id": "lesson-t5-10",
+    "bank": "T5",
+    "term": 2,
+    "title": "Bài 10: Cấu trúc tuần tự"
+  },
+  {
+    "id": "lesson-t5-11",
+    "bank": "T5",
+    "term": 2,
+    "title": "Bài 11: Cấu trúc lặp"
+  },
+  {
+    "id": "lesson-t5-12",
+    "bank": "T5",
+    "term": 2,
+    "title": "Bài 12: Thực hành sử dụng lệnh lặp"
+  },
+  {
+    "id": "lesson-t5-13",
+    "bank": "T5",
+    "term": 2,
+    "title": "Bài 13: Cấu trúc rẽ nhánh"
+  },
+  {
+    "id": "lesson-t5-14",
+    "bank": "T5",
+    "term": 2,
+    "title": "Bài 14: Sử dụng biến trong chương trình"
+  },
+  {
+    "id": "lesson-t5-15",
+    "bank": "T5",
+    "term": 2,
+    "title": "Bài 15: Sử dụng biểu thức trong chương trình"
+  },
+  {
+    "id": "lesson-t5-16",
+    "bank": "T5",
+    "term": 2,
+    "title": "Bài 16: Từ kịch bản đến chương trình"
+  },
+  {
+    "id": "lesson-c3-01",
+    "bank": "C3",
+    "term": 1,
+    "title": "Bài 1: Tự nhiên và công nghệ"
+  },
+  {
+    "id": "lesson-c3-02",
+    "bank": "C3",
+    "term": 1,
+    "title": "Bài 2: Sử dụng đèn học"
+  },
+  {
+    "id": "lesson-c3-03",
+    "bank": "C3",
+    "term": 1,
+    "title": "Bài 3: Sử dụng quạt điện"
+  },
+  {
+    "id": "lesson-c3-04",
+    "bank": "C3",
+    "term": 1,
+    "title": "Bài 4: Sử dụng máy thu thanh"
+  },
+  {
+    "id": "lesson-c3-05",
+    "bank": "C3",
+    "term": 1,
+    "title": "Bài 5: Sử dụng máy thu hình"
+  },
+  {
+    "id": "lesson-c3-06",
+    "bank": "C3",
+    "term": 1,
+    "title": "Bài 6: An toàn với môi trường công nghệ trong gia đình"
+  },
+  {
+    "id": "lesson-c3-07",
+    "bank": "C3",
+    "term": 2,
+    "title": "Bài 7: Dụng cụ và vật liệu làm thủ công"
+  },
+  {
+    "id": "lesson-c3-08",
+    "bank": "C3",
+    "term": 2,
+    "title": "Bài 8: Làm đồ dùng học tập"
+  },
+  {
+    "id": "lesson-c3-09",
+    "bank": "C3",
+    "term": 2,
+    "title": "Bài 9: Làm biển báo giao thông"
+  },
+  {
+    "id": "lesson-c3-10",
+    "bank": "C3",
+    "term": 2,
+    "title": "Bài 10: Làm đồ chơi"
+  },
+  {
+    "id": "lesson-c4-01",
+    "bank": "C4",
+    "term": 1,
+    "title": "Bài 1: Lợi ích của hoa, cây cảnh đối với đời sống"
+  },
+  {
+    "id": "lesson-c4-02",
+    "bank": "C4",
+    "term": 1,
+    "title": "Bài 2: Một số loại hoa, cây cảnh phổ biến"
+  },
+  {
+    "id": "lesson-c4-03",
+    "bank": "C4",
+    "term": 1,
+    "title": "Bài 3: Vật liệu và dụng cụ trồng hoa, cây cảnh trong chậu"
+  },
+  {
+    "id": "lesson-c4-04",
+    "bank": "C4",
+    "term": 1,
+    "title": "Bài 4: Gieo hạt hoa, cây cảnh trong chậu"
+  },
+  {
+    "id": "lesson-c4-05",
+    "bank": "C4",
+    "term": 1,
+    "title": "Bài 5: Trồng hoa, cây cảnh trong chậu"
+  },
+  {
+    "id": "lesson-c4-06",
+    "bank": "C4",
+    "term": 1,
+    "title": "Bài 6: Chăm sóc hoa, cây cảnh trong chậu"
+  },
+  {
+    "id": "lesson-c4-07",
+    "bank": "C4",
+    "term": 2,
+    "title": "Bài 7: Giới thiệu bộ lắp ghép mô hình kĩ thuật"
+  },
+  {
+    "id": "lesson-c4-08",
+    "bank": "C4",
+    "term": 2,
+    "title": "Bài 8: Lắp ghép mô hình bập bênh"
+  },
+  {
+    "id": "lesson-c4-09",
+    "bank": "C4",
+    "term": 2,
+    "title": "Bài 9: Lắp ghép mô hình rô-bốt"
+  },
+  {
+    "id": "lesson-c4-10",
+    "bank": "C4",
+    "term": 2,
+    "title": "Bài 10: Đồ chơi dân gian"
+  },
+  {
+    "id": "lesson-c4-11",
+    "bank": "C4",
+    "term": 2,
+    "title": "Bài 11: Làm lồng đèn"
+  },
+  {
+    "id": "lesson-c4-12",
+    "bank": "C4",
+    "term": 2,
+    "title": "Bài 12: Làm chuồn chuồn thăng bằng"
+  },
+  {
+    "id": "lesson-c5-01",
+    "bank": "C5",
+    "term": 1,
+    "title": "Bài 1: Vai trò của công nghệ"
+  },
+  {
+    "id": "lesson-c5-02",
+    "bank": "C5",
+    "term": 1,
+    "title": "Bài 2: Nhà sáng chế"
+  },
+  {
+    "id": "lesson-c5-03",
+    "bank": "C5",
+    "term": 1,
+    "title": "Bài 3: Tìm hiểu thiết kế"
+  },
+  {
+    "id": "lesson-c5-04",
+    "bank": "C5",
+    "term": 1,
+    "title": "Bài 4: Thiết kế sản phẩm"
+  },
+  {
+    "id": "lesson-c5-05",
+    "bank": "C5",
+    "term": 1,
+    "title": "Bài 5: Sử dụng điện thoại"
+  },
+  {
+    "id": "lesson-c5-06",
+    "bank": "C5",
+    "term": 1,
+    "title": "Bài 6: Sử dụng tủ lạnh"
+  },
+  {
+    "id": "lesson-c5-07",
+    "bank": "C5",
+    "term": 2,
+    "title": "Bài 7: Lắp ráp mô hình xe điện chạy bằng pin"
+  },
+  {
+    "id": "lesson-c5-08",
+    "bank": "C5",
+    "term": 2,
+    "title": "Bài 8: Mô hình máy phát điện gió"
+  },
+  {
+    "id": "lesson-c5-09",
+    "bank": "C5",
+    "term": 2,
+    "title": "Bài 9: Mô hình điện mặt trời"
+  }
+]
