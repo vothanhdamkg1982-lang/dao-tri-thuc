@@ -13,6 +13,6 @@ function run(s){return vm.runInContext(s,ctx)}
 run("go('workspace')");assert.match(app.innerHTML,/Thông tin giáo viên/);
 run("go('catalog')");assert.match(app.innerHTML,/Hoạt động trải nghiệm/);assert.match(app.innerHTML,/Lộ trình/);
 run("go('templates')");assert.match(app.innerHTML,/Chưa có mẫu/);dom.get('newTemplate').events.click();assert.match(app.innerHTML,/Tạo mẫu cấu trúc đề/);dom.get('tmName').value='Mẫu thử';dom.get('tmSave').events.click();assert.equal(run('Store.current().examTemplates.length'),1);assert.match(app.innerHTML,/Mẫu thử/);await run("Store.whenIdle()");
-run("go('exam')");dom.get('newDossier').events.click();assert.match(app.innerHTML,/Áp dụng mẫu đã lưu/);assert.match(app.innerHTML,/Lưu cấu trúc thành mẫu/);
+run("go('exam')");dom.get('newDossier').events.click();assert.match(app.innerHTML,/Áp dụng mẫu đã lưu/);assert.match(app.innerHTML,/Lưu cấu trúc thành mẫu/);assert.match(app.innerHTML,/Số câu bắt buộc theo mức độ và hình thức/);
 run("go('roster')");assert.match(app.innerHTML,/Tải mẫu Excel/);
 assert(!dom.get('toast').textContent.includes('is not defined'));console.log('PASS RC10 UI render and template creation using DOM stubs (no browser rendering).')})().catch(e=>{console.error(e);process.exitCode=1});
