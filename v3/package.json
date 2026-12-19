@@ -1,6 +1,6 @@
 {
-  "name": "duong-dua-tri-thuc-rc13",
-  "version": "3.0.0-rc13",
+  "name": "duong-dua-tri-thuc-rc14",
+  "version": "3.0.0-rc14",
   "private": true,
   "scripts": {
     "test": "node tests/run-unit.cjs",

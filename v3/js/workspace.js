@@ -15,13 +15,13 @@ const catalog=[
  {name:'Tiếng dân tộc thiểu số',grades:[],optional:all,mode:'language'}
 ];
 const scopeKind=(subject,grade)=>{let s=catalog.find(x=>x.name===subject);return s?.grades.includes(grade)?'required':s?.optional?.includes(grade)?'optional':null};
-const fields=['subject','grade','semester','kind','minutes','count','reviewCount','codes','levelPercent','typePercent','levelPoints','typePoints','reviewLevels','reviewTypes'];
+const fields=['subject','grade','semester','kind','minutes','count','reviewCount','codes','levelPercent','typePercent','levelPoints','typePoints','reviewLevels','reviewTypes','rc14','exactCounts'];
 const kinds=['school','practice','common'];
 function blueprint(c){
- check(c&&fields.every(k=>c[k]!==undefined),'Mẫu thiếu thông số.');
+ check(c&&fields.filter(k=>!['rc14','exactCounts'].includes(k)).every(k=>c[k]!==undefined),'Mẫu thiếu thông số.');
  check(kinds.includes(c.kind),'Loại hồ sơ không hợp lệ.');
  C.validateConfig({...c,school:'Mẫu cấu trúc',year:'Mẫu cấu trúc'});
- return Object.fromEntries(fields.map(k=>[k,clone(c[k])]));
+ return Object.fromEntries(fields.filter(k=>c[k]!==undefined).map(k=>[k,clone(c[k])]));
 }
 function makeTemplate(name,c,prior=null){
  name=String(name||'').trim();check(name&&name.length<=120,'Tên mẫu phải có từ 1–120 ký tự.');
