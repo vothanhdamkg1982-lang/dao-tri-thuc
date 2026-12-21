@@ -1,0 +1,106 @@
+{
+  "v": 1,
+  "title": "Bộ câu hỏi tự soạn / cũ – Công nghệ lớp 4 – HK 1",
+  "bank": "C4",
+  "term": 1,
+  "questions": [
+    {
+      "q": "Hoa và cây cảnh được trồng trong sân trường chủ yếu để làm gì?",
+      "opts": [
+        "Làm đẹp cảnh quan.",
+        "Làm tăng lượng rác thải.",
+        "Che kín mọi lối đi."
+      ],
+      "correct": 0,
+      "explain": "Hoa và cây cảnh làm đẹp không gian sống và học tập."
+    },
+    {
+      "q": "Loài hoa nào thường có năm cánh màu vàng, được trưng bày vào dịp Tết ở miền Nam?",
+      "opts": [
+        "Hoa sen.",
+        "Hoa mai vàng.",
+        "Hoa cúc trắng."
+      ],
+      "correct": 1,
+      "explain": "Mai vàng là loài hoa quen thuộc vào dịp Tết ở miền Nam."
+    },
+    {
+      "q": "Dụng cụ nào dùng để xúc giá thể cho vào chậu trồng cây?",
+      "opts": [
+        "Bình tưới cây.",
+        "Găng tay làm vườn.",
+        "Xẻng nhỏ."
+      ],
+      "correct": 2,
+      "explain": "Xẻng nhỏ dùng để xúc giá thể vào chậu."
+    },
+    {
+      "q": "Vì sao chậu trồng hoa thường có lỗ thoát nước ở đáy?",
+      "opts": [
+        "Để dễ đổ thêm giá thể qua đáy chậu.",
+        "Để nước thừa thoát ra, hạn chế úng rễ.",
+        "Để giữ lại toàn bộ nước đã tưới."
+      ],
+      "correct": 1,
+      "explain": "Lỗ thoát nước giúp nước thừa thoát ra, hạn chế úng rễ."
+    },
+    {
+      "q": "Với loại hạt hoa cần phủ một lớp giá thể mỏng sau khi gieo, thứ tự việc làm nào phù hợp khi đã chuẩn bị chậu và giá thể?",
+      "opts": [
+        "Gieo hạt, phủ lớp giá thể mỏng rồi tưới nhẹ.",
+        "Phủ lớp giá thể mỏng, tưới nhẹ rồi đặt hạt lên trên.",
+        "Tưới nhẹ, phủ lớp giá thể mỏng rồi đặt hạt lên trên."
+      ],
+      "correct": 0,
+      "explain": "Với loại hạt cần phủ giá thể, gieo hạt rồi phủ mỏng và tưới nhẹ."
+    },
+    {
+      "q": "Khi lấy cây giống ra khỏi bầu để trồng vào chậu, vì sao cần thao tác nhẹ nhàng?",
+      "opts": [
+        "Để làm cây rụng nhiều lá.",
+        "Để làm rễ cây ngắn đi.",
+        "Để hạn chế làm đứt rễ và vỡ bầu cây."
+      ],
+      "correct": 2,
+      "explain": "Thao tác nhẹ giúp bảo vệ rễ và giữ bầu cây."
+    },
+    {
+      "q": "Có hai chậu hoa cùng loại: chậu thứ nhất còn ẩm sau mưa, chậu thứ hai đã khô và cần nước. Em nên tưới thế nào?",
+      "opts": [
+        "Tưới nhẹ, vừa đủ cho chậu thứ hai; chưa cần tưới chậu thứ nhất.",
+        "Tưới nhiều nước cho cả hai chậu.",
+        "Chỉ tưới chậu thứ nhất vì giá thể đang ẩm."
+      ],
+      "correct": 0,
+      "explain": "Tưới theo độ ẩm và nhu cầu nước của từng chậu."
+    },
+    {
+      "q": "Nhóm em vừa gieo hạt hoa ở sân trường. Trời sắp mưa to, chậu lại đặt ngay dưới mái hiên có nước chảy mạnh. Em nên làm gì?",
+      "opts": [
+        "Đổ thêm nhiều nước vào chậu.",
+        "Chuyển chậu đến nơi tránh dòng nước mạnh, vẫn thông thoáng.",
+        "Đặt chậu ngay dưới dòng nước mưa để hạt nhanh mọc."
+      ],
+      "correct": 1,
+      "explain": "Dòng nước mạnh có thể cuốn trôi hạt; nên chuyển chậu đến nơi phù hợp."
+    },
+    {
+      "type": "tl",
+      "q": "Sau khi trồng, một cây hoa trong chậu bị nghiêng, gốc cây chưa chắc. Em hãy nêu cách giúp cây đứng vững mà không làm hỏng rễ.",
+      "answer": "Giữ cây thẳng, bổ sung giá thể nếu cần và ấn nhẹ giá thể quanh gốc để cố định cây; chấp nhận dùng que đỡ và buộc lỏng phù hợp, không làm tổn thương cây.",
+      "accepted": [
+        "Giữ cây thẳng, bổ sung giá thể nếu cần và ấn nhẹ giá thể quanh gốc để cố định cây; chấp nhận dùng que đỡ và buộc lỏng phù hợp, không làm tổn thương cây."
+      ],
+      "explain": ""
+    },
+    {
+      "type": "tl",
+      "q": "Khi chuẩn bị trồng cây, em nhận thấy chậu đã chọn quá nhỏ, không đủ chỗ cho bầu rễ của cây giống. Em sẽ làm gì?",
+      "answer": "Chọn chậu có kích thước phù hợp, đủ chỗ cho bầu rễ và giá thể, không ép hoặc cắt bớt rễ để nhét cây vào chậu nhỏ.",
+      "accepted": [
+        "Chọn chậu có kích thước phù hợp, đủ chỗ cho bầu rễ và giá thể, không ép hoặc cắt bớt rễ để nhét cây vào chậu nhỏ."
+      ],
+      "explain": ""
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "v": 1,
+  "title": "Bộ câu hỏi tự soạn / cũ – Công nghệ lớp 5 – HK 1",
+  "bank": "C5",
+  "term": 1,
+  "questions": [
+    {
+      "q": "Sản phẩm công nghệ nào giúp con người di chuyển trên mặt nước?",
+      "opts": [
+        "Máy thu thanh.",
+        "Tàu, thuyền.",
+        "Máy giặt."
+      ],
+      "correct": 1,
+      "explain": "Tàu, thuyền giúp con người di chuyển trên mặt nước."
+    },
+    {
+      "q": "Alexander Graham Bell thường được biết đến với sáng chế tiêu biểu nào?",
+      "opts": [
+        "Điện thoại.",
+        "Máy bay.",
+        "Ô tô."
+      ],
+      "correct": 0,
+      "explain": "Alexander Graham Bell thường được biết đến với sáng chế điện thoại."
+    },
+    {
+      "q": "Khi thiết kế sản phẩm, công việc nào giúp thể hiện ý tưởng bằng hình vẽ?",
+      "opts": [
+        "Dọn nơi làm việc.",
+        "Cất dụng cụ.",
+        "Vẽ phác thảo sản phẩm."
+      ],
+      "correct": 2,
+      "explain": "Vẽ phác thảo giúp thể hiện ý tưởng về hình dạng sản phẩm."
+    },
+    {
+      "q": "Bạn Nam sử dụng điện thoại để tìm hiểu bài học, nhưng thường chơi điện thoại đến khuya. Nhận xét nào phù hợp?",
+      "opts": [
+        "Điện thoại chỉ mang lại lợi ích.",
+        "Điện thoại có ích, nhưng sử dụng không hợp lí có thể ảnh hưởng sức khỏe.",
+        "Điện thoại không có ích cho việc học."
+      ],
+      "correct": 1,
+      "explain": "Công nghệ có ích nhưng cần sử dụng hợp lí để bảo vệ sức khỏe."
+    },
+    {
+      "q": "Nhóm em muốn làm hộp đựng bút đặt trên bàn học. Vật liệu nào phù hợp nhất để hộp có thể đứng vững và giữ được bút?",
+      "opts": [
+        "Bìa cứng sạch, đủ chắc.",
+        "Giấy ăn mỏng, dễ rách.",
+        "Lá cây khô dễ vụn."
+      ],
+      "correct": 0,
+      "explain": "Bìa cứng đủ chắc phù hợp với yêu cầu làm hộp đựng bút."
+    },
+    {
+      "q": "Khi gọi điện hỏi thăm ông bà, cách nói nào thể hiện việc sử dụng điện thoại lịch sự?",
+      "opts": [
+        "Nói thật to và ngắt lời ông bà.",
+        "Cúp máy ngay khi ông bà đang nói.",
+        "Chào hỏi, nói rõ ràng, lắng nghe và chào trước khi kết thúc."
+      ],
+      "correct": 2,
+      "explain": "Chào hỏi, nói rõ và lắng nghe thể hiện cách giao tiếp lịch sự."
+    },
+    {
+      "q": "Gia đình mua cá tươi và muốn bảo quản lâu hơn so với làm lạnh thông thường. Sau khi sơ chế, đóng gói phù hợp, nên đặt cá ở đâu?",
+      "opts": [
+        "Ngăn mát của tủ lạnh.",
+        "Ngăn để rau quả.",
+        "Ngăn đông của tủ lạnh."
+      ],
+      "correct": 2,
+      "explain": "Ngăn đông giúp bảo quản cá lâu hơn so với làm lạnh thông thường."
+    },
+    {
+      "q": "Một người lạ gọi điện nói em trúng thưởng và yêu cầu cung cấp địa chỉ nhà cùng mã xác nhận gửi về điện thoại. Em nên làm gì?",
+      "opts": [
+        "Cung cấp ngay vì người đó hứa tặng quà.",
+        "Không cung cấp thông tin, kết thúc cuộc gọi và báo người lớn.",
+        "Nhờ bạn cung cấp thông tin thay mình."
+      ],
+      "correct": 1,
+      "explain": "Không chia sẻ thông tin cá nhân hoặc mã xác nhận với người lạ; báo người lớn."
+    },
+    {
+      "type": "tl",
+      "q": "Nhóm em làm hộp đựng bút bằng bìa. Khi thử đặt bút vào, hộp dễ bị đổ vì đáy quá hẹp. Em hãy đề xuất một cách cải tiến sản phẩm.",
+      "answer": "Mở rộng hoặc gia cố phần đáy để hộp đứng vững hơn (ví dụ gắn thêm một tấm bìa cứng có kích thước lớn hơn làm đế).",
+      "accepted": [
+        "Mở rộng hoặc gia cố phần đáy để hộp đứng vững hơn (ví dụ gắn thêm một tấm bìa cứng có kích thước lớn hơn làm đế)."
+      ],
+      "explain": ""
+    },
+    {
+      "type": "tl",
+      "q": "Ở sân trường, em thấy một bạn ngã bị thương và không tự đứng dậy được. Em có điện thoại. Em cần dùng điện thoại như thế nào để giúp bạn?",
+      "answer": "Gọi thầy cô, nhân viên y tế trường hoặc người lớn có trách nhiệm để nhờ trợ giúp, nói rõ bạn bị ngã và vị trí xảy ra sự việc. Chấp nhận gọi số cấp cứu 115 nếu tình huống nghiêm trọng và cung cấp thông tin phù hợp.",
+      "accepted": [
+        "Gọi thầy cô, nhân viên y tế trường hoặc người lớn có trách nhiệm để nhờ trợ giúp, nói rõ bạn bị ngã và vị trí xảy ra sự việc. Chấp nhận gọi số cấp cứu 115 nếu tình huống nghiêm trọng và cung cấp thông tin phù hợp."
+      ],
+      "explain": ""
+    }
+  ]
+}

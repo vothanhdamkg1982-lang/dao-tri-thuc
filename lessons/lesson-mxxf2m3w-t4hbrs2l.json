@@ -1,0 +1,106 @@
+{
+  "v": 1,
+  "title": "Bộ câu hỏi tự soạn / cũ – Công nghệ lớp 3 – HK 1",
+  "bank": "C3",
+  "term": 1,
+  "questions": [
+    {
+      "q": "Trong các vật sau đây, vật nào là sản phẩm công nghệ?",
+      "opts": [
+        "Vỏ ốc biển.",
+        "Chiếc đèn học.",
+        "Hòn đá."
+      ],
+      "correct": 1,
+      "explain": "Đèn học do con người tạo ra để phục vụ nhu cầu chiếu sáng."
+    },
+    {
+      "q": "Bộ phận nào của đèn học dùng để bật hoặc tắt đèn?",
+      "opts": [
+        "Công tắc.",
+        "Chụp đèn.",
+        "Đế đèn."
+      ],
+      "correct": 0,
+      "explain": "Công tắc điều khiển việc bật, tắt đèn."
+    },
+    {
+      "q": "Bộ phận nào của quạt điện tạo ra gió khi quay?",
+      "opts": [
+        "Lồng quạt.",
+        "Đế quạt.",
+        "Cánh quạt."
+      ],
+      "correct": 2,
+      "explain": "Cánh quạt quay tạo luồng gió."
+    },
+    {
+      "q": "Máy thu thanh (ra-đi-ô) có công dụng chính nào?",
+      "opts": [
+        "Chiếu sáng bàn học.",
+        "Thu và phát âm thanh của chương trình phát thanh.",
+        "Làm mát phòng."
+      ],
+      "correct": 1,
+      "explain": "Máy thu thanh thu và phát âm thanh từ chương trình phát thanh."
+    },
+    {
+      "q": "Lan muốn vừa nhìn hình ảnh vừa nghe lời giới thiệu về các loài cá. Thiết bị nào phù hợp nhất?",
+      "opts": [
+        "Máy thu thanh.",
+        "Quạt điện.",
+        "Máy thu hình (ti vi)."
+      ],
+      "correct": 2,
+      "explain": "Ti vi truyền tải cả hình ảnh và âm thanh."
+    },
+    {
+      "q": "Khi học bài buổi tối, vì sao em không nên để ánh sáng đèn học chiếu thẳng vào mắt?",
+      "opts": [
+        "Vì ánh sáng chiếu thẳng vào mắt dễ gây chói.",
+        "Vì ánh sáng chiếu vào mắt giúp nhìn chữ rõ hơn.",
+        "Vì mắt sẽ quen dần với ánh sáng mạnh."
+      ],
+      "correct": 0,
+      "explain": "Ánh sáng chiếu trực tiếp vào mắt có thể gây chói."
+    },
+    {
+      "q": "Vì sao không được đưa ngón tay qua lồng quạt khi quạt đang chạy?",
+      "opts": [
+        "Vì có thể làm bẩn lồng quạt.",
+        "Vì cánh quạt đang quay có thể làm bị thương.",
+        "Vì có thể làm thay đổi hướng gió của quạt."
+      ],
+      "correct": 1,
+      "explain": "Cánh quạt đang quay có thể gây thương tích."
+    },
+    {
+      "q": "Trong lúc cả nhà đang xem ti vi, bà muốn nghỉ ngơi vì bị mệt. Em vẫn muốn xem tiếp. Em nên làm gì?",
+      "opts": [
+        "Tăng âm lượng để nghe rõ hơn.",
+        "Chuyển sang kênh khác nhưng giữ âm lượng lớn.",
+        "Giảm âm lượng vừa đủ nghe hoặc tắt ti vi nếu cần."
+      ],
+      "correct": 2,
+      "explain": "Giảm âm lượng hoặc tắt ti vi để không ảnh hưởng đến người cần nghỉ ngơi."
+    },
+    {
+      "type": "tl",
+      "q": "Sau cơn mưa, em thấy ổ cắm điện gần cửa sổ bị nước mưa làm ướt. Em sẽ làm gì để giữ an toàn?",
+      "answer": "Không chạm vào ổ cắm điện bị ướt và báo ngay cho người lớn.",
+      "accepted": [
+        "Không chạm vào ổ cắm điện bị ướt và báo ngay cho người lớn."
+      ],
+      "explain": ""
+    },
+    {
+      "type": "tl",
+      "q": "Tan học, em thấy quạt điện ở lớp vẫn chạy nhưng không còn ai cần dùng. Em sẽ làm gì để tránh lãng phí điện?",
+      "answer": "Tắt quạt bằng công tắc hoặc nút điều khiển an toàn (khi tay khô, nếu được phép); nếu không thể tự tắt an toàn thì báo thầy cô để tắt quạt.",
+      "accepted": [
+        "Tắt quạt bằng công tắc hoặc nút điều khiển an toàn (khi tay khô, nếu được phép); nếu không thể tự tắt an toàn thì báo thầy cô để tắt quạt."
+      ],
+      "explain": ""
+    }
+  ]
+}

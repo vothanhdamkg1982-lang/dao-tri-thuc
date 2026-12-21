@@ -1,0 +1,106 @@
+{
+  "v": 1,
+  "title": "Bộ câu hỏi tự soạn / cũ – Tin học lớp 4 – HK 1",
+  "bank": "T4",
+  "term": 1,
+  "questions": [
+    {
+      "q": "Trong các lựa chọn sau, thiết bị nào là phần cứng của máy tính?",
+      "opts": [
+        "Ứng dụng luyện gõ bàn phím",
+        "Máy in",
+        "Trò chơi điện tử"
+      ],
+      "correct": 1,
+      "explain": "Máy in là thiết bị vật lí, thuộc phần cứng."
+    },
+    {
+      "q": "Khi thực hiện gõ các phím số xong, em nên đặt các ngón tay về vị trí xuất phát ở hàng phím nào?",
+      "opts": [
+        "Hàng phím số",
+        "Hàng phím cơ sở",
+        "Hàng phím trên"
+      ],
+      "correct": 1,
+      "explain": "Hàng phím cơ sở là vị trí đặt ngón tay xuất phát."
+    },
+    {
+      "q": "Trên các trang web về du lịch biển đảo, thông tin thường được thể hiện dưới dạng nào?",
+      "opts": [
+        "Chỉ có văn bản (chữ viết)",
+        "Văn bản, hình ảnh, âm thanh và video",
+        "Chỉ có video"
+      ],
+      "correct": 1,
+      "explain": "Trang web có thể kết hợp nhiều dạng thông tin."
+    },
+    {
+      "q": "Để tìm kiếm thông tin về \"Lễ hội Nghinh Ông\" trên mạng Internet, từ khóa nào sau đây là phù hợp nhất?",
+      "opts": [
+        "Lễ hội",
+        "Nghinh Ông",
+        "Lễ hội Nghinh Ông"
+      ],
+      "correct": 2,
+      "explain": "Từ khóa đầy đủ và cụ thể giúp tìm đúng chủ đề."
+    },
+    {
+      "q": "Thao tác đúng để thực hiện sao chép (copy) một tập tin ảnh từ thư mục này sang thư mục khác là?",
+      "opts": [
+        "Cut → Paste",
+        "Copy → Paste",
+        "Delete → Paste"
+      ],
+      "correct": 1,
+      "explain": "Copy tạo bản sao, Paste dán bản sao vào vị trí mới."
+    },
+    {
+      "q": "Trong các phần mềm dưới đây, phần mềm nào thường phải trả phí để sử dụng đầy đủ các tính năng?",
+      "opts": [
+        "Unikey",
+        "Microsoft Word",
+        "Kiran's Typing Tutor"
+      ],
+      "correct": 1,
+      "explain": "Microsoft Word thường cần giấy phép phù hợp để sử dụng đầy đủ tính năng."
+    },
+    {
+      "q": "Tại sao chúng ta cần sử dụng các phần mềm có bản quyền hợp pháp?",
+      "opts": [
+        "Để máy tính chạy nhanh hơn",
+        "Tránh vi phạm pháp luật và đảm bảo an toàn cho máy tính",
+        "Để tiết kiệm dung lượng ổ đĩa"
+      ],
+      "correct": 1,
+      "explain": "Sử dụng phần mềm hợp pháp giúp tôn trọng bản quyền và giảm rủi ro bảo mật."
+    },
+    {
+      "q": "Khi đang xem một trang web, nếu con trỏ chuột đổi hình dạng (thường thành hình bàn tay), điều này có nghĩa là gì?",
+      "opts": [
+        "Trang web đang bị lỗi",
+        "Máy tính của em đang bị nhiễm virus",
+        "Tại vị trí đó có chứa siêu liên kết (để chuyển sang trang khác)"
+      ],
+      "correct": 2,
+      "explain": "Hình bàn tay thường xuất hiện khi trỏ vào siêu liên kết."
+    },
+    {
+      "type": "tl",
+      "q": "Khi di chuyển con trỏ chuột vào một siêu liên kết trên trang web, con trỏ chuột thường chuyển thành hình ________",
+      "answer": "bàn tay chỉ ngón trỏ",
+      "accepted": [
+        "bàn tay chỉ ngón trỏ"
+      ],
+      "explain": ""
+    },
+    {
+      "type": "tl",
+      "q": "Để tìm kiếm thông tin trên Internet nhanh và chính xác, em nên nhập các ________ ngắn gọn, rõ nghĩa vào ô tìm kiếm.",
+      "answer": "từ khóa",
+      "accepted": [
+        "từ khóa"
+      ],
+      "explain": ""
+    }
+  ]
+}

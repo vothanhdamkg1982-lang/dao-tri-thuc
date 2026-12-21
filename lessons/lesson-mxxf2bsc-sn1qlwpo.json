@@ -1,0 +1,106 @@
+{
+  "v": 1,
+  "title": "Bộ câu hỏi tự soạn / cũ – Tin học lớp 5 – HK 1",
+  "bank": "T5",
+  "term": 1,
+  "questions": [
+    {
+      "q": "Trong học tập và cuộc sống hằng ngày, máy tính có thể giúp em làm những việc gì?",
+      "opts": [
+        "Học tập, giải trí, nấu ăn giúp mẹ",
+        "Tìm kiếm thông tin, trao đổi công việc, chơi thể thao ngoài trời",
+        "Học tập, giải trí, hợp tác với bạn bè và tạo ra các sản phẩm số"
+      ],
+      "correct": 2,
+      "explain": "Máy tính hỗ trợ nhiều hoạt động học tập, giải trí, hợp tác và tạo sản phẩm số."
+    },
+    {
+      "q": "Khi muốn tìm kiếm thông tin về kết quả bóng đá trên website báo Thiếu niên Tiền phong và Nhi đồng, em nên chọn chủ đề nào?",
+      "opts": [
+        "Chuyển động",
+        "Học đường",
+        "Thể thao"
+      ],
+      "correct": 2,
+      "explain": "Kết quả bóng đá thuộc chủ đề thể thao."
+    },
+    {
+      "q": "Việc sắp xếp các tệp bài tập và thư mục theo cấu trúc cây hợp lý mang lại lợi ích gì?",
+      "opts": [
+        "Giúp máy tính của em chạy nhanh hơn",
+        "Giúp em tìm kiếm tệp và thư mục dễ dàng, nhanh chóng hơn",
+        "Giúp tiết kiệm dung lượng lưu trữ của ổ đĩa"
+      ],
+      "correct": 1,
+      "explain": "Cấu trúc cây giúp tổ chức tệp và thư mục dễ tìm."
+    },
+    {
+      "q": "Em hiểu thế nào là \"Bản quyền nội dung thông tin\" trên Internet?",
+      "opts": [
+        "Quyền của mọi người được tự do sao chép thông tin",
+        "Quyền của tác giả được phép hoặc không cho phép người khác sử dụng nội dung mình tạo ra",
+        "Quyền sở hữu chiếc máy tính đang sử dụng"
+      ],
+      "correct": 1,
+      "explain": "Tác giả có quyền đối với nội dung do mình tạo ra theo quy định."
+    },
+    {
+      "q": "Mục đích chính của việc thực hiện định dạng kí tự trong một đoạn văn bản là gì?",
+      "opts": [
+        "Để tăng tốc độ xử lý dữ liệu của máy tính",
+        "Để giảm dung lượng lưu trữ của tệp văn bản đó",
+        "Làm cho văn bản đẹp hơn, dễ đọc và giúp người xem dễ ghi nhớ nội dung"
+      ],
+      "correct": 2,
+      "explain": "Định dạng kí tự giúp nội dung rõ ràng, dễ đọc và nổi bật."
+    },
+    {
+      "q": "Thao tác nào giúp em tiết kiệm thời gian nhất khi cần soạn thảo những đoạn văn bản giống hệt nhau?",
+      "opts": [
+        "Xóa đoạn cũ và gõ lại đoạn mới",
+        "Sử dụng lệnh Sao chép (Copy) và Dán (Paste)",
+        "Thay đổi màu chữ cho đoạn văn bản đó"
+      ],
+      "correct": 1,
+      "explain": "Sao chép và dán giúp dùng lại đoạn văn bản mà không phải gõ lại."
+    },
+    {
+      "q": "Khi làm việc nhóm để hoàn thành bài tập về chủ đề \"Bảo vệ môi trường biển\", cách phân công nào sau đây là hiệu quả nhất?",
+      "opts": [
+        "Để cho một bạn giỏi nhất làm hết mọi việc",
+        "Phân công công việc dựa trên điểm mạnh của từng thành viên trong nhóm",
+        "Chia việc bằng cách bốc thăm ngẫu nhiên"
+      ],
+      "correct": 1,
+      "explain": "Phân công theo thế mạnh giúp các bạn phối hợp hiệu quả."
+    },
+    {
+      "q": "Hành vi nào sau đây được coi là vi phạm tính riêng tư của người khác?",
+      "opts": [
+        "Xin phép bạn trước khi muốn sử dụng bài viết của bạn",
+        "Tự ý đọc nhật ký hoặc tin nhắn của người khác khi chưa được cho phép",
+        "Ghi rõ tên tác giả khi trích dẫn thông tin từ sách, báo"
+      ],
+      "correct": 1,
+      "explain": "Không tự ý đọc tin nhắn hoặc nhật ký riêng tư của người khác."
+    },
+    {
+      "type": "tl",
+      "q": "Sắp xếp các thư mục và tệp theo cấu trúc phân cấp giúp lưu trữ và tìm kiếm thông tin trên máy tính một cách ________",
+      "answer": "khoa học và thuận tiện",
+      "accepted": [
+        "khoa học và thuận tiện"
+      ],
+      "explain": ""
+    },
+    {
+      "type": "tl",
+      "q": "Khi sử dụng thông tin, hình ảnh hoặc sản phẩm số của người khác, em cần tôn trọng ________ và ghi rõ nguồn theo quy định.",
+      "answer": "bản quyền",
+      "accepted": [
+        "bản quyền"
+      ],
+      "explain": ""
+    }
+  ]
+}

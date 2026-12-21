@@ -1,0 +1,106 @@
+{
+  "v": 1,
+  "title": "Bộ câu hỏi tự soạn / cũ – Tin học lớp 3 – HK 1",
+  "bank": "T3",
+  "term": 1,
+  "questions": [
+    {
+      "q": "Khi đi trên tàu hoặc đi dọc bờ biển, em thấy biển báo \"Cấm đổ rác xuống biển\". Thông tin này thuộc dạng nào?",
+      "opts": [
+        "Dạng âm thanh",
+        "Dạng hình ảnh (chữ viết, ký hiệu)",
+        "Dạng video"
+      ],
+      "correct": 1,
+      "explain": "Biển báo truyền thông tin bằng chữ viết và kí hiệu nhìn thấy được."
+    },
+    {
+      "q": "Bộ phận nào của máy tính dùng để nhập thông tin (như gõ tên em hoặc gửi tin nhắn)?",
+      "opts": [
+        "Màn hình",
+        "Bàn phím",
+        "Loa"
+      ],
+      "correct": 1,
+      "explain": "Bàn phím dùng để nhập chữ, số và các kí hiệu."
+    },
+    {
+      "q": "Trong phòng máy tính, nếu phát hiện dây điện có mùi khét hoặc bốc khói, em nên làm gì?",
+      "opts": [
+        "Báo ngay cho thầy cô hoặc người lớn",
+        "Tự ý rút dây điện ra",
+        "Dùng khăn ướt lau dây điện"
+      ],
+      "correct": 0,
+      "explain": "Không tự xử lí dây điện có dấu hiệu nguy hiểm; cần báo người lớn."
+    },
+    {
+      "q": "Khi em bấm số 3 trên điều khiển ti vi để xem kênh số 3, bộ phận xử lí trong ti vi đã làm gì?",
+      "opts": [
+        "Tự động tắt màn hình.",
+        "Nhận thông tin số 3 và quyết định chuyển sang kênh số 3.",
+        "Tăng âm lượng lên mức tối đa."
+      ],
+      "correct": 1,
+      "explain": "Ti vi nhận tín hiệu từ điều khiển và xử lí để chuyển kênh."
+    },
+    {
+      "q": "Những loại thông tin nào sau đây em có thể tìm thấy trên Internet?",
+      "opts": [
+        "Lịch thủy triều, dự báo thời tiết biển",
+        "Tất cả các đáp án trên",
+        "Video về các loài cá đại dương"
+      ],
+      "correct": 1,
+      "explain": "Cả thông tin dự báo thời tiết, lịch thủy triều và video đều có thể tìm thấy trên Internet."
+    },
+    {
+      "q": "Khi thấy sóng biển vỗ mạnh và bầu trời tối sầm lại (âm u), bạn Nam quyết định không đi ra bờ biển chơi. Thông tin nào giúp Nam ra quyết định đó?",
+      "opts": [
+        "Bạn bè nhắc Nam",
+        "Bầu trời âm u và sóng mạnh",
+        "Nam sợ bị ướt áo"
+      ],
+      "correct": 1,
+      "explain": "Sóng mạnh và bầu trời âm u là thông tin Nam quan sát được."
+    },
+    {
+      "q": "Khi thả diều trên bãi cát, thông tin \"dây diều bị chùng\" giúp em xử lý để đưa ra quyết định nào?",
+      "opts": [
+        "Thả diều nơi nhiều gió",
+        "Chạy ngược chiều gió để làm căng dây",
+        "Buông tay cho diều bay đi"
+      ],
+      "correct": 1,
+      "explain": "Theo đáp án đề gốc, chạy ngược chiều gió giúp làm căng dây diều; chỉ chơi ở nơi an toàn."
+    },
+    {
+      "q": "Đặc điểm nào sau đây KHÔNG đúng khi nói về thông tin trên Internet?",
+      "opts": [
+        "Luôn luôn đáng tin cậy",
+        "Đa dạng và phong phú",
+        "Chứa một số nội dung không phù hợp"
+      ],
+      "correct": 0,
+      "explain": "Thông tin trên Internet cần được kiểm tra vì không phải thông tin nào cũng đúng."
+    },
+    {
+      "type": "tl",
+      "q": "Thông tin giúp con người có hiểu biết và đưa ra ________ phù hợp trong cuộc sống hằng ngày.",
+      "answer": "Quyết định",
+      "accepted": [
+        "Quyết định"
+      ],
+      "explain": ""
+    },
+    {
+      "type": "tl",
+      "q": "Sau khi gõ phím xong, em cần đưa các ngón tay về vị trí xuất phát trên ________",
+      "answer": "Hàng phím cơ sở",
+      "accepted": [
+        "Hàng phím cơ sở"
+      ],
+      "explain": ""
+    }
+  ]
+}
