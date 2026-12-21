@@ -3,15 +3,67 @@ const RaceView=(()=>{
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const colors=['#FFD447','#33D6D5','#FF765E','#91B8FF','#B7F379','#E3A0F1','#FFB350','#F4F3F0'];
 const palette=['#845700','#007278','#a53c29','#315baf','#357924','#843a9b','#965600','#465466'];
+const themes=Object.freeze({NB:{level:'NB',name:'Marathon',icon:'🏃',label:'Nhận biết'},TH:{level:'TH',name:'Đua xe đạp',icon:'🚴',label:'Thông hiểu'},VD:{level:'VD',name:'Lái máy bay',icon:'✈️',label:'Vận dụng'}});
+const train={level:'TRAIN',name:'Tàu hỏa siêu tốc',icon:'🚄',label:'Cả bài – NB · TH · VD'};
+function theme(level){if(level==='TRAIN')return train;return Object.hasOwn(themes,level)?themes[level]:themes.TH}
+function questionAt(qs,state){return qs[state.order[Math.min(state.position,qs.length-1)]]}
+function stagePool(qs,racers,shared,pool,mode='auto'){
+ if(mode==='train')return {level:'TRAIN',pool:pool.slice()};
+ if(shared)return {level:theme(questionAt(qs,shared)?.level).level,pool:pool.slice()};
+ const level=theme(questionAt(qs,racers[pool[0]]?.state||racers[0].state)?.level).level;
+ return {level,pool:pool.filter(i=>questionAt(qs,racers[i].state)?.level===level)}
+}
+function ranking(racers){
+ const rows=racers.map((r,i)=>{let counts=Object.fromEntries(Object.keys(themes).map(l=>[l,new Set(r.adventureCorrect?.[l]||[]).size]));return {name:r.name,i,counts,total:Object.values(counts).reduce((a,b)=>a+b,0)}});
+ rows.sort((a,b)=>b.total-a.total||a.i-b.i);
+ return rows.map(r=>({...r,rank:rows.findIndex(a=>a.total===r.total)+1}))
+}
+function rankMarkup(racers){return '<div class="adventure-ranking"><h2>🏆 Bảng xếp hạng toàn hành trình</h2><p>Đếm số câu đúng khác nhau; bằng điểm đồng hạng.</p><div class="scroll"><table><thead><tr><th>Hạng</th><th>Học sinh / đội</th><th>🏃 NB</th><th>🚴 TH</th><th>✈️ VD</th><th>Tổng đúng</th></tr></thead><tbody>'+ranking(racers).map(r=>'<tr><td>'+r.rank+'</td><td>'+e(r.name)+'</td>'+Object.keys(themes).map(l=>'<td>'+r.counts[l]+'</td>').join('')+'<td><strong>'+r.total+'</strong></td></tr>').join('')+'</tbody></table></div></div>'}
 function pageRange(count,size,requested,active=0){size=[0,4,6,8].includes(size)?size:4;let max=size?Math.max(1,Math.ceil(count/size)):1;let page=Math.max(0,Math.min(max-1,Number.isInteger(requested)?requested:size?Math.floor(active/size):0));return {size,page,max,start:size?page*size:0,end:size?Math.min(count,(page+1)*size):count}}
 function track(racers,questions,active=0,opts={}){
  const n=Math.max(1,questions.length),range=pageRange(racers.length,opts.size??0,opts.page,active),done=racers.filter(r=>r.state.finished).length;
- return '<div class="race-board"><div class="race-board-heading"><strong>🚴 '+racers.length+' '+(opts.team?'đội':'tay đua')+'</strong><span>'+done+'/'+racers.length+' về đích</span></div><div class="race-track '+(range.size===0?'all-lanes':'')+'" data-race-scroll role="region" aria-label="Đường đua và tiến độ" tabindex="0">'+racers.slice(range.start,range.end).map((r,j)=>{
+ return '<div class="race-board" data-adventure="'+theme(opts.level).level+'"><div class="race-board-heading"><strong>'+theme(opts.level).icon+' '+theme(opts.level).name+' · '+racers.length+' '+(opts.team?'đội':'tay đua')+'</strong><span>'+done+'/'+racers.length+' về đích</span></div><div class="race-track '+(range.size===0?'all-lanes':'')+'" data-race-scroll role="region" aria-label="Đường đua và tiến độ" tabindex="0">'+racers.slice(range.start,range.end).map((r,j)=>{
   let i=range.start+j,pos=Math.max(0,Math.min(n,r.state.position)),finish=r.state.finished,selected=i===active,color=colors[i%colors.length],dark=palette[i%palette.length],visual=opts.sprint?Math.max(0,Math.min(1,opts.positions?.[i]||0)):pos/n,from=opts.motion?.index===i?Math.max(0,Math.min(n,opts.motion.from))/n:visual;
-  return '<div class="race-lane '+(opts.sprint?'sprint-lane ':'')+(selected?'is-active ':'')+(finish?'is-finished':'')+'" data-lane-index="'+i+'" style="--jersey:'+color+';--jersey-dark:'+dark+'"><div class="lane-meta"><span class="bib">'+(i+1)+'</span><div class="lane-person"><strong>'+e(r.name)+'</strong><span class="lane-score">'+pos+'/'+n+' chặng'+(finish?' · 🏁 Về đích':'')+'</span>'+(selected?'<span class="lane-turn">Đang trả lời</span>':opts.sprint&&opts.running&&!finish?'<span class="lane-turn">'+(opts.pool?.includes(i)?'Đang đua':'Chờ vòng sau')+'</span>':'')+'</div></div><div class="race-road"><span class="startmark" title="Xuất phát"></span><span class="finishmark" title="Về đích"></span><div class="road-progress" style="--fill:'+(100*pos/n)+'%"></div><div class="rider '+(selected?'active ':'')+(finish?'finished':'')+'" style="--progress:'+from+'" data-target="'+visual+'" title="'+e(r.name)+' · '+pos+'/'+n+'"><span class="rider-label">'+e(r.name)+'</span><canvas width="252" height="162" data-cyclist="'+i+'" aria-hidden="true"></canvas></div></div></div>'
+  return '<div class="race-lane '+(opts.sprint?'sprint-lane ':'')+(selected?'is-active ':'')+(finish?'is-finished':'')+'" data-lane-index="'+i+'" style="--jersey:'+color+';--jersey-dark:'+dark+'"><div class="lane-meta"><span class="bib">'+(i+1)+'</span><div class="lane-person"><strong>'+e(r.name)+'</strong><span class="lane-score">'+pos+'/'+n+' chặng'+(finish?' · 🏁 Về đích':'')+'</span>'+(selected?'<span class="lane-turn">Đang trả lời</span>':opts.sprint&&opts.running&&!finish?'<span class="lane-turn">'+(opts.pool?.includes(i)?'Đang đua':'Chờ vòng sau')+'</span>':'')+'</div></div><div class="race-road"><span class="startmark" title="Xuất phát"></span><span class="finishmark" title="Về đích"></span><div class="road-progress" style="--fill:'+(100*pos/n)+'%"></div><div class="rider '+(selected?'active ':'')+(finish?'finished':'')+'" style="--progress:'+from+'" data-target="'+visual+'" title="'+e(r.name)+' · '+pos+'/'+n+'"><span class="rider-label">'+e(r.name)+'</span><canvas width="252" height="162" data-cyclist="'+i+'" data-adventure-avatar="'+theme(opts.level).level+'" aria-hidden="true"></canvas></div></div></div>'
  }).join('')+'</div><div class="race-board-footer"><span>│ Xuất phát</span><span>'+ (range.start+1)+'–'+range.end+' / '+racers.length+'</span><span>🏁 Đích</span></div></div>'
 }
 let raf=0,motionRaf=0;
+function drawAdventure(canvas,color,angle,level){
+ if(level==='TH')return draw(canvas,color,angle);
+ const c=canvas.getContext('2d');if(!c)return;c.clearRect(0,0,252,162);c.save();c.scale(3,3);c.lineCap='round';c.lineJoin='round';
+ const line=(p,w,col)=>{c.beginPath();p.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.lineWidth=w;c.strokeStyle=col;c.stroke()};
+ const circle=(x,y,r,col)=>{c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fillStyle=col;c.fill()};
+ const poly=(p,col)=>{c.beginPath();p.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.closePath();c.fillStyle=col;c.fill();c.strokeStyle='#17354a';c.lineWidth=1;c.stroke()};
+ if(level==='NB'){
+  let a=Math.sin(angle),b=-a;
+  c.fillStyle='#17253644';c.beginPath();c.ellipse(43,51,23,2,0,0,7);c.fill();
+  c.translate(0,Math.abs(a)*-2);
+  for(const [v,col] of [[b,'#294868'],[a,'#16334f']]){let knee=[39+13*v,37],foot=[37+22*v,47-7*Math.max(0,-v)];line([[39,28],knee,foot],6,col);line([foot,[foot[0]+6,foot[1]]],4,'#fff7dd')}
+  line([[38,28],[46,13]],12,'#18354b');line([[38,28],[46,13]],9,color);
+  line([[46,15],[41-8*b,22],[51-8*b,22]],4,'#e4a879');
+  line([[46,15],[43-8*a,21],[51-8*a,20]],4,'#ffc28c');
+  circle(49,8,7,'#efb27e');poly([[42,7],[42,3],[48,1],[56,4],[56,7]],'#193747');circle(53,8,1,'#18303d');line([[53,11],[56,10]],1,'#a34d38');
+  line([[43,16],[49,17]],2,'#f7fbff');
+ }else if(level==='TRAIN'){
+  for(let x of [18,29,48,62]){circle(x,40,4,'#1b3043');line([[x-2*Math.cos(angle),40-2*Math.sin(angle)],[x+2*Math.cos(angle),40+2*Math.sin(angle)]],1,'#b6c2ce')}
+  poly([[4,20],[53,20],[65,23],[78,33],[76,38],[4,38]],'#f4f7fb');
+  poly([[5,31],[69,31],[76,35],[76,37],[5,37]],color);
+  for(let x of [9,20,31,42])poly([[x,23],[x+7,23],[x+7,29],[x,29]],'#2b5977');
+  poly([[56,22],[63,24],[69,29],[56,29]],'#274b6a');line([[4,43],[81,43]],2,'#8996a5');
+  for(let x of [2,13,24,35,46,57,68]){let y=(x+84-(angle*4)%11)%84;line([[y,46],[y+6,46]],2,'#8b7565')}
+ }else{
+  c.translate(0,Math.sin(angle*.5)*2);
+  for(let i=0;i<3;i++)line([[3+i*4,15+i*11],[20+i*3,15+i*11]],1,'#e4f7ff');
+  poly([[19,25],[9,13],[16,13],[30,25]],color);
+  poly([[17,23],[55,20],[69,24],[65,30],[30,33],[15,28]],color);
+  poly([[32,24],[24,43],[37,45],[49,27]],'#f6faff');
+  poly([[36,23],[31,9],[41,8],[50,23]],color);
+  poly([[47,21],[53,12],[60,15],[63,23]],'#274b6a');
+  line([[52,16],[58,18]],2,'#a6e6ff');line([[27,28],[61,26]],2,'#f9f5dd');
+  circle(69,26,3,'#25394a');line([[71,26-12*Math.cos(angle)],[71,26+12*Math.cos(angle)]],3,'#f2f6fa');circle(71,26,1.8,'#17354a');
+ }
+ c.restore()
+}
 function draw(canvas,color,angle){
  const c=canvas.getContext('2d');if(!c)return;c.clearRect(0,0,252,162);c.save();c.scale(3,3);c.lineCap='round';c.lineJoin='round';
  function line(points,w=3,col='#20383e'){c.beginPath();points.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.strokeStyle=col;c.lineWidth=w;c.stroke()}
@@ -29,9 +81,9 @@ function draw(canvas,color,angle){
 function animate(){
  cancelAnimationFrame(raf);cancelAnimationFrame(motionRaf);
  const canvases=[...document.querySelectorAll('canvas[data-cyclist]')],reduced=typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches;
- for(const c of canvases)draw(c,colors[+c.dataset.cyclist%colors.length],0);
+ for(const c of canvases)drawAdventure(c,colors[+c.dataset.cyclist%colors.length],0,theme(c.dataset.adventureAvatar).level);
  motionRaf=requestAnimationFrame(()=>{motionRaf=requestAnimationFrame(()=>document.querySelectorAll('.rider[data-target]').forEach(x=>x.style.setProperty('--progress',x.dataset.target)))});
- let t=0;function frame(ts){if(ts-t>65){t=ts;for(const c of canvases){if(!c.isConnected)continue;let rider=c.closest('.rider');if(!rider)continue;if((rider.classList.contains('active')||(rider.closest('.sprint-lane')||rider.closest('.project-lane'))&&+rider.dataset.target>0&&+rider.dataset.target<1)&&!rider.classList.contains('finished'))draw(c,colors[+c.dataset.cyclist%colors.length],reduced?0:ts/140)}}if(!reduced&&canvases.some(c=>c.isConnected))raf=requestAnimationFrame(frame)}
+ let t=0;function frame(ts){if(ts-t>65){t=ts;for(const c of canvases){if(!c.isConnected)continue;let rider=c.closest('.rider');if(!rider)continue;if((rider.classList.contains('active')||(rider.closest('.sprint-lane')||rider.closest('.project-lane'))&&+rider.dataset.target>0&&+rider.dataset.target<1)&&!rider.classList.contains('finished'))drawAdventure(c,colors[+c.dataset.cyclist%colors.length],reduced?0:ts/140,theme(c.dataset.adventureAvatar).level)}}if(!reduced&&canvases.some(c=>c.isConnected))raf=requestAnimationFrame(frame)}
  if(!reduced&&canvases.length)raf=requestAnimationFrame(frame)
 }
 function sprintPool(eligible,served,lastServed){let pool=eligible.filter(i=>!served.includes(i));if(pool.length)return {pool,reset:false};return {pool:eligible.length>1?eligible.filter(i=>i!==lastServed):eligible.slice(),reset:true}}
@@ -78,11 +130,11 @@ function fitBoard(count,width,height){
 }
 function projectorTrack(racers,questions,active=-1,opts={}){
  const n=Math.max(1,questions.length),done=racers.filter(r=>r.state.finished).length;
- return '<div class="project-track" role="region" aria-label="Tất cả tay đua" data-project-track>'+racers.map((r,i)=>{
+ return '<div class="project-track" data-adventure="'+theme(opts.level).level+'" role="region" aria-label="Tất cả tay đua" data-project-track>'+racers.map((r,i)=>{
   const p=Math.max(0,Math.min(n,r.state.position)),selected=i===active,inRun=opts.pool?.includes(i),visual=Math.max(0,Math.min(1,opts.positions?.[i]||0));
   return '<div class="project-lane '+(selected?'project-lead ':'')+(r.state.finished?'project-complete ':'')+(opts.running&&!inRun?'project-wait':'')+'" data-lane-index="'+i+'" style="--jersey:'+colors[i%colors.length]+';--jersey-dark:'+palette[i%palette.length]+'">'+
    '<div class="project-name"><span class="project-bib">'+(i+1)+'</span><strong title="'+e(r.name)+'">'+e(r.name)+'</strong><span class="project-score">'+p+'/'+n+'</span></div>'+
-   '<div class="project-road"><div class="project-start"></div><div class="project-finish"></div><div class="rider project-rider" style="--progress:'+visual+'" data-target="'+visual+'" title="'+e(r.name)+'"><span class="project-rider-name">'+e(r.name)+'</span><canvas width="252" height="162" data-cyclist="'+i+'" aria-label="'+e(r.name)+'"></canvas><span class="project-rider-bib" aria-hidden="true">'+(i+1)+'</span></div></div></div>'
+   '<div class="project-road"><div class="project-start"></div><div class="project-finish"></div><div class="rider project-rider" style="--progress:'+visual+'" data-target="'+visual+'" title="'+e(r.name)+'"><span class="project-rider-name">'+e(r.name)+'</span><canvas width="252" height="162" data-cyclist="'+i+'" data-adventure-avatar="'+theme(opts.level).level+'" aria-label="'+e(r.name)+'"></canvas><span class="project-rider-bib" aria-hidden="true">'+(i+1)+'</span></div></div></div>'
  }).join('')+'</div>';
 }
 function questionSpeech(q,order){let text='Câu hỏi. '+q.question;if(q.type==='mcq')text+=' '+order.map((id,i)=>['A','B','C'][i]+'. '+q.options.find(o=>o.id===id).text).join('. ');return text}
@@ -106,7 +158,7 @@ function teacherAnswer(q,order){
  (q.explanation?'<section class="teacher-answer-section"><h3>Giải thích</h3><p>'+e(q.explanation)+'</p></section>':'')+
  (mc?'':list('Ý cần đạt',q.requiredConcepts)+list('Tiêu chí chấm',q.gradingCriteria))
 }
-const phrases={start:'Sẵn sàng! Xuất phát!',turn:'Mời tay đua tiếp theo sẵn sàng trả lời!',pass:'Chính xác! Tuyệt vời, tiến lên một chặng!',fail:'Chưa chính xác. Hãy cố gắng! Xe trở về vạch xuất phát và bắt đầu lại.',finish:'Chúc mừng tay đua đã hoàn thành tất cả câu hỏi! Thật xuất sắc!',winner:'Chúc mừng, xe đã cán đích đầu tiên!',end:'Cuộc đua đã kết thúc. Cảm ơn tất cả các tay đua!',test:'Xin chào các em! Chào mừng đến với đường đua xe đạp Đường Đua Tri Thức.'};
+const phrases={start:'Sẵn sàng! Xuất phát!',turn:'Mời tay đua tiếp theo sẵn sàng trả lời!',pass:'Chính xác! Tuyệt vời, tiến lên một chặng!',fail:'Chưa chính xác. Hãy cố gắng! Trở về vạch xuất phát và bắt đầu lại.',finish:'Chúc mừng tay đua đã hoàn thành tất cả câu hỏi! Thật xuất sắc!',winner:'Chúc mừng, tay đua đã cán đích đầu tiên!',end:'Cuộc đua đã kết thúc. Cảm ơn tất cả các tay đua!',test:'Xin chào các em! Chào mừng đến với hành trình Tri Adventure của Đường Đua Tri Thức.'};
 const synth=()=>typeof window!=='undefined'?window.speechSynthesis:null;
 function voices(){try{return (synth()?.getVoices()||[]).filter(v=>/^vi(?:[-_]|$)/i.test(v.lang||''))}catch{return []}}
 function voiceInfo(){let all=voices(),local=all.find(v=>v.localService);return {local:local||null,generic:local||all[0]||null,supported:!!synth()}}
@@ -157,9 +209,10 @@ function setMusicDuck(value){ducked=value;try{if(musicBus&&ctx)musicBus.gain.set
 function tone(f,d,gain,when,bus,type='sine'){const o=ctx.createOscillator(),g=ctx.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(.0001,when);g.gain.linearRampToValueAtTime(gain,when+.014);g.gain.exponentialRampToValueAtTime(.0001,when+d);o.connect(g).connect(bus);o.start(when);o.stop(when+d+.02)}
 function clockCue(progress,final=false,lastFive=false){try{if(!unlock())return;let t=ctx.currentTime+.015,g=.026+Math.max(0,Math.min(1,progress))*.095;if(final){tone(784,.22,.14,t,ctx.destination);tone(988,.22,.14,t+.25,ctx.destination);tone(523,.42,.14,t+.5,ctx.destination)}else{tone(530+progress*440,.09,g,t,ctx.destination);if(lastFive)tone(720+progress*430,.075,g,t+.15,ctx.destination)}}catch{}}
 function musicStop(){clearInterval(musicTimer);musicTimer=null;try{musicBus?.disconnect()}catch{}musicBus=null}
-function musicStart(){if(musicTimer||!unlock())return;try{musicBus=ctx.createGain();musicBus.gain.value=ducked?.22:1;musicBus.connect(ctx.destination);musicStep=0;let theme=[262,330,392,330,294,349,440,349,330,392,494,392,294,349,392,349];let beat=()=>{if(!musicBus)return;let i=musicStep++,t=ctx.currentTime+.025;tone(theme[i%theme.length],.18,.035,t,musicBus,'triangle');if(i%2===0)tone(i%8<4?131:147,.19,.035,t,musicBus);if(i%2===1)tone(740,.045,.014,t,musicBus)};beat();musicTimer=setInterval(beat,245)}catch{musicStop()}}
+function musicStart(level='TH'){if(musicTimer||!unlock())return;try{musicBus=ctx.createGain();musicBus.gain.value=ducked?.22:1;musicBus.connect(ctx.destination);musicStep=0;let theme=level==='NB'?[330,392,330,440,330,392,494,392]:level==='TRAIN'?[220,330,440,330,247,370,494,370]:level==='VD'?[196,294,392,523,440,392,294,392]:[262,330,392,330,294,349,440,349,330,392,494,392,294,349,392,349];let beat=()=>{if(!musicBus)return;let i=musicStep++,t=ctx.currentTime+.025;tone(theme[i%theme.length],.18,.035,t,musicBus,'triangle');if(i%2===0)tone(i%8<4?131:147,.19,.035,t,musicBus);if(i%2===1)tone(740,.045,.014,t,musicBus)};beat();musicTimer=setInterval(beat,245)}catch{musicStop()}}
 function commentate(kind,name=''){let v=voiceInfo();if(!v.generic||synth()?.speaking||synth()?.pending)return false;let msg=({lead:'Một pha bứt tốc tuyệt vời!',mid:'Các tay đua đang bám sát nhau. Cố lên nào!',final:'Vạch đích ngay phía trước! Ai sẽ giành quyền trả lời?'})[kind];if(!msg)return false;if(kind==='lead'&&v.local&&name)msg=name+' đang dẫn đầu! '+msg;return speakWith(msg,v.generic)}
 
-return {imageMarkup,optionMarkup,decodeMedia,checkMedia,clockCue,musicStart,musicStop,commentate,e,track,projectorTrack,fitBoard,startGate,teacherAnswer,pageRange,animate,sprintPool,makeSprint,sprintFrame,questionSpeech,readQuestion,readWinner,card,say,announce,voiceInfo,voiceStatus,updateVoiceStatus,cancelSpeech,unlock,beep}
+return {theme,questionAt,stagePool,ranking,rankMarkup,drawAdventure,imageMarkup,optionMarkup,decodeMedia,checkMedia,clockCue,musicStart,musicStop,commentate,e,track,projectorTrack,fitBoard,startGate,teacherAnswer,pageRange,animate,sprintPool,makeSprint,sprintFrame,questionSpeech,readQuestion,readWinner,card,say,announce,voiceInfo,voiceStatus,updateVoiceStatus,cancelSpeech,unlock,beep}
 })();
 if(typeof module==='object'&&module.exports)module.exports=RaceView;
+

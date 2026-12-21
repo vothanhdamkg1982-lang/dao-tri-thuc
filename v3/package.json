@@ -1,6 +1,6 @@
 {
-  "name": "duong-dua-tri-thuc-rc14",
-  "version": "3.0.0-rc14",
+  "name": "duong-dua-tri-thuc-rc15",
+  "version": "3.0.0-rc15",
   "private": true,
   "scripts": {
     "test": "node tests/run-unit.cjs",
@@ -11,3 +11,4 @@
     "@napi-rs/canvas": "0.1.100"
   }
 }
+

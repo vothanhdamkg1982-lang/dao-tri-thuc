@@ -234,3 +234,19 @@
 .media-editor{border:2px solid #0e7490;background:#f7fcfd;scroll-margin-top:80px}.media-editor h2{color:#103b5c}.media-editor input[type=file]{border:1px dashed #0e7490;background:white;padding:12px}#mediaEditor{scroll-margin-top:80px}
 
 .race-question-config{margin:16px 0;padding:16px;border:1px solid #b0c4d3;border-radius:12px;background:#f7fbfc}.race-question-config h3{margin:0 0 12px}.race-question-choice{display:flex;align-items:flex-start;gap:10px;padding:10px 4px;border-bottom:1px solid #dbe5eb;cursor:pointer}.race-question-choice input{margin:4px 0;flex:0 0 auto}.race-question-choice span{min-width:0;overflow-wrap:anywhere}.race-question-config details{margin-top:12px}
+
+
+/* RC15 Tri Adventure – distinct original tracks, shared race mechanics. */
+.adventure-guide{padding:12px;background:#e8f5f8;border-left:4px solid #0c8798;border-radius:8px;font-weight:650}
+[data-adventure="NB"] .race-road,[data-adventure="NB"] .project-road{background:repeating-linear-gradient(90deg,transparent 0 92px,#ffffff35 92px 95px),linear-gradient(0deg,#a43c2e,#ce7355 50%,#a43c2e);border-bottom-color:#ffe5d8}
+[data-adventure="NB"] .project-lead .project-road{background:linear-gradient(0deg,#af5325,#e69248)}
+[data-adventure="VD"] .race-road,[data-adventure="VD"] .project-road{background:radial-gradient(ellipse at 20% 78%,#fff9 0 8%,transparent 10%),radial-gradient(ellipse at 67% 24%,#fff8 0 9%,transparent 11%),linear-gradient(0deg,#4ea9c7,#b4e8f8 48%,#4c9bd3);border-bottom:1px solid #e5fbff}
+[data-adventure="VD"] .project-lead .project-road{background:radial-gradient(ellipse at 60% 70%,#fff9 0 10%,transparent 12%),linear-gradient(0deg,#2587b9,#9fe8f8)}
+.race-stage[data-adventure="NB"]{background:radial-gradient(ellipse at 80% 0%,#8f4b32,#3e2238 50%,#1f273c)}
+.race-stage[data-adventure="VD"]{background:radial-gradient(ellipse at 80% 0%,#227ebe,#123e72 48%,#0b2549)}
+.adventure-ranking{background:#f8fcff;color:#14334c;border-radius:14px;padding:18px;height:100%;overflow:auto;text-align:center}
+.adventure-ranking table{width:100%;color:#14334c;background:white;text-align:left}
+.adventure-ranking th,.adventure-ranking td{padding:8px;border:1px solid #d9e9ef}
+.adventure-ranking h2{color:#145477}.adventure-tools{margin:8px 0}
+[data-adventure="TRAIN"] .race-road,[data-adventure="TRAIN"] .project-road{background:repeating-linear-gradient(90deg,#a99a8750 0 5px,transparent 5px 20px),linear-gradient(0deg,#504a43 0 12%,#b8b5a9 12% 16%,#514c42 16% 24%,#748876 24% 80%,#a3c2ba 80%);border-bottom-color:#e1d4a7}
+.race-stage[data-adventure="TRAIN"]{background:radial-gradient(ellipse at 80% 0%,#385f59,#183b4a 48%,#132b36)}
