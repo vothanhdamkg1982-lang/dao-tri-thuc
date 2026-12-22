@@ -1,0 +1,55 @@
+name: RC15.9 isolated UAT
+on:
+  push:
+    branches: [rc159-smart-auto-share]
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: v3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npm test
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+  postgres-api:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:15
+        env:
+          POSTGRES_PASSWORD: fixture-only
+          POSTGRES_DB: dtt_uat
+        ports: ['5432:5432']
+        options: --health-cmd pg_isready --health-interval 10s --health-timeout 5s --health-retries 5
+    env:
+      PGHOST: 127.0.0.1
+      PGPORT: 5432
+      PGUSER: postgres
+      PGPASSWORD: fixture-only
+      PGDATABASE: dtt_uat
+    steps:
+      - uses: actions/checkout@v4
+      - working-directory: v3
+        run: psql -v ON_ERROR_STOP=1 -f tests/rc158-pg-bootstrap.sql -f supabase/001_homework_results.sql -f supabase/003_security_release.sql -f tests/rc158-pg-seed.sql -f tests/rc159-pg-seed.sql -f tests/rc159-api-bootstrap.sql
+      - name: Start disposable PostgREST
+        run: |
+          docker run -d --name rc159-postgrest --network host -e PGRST_DB_URI=postgres://authenticator:fixture-only@127.0.0.1:5432/dtt_uat -e PGRST_DB_SCHEMAS=public -e PGRST_DB_ANON_ROLE=anon -e PGRST_JWT_SECRET=rc159-disposable-postgrest-fixture-key-2026 postgrest/postgrest:v12.2.3
+          for i in $(seq 1 30); do
+            if curl -fsS -X POST -H 'Content-Type: application/json' -d '{}' http://127.0.0.1:3000/rpc/dtt_share_ready; then exit 0; fi
+            sleep 2
+          done
+          docker logs rc159-postgrest
+          exit 1
+      - run: python3 v3/tests/rc159-api.py
+      - if: always()
+        run: docker rm -f rc159-postgrest || true
