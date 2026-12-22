@@ -22,3 +22,24 @@ jobs:
       - run: npm run test:browser
         env:
           CI: 'true'
+  postgres:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      postgres:
+        image: postgres:15
+        env:
+          POSTGRES_PASSWORD: fixture-only
+          POSTGRES_DB: dtt_uat
+        ports: ['5432:5432']
+        options: --health-cmd pg_isready --health-interval 10s --health-timeout 5s --health-retries 5
+    env:
+      PGHOST: 127.0.0.1
+      PGPORT: 5432
+      PGUSER: postgres
+      PGPASSWORD: fixture-only
+      PGDATABASE: dtt_uat
+    steps:
+      - uses: actions/checkout@v4
+      - run: psql -v ON_ERROR_STOP=1 -f tests/rc158-pg-bootstrap.sql -f supabase/001_homework_results.sql -f supabase/003_security_release.sql -f tests/rc158-pg-seed.sql
+        working-directory: v3
