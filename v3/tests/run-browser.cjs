@@ -8,7 +8,10 @@ const server=http.createServer((req,res)=>{
     const rel=u.pathname.slice(mount.length)||'index.html';const f=path.resolve(root,decodeURIComponent(rel));
     if(!f.startsWith(root+path.sep)||!['GET','HEAD'].includes(req.method)||!fs.existsSync(f)||!fs.statSync(f).isFile()){res.writeHead(404);return res.end('Not found')}
     res.writeHead(200,{'Content-Type':mime[path.extname(f)]||'application/octet-stream','Cache-Control':'no-store'});
-    if(req.method==='HEAD')return res.end();fs.createReadStream(f).pipe(res);
+    if(req.method==='HEAD')return res.end();
+    // Always disable real reporting in automated browser fixtures.
+    if(rel==='js/results-config.js')return res.end("const DTT_RESULTS_CONFIG=Object.freeze({url:'',key:''});");
+    fs.createReadStream(f).pipe(res);
   }catch{res.writeHead(400);res.end('Bad request')}
 });
 (async()=>{
