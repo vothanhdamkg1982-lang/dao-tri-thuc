@@ -1,0 +1,24 @@
+name: RC15.8.1 automatic grading hotfix
+on:
+  push:
+    branches: [rc1581-auto-grade-hotfix]
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: v3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npm test
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+        env:
+          DTT_BROWSER_FOCUS: rc158-browser.test.cjs,rc157-browser.test.cjs

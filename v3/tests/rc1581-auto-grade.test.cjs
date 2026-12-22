@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict'),C=require('../js/core'),fs=require('node:fs');
+const q={type:'mcq',correctOptionId:'A'};
+assert.equal(C.evaluate(q,'A'),'pass');assert.equal(C.evaluate(q,'B'),'fail');
+assert.equal(C.evaluate({...q,smartKind:'boolean'},'A'),'pass');
+assert.equal(C.evaluate({...q,smartKind:'boolean'},'B'),'fail');
+const multi={smartKind:'multi',correctOptionIds:['A','C']};
+assert.equal(C.evaluate(multi,['C','A']),'pass');assert.equal(C.evaluate(multi,['A']),'fail');assert.equal(C.evaluate(multi,[]),'unknown');
+const fill={type:'essay',smartKind:'fill',referenceAnswer:'Máy tính',acceptedVariants:['máy vi tính']};
+assert.equal(C.evaluate(fill,'máy vi tính'),'pass');assert.equal(C.evaluate(fill,'quạt điện'),'fail');assert.equal(C.evaluate(fill,''),'unknown');
+const essay={...fill,smartKind:'essay',examplesRejected:['quạt điện']};
+assert.equal(C.evaluate(essay,'quạt điện'),'fail');assert.equal(C.evaluate(essay,'diễn đạt khác'),'unknown');
+const ui=fs.readFileSync(require.resolve('../js/smart-exam-ui.js'),'utf8');assert(!/sePass|seFail/.test(ui));assert(ui.includes('judge(C.evaluate'));console.log('PASS RC15.8.1: 5 SMART question types automatic grading; no manual override.');
