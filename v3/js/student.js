@@ -3,12 +3,12 @@ const $=id=>document.getElementById(id),app=$('app'),E=RaceView.e,C=DTT;let assi
 const HomeworkSync=typeof ResultsSync!=='undefined'?ResultsSync:{configured:false,status:()=>'',enqueue:()=>{}};
 // Identity is self-declared; no personal data is sent to GitHub Pages.
 function studentIdentity(name,cls,grade){name=String(name||'').normalize('NFC').trim().replace(/\s+/g,' ');cls=String(cls||'').normalize('NFC').trim().toUpperCase().replace(/^LỚP\s+/,'').replace(/\s+/g,'');C.check(name.length>=2&&name.length<=80&&/^[\p{L}\p{M} .'-]+$/u.test(name),'Em nhập họ và tên (2–80 ký tự).');C.check(cls.length>=2&&cls.length<=12&&new RegExp('^'+grade+'[A-Z0-9/._-]+$').test(cls),'Em nhập lớp đúng khối, ví dụ '+grade+'A hoặc '+grade+'/1.');return {name,cls}}
-function newStudentRun(identity){return {...identity,runId:C.id('run'),state:C.raceState(assignment.questions,'easy')}}
+function newStudentRun(identity){let proof=Array.from(crypto.getRandomValues(new Uint8Array(32)),b=>b.toString(16).padStart(2,'0')).join('');return {...identity,runId:C.id('run'),proof,state:C.raceState(assignment.questions,'easy')}}
 function runReceipt(){let s=racer.state;return {schemaVersion:1,assignmentId:originalAssignment.assignmentId,version:originalAssignment.version||1,runId:racer.runId,name:racer.name,cls:racer.cls,mode:practiceLevel,seq:racer.seq||1,questions:assignment.questions.length,position:s.position,attempts:s.attempt,wrong:s.wrong,finished:s.finished,startedAt:s.startedAt,completedAt:s.completedAt||null,elapsedSeconds:Math.min(604800,Math.max(0,Math.round(((s.completedAt||Date.now())-s.startedAt)/1000)))}}
 function show(s){app.innerHTML=s;window.scrollTo({top:0,behavior:'instant'})}
 function msg(s){$('toast').textContent=s;$('toast').hidden=false;clearTimeout(msg.t);msg.t=setTimeout(()=>$('toast').hidden=true,4000)}
 function on(id,fn){if($(id))$(id).onclick=()=>{try{fn()}catch(e){msg(e.message)}}}
-function save(changed=true){if(changed||!racer.seq)racer.seq=(racer.seq||0)+1;try{sessionStorage.setItem(storageKey,JSON.stringify(racer))}catch{}if(HomeworkSync.configured&&racer.cls)HomeworkSync.enqueue(runReceipt())}
+function save(changed=true){if(changed||!racer.seq)racer.seq=(racer.seq||0)+1;try{sessionStorage.setItem(storageKey,JSON.stringify(racer))}catch{}if(HomeworkSync.configured&&racer.cls)HomeworkSync.enqueue({...runReceipt(),...(racer.proof?{proof:racer.proof}:{})})}
 function dl(n,s,type='application/octet-stream'){let b=new Blob([s],{type}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(u),3000)}
 function selectPractice(level){
  practiceLevel=level;assignment={...originalAssignment,questions:['all','TRAIN'].includes(level)?originalAssignment.questions:originalAssignment.questions.filter(q=>q.level===level)};
