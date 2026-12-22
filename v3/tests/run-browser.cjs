@@ -15,7 +15,7 @@ const server=http.createServer((req,res)=>{
   }catch{res.writeHead(400);res.end('Bad request')}
 });
 (async()=>{
-  const tests=['rc155-browser.test.cjs','rc15-browser.test.cjs','rc13-storage-browser.test.cjs','rc12-browser.test.cjs','rc11-browser.test.cjs','rc10-browser.test.cjs','rc9-browser.test.cjs','browser.test.cjs'];
+  const tests=['rc157-browser.test.cjs','rc155-browser.test.cjs','rc15-browser.test.cjs','rc13-storage-browser.test.cjs','rc12-browser.test.cjs','rc11-browser.test.cjs','rc10-browser.test.cjs','rc9-browser.test.cjs','browser.test.cjs'];
   fs.mkdirSync(path.join(root,'test-output'),{recursive:true});
   await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(0,'127.0.0.1',resolve)});
   const base='http://127.0.0.1:'+server.address().port+mount;
