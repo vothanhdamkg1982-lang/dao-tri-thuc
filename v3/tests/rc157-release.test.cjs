@@ -4,7 +4,7 @@ const scope='https://fixture.test/dao-tri-thuc/v3/',prefix='dtt-v3:'+scope+':',l
 function fixture(failCopy=false){
  let events={},deleted=[],claimed=false,db=new Map();
  const response=x=>({ok:true,text:x});
- const cache=(name,entries=[])=>{let m=new Map(entries);const c={keys:async()=>[...m.keys()].map(url=>({url})),match:async r=>m.get(r.url||r),put:async(r,v)=>{if(failCopy&&name.includes('rc157')&&r.url===lesson)throw Error('quota');m.set(r.url||r,v)},addAll:async xs=>{for(const x of xs)assert(fs.existsSync(path.join(root,new URL(x,scope).pathname.slice('/dao-tri-thuc/v3/'.length))))}};db.set(name,c);return c};
+ const cache=(name,entries=[])=>{let m=new Map(entries);const c={keys:async()=>[...m.keys()].map(url=>({url})),match:async r=>m.get(r.url||r),put:async(r,v)=>{if(failCopy&&name.includes('rc158')&&r.url===lesson)throw Error('quota');m.set(r.url||r,v)},addAll:async xs=>{for(const x of xs)assert(fs.existsSync(path.join(root,new URL(x,scope).pathname.slice('/dao-tri-thuc/v3/'.length))))}};db.set(name,c);return c};
  const old=prefix+'old';cache(old,[[lesson,response('legacy published')],[privatePath,response('private')]]);cache(v2);cache(other);
  const ctx=vm.createContext({URL,location:{origin:'https://fixture.test'},self:{registration:{scope},addEventListener:(n,fn)=>events[n]=fn,skipWaiting(){},clients:{claim(){claimed=true}}},caches:{open:async n=>db.get(n)||cache(n),keys:async()=>[...db.keys()],delete:async n=>{deleted.push(n);return db.delete(n)}}});
  vm.runInContext(source+';globalThis.cacheName=CACHE;',ctx);return {ctx,events,db,deleted,old,claimed:()=>claimed};

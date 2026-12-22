@@ -10,6 +10,7 @@ const Store=(()=>{
   DTT.check(JSON.stringify(cleanRosters(x.rosters))===JSON.stringify(x.rosters),'Danh sách lớp không hợp lệ.');
   for(let a of x.assignments)DTT.validateAssignment(a);
   for(let d of x.dossiers){DTT.validateConfig(d.config);DTT.check(Array.isArray(d.pool)&&Array.isArray(d.matrix)&&Array.isArray(d.review)&&Array.isArray(d.codes),'Sai hồ sơ.');if(d.final)DTT.verifyExam(d)}
+  if(x.smartExamBank!==undefined){DTT.check(typeof SmartExam!=='undefined','Cần RC15.8 để mở kho đề.');SmartExam.validateState(x)}
   return DTTWorkspace.init(School.init(x))
  }
  // No new LocalStorage writes. Keep the old snapshot untouched as a migration safety copy.
@@ -32,7 +33,7 @@ const Store=(()=>{
  const ready=boot();
  function protect(){DTT.check(readyDone,'Đang mở dữ liệu, vui lòng đợi.');DTT.check(!pending,'Đang lưu dữ liệu, vui lòng đợi.');DTT.check(!error,'Không thể lưu: '+error);DTT.check(db&&revision!==null,'Kho dữ liệu chưa sẵn sàng.')}
  function commit(next,before){let raw=JSON.stringify(next);s=next;pending=Promise.resolve().then(()=>write(JSON.parse(raw),revision,legacyMark)).then(rev=>{revision=rev;baseline=raw;recovery=null;return true}).catch(e=>{recovery=raw;s=before;error=fail(e);return false}).finally(()=>{pending=null;emit()});emit();return s}
- function change(fn){protect();let before=DTT.clone(s);try{fn(s);School.reconcile(s);School.validate(s);DTTWorkspace.validate(s);return commit(s,before)}catch(e){s=before;throw e}}
+ function change(fn){protect();let before=DTT.clone(s);try{fn(s);School.reconcile(s);School.validate(s);DTTWorkspace.validate(s);if(s.smartExamBank!==undefined){DTT.check(typeof SmartExam!=='undefined','Cần RC15.8 để lưu kho đề.');SmartExam.validateState(s)}return commit(s,before)}catch(e){s=before;throw e}}
  function restore(x){protect();let next=validate(DTT.clone(x));return commit(next,DTT.clone(s))}
  function adoptLegacy(){DTT.check(legacyConflict&&readyDone&&!pending&&db&&revision!==null,'Không có xung đột RC12 cần giải quyết.');DTT.check(finger(legacyRaw())===legacyMark,'Bản RC12 lại thay đổi. Đóng tab cũ và tải lại.');error='';legacyConflict=false;return commit(DTT.clone(s),DTT.clone(s))}
  function current(){return s}
