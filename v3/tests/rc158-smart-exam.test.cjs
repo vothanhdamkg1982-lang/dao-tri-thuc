@@ -21,3 +21,15 @@ C.validateAssignment(legacyAssignment);let imp=SE.detect(legacyAssignment);asser
 const fixtureDir=process.env.RC158_PRIVATE_FIXTURES;
 if(fixtureDir){let fileNames=fs.readdirSync(fixtureDir).filter(f=>f.endsWith('.json'));assert.equal(fileNames.length,6);let state={lessons:[],assignments:[],history:[]};let items=fileNames.map(f=>SE.detect(JSON.parse(fs.readFileSync(path.join(fixtureDir,f),'utf8'))));assert.equal(items.reduce((n,x)=>n+x.exam.questions.length,0),60);SE.apply(state,items);for(const e of SE.latest(state)){assert.equal(e.questions.filter(q=>q.type==='mcq').length,8);assert.equal(e.questions.filter(q=>q.type==='essay').length,2);SE.approve(state,e.examId,e.revision);let a=SE.assignment(e),r=C.raceState(a.questions);while(!r.finished){let q=a.questions[r.order[r.position]];C.step(r,a.questions,C.evaluate(q,q.type==='mcq'?q.correctOptionId:q.referenceAnswer))}assert.equal(r.position,10)}console.log('PASS private fixtures 6/6, 60/60: draft → approval → assignment → correct answers → 10/10 each; no fixture uploaded.')}
 console.log('PASS RC15.8: 5 types, dynamic scope, sizes, old schema, duplicate/version gates, review gate, no legacy mutation, practice.')
+// IndexedDB transaction stub integration, not real Chromium persistence.
+const vm=require('node:vm'),School=require('../js/school'),DTTWorkspace=require('../js/workspace'),makeIDB=require('./idb-stub.cjs');
+(async()=>{
+ const idb=makeIDB(),legacyRaw=JSON.stringify({rosters:{'3A':['Thử nghiệm riêng']}}),data=new Map([['daoTriThucV2',legacyRaw]]);
+ function open(){const ctx=vm.createContext({DTT:C,SmartExam:SE,School,DTTWorkspace,navigator:{},indexedDB:idb,localStorage:{getItem:k=>data.get(k)??null,setItem:()=>{throw Error('no legacy writes')}}});vm.runInContext(fs.readFileSync(path.join(__dirname,'../js/store.js'),'utf8'),ctx);return {ctx,run:x=>vm.runInContext(x,ctx)}}
+ const t=open();await t.run('Store.ready');t.ctx.input=SE.detect(make('storage-test',5));
+ await t.run('Store.change(s=>SmartExam.apply(s,[input]))');assert.equal(await t.run('Store.whenIdle()'),true);
+ await t.run("Store.change(s=>SmartExam.approve(s,'storage-test',1))");assert.equal(await t.run('Store.whenIdle()'),true);
+ const reopened=open();await reopened.run('Store.ready');assert.equal(reopened.run('Store.error()'),'');assert.equal(reopened.run("SmartExam.latest(Store.current())[0].reviewStatus"),'approved');assert.equal(reopened.run("Store.current().rosters['3A'][0]"),'Thử nghiệm riêng');assert.equal(data.get('daoTriThucV2'),legacyRaw);assert.equal(reopened.run('Store.current().assignments.length'),0);
+ const snapshot=reopened.run('Store.raw()');assert.throws(()=>reopened.run("Store.change(s=>s.smartExamBank[0].questions[0].correctOptionId='BAD')"));assert.equal(reopened.run('Store.raw()'),snapshot);assert.equal(reopened.run('Store.current().smartExamBank[0].questions[0].correctOptionId')=== 'BAD',false);
+ console.log('PASS RC15.8 Store transaction stub: save/approve/reopen, legacy snapshot preserved, invalid mutation rolled back.')
+})().catch(e=>{console.error(e);process.exitCode=1})

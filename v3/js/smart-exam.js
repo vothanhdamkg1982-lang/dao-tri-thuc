@@ -27,7 +27,7 @@ function signature(e){let x=clone(e);delete x.examId;delete x.revision;delete x.
 function bank(s){return s.smartExamBank||[]}
 function latest(s){let m=new Map();for(const x of bank(s))if(!m.has(x.examId)||m.get(x.examId).revision<x.revision)m.set(x.examId,x);return [...m.values()]}
 function validateState(s){if(s.smartExamBank===undefined)return s;check(Array.isArray(s.smartExamBank),'Kho đề không hợp lệ.');let ids=new Set();for(const e of bank(s)){validate(e);check(Number.isSafeInteger(e.revision)&&e.revision>=1&&['draft','approved','retired'].includes(e.reviewStatus),'Sai phiên bản/trạng thái đề.');let k=e.examId+'@'+e.revision;check(!ids.has(k),'Trùng phiên bản đề.');ids.add(k);if(e.reviewStatus==='approved')C.validateReady(e.questions)}return s}
-function plan(s,items){let out=[],existing=latest(s),seen=new Set(existing.map(signature));let lessons=StorelessActive(s);
+function plan(s,items){let out=[],existing=latest(s),seen=new Set(bank(s).map(signature));let lessons=StorelessActive(s);
  for(const item of items){if(item.kind==='lesson'){let l=item.lesson,prior=lessons.find(v=>v.subject===l.subject&&v.grade===l.grade&&v.semester===l.semester&&norm(v.textbook)===norm(l.textbook)&&(norm(v.lessonTitle)===norm(l.lessonTitle)||norm(v.lessonNumber)===norm(l.lessonNumber)));if(prior){out.push({...item,action:'skip',reason:'Trùng bài học; dùng quy trình cũ để sửa phiên bản.'});continue}
   let v={...clone(l),lessonId:C.id('lesson'),revision:1,reviewStatus:'draft',updatedAt:new Date().toISOString()};lessons.push(v);out.push({...item,action:'new',record:v});continue}
  const e=item.exam,k=signature(e),prior=existing.find(v=>v.examId===e.examId);

@@ -20,6 +20,7 @@ Trước khi nghiệm thu/phát hành: tải backup V3, kiểm hash, thử resto
 - Node Unit/DOM 22/22 sau cập nhật harness nạp module mới và kỳ vọng tên cache mới; test trước đó giữ assertion nghiệp vụ.
 - Fixture riêng của GV (không commit): 6/6 đề Word đã chuẩn hóa = 60 câu, 8 TN/2 TL mỗi bộ, nhập nháp, duyệt, bài giao, hoàn tất 10/10.
 - Kiểm thử 1/10/16/37/1000 câu, 5 loại, lớp 12/môn mở rộng, duplicate, version/approval, negative test; legacy giữ 16.
+- Storage transaction stub: lưu nháp/duyệt/mở lại, từ chối mutation sai, giữ snapshot V2 (không phải IndexedDB Chromium thực).
 - Chromium BLOCKED cục bộ vì binary /usr/lib/chromium/chromium không tồn tại. Bổ sung rc158-browser.test.cjs cho CI/Windows, chưa tuyên bố PASS.
 - Không thử live Supabase/API, không đăng đề thật, không merge/phát hành.
 - Cần nghiệm thu thêm: CRUD danh mục riêng nếu yêu cầu; điểm danh/thi đua tương tác cả lớp theo đề mới, backend phạm vi toàn cấp, tính điểm kiểm tra, các dạng câu mở rộng và UI thực tế. Chỉ coi đây là candidate nhánh thử nghiệm, không phải FINAL.
