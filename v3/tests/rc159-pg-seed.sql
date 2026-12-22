@@ -5,7 +5,7 @@ CREATE TEMP TABLE share_fixture(code text,aid text,ver integer);
 GRANT ALL ON share_fixture TO authenticated,anon;
 SET ROLE authenticated;
 SELECT set_config('request.jwt.claim.sub','00000000-0000-0000-0000-000000000001',false);
-DO $$ DECLARE a jsonb:=jsonb_build_object('schemaVersion',3,'assignmentId','a-share-source','version',1,'title','Private fixture','subject','Tin học','grade',3,'semester',1,'keyPoints',jsonb_build_array('fixture'),'questions',jsonb_build_array(jsonb_build_object('question','fixture','level','NB','grade',3,'subject','Tin học','semester',1))); r jsonb; BEGIN
+DO $$ DECLARE a jsonb:=jsonb_build_object('schemaVersion',3,'assignmentId','a-source-fixture','version',1,'title','Private fixture','subject','Tin học','grade',3,'semester',1,'keyPoints',jsonb_build_array('fixture'),'questions',jsonb_build_array(jsonb_build_object('question','fixture','level','NB','grade',3,'subject','Tin học','semester',1))); r jsonb; BEGIN
  r:=public.dtt_share_publish(a,ARRAY['3B','3A'],NULL);
  IF r->>'code' IS NULL OR r->'classes'<>'["3A","3B"]'::jsonb THEN RAISE EXCEPTION 'publish failed'; END IF;
  IF public.dtt_share_publish(a,ARRAY['3A','3B'],NULL)<>r THEN RAISE EXCEPTION 'duplicate share'; END IF;
@@ -30,7 +30,7 @@ SET ROLE authenticated;
 SELECT set_config('request.jwt.claim.sub','00000000-0000-0000-0000-000000000002',false);
 DO $$ DECLARE f share_fixture; BEGIN
  SELECT * INTO f FROM share_fixture;
- IF public.dtt_share_list('a-share-source',1)<>'[]'::jsonb THEN RAISE EXCEPTION 'owner list leak'; END IF;
+ IF public.dtt_share_list('a-source-fixture',1)<>'[]'::jsonb THEN RAISE EXCEPTION 'owner list leak'; END IF;
  BEGIN PERFORM public.dtt_share_revoke(f.code); RAISE EXCEPTION 'expected denial'; EXCEPTION WHEN OTHERS THEN IF SQLERRM<>'share not owned' THEN RAISE; END IF; END;
 END $$;
 SELECT set_config('request.jwt.claim.sub','00000000-0000-0000-0000-000000000001',false);
