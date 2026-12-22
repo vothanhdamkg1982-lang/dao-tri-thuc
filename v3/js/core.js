@@ -57,6 +57,24 @@ function validateReady(qs){for(const q of qs)for(const {media,label} of question
 
 function validateQuestion(q,i=1){
  const p='Câu '+i+': ';
+ if(q?.smartKind!==undefined){
+  const k=q.smartKind;
+  check(['single','essay','fill','boolean','multi'].includes(k),p+'Dạng đề linh hoạt chưa hỗ trợ.');
+  check(q.type===(['single','boolean','multi'].includes(k)?'mcq':'essay'),p+'Loại câu không khớp.');
+  check(q.points==null||(Number.isFinite(q.points)&&q.points>=0&&q.points<=1000),p+'Điểm không hợp lệ.');
+  if(q.type==='essay'){const copy=clone(q);delete copy.smartKind;return validateQuestion(copy,i)&&q}
+  check(safeId(q.id)&&levels.includes(q.level),p+'ID/mức độ không hợp lệ.');
+  for(const f of ['question','knowledgePoint','sourceEvidence','explanation'])check(text(q[f]),p+'thiếu '+f+'.');
+  check(q.sourcePage===null||text(q.sourcePage,1,80),p+'Sai trang nguồn.');
+  validateMedia(q,p);check(q.answerImage==null,p+'Ảnh đáp án dùng ở phương án.');
+  check(Array.isArray(q.options)&&q.options.length>=2&&q.options.length<=26&&(k!=='boolean'||q.options.length===2)&&q.options.every(o=>o&&safeId(o.id)&&text(o.text,1,1200)),p+'Cần 2–26 lựa chọn; đúng/sai cần 2.');
+  check(new Set(q.options.map(o=>o.id)).size===q.options.length&&new Set(q.options.map(o=>norm(o.text))).size===q.options.length,p+'Phương án trùng.');
+  q.options.forEach(o=>validateMedia(o,p+'Phương án '+o.id+': '));
+  const ids=k==='multi'?q.correctOptionIds:[q.correctOptionId];
+  check(Array.isArray(ids)&&ids.length>0&&new Set(ids).size===ids.length&&ids.every(id=>q.options.some(o=>o.id===id)),p+'Đáp án không hợp lệ.');
+  check(q.distractorExplanations&&q.options.filter(o=>!ids.includes(o.id)).every(o=>text(q.distractorExplanations[o.id],1,1200)),p+'Thiếu giải thích nhiễu.');
+  return q;
+ }
  check(q&&safeId(q.id)&&types.includes(q.type)&&levels.includes(q.level),p+'ID, loại hoặc mức độ không hợp lệ.');
  for(const f of ['question','knowledgePoint','sourceEvidence','explanation'])check(text(q[f]),p+'thiếu '+f+'.');
  check(q.sourcePage===null||text(q.sourcePage,1,80),p+'sourcePage phải là chuỗi hoặc null.');
@@ -85,7 +103,7 @@ function validateLesson(l){
  check(Array.isArray(l.learningOutcomes)&&list(l.learningOutcomes,50,0),'learningOutcomes phải là mảng chuỗi (rỗng nếu chưa xác minh).');
  check(list(l.keyPoints,40),'Cần kiến thức trọng tâm từ ảnh.');
  check(Array.isArray(l.questions)&&l.questions.length===16,'Bài học phải có đúng 16 câu.');
- l.questions.forEach((q,i)=>{validateQuestion(q,i+1);check(!q.learningOutcome||l.learningOutcomes.includes(q.learningOutcome),'Câu '+(i+1)+': YCCĐ không nằm trong danh sách đã cung cấp.')});
+ l.questions.forEach((q,i)=>{check(q.smartKind===undefined,'Không nhập bộ đề linh hoạt vào bài học 16 câu.');validateQuestion(q,i+1);check(!q.learningOutcome||l.learningOutcomes.includes(q.learningOutcome),'Câu '+(i+1)+': YCCĐ không nằm trong danh sách đã cung cấp.')});
  check(new Set(l.questions.map(q=>q.id)).size===16,'ID câu hỏi bị trùng.');
  check(new Set(l.questions.map(q=>norm(q.question))).size===16,'Câu hỏi trùng nội dung.');
  for(const k of cells)check(l.questions.filter(q=>key(q)===k).length===lessonCounts[k],'Sai ma trận bài học: '+k+' cần '+lessonCounts[k]+' câu.');
@@ -96,7 +114,7 @@ function cleanLesson(l){validateLesson(l);let out={};for(let f of ['schemaVersio
 const key=q=>q.level+'_'+q.type;
 const qref=(l,q)=>l.lessonId+'@'+l.revision+'/'+q.id;
 function flatten(lessons){return lessons.flatMap(l=>validateReady(l.questions).map(q=>({...cleanQuestion(q),ref:qref(l,q),lessonId:l.lessonId,lessonTitle:l.lessonTitle,topic:l.topic,subject:l.subject,grade:l.grade,semester:l.semester,revision:l.revision,learningOutcomes:clone(l.learningOutcomes)})))}
-function evaluate(q,input){if(q.type==='mcq')return input===q.correctOptionId?'pass':'fail';let n=norm(input);if(!n)return 'unknown';if(q.examplesRejected?.some(x=>norm(x)===n))return 'fail';if([q.referenceAnswer,...(q.acceptedVariants||[]),...(q.examplesAccepted||[])].some(x=>norm(x)===n))return 'pass';return 'unknown'}
+function evaluate(q,input){if(q.smartKind==='multi'){if(!Array.isArray(input)||!input.length)return 'unknown';return new Set(input).size===input.length&&input.length===q.correctOptionIds.length&&input.every(x=>q.correctOptionIds.includes(x))?'pass':'fail'}if(q.type==='mcq')return input===q.correctOptionId?'pass':'fail';let n=norm(input);if(!n)return 'unknown';if(q.examplesRejected?.some(x=>norm(x)===n))return 'fail';if([q.referenceAnswer,...(q.acceptedVariants||[]),...(q.examplesAccepted||[])].some(x=>norm(x)===n))return 'pass';return 'unknown'}
 // Select a proportional, unique subset; order is a separate session setting.
 function pickRaceQuestions(questions,count,allowed=levels){
  check(Array.isArray(questions)&&Array.isArray(allowed)&&allowed.length&&allowed.every(l=>levels.includes(l)),'Phạm vi mức độ không hợp lệ.');
@@ -205,7 +223,7 @@ function verifyExam(d){validateReview(d.config,d.matrix,d.review,d.pool);check(d
  for(let row of d.matrix)for(let k of cells){let qs=code.questions.filter(q=>q.lessonId===row.lessonId&&key(q)===k);check(qs.length===row.counts[k]&&qs.reduce((s,q)=>s+q.points,0)===row.points[k],'Mã '+code.code+' lệch ma trận.')}
  check(code.questions.reduce((a,q)=>a+q.points,0)===1000,'Tổng điểm khác 10.')
  }return true}
-function validateAssignment(a){check(a&&a.schemaVersion===3&&safeId(a.assignmentId)&&text(a.title)&&subjects.includes(a.subject)&&[3,4,5].includes(a.grade)&&[1,2].includes(a.semester),'Link/học liệu không hợp lệ.');check(Array.isArray(a.questions)&&a.questions.length>=1&&a.questions.length<=1000&&new Set(a.questions.map(q=>q.ref)).size===a.questions.length,'Số lượng hoặc ID câu không hợp lệ.');a.questions.forEach((q,i)=>{validateQuestion(q,i+1);check(typeof q.ref==='string'&&q.subject===a.subject&&q.grade===a.grade&&q.semester===a.semester,'Câu hỏi không đúng phạm vi.')});validateReady(a.questions);check(list(a.keyPoints,1000,0),'Kiến thức trọng tâm không hợp lệ.');return a}
+function validateAssignment(a){check(a&&a.schemaVersion===3&&(a.smartExamVersion===undefined||a.smartExamVersion===1)&&safeId(a.assignmentId)&&text(a.title)&&(a.smartExamVersion===1?text(a.subject,1,150)&&Number.isInteger(a.grade)&&a.grade>=1&&a.grade<=12:subjects.includes(a.subject)&&[3,4,5].includes(a.grade))&&[1,2].includes(a.semester),'Link/học liệu không hợp lệ.');check(Array.isArray(a.questions)&&a.questions.length>=1&&a.questions.length<=1000&&new Set(a.questions.map(q=>q.ref)).size===a.questions.length,'Số lượng hoặc ID câu không hợp lệ.');a.questions.forEach((q,i)=>{check((a.smartExamVersion===1)===(q.smartKind!==undefined),'Dạng câu không đúng cấu trúc bài giao.');validateQuestion(q,i+1);check(typeof q.ref==='string'&&q.subject===a.subject&&q.grade===a.grade&&q.semester===a.semester,'Câu hỏi không đúng phạm vi.')});validateReady(a.questions);check(list(a.keyPoints,1000,0),'Kiến thức trọng tâm không hợp lệ.');return a}
 const api={mediaFields,maxImageChars,imageInfo,validateMedia,questionMedia,validateReady,levels,types,cells,names,subjects,clone,id,norm,check,shuffle,shuffled,validateQuestion,validateLesson,cleanQuestion,cleanLesson,lessonCounts,key,qref,flatten,evaluate,pickRaceQuestions,raceOrder,raceState,classroomState,classroomStep,step,allocate,validateConfig,zero,counts,buildMatrix,validateMatrix,matrixTotals,buildReview,validateReview,buildExam,verifyExam,validateAssignment};
 g.DTT=api;if(typeof module!=='undefined')module.exports=api;
 })(globalThis);
