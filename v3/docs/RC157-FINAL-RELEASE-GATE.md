@@ -25,3 +25,6 @@ Status: awaiting exact commit CI result and teacher approval. No release yet.
 
 ### CI #12 follow-up
 Exact RC15.7 SHA f7900a7: source/Unit step succeeded. The offline Chromium case reached cached lesson and pressed Start, then timed out waiting for a multiple-choice option. The original fixture included shuffled essay questions (first question can be essay). Fixed test fixture to one MCQ per level and strengthened assertion to actually answer the first question offline, advancing position to 1. No runtime changes in this follow-up. Await exact new SHA CI.
+
+### CI #13 follow-up
+Exact SHA 522037a: offline cached lesson reached the MCQ options and returned its correct option ID; the test then failed because a literal malformed CSS selector `[data-option=+correct+]` was introduced in the test source. Fixed the selector with JSON.stringify (actual selector e.g. `[data-option="A"]`). No runtime change; new CI must verify answer progression. Do not count #12 or #13 as fully passed.
