@@ -34,7 +34,22 @@ DO $$ DECLARE f share_fixture; BEGIN
  BEGIN PERFORM public.dtt_share_revoke(f.code); RAISE EXCEPTION 'expected denial'; EXCEPTION WHEN OTHERS THEN IF SQLERRM<>'share not owned' THEN RAISE; END IF; END;
 END $$;
 SELECT set_config('request.jwt.claim.sub','00000000-0000-0000-0000-000000000001',false);
-DO $$ DECLARE f share_fixture; BEGIN SELECT * INTO f FROM share_fixture; IF NOT public.dtt_share_revoke(f.code) OR public.dtt_share_get(f.code) IS NOT NULL THEN RAISE EXCEPTION 'revoke failed'; END IF; IF (SELECT count(*) FROM public.dtt_homework_runs WHERE assignment_id=f.aid)<>1 THEN RAISE EXCEPTION 'historical result removed'; END IF; END $$;
+-- RPC writes and fresh anon reads are distinct HTTP transactions. A STABLE resolver
+-- in the same SQL expression as a volatile write can see the pre-write snapshot.
+DO $$ DECLARE f share_fixture; BEGIN
+ SELECT * INTO f FROM share_fixture;
+ IF NOT public.dtt_share_revoke(f.code) THEN RAISE EXCEPTION 'revoke write failed'; END IF;
+ IF (SELECT count(*) FROM public.dtt_homework_runs WHERE assignment_id=f.aid)<>1 THEN RAISE EXCEPTION 'historical result removed'; END IF;
+ IF EXISTS(SELECT 1 FROM public.dtt_homework WHERE assignment_id=f.aid AND enabled) THEN RAISE EXCEPTION 'homework still enabled'; END IF;
+END $$;
+RESET ROLE;
+SET ROLE anon;
+DO $$ DECLARE f share_fixture; p jsonb; BEGIN
+ SELECT * INTO f FROM share_fixture;
+ IF public.dtt_share_get(f.code) IS NOT NULL THEN RAISE EXCEPTION 'revoked link still resolves in fresh statement'; END IF;
+ p:=jsonb_build_object('assignmentId',f.aid,'version',1,'runId','run-sharefixture456','name','Fixture Student','cls','3A','mode','all','questions',1,'position',1,'attempts',1,'wrong',0,'finished',true,'seq',1,'proof',repeat('b',64));
+ BEGIN PERFORM public.dtt_submit_homework(p); RAISE EXCEPTION 'revoked result accepted'; EXCEPTION WHEN OTHERS THEN IF SQLERRM<>'assignment not registered' THEN RAISE; END IF; END;
+END $$;
 RESET ROLE;
 DO $$ BEGIN IF EXISTS(SELECT * FROM old_rows EXCEPT SELECT * FROM public.dtt_homework) THEN RAISE EXCEPTION 'old row modified'; END IF; END $$;
 SELECT 'PASS RC159 PostgreSQL share publish, idempotency, SMART, ACL, owner isolation, class enforcement, revoke, legacy rows';

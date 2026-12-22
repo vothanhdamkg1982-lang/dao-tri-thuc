@@ -18,3 +18,6 @@ One active immutable share per owner/source/version; equivalent retries reuse co
 
 ## Automatic SMART race marking
 Teacher requested removal of manual pass/fail controls in SMART exam races. Select an answer and the application evaluates against approved IDs/options. Fill-in checks approved variants exactly after normalization; unknown free-form essays prompt a retry without advancing. No teacher override. Formal manual marking of exams and the original lesson race are unchanged.
+
+## Backend recovery
+Commit 3a2b2b5: QA 25/25 unit, 11/11 Chromium passed; isolated PostgreSQL reached the combined revoke/write + STABLE read assertion, which failed. Recovery splits mutation from fresh anonymous resolution, explicitly checks homework disabled, history retained and further submissions denied. This is a stronger test, not a change to production security or resolver semantics. PostgREST separately invokes publication, read, revoke and fresh read across HTTP requests. Merge RC15.8.1 main into the feature branch, retaining the AUTO SHARE changes; production remains untouched.
