@@ -1,0 +1,18 @@
+/* Standalone read-only local UAT: actual Supabase Auth/RLS; no student write or password retention. */
+const fs=require('node:fs'),path=require('node:path');
+const dir=process.argv[2];if(!dir)throw Error('Supply output directory');fs.mkdirSync(dir,{recursive:true});
+const read=f=>fs.readFileSync(path.join(__dirname,'..',f),'utf8');
+const migration=read('supabase/003_security_release.sql').replace(/COMMIT;\s*select 'RC156_SCHEMA_READY' as status;\s*$/,'');
+const uat=read('supabase/004_security_uat.sql').replace(/^--[^\n]*\nbegin;\s*/,'').replace(/rollback;\s*select 'RC156_SQL_UAT_PASSED' as status;\s*$/,'');
+const sql=migration+'\nSAVEPOINT rc156_fixture;\n'+uat+'\nROLLBACK TO SAVEPOINT rc156_fixture;\nCOMMIT;\nselect \'RC156_SQL_UAT_PASSED\' as status;\n';
+fs.writeFileSync(path.join(dir,'RC156_SECURITY_ONE_RUN.sql'),sql);
+const config=read('js/results-config.js');
+if(!config.includes('https://ynfazxbozsmgarxipshv.supabase.co')||!config.includes('sb_publishable_'))throw Error('Dedicated project required');
+const scripts=[config.replace('Object.freeze({','Object.freeze({readOnly:true,'),read('js/results-sync.js'),read('js/results-teacher.js')].map(x=>'<script>'+x.replace(/<\/script/gi,'<\\/script')+'</script>').join('\n');
+const page=`<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RC15.6 – Nghiệm thu báo cáo</title><style>
+body{font:16px/1.5 system-ui,sans-serif;background:#edf5f8;color:#17384b;margin:0}main{max-width:1040px;margin:32px auto;padding:16px}header{background:#123c56;color:#fff;padding:24px;border-radius:14px}h1{margin:0;font-size:clamp(24px,4vw,40px)}.panel{background:#fff;border-radius:14px;padding:20px;margin:16px 0}button,input{font:inherit;padding:10px 14px;margin:4px;border:1px solid #9cb5c3;border-radius:7px}button{background:#087478;color:#fff;cursor:pointer}table{border-collapse:collapse;width:100%;font-size:14px}td{border-bottom:1px solid #ddd;padding:8px}.scroll{overflow:auto}small{color:#50677a}</style><main><header><h1>ĐƯỜNG ĐUA TRI THỨC</h1><p>RC15.6 – Nghiệm thu giáo viên · dữ liệu giả lập</p></header><section class="panel"><h2>Kiểm tra báo cáo thật</h2><ol><li>Đăng nhập trực tiếp bằng tài khoản giáo viên trong dự án Supabase riêng.</li><li>Nhấn Cập nhật kết quả. Dự kiến 5 lượt làm, 5 hoàn thành, 1 thử lại.</li><li>Nhấn Xuất CSV chi tiết, mở tệp kiểm tra 5 dòng dữ liệu. Đăng xuất sau khi kiểm tra.</li></ol><small>Trang này chỉ đọc bài giao thử đã có; không bật nhận, không ghi dữ liệu. Mật khẩu gửi trực tiếp tới Supabase qua HTTPS, không lưu trong tệp hoặc bộ nhớ lưu trữ; token chỉ tồn tại trong phiên trang. Không gửi mật khẩu hoặc token cho trợ lý.</small></section><div id="app"></div><section class="panel"><h2>Kiểm tra đăng ký công khai</h2><button id="authcheck">Kiểm tra cấu hình Auth</button><p id="authstatus" role="status">Chưa kiểm tra.</p></section></main>${scripts}<script>
+ResultsTeacher.mount({assignmentId:'rc155-live-uat-20261222',version:1},document.getElementById('app'),{readOnly:true});
+document.getElementById('authcheck').onclick=async()=>{const e=document.getElementById('authstatus');try{let r=await fetch(DTT_RESULTS_CONFIG.url+'/auth/v1/settings',{headers:{apikey:DTT_RESULTS_CONFIG.key},cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const x=await r.json();e.textContent=x.disable_signup===true?'PASS: Đăng ký công khai đã tắt.':x.disable_signup===false?'CHƯA ĐẠT: Đăng ký công khai vẫn bật.':'CHƯA XÁC ĐỊNH: API không trả cấu hình.'}catch{e.textContent='Không kiểm tra được kết nối; không đánh dấu PASS.'}};
+</script></html>`;
+fs.writeFileSync(path.join(dir,'RC156_TEACHER_UAT.html'),page);
+console.log('Generated SQL + standalone read-only UAT HTML');

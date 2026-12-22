@@ -8,11 +8,14 @@ const server=http.createServer((req,res)=>{
     const rel=u.pathname.slice(mount.length)||'index.html';const f=path.resolve(root,decodeURIComponent(rel));
     if(!f.startsWith(root+path.sep)||!['GET','HEAD'].includes(req.method)||!fs.existsSync(f)||!fs.statSync(f).isFile()){res.writeHead(404);return res.end('Not found')}
     res.writeHead(200,{'Content-Type':mime[path.extname(f)]||'application/octet-stream','Cache-Control':'no-store'});
-    if(req.method==='HEAD')return res.end();fs.createReadStream(f).pipe(res);
+    if(req.method==='HEAD')return res.end();
+    // Always disable real reporting in automated browser fixtures.
+    if(rel==='js/results-config.js')return res.end("const DTT_RESULTS_CONFIG=Object.freeze({url:'',key:''});");
+    fs.createReadStream(f).pipe(res);
   }catch{res.writeHead(400);res.end('Bad request')}
 });
 (async()=>{
-  const tests=['rc13-storage-browser.test.cjs','rc12-browser.test.cjs','rc11-browser.test.cjs','rc10-browser.test.cjs','rc9-browser.test.cjs','browser.test.cjs'];
+  const tests=['rc157-browser.test.cjs','rc155-browser.test.cjs','rc15-browser.test.cjs','rc13-storage-browser.test.cjs','rc12-browser.test.cjs','rc11-browser.test.cjs','rc10-browser.test.cjs','rc9-browser.test.cjs','browser.test.cjs'];
   fs.mkdirSync(path.join(root,'test-output'),{recursive:true});
   await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(0,'127.0.0.1',resolve)});
   const base='http://127.0.0.1:'+server.address().port+mount;
@@ -31,3 +34,4 @@ const server=http.createServer((req,res)=>{
   }finally{server.close()}
   console.log(`Chromium: ${tests.length-fail}/${tests.length} passed`);process.exitCode=fail?1:0;
 })().catch(e=>{console.error(e);server.close();process.exitCode=1});
+

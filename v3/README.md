@@ -1,3 +1,6 @@
+# Đường Đua Tri Thức V3.0 RC15 – TRI ADVENTURE (thử nghiệm)
+Xem [hướng dẫn RC15](docs/RC15-TRI-ADVENTURE.md). Các ghi chú RC13 dưới đây vẫn mô tả cơ chế lưu trữ được giữ nguyên.
+
 # Đường Đua Tri Thức V3.0 RC13 – bản chính thức song song
 Tác giả: Võ Thanh Đậm. Đây là phiên bản phát triển từ RC12 TEST.3 đã nghiệm thu, nằm trong thư mục `v3/` của kho chính dao-tri-thuc. Không thay đổi V2, link học sinh V2 hay các học liệu V2 đã công bố.
 
@@ -9,3 +12,4 @@ Tác giả: Võ Thanh Đậm. Đây là phiên bản phát triển từ RC12 TES
 - Bản V3 chỉ hỗ trợ ngân hàng câu hỏi và quy trình đề Tin học/Công nghệ lớp 3–5; những chức năng V2 khác vẫn có tại địa chỉ V2. Danh mục không thay thế thẩm định chuyên môn.
 - Service Worker và manifest có phạm vi v3/ riêng; không xóa cache V2. Không dùng Clear site data khi chưa sao lưu.
 - Kiểm thử tự động trong môi trường giả lập, không chứa học liệu thật hay dữ liệu học sinh. Xem workflow RC13 V3 release QA.
+
