@@ -9,7 +9,8 @@ const ResultsSync=(()=>{
   if(!configured)throw Error('Chưa cấu hình máy chủ Đường Đua Tri Thức.');
   if(teacher&&!token)throw Error('Giáo viên cần đăng nhập.');
   const headers={apikey:key,'Content-Type':'application/json',...(teacher?{Authorization:'Bearer '+token}:key.startsWith('eyJ')?{Authorization:'Bearer '+key}:{})};
-  const r=await fetch(url+path,{...options,headers:{...headers,...options.headers},cache:'no-store'});
+  const signal=typeof AbortSignal!=='undefined'&&typeof AbortSignal.timeout==='function'?AbortSignal.timeout(12000):undefined;
+  const r=await fetch(url+path,{...options,headers:{...headers,...options.headers},cache:'no-store',...(signal?{signal}:{})});
   if(!r.ok)throw Error(r.status===401||r.status===403?'Chưa được cấp quyền hoặc phiên đăng nhập hết hạn.':'Máy chủ chưa nhận (HTTP '+r.status+').');
   return r.status===204?null:r.json()
  }
@@ -21,8 +22,8 @@ const ResultsSync=(()=>{
  function getQueue(){try{let a=JSON.parse(localStorage.getItem(queueKey)||'[]');return Array.isArray(a)?a.filter(x=>x&&x.p&&Date.now()-x.t<7*86400000):[]}catch{return []}}
  function putQueue(a){localStorage.setItem(queueKey,JSON.stringify(a))}
  function status(s,runId){last=s;byRun.set(runId,s);window.dispatchEvent(new CustomEvent('dtt-homework-sync',{detail:{text:s,runId}}))}
- async function flush(){if(!configured||busy)return;busy=true;try{for(const x of getQueue()){try{await rpc('dtt_submit_homework',{p:x.p});putQueue(getQueue().filter(y=>y.p.runId!==x.p.runId||y.p.seq>x.p.seq));status(getQueue().some(y=>y.p.runId===x.p.runId)?'Đang chờ gửi tiến trình mới.':'Đã gửi kết quả lên máy chủ.',x.p.runId)}catch{status('Chưa gửi được; dữ liệu đang chờ gửi lại.',x.p.runId)}}}finally{busy=false}}
- function enqueue(p){if(!configured)return;try{let a=getQueue().filter(x=>x.p.runId!==p.runId);if(a.length>=200)throw Error('queue full');a.push({t:Date.now(),p});putQueue(a);status('Đang gửi kết quả...',p.runId);void flush()}catch{status('Không lưu được hàng đợi; hãy tải phiếu kết quả.',p.runId);void rpc('dtt_submit_homework',{p}).then(()=>status('Đã gửi kết quả lên máy chủ.',p.runId)).catch(()=>status('Chưa gửi được; hãy tải phiếu kết quả.',p.runId))}}
+ async function flush(){if(!configured||busy)return;busy=true;try{const initial=getQueue();try{putQueue(initial)}catch{}for(const x of initial){try{await rpc('dtt_submit_homework',{p:x.p});putQueue(getQueue().filter(y=>y.p.runId!==x.p.runId||y.p.seq>x.p.seq));status(getQueue().some(y=>y.p.runId===x.p.runId)?'Đang chờ gửi tiến trình mới.':'Đã gửi kết quả lên máy chủ.',x.p.runId)}catch{status('Chưa gửi được; dữ liệu đang chờ gửi lại.',x.p.runId)}}}finally{busy=false}}
+ function enqueue(p){if(!configured)return;try{let existing=getQueue();if(existing.some(x=>x.p.runId===p.runId&&x.p.seq>p.seq))return;let a=existing.filter(x=>x.p.runId!==p.runId);if(a.length>=200)throw Error('queue full');a.push({t:Date.now(),p});putQueue(a);status('Đang gửi kết quả...',p.runId);void flush()}catch{status('Không lưu được hàng đợi; hãy tải phiếu kết quả.',p.runId);void rpc('dtt_submit_homework',{p}).then(()=>status('Đã gửi kết quả lên máy chủ.',p.runId)).catch(()=>status('Chưa gửi được; hãy tải phiếu kết quả.',p.runId))}}
  if(configured){window.addEventListener('online',flush);window.addEventListener('load',flush);setInterval(flush,20000)}
  return {configured,login,logout,register,rows,enqueue,flush,status:id=>id?byRun.get(id)||'':last,loggedIn:()=>!!token}
 })();
