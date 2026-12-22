@@ -21,7 +21,7 @@ const {chromium}=require('playwright'),{fixture}=require('./core.test.cjs'),fs=r
  await get('#xlsxAll','matrix.xlsx');await get('[data-doc="2"]','matrix.docx');await get('[data-pdf="2"]','matrix.pdf');await get('#zipAll','all.zip');
  await p.locator('[data-tab="review"]').click();await p.locator('#shareReview').click();let ass=await p.evaluate(()=>Store.current().assignments[0]);let f=path.join(__dirname,'../published',ass.assignmentId+'.json');fs.writeFileSync(f,JSON.stringify(ass));let stu;try{
  await p.locator('#checkPub').click();await p.locator('#copyLink:enabled').waitFor();await p.locator('#qrLink').click();ck(await p.locator('#qr').isVisible(),'QR');
- let ctx2=await browser.newContext({viewport:{width:390,height:844},acceptDownloads:true});stu=await ctx2.newPage();stu.on('pageerror',e=>errors.push(e.message));await stu.goto(base+'lesson.html?a='+ass.assignmentId);await stu.locator('#start').waitFor();await stu.locator('#studentName').fill('Học sinh test');await stu.locator('#start').click();
+ let ctx2=await browser.newContext({viewport:{width:390,height:844},acceptDownloads:true});stu=await ctx2.newPage();stu.on('pageerror',e=>errors.push(e.message));await stu.goto(base+'lesson.html?a='+ass.assignmentId);await stu.locator('#start').waitFor();await stu.locator('#studentName').fill('Học sinh test');await stu.locator('#studentClass').fill('3A');await stu.locator('#start').click();
  // A progress fill at 0% has zero width, so assert the visible track and actual persisted state.
  await stu.locator('.progress').waitFor({state:'visible'});
  const key='dtt-v3-race-'+ass.assignmentId+'-v'+ass.version;
@@ -40,3 +40,4 @@ const {chromium}=require('playwright'),{fixture}=require('./core.test.cjs'),fs=r
  }catch(e){if(stu)await stu.screenshot({path:'test-output/student-failure.png',fullPage:true}).catch(()=>{});await p.screenshot({path:'test-output/teacher-failure.png',fullPage:true}).catch(()=>{});throw e}finally{fs.unlinkSync(f)}
  ck(errors.length===0,'page errors: '+errors.join('; '));await browser.close();console.log('PASS browser clean isolation/AI approval/individual/team/exam/review/docs/assignment cross-context/QR/mobile');
 })().catch(e=>{console.error(e);process.exit(1)})
+

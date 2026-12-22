@@ -43,6 +43,7 @@ await click('startRace');document.title='RC15.3 UAT – '+mode;
 })().catch(e=>{console.error(e);const box=document.createElement('div');box.setAttribute('role','alert');box.style.cssText='position:fixed;top:8px;right:8px;background:#fff0f0;color:#891b1b;padding:16px;z-index:99999';box.textContent='UAT chưa sẵn sàng: '+e.message;document.body.append(box)});
 })();`;
 fs.writeFileSync(path.join(target,'js','uat-preview.js'),adapter);
+if(fs.existsSync(path.join(target,'js','results-config.js')))fs.writeFileSync(path.join(target,'js','results-config.js'),"const DTT_RESULTS_CONFIG=Object.freeze({url:'',key:''});\n");
 const index=path.join(target,'index.html');
 fs.writeFileSync(index,fs.readFileSync(index,'utf8').replace('</body>','<script src="js/uat-preview.js"></script></body>'));
 const swPath=path.join(target,'sw.js');

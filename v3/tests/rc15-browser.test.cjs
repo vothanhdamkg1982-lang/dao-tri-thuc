@@ -37,7 +37,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
   const stu=await browser.newPage({viewport:{width:390,height:844}});stu.on('pageerror',e=>errors.push(e.message));
   const url=base+'lesson.html?a='+a.assignmentId;
   for(const level of ['NB','TH','VD','TRAIN','all']){
-   await stu.goto(url);await stu.locator('#practiceLevel').selectOption(level);await stu.locator('#studentName').fill('HS test');await stu.locator('#start').click();await confirmLevel(stu,level==='all'?'NB':level);
+   await stu.goto(url);await stu.locator('#practiceLevel').selectOption(level);await stu.locator('#studentName').fill('HS test');await stu.locator('#studentClass').fill('3A');await stu.locator('#start').click();await confirmLevel(stu,level==='all'?'NB':level);
    assert(await stu.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'mobile horizontal overflow '+level);await shot(stu,level+'-mobile');
    let act=async(pass)=>{let q=await stu.evaluate(()=>assignment.questions[racer.state.order[racer.state.position]]);if(q.type==='mcq'){await stu.locator('[data-option="'+(pass?q.correctOptionId:q.options.find(o=>o.id!==q.correctOptionId).id)+'"]').click()}else{await stu.locator('#essay').fill(pass?q.referenceAnswer:q.examplesRejected[0]);await stu.locator('#essaySubmit').click()}};
    await stu.locator('#homeTimer').click();assert.match(await stu.locator('#homeClock').textContent(),/Không giới hạn/);await stu.locator('#homeSound').click();await act(true);assert.equal(await stu.evaluate(()=>racer.state.position),1);await act(false);assert.equal(await stu.evaluate(()=>racer.state.position),0);
